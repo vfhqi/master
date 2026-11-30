@@ -120,6 +120,13 @@ try:
 except Exception as _e:
     _mbc = None
     print("[WARN] minervini_base_counter import FAILED: {} -- mm_base will be null for every stock.".format(_e))
+# D-MD-BR-1 (Richard, 30-Nov-2026): the base number as a range, "Base ~x to y" (base_range.py, the definition the RB Stage 3 Red Flags page
+# uses). Display only: mm_base.range; the Stage 3 test keeps reading the counter's own late_stage. A failed import leaves range out.
+try:
+    import base_range as _br
+except Exception as _e:
+    _br = None
+    print("[WARN] base_range import FAILED: {} -- mm_base.range will be missing.".format(_e))
     print("[guards] pipeline_guards import failed: {} -- continuing unguarded.".format(_e))
 HISTORY_PATH = str(DATA_DIR / ".size-history.json")
 
@@ -2124,6 +2131,12 @@ def build_prices_json(universe, raw_data, benchmark_rows, dropped=None):
                     "deteriorating": bool(_r.get("deterioration")),
                     "depth_sequence": _r.get("depth_sequence") or [],
                 }
+                if _br is not None:
+                    try:
+                        _bn = _br.now(rows_with_sma)
+                        mm_base["range"] = {k: _bn.get(k) for k in ("state", "lo", "hi", "done_lo", "done_hi", "start")}
+                    except Exception as _e2:
+                        print(f"  [WARN] {ticker}: base range failed ({type(_e2).__name__}: {_e2}); mm_base.range left out")
             except Exception as _e:
                 print(f"  [WARN] {ticker}: Minervini base counter failed ({type(_e).__name__}: {_e}); mm_base = None")
                 mm_base = None

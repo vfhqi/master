@@ -5932,7 +5932,7 @@ function MDL_openAt(el){var p=document.getElementById('mdl-panel');if(!p)return;
   t0();};})();
 function MDL_hbtn(th){var b=document.createElement('span');b.className='mdl-hbtn';b.innerHTML='&#9662;';
   b.title='Filter the stocks by lists: any list of the Multi-stock Dashboard, the Groupings, Key Drivers or a Bespoke List. The choice is the Filter layer, so every tab shows it.';
-  b.onclick=function(e){e.stopPropagation();e.preventDefault();MDL_openAt(th);};th.appendChild(b);}
+  b.onclick=function(e){e.stopPropagation();e.preventDefault();MDL_openAt(th);};var host=th.querySelector('.hd');   /* the Stage pages keep each heading in a label box over the cell: the arrow goes inside it, on its own line, as the page's own filter arrows do (re-check 30-Nov-2026: outside it, it sat under the box and could not be clicked) */if(host){if(!host.querySelector('.mdf-br')){var br=document.createElement('span');br.className='mdf-br';host.appendChild(br);}host.classList.add('mdf-h');host.appendChild(b);}else th.appendChild(b);}
 function MDL_decorate(){var on=!!MDL.cur,tcs=document.querySelectorAll('.tab-content');
   for(var i=0;i<tcs.length;i++){var tc=tcs[i];if(tc.style.display==='none'||tc.querySelector('iframe.flow-frame,iframe.cdir-frame'))continue;   /* a framed page has its own */
     var ths=[].slice.call(tc.querySelectorAll('th')).filter(function(t){return !t.closest('.mdl-panel');}),txt=function(t){return (t.textContent||'').replace(/\s+/g,' ').trim();},hit=[];

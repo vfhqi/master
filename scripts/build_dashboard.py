@@ -5657,19 +5657,19 @@ function fp(v){
 function fpc(v){
   if(v==null)return"&mdash;";
   var n=v*100;
-  if(n<0)return"("+Math.abs(n).toFixed(0)+"%)";
+  if(n<0)return"("+Math.abs(n).toFixed(0)+")%";
   return n.toFixed(0)+"%";
 }
 // FIX-S4-0DP: All percentages at 0 decimal places
 function fpc1(v){
   if(v==null)return"&mdash;";
   var n=v*100;
-  if(n<0)return"("+Math.abs(n).toFixed(0)+"%)";
+  if(n<0)return"("+Math.abs(n).toFixed(0)+")%";
   return n.toFixed(0)+"%";
 }
 function fpcRaw(v){
   if(v==null)return"&mdash;";
-  if(v<0)return"("+Math.abs(v).toFixed(0)+"%)";
+  if(v<0)return"("+Math.abs(v).toFixed(0)+")%";
   return Number(v).toFixed(0)+"%";
 }
 function pf(v){if(v==null)return"&mdash;";return fpc(v)}
@@ -5848,7 +5848,7 @@ function bpPctColour(pct){
 function utrPct(v){
   if(v==null)return'<span class="neutral">&mdash;</span>';
   var n=Number(v);
-  var txt=n<0?"("+Math.abs(n).toFixed(0)+"%)":n.toFixed(0)+"%";
+  var txt=n<0?"("+Math.abs(n).toFixed(0)+")%":n.toFixed(0)+"%";
   var gc=n<=-15?"grad-dred":n<=-5?"grad-red":n>=-2?"grad-lgreen":n<=5?"grad-neutral":"grad-green";
   return'<span class="'+gc+'">'+txt+'</span>';
 }
@@ -5856,7 +5856,7 @@ function utrPct(v){
 function utrMaDist(v){
   if(v==null)return'<span class="neutral">&mdash;</span>';
   var n=Number(v);
-  var txt=n<0?"("+Math.abs(n).toFixed(0)+"%)":n.toFixed(0)+"%";
+  var txt=n<0?"("+Math.abs(n).toFixed(0)+")%":n.toFixed(0)+"%";
   // Closer to 0 = better (near MA). Negative = broken below
   var gc=n<-3?"grad-dred":n<0?"grad-red":n<=2?"grad-green":n<=5?"grad-lgreen":"grad-neutral";
   return'<span class="'+gc+'">'+txt+'</span>';
@@ -21588,8 +21588,8 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
   function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
   function fd(s){if(!s)return'';var m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];var p=String(s).slice(0,10).split('-');return p.length===3?(+p[2])+'-'+m[+p[1]-1]+'-'+p[0].slice(2):s;}
   /* Accounting style: negatives in brackets, (X); positives plain, padded so the digits line up */
-  function acc(v,dp,suf){if(v==null)return'';suf=suf||'';var a=Math.abs(v).toFixed(dp||0);if(+a===0)return '0'+suf+'<span class="igt-pr">)</span>';return v<0?'('+a+suf+')':a+suf+'<span class="igt-pr">)</span>';}
-  function accT(v,dp,suf){if(v==null)return'n/a';suf=suf||'';var a=Math.abs(v).toFixed(dp||0);return v<0?'('+a+suf+')':(+a===0?'0':'+'+a)+suf;}
+  function acc(v,dp,suf){if(v==null)return'';suf=suf||'';var a=Math.abs(v).toFixed(dp||0);if(+a===0)return '0'+'<span class="igt-pr">)</span>'+suf;return v<0?'('+a+')'+suf:a+'<span class="igt-pr">)</span>'+suf;}   /* 1-Dec-2026: "(11)%", his format, not "(11%)" */
+  function accT(v,dp,suf){if(v==null)return'n/a';suf=suf||'';var a=Math.abs(v).toFixed(dp||0);return v<0?'('+a+')'+suf:(+a===0?'0':'+'+a)+suf;}
   function sc(v){if(v==null)return'';var r=Math.round(v*100)/100;return r>0?'igt-pos':r<0?'igt-neg':'igt-zero';}
   /* Subtle conditional shading: green better, red worse, stronger with size, capped */
   function tint(score){if(score==null||isNaN(score)||score===0)return'';var s=Math.max(-1,Math.min(1,score)),a=(0.05+0.20*Math.abs(s)).toFixed(3);
@@ -21629,7 +21629,7 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
   var RSF=[['','All','Any value'],['50','≥ 50','50 or above'],['70','≥ 70','70 or above'],['80','≥ 80','80 or above'],['up','+ (up 5+)','Rising over L3M (up 5 points or more)'],['up50','+ & ≥ 50','Rising over L3M (up 5 points or more) and 50 or above']];
   var FMAP={
    n:{id:'q',text:1},
-   dh:{id:'dh',opts:[['','All','Any value'],['m20','≤ (20%)','At least 20% below'],['m35','≤ (35%)','At least 35% below'],['m50','≤ (50%)','At least 50% below']]},
+   dh:{id:'dh',opts:[['','All','Any value'],['m20','≤ (20)%','At least 20% below'],['m35','≤ (35)%','At least 35% below'],['m50','≤ (50)%','At least 50% below']]},
    pers:{id:'ptot',opts:[['','All','Any number of months'],['le2','≤ 2 months','2 months or fewer'],['le3','≤ 3 months','3 months or fewer'],['le6','≤ 6 months','6 months or fewer'],['ge7','≥ 7 months','7 months or more']]},
    eu:{id:'eu',opts:POSF},su:{id:'su',opts:POSF},tu:{id:'tu',opts:POSF},eb:{id:'eb',opts:POSF},sb:{id:'sb',opts:POSF},tb:{id:'tb',opts:POSF},
    pe:{id:'pe',opts:[['','All','Any value'],['le25','≤ 25th','25th percentile or below'],['le50','≤ 50th','50th or below (at or below 10Y median)'],['le75','≤ 75th','75th or below'],['gt50','> 50th','Above the 50th']]},

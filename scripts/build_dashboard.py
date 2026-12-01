@@ -5902,6 +5902,7 @@ window.tileSortTable=function(thEl){
     if(!ca||!cb)return 0;
     var va=ca.textContent.trim(),vb=cb.textContent.trim();
     var na=parseFloat(va.replace(/[^0-9.\-]/g,"")),nb=parseFloat(vb.replace(/[^0-9.\-]/g,""));
+    if(/^\(/.test(va))na=-na;if(/^\(/.test(vb))nb=-nb;   /* 1-Dec-2026: "(11)%" is a negative; it sorted as +11 */
     if(!isNaN(na)&&!isNaN(nb))return dir==="asc"?na-nb:nb-na;
     return dir==="asc"?va.localeCompare(vb):vb.localeCompare(va);
   });
@@ -22043,11 +22044,11 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
     } else if(sc.c==="C3"){
       var a=x.c3||[],b=x.c3t||[];
       if(a[0]==null||a[1]==null){na=true;tip="No Sector RS or Stock RS reading";}
-      else{txt=a[0]+" / "+a[1];
+      else{txt=mdOrd(a[0])+" / "+mdOrd(a[1]);
         /* met only when BOTH legs are below; the fill follows the leg furthest from its threshold, and a leg that is
            already below its threshold is marked in dark red */
         sty=sellBg(Math.max(a[0]-50,a[1]-70),0,25);
-        html='<span class="'+(a[0]<50?"sc-low":"")+'">'+mdOrd(a[0])+'</span><span class="sc-sep"> / </span><span class="'+(a[1]<70?"sc-low":"")+'">'+mdOrd(a[1])+'</span>';
+        html='<span class="'+(a[0]<50?"sc-low":"")+'">'+mdOrd(a[0])+' /</span><br><span class="'+(a[1]<70?"sc-low":"")+'">'+mdOrd(a[1])+'</span>';   /* 1-Dec-2026: two lines, Sector RS over Stock RS; "88th / 87th" was cut off at 63 px */
         tip="Sector RS / Stock RS on "+dayW+": "+a[0]+" / "+a[1]+(b[0]!=null?"; today "+b[0]+" / "+b[1]:"")+". Met when Sector RS is below 50 AND Stock RS is below 70.";}
     } else if(sc.c==="C4"){
       var d=x.c4||[];
@@ -22069,7 +22070,7 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
       else{txt=pct(e.dd,0);sty=sellBg(e.dd,-0.30,0);tip="The furthest any of the "+e.n+" tranche"+(e.n===1?"":"s")+" stands below its highest close since purchase: "+pct(e.dd,1)+". "+(e.trig?e.trig+" tranche"+(e.trig===1?"":"s")+" triggered. ":"")+"State: "+(e.state||"no trigger")+". Met when a tranche is 30% or more below that high with Stock RS below 70. As read by the Sell Criteria reader"+(e.day?" on "+fd(e.day):"")+" (it runs each weekday at 22:45 UK, after this page is built).";}
     }
     if(na)return '<td class="num pe-na'+gs+'" title="'+esc(tip)+'">–</td>';
-    if(met){tip="MET: "+tip;sty="";cls=" sc-met";if(html)html=esc(txt);}
+    if(met){tip="MET: "+tip;sty="";cls=" sc-met";if(html)html=esc(txt).replace(" / "," /<br>");}
     return '<td class="num'+cls+gs+'"'+(sty?' style="'+sty+'"':'')+' title="'+esc(tip)+'">'+(html||esc(txt))+'</td>';
   }
 

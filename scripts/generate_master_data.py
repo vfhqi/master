@@ -102,6 +102,21 @@ UNIVERSE_PATH = DATA_DIR / "universe.json"
 # Reuse existing pullback-monitor cache if available
 LEGACY_CACHE_DIR = SCRIPT_DIR.parent.parent / "databases" / "pullback-cache"
 
+# PRICE-CHECK (1-Dec-2026, Systems Architect, project "Fund performance data analytics": the structural fix for wrong
+# dividend-adjusted share prices). The fetch now stores ACTUAL prices (Yahoo Close with auto_adjust=False, plus
+# Yahoo's dividends and splits) in cache-actual/, merged night after night: actual prices never change backwards when
+# a dividend goes ex, so the incremental merge no longer welds two adjustment bases together. After the fetch, every
+# series is dividend-adjusted by scripts/price_adjustment_check.py, which checks each large dividend against FactSet's
+# monthly total return, and the result is written to cache/ (the store every other program reads, unchanged in
+# format) and used for prices.json. Yahoo's own adjusted close is never used again (Inditex 2005-08: +561% to the
+# peak against FactSet's +136%). Report of every correction: data/price-check-report.json.
+ACTUAL_CACHE_DIR = PROJECT_DIR / "cache-actual"
+import price_adjustment_check as _PI  # noqa: E402
+# --seed-actual-only (PRICE-CHECK switch-on preparation): fetch into cache-actual/ and write the checked series to
+# cache-checked-preview/ ONLY; cache/, prices.json, the re-seed ledger and the needs-attention file are not touched.
+SEED_ONLY = "--seed-actual-only" in sys.argv
+PREVIEW_DIR = PROJECT_DIR / "cache-checked-preview"   # scripts/ is on sys.path above; a missing module stops the build
+
 # Bucket 2 pipeline guards (SA Workstream C, 25-May-26 PM).
 # - check_disk_space aborts before heavy writes if free space is too low.
 # - verify_output re-reads each big output after write to catch silent truncation.
@@ -316,8 +331,9 @@ def _cache_path(yf_ticker, cache_dir=None):
     return cd / f"{safe}.json"
 
 
-def load_cache(yf_ticker):
-    """Load cached OHLCV rows. Checks project cache first, then legacy.
+def load_cache(yf_ticker, actual=False):
+    """Load cached OHLCV rows. Checks project cache first, then legacy. actual=True reads ONLY cache-actual/
+    (PRICE-CHECK, 1-Dec-2026), never the adjusted stores.
 
     Hardened 04-Aug-2026 (D-MD-LEGACY-CACHE). Two problems with the old version,
     both found by running the real main() offline rather than by reading it:
@@ -334,7 +350,7 @@ def load_cache(yf_ticker):
     So: filter non-finite OHLC rows on read, whatever the source, and announce a
     legacy read with the age of what it served. A fallback must declare itself.
     """
-    for _idx, cd in enumerate([CACHE_DIR, LEGACY_CACHE_DIR]):
+    for _idx, cd in enumerate([ACTUAL_CACHE_DIR] if actual else [CACHE_DIR, LEGACY_CACHE_DIR]):
         path = _cache_path(yf_ticker, cd)
         if not path.exists():
             continue
@@ -371,8 +387,8 @@ def load_cache(yf_ticker):
     return None
 
 
-def save_cache(yf_ticker, rows):
-    """Save OHLCV rows to project cache.
+def save_cache(yf_ticker, rows, actual=False):
+    """Save OHLCV rows to project cache (actual=True: to cache-actual/, PRICE-CHECK 1-Dec-2026).
 
     Hardened 2026-07-03 (see reference_master_dashboard_cache_truncation_repair.md):
     was a raw open()+json.dump() with no fsync and no verify, so a delayed
@@ -387,8 +403,9 @@ def save_cache(yf_ticker, rows):
     successful write must never leave the cache's last date older than
     it was before the write.
     """
-    CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    path = _cache_path(yf_ticker)
+    _dir = ACTUAL_CACHE_DIR if actual else CACHE_DIR
+    _dir.mkdir(parents=True, exist_ok=True)
+    path = _cache_path(yf_ticker, _dir)
 
     if _normalise_units is not None:
         rows, _unit_rep = _normalise_units(rows, yf_ticker)
@@ -683,7 +700,9 @@ def _fetch_ticker(yf, ticker, period, label=None, today_str=None, drop_today=Non
     """
     try:
         t = yf.Ticker(ticker)
-        hist = t.history(period=period)
+        # PRICE-CHECK (1-Dec-2026): ACTUAL prices plus Yahoo's dividends and splits, never Yahoo's adjusted close.
+        # auto_adjust is pinned because its default differs between yfinance versions.
+        hist = t.history(period=period, auto_adjust=False, actions=True)
         if len(hist) > 0:
             rows = []
             skipped_nan = 0
@@ -701,6 +720,15 @@ def _fetch_ticker(yf, ticker, period, label=None, today_str=None, drop_today=Non
                     "close": round(_c, 4),
                     "volume": int(row["Volume"]),
                 })
+                try:
+                    _dv = float(row.get("Dividends", 0) or 0)
+                    _sp = float(row.get("Stock Splits", 0) or 0)
+                except (TypeError, ValueError):
+                    _dv, _sp = 0.0, 0.0
+                if _dv and not math.isnan(_dv):
+                    rows[-1]["dividend"] = round(_dv, 6)
+                if _sp and not math.isnan(_sp):
+                    rows[-1]["split"] = _sp
             if skipped_nan:
                 print(f"  NAN-SKIP {ticker:12s} — {skipped_nan} row(s) with NaN OHLC dropped")
             # D-MD-SETTLED-BAR-2026-08-11 (supersedes F3's label/hour rule). A
@@ -911,8 +939,10 @@ def fetch_all_data(universe, full_refresh=False, no_reseed=False):
     stats = {"full": 0, "incr": 0, "cache": 0, "err": 0, "save_err": 0}
     fetch_failures = []
 
+    label_by_yf = {}
     for yf_ticker, label in tickers:
-        cached = None if full_refresh else load_cache(yf_ticker)
+        label_by_yf[yf_ticker] = label
+        cached = None if full_refresh else load_cache(yf_ticker, actual=True)
 
         # G1: a re-seeded ticker takes the full path, which REPLACES rather than
         # merges. Merging is what welds two price bases together.
@@ -939,7 +969,7 @@ def fetch_all_data(universe, full_refresh=False, no_reseed=False):
                 _cut = (end_date - timedelta(days=LOOKBACK_DAYS + 250)).strftime("%Y-%m-%d")
                 _merged = [r for r in _merged if r["date"] >= _cut]
                 try:
-                    _merged = save_cache(yf_ticker, _merged)
+                    _merged = save_cache(yf_ticker, _merged, actual=True)
                     data[yf_ticker] = _merged
                     stats["reseed"] = stats.get("reseed", 0) + 1
                     # Only a re-seed that actually LANDED counts. A rejected or failed one must
@@ -974,12 +1004,20 @@ def fetch_all_data(universe, full_refresh=False, no_reseed=False):
             new_rows = _fetch_ticker(yf, yf_ticker,
                                      _period_for_gap(days_stale + OVERLAP),
                                      label, today_str)
+            # PRICE-CHECK (1-Dec-2026): a split changes every earlier ACTUAL price, so a split the cache has not seen
+            # yet means the whole series is re-fetched rather than merged across two price bases.
+            _cached_splits = {r["date"] for r in cached if r.get("split")}
+            if new_rows and any(r.get("split") and r["date"] not in _cached_splits for r in new_rows):
+                _full = _fetch_ticker(yf, yf_ticker, _period_for_gap(LOOKBACK_DAYS + 250), label, today_str)
+                if _full:
+                    print(f"  SPLIT {yf_ticker:12s} — new split in the fetch; whole series re-fetched")
+                    new_rows, cached = _full, []
             if new_rows:
                 merged = _merge_cached_and_new(cached, new_rows)
                 cutoff = (end_date - timedelta(days=LOOKBACK_DAYS + 250)).strftime("%Y-%m-%d")
                 merged = [r for r in merged if r["date"] >= cutoff]
                 try:
-                    merged = save_cache(yf_ticker, merged)
+                    merged = save_cache(yf_ticker, merged, actual=True)
                     data[yf_ticker] = merged
                     stats["incr"] += 1
                     print(f"  INCR  {yf_ticker:12s} — {len(new_rows)} new, {len(merged)} total")
@@ -1001,9 +1039,28 @@ def fetch_all_data(universe, full_refresh=False, no_reseed=False):
             if new_rows:
                 _cut = (end_date - timedelta(days=LOOKBACK_DAYS + 250)).strftime("%Y-%m-%d")
                 new_rows = [r for r in new_rows if r["date"] >= _cut]
+            # PRICE-CHECK migration (1-Dec-2026): the first fetch into cache-actual/ keeps the provider-withdrawn bars
+            # the old adjusted cache holds, but only from the point where the two series agree on level (after the
+            # last ex-dividend day the two bases are the same); see _carry_forward_missing.
+            if new_rows and not full_refresh:
+                _old_adj = load_cache(yf_ticker)
+                if _old_adj:
+                    _carried = _carry_forward_missing(_old_adj, new_rows)
+                    if _carried:
+                        new_rows = sorted(new_rows + _carried, key=lambda r: r["date"])
+            if not new_rows and not full_refresh:
+                # No actual prices tonight and none stored: fall back to the old adjusted cache, unchecked, so the
+                # stock does not drop out of the dashboard. It carries no dividends, so the price check leaves it as it
+                # is, and it is never written into cache-actual/.
+                _old_adj = load_cache(yf_ticker)
+                if _old_adj:
+                    data[yf_ticker] = _old_adj
+                    stats["cache"] += 1
+                    print(f"  OLD-ADJ {yf_ticker:12s} — no actual prices yet; using the old adjusted cache, unchecked")
+                    continue
             if new_rows:
                 try:
-                    new_rows = save_cache(yf_ticker, new_rows)
+                    new_rows = save_cache(yf_ticker, new_rows, actual=True)
                     data[yf_ticker] = new_rows
                     stats["full"] += 1
                     print(f"  FULL  {yf_ticker:12s} — {len(new_rows)} days")
@@ -1026,7 +1083,8 @@ def fetch_all_data(universe, full_refresh=False, no_reseed=False):
         except Exception as _e:
             print(f"  SETTLED-BAR: venue report unavailable ({_e})")
 
-    _flag_fetch_failures(fetch_failures)
+    if not SEED_ONLY:
+        _flag_fetch_failures(fetch_failures)
     # Record tonight's SUCCESSFUL re-seeds so tomorrow's oldest-first selection can see them.
     # Deliberately after the whole loop, not inside it: a ticker marked mid-loop by a build that
     # then died would look fresh while its cache was half-written.
@@ -1050,7 +1108,59 @@ def fetch_all_data(universe, full_refresh=False, no_reseed=False):
         print("      See projects/SA - Position Management System/")
         print("      FINDING-2026-08-04-price-path-cannot-capture-the-current-session.md")
     print("")
-    return data
+    return _price_check_all(data, label_by_yf)
+
+
+def _price_check_all(data, label_by_yf):
+    """PRICE-CHECK (1-Dec-2026): ACTUAL prices in, checked dividend-adjusted prices out, for every series.
+
+    Writes each adjusted series to cache/ (the store every other program reads) and the corrections to
+    data/price-check-report.json. Basis and rules: scripts/price_adjustment_check.py (PRICE_BASIS, DIVIDEND_CHECK_PCT)."""
+    out, report = {}, {"version": _PI.VERSION, "basis": _PI.PRICE_BASIS,
+                        "generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "stocks": {}}
+    ref = _PI.load_reference()
+    if not ref.get("series"):
+        print("  PRICE-CHECK: no FactSet total-return reference found; large dividends are NOT checked tonight")
+    n_corr = 0
+    for yf_ticker, rows in data.items():
+        label = label_by_yf.get(yf_ticker, yf_ticker)
+        if not rows:
+            out[yf_ticker] = rows
+            continue
+        adj, rep_ = _PI.adjust(rows, label, ref=ref, check=(label != "BENCHMARK"))
+        clean = [{k: r[k] for k in ("date", "open", "high", "low", "close", "volume") if k in r} for r in adj]
+        for r in clean:
+            for k in ("open", "high", "low", "close"):
+                if k in r and isinstance(r[k], float):
+                    r[k] = round(r[k], 4)
+        if SEED_ONLY:
+            try:
+                PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
+                with open(_cache_path(yf_ticker, PREVIEW_DIR), "w") as _pf:
+                    json.dump(clean, _pf, separators=(",", ":"))
+            except Exception as e:
+                print(f"  PRICE-CHECK PREVIEW-ERR {yf_ticker:12s} — {e}")
+        else:
+            try:
+                clean = save_cache(yf_ticker, clean)
+            except Exception as e:
+                print(f"  PRICE-CHECK SAVE-ERR {yf_ticker:12s} — {e} (tonight's prices still checked; cache/ not updated)")
+        out[yf_ticker] = clean
+        if rep_["corrections"] or rep_["unchecked"]:
+            report["stocks"][label] = {"yf": yf_ticker, "corrections": rep_["corrections"], "unchecked": rep_["unchecked"]}
+            n_corr += len(rep_["corrections"])
+    try:
+        _p = DATA_DIR / ("price-check-report-seed.json" if SEED_ONLY else "price-check-report.json")
+        _tmp = str(_p) + ".tmp"
+        with open(_tmp, "w", encoding="utf-8") as f:
+            json.dump(report, f, indent=1)
+        os.replace(_tmp, _p)
+    except Exception as e:
+        print(f"  PRICE-CHECK: report not written ({e})")
+    print(f"  PRICE-CHECK: {len(out)} series adjusted on the {_PI.PRICE_BASIS} basis; {n_corr} correction(s) to "
+          f"Yahoo's dividends in {sum(1 for v in report['stocks'].values() if v['corrections'])} stock(s); "
+          f"report data/{'price-check-report-seed.json' if SEED_ONLY else 'price-check-report.json'}")
+    return out
 
 
 # ── Synthetic sample-data generator REMOVED (D-PRICE-INTEGRITY, 22-May-26) ──
@@ -5326,6 +5436,8 @@ def main():
                              "where the rotation has already been done by the 18:00 "
                              "build and repeating it only doubles provider load.")
     parser.add_argument("--full-universe", action="store_true", help="Use full 976-stock watchlist instead of alpha universe")
+    parser.add_argument("--seed-actual-only", action="store_true",
+                        help="PRICE-CHECK switch-on preparation: fill cache-actual/ and cache-checked-preview/ only, then stop")
     parser.add_argument("--with-history", action="store_true", help="Compute historical stages at T-1/T-5/T-22 for CHANGES tab")
     parser.add_argument("--allow-unmapped", action="store_true", help="Allow watchlist stocks with no canonical taxonomy (default: abort)")
     parser.add_argument("--strict-integrity", action="store_true", help="Abort on any system-integrity audit warning (default: warn-only)")
@@ -5553,7 +5665,10 @@ def main():
         print("=" * 64)
         sys.exit(3)
     raw_data = fetch_all_data(universe, full_refresh=args.full_refresh,
-                              no_reseed=args.no_reseed)
+                              no_reseed=(args.no_reseed or SEED_ONLY))
+    if SEED_ONLY:
+        print("SEED-ACTUAL-ONLY: cache-actual/ and cache-checked-preview/ written; nothing else. Stopping here.")
+        return
     data_source = "yfinance"
 
     # Guard: a near-empty fetch must never overwrite good data.
@@ -5867,7 +5982,7 @@ class _FakeYF(object):
         outer = self
 
         class _T(object):
-            def history(self, period=None):
+            def history(self, period=None, **kw):
                 return _FakeHist(outer._dates)
         return _T()
 

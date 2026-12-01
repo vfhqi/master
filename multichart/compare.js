@@ -36,10 +36,11 @@
   function volWin() { return FOLLOW[chartZoom] || st.vol; }
 
   /* ---------- the designations: the Master Dashboard Overview's own list of 18 (build_dashboard.py, the registry with ratingPath and tabId) ---------- */
+  /* MC-QC-2026-12-01: labels are the Master Dashboard's own page names (Richard 17 and 18-Nov: no Basing/Uptrend/Topping/Decline words; S2 Pullback, S2 Base) */
   var REG = [
-    ['Stages', [['stage_1', 'Stage 1 — Basing'], ['stage_2', 'Stage 2 — Uptrend'], ['stage_3', 'Stage 3 — Topping'], ['stage_4', 'Stage 4 — Decline']]],
-    ['Early-stage pre-test indicators', [['pulling_back', 'Pulling Back in Uptrend'], ['basing', 'Basing in a MT/LT uptrend'], ['collapsing', 'Collapsing']]],
-    ['Late-stage capital qualification setups and tests', [['probing_bet_s1', 'Stage 1 — Speculative bet'], ['probing_bet_s2', 'Stage 2 — Probing bet'], ['healthy_retest', 'Retest'], ['vcp_deploy_s2', 'S2 — VCP deploy'], ['speculative_bet_s3', 'Stage 3 — Speculative bet'], ['speculative_bet_s4', 'Stage 4 — Speculative bet']]],
+    ['Stages', [['stage_1', 'Stage 1'], ['stage_2', 'Stage 2'], ['stage_3', 'Stage 3'], ['stage_4', 'Stage 4']]],
+    ['Early-stage pre-test indicators', [['pulling_back', 'S2 Pullback'], ['basing', 'S2 Base'], ['collapsing', 'Collapsing']]],
+    ['Late-stage capital qualification setups and tests', [['probing_bet_s1', 'S1 Speculative Bet'], ['probing_bet_s2', 'S2 Probing Bet'], ['healthy_retest', 'Retest'], ['vcp_deploy_s2', 'S2 VCP deploy'], ['speculative_bet_s3', 'S3 Speculative Bet'], ['speculative_bet_s4', 'S4 Speculative Bet']]],
     ['Bullish post-setup/tests technical behaviour', [['breakout', 'Breakout'], ['advancing', 'Advancing']]],
     ['Negative breaking through key MAs', [['breakdown_50D', 'Breaking through 50D MA'], ['breakdown_150D', 'Breaking through 150D MA'], ['breakdown_200D', 'Breaking through 200D MA']]]];
   REG.forEach(function (g) { g[1].forEach(function (x) { LBL[x[0]] = x[1]; }); });
@@ -169,7 +170,7 @@
      returns to its own width when cleared */
   var _mc = document.createElement('canvas').getContext('2d');
   function fitSel(sel) { if (!sel || !sel.offsetParent) return; if (sel.dataset.w0 == null) sel.dataset.w0 = sel.getBoundingClientRect().width; var w0 = +sel.dataset.w0, cs = getComputedStyle(sel), o = sel.options[sel.selectedIndex];
-    _mc.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; var need = o ? _mc.measureText(o.text).width + 30 : 0; sel.style.width = need > w0 ? Math.min(260, Math.ceil(need)) + 'px' : ''; }
+    _mc.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; var need = o ? _mc.measureText(o.text).width + 30 : 0; sel.style.width = need > w0 ? Math.min(320, Math.ceil(need)) + 'px' : ''; }
   function fitAll() { document.querySelectorAll('#os select.f').forEach(fitSel); }
   function refresh() {
     var p = population();

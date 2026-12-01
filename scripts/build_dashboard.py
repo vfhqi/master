@@ -228,7 +228,11 @@ def load_master_ratings():
                 e = {"g": v["l"], "v": v["n"], "pc": v["p"]}   # 28-Nov-26: the stored percentile as is (one decimal could round 82.49 up to 82.5 and show 83rd where the memo page shows 82nd)
                 if v.get("why"):
                     e["w"] = v["why"]
+                if v.get("sb"):
+                    e["sb"] = v["sb"]   # 1-Dec-2026: a stand-in (master_ratings_set.py 1.2.0): shown outlined; never raises a result or a flag
                 e8[k] = e
+            elif v.get("na"):
+                e8[k] = {"na": v["na"]}   # 1-Dec-2026: not rated, with the reason (no share price for over 5 trading days, no price series, no price-to-earnings reading)
             elif v.get("old"):
                 e8[k] = {"og": v["old"], "old": 1}   # shown outlined; never read as a letter by the filters or the sorting
         for k, kk in (("lo", "lo"), ("hi", "hi"), ("bu", "bur"), ("td", "tdr")):
@@ -236,6 +240,8 @@ def load_master_ratings():
             if x:
                 on = rr.get(x["on"]) or {}
                 e8[kk] = {"g": x["l"], "v": on.get("p"), "pc": x["p"], "on": x["on"], "as": x["aside"]}
+                if x.get("sb"):
+                    e8[kk]["sb"] = x["sb"]
         f = (out.get(r["ticker"]) or {}).get("f") or {}
         c = {k: (e8.get(kk) or {}).get("pc") for k, kk in (("bu", "bur"), ("td", "tdr"), ("bl", "lo"))}
         if e8 or f:
@@ -244,7 +250,7 @@ def load_master_ratings():
         hw = msh.get("how") or {}
         lab = (("shown", "What each rating shows"), ("letters", "Letters"), ("populations", "Percentiles"), ("results", "The four results"),
                ("tm", "Current SP Technical Momentum"), ("ss", "Current SS Earnings Momentum"), ("pm", "Current Peerset Momentum"),
-               ("tsr", "Upside / TSR"), ("older", "Older memos"))
+               ("tsr", "Upside / TSR"), ("older", "Older memos"), ("standins", "Stand-ins (outlined letters)"), ("notrated", "Not rated"))
         h2 = {"how": {name: hw[k] for k, name in lab if hw.get(k)}, "gaps": [], "written_at": msh.get("written_at"),
               "run_date": (doc.get("generated_at") or "")[:10], "schema": "master-set " + str(msh.get("version")), "set": 1}
         print("  [master set] the Master Ratings set read from the ratings store: {} stocks, results {}".format(len(out2), msh.get("results")))
@@ -6436,12 +6442,14 @@ window.EMR = (function(){
   function pill3(t,k){
     var x=row(t),e=x&&x.r?x.r[k]:null,nm=name(k,true);
     if(e&&e.old)return '<span class="emr-p3" title="'+esc(nm+": "+e.og+" from a memo written before the Rater. It has no percentile and feeds no result.")+'"><span class="emr-g emr-hollow emr-g'+letter(e.og)+'">'+esc(e.og)+'</span><span class="emr-pc emr-old">older</span></span>';
+    if(e&&e.na)return '<span class="emr-p3" title="'+esc(nm+": "+e.na)+'"><span class="emr-g emr-gN">&ndash;</span></span>';  /* 1-Dec-2026: not rated, with the reason */
     if(!e||!e.g)return '<span class="emr-p3" title="'+esc(nm+": no rating"+(k==="lo"||k==="hi"||k==="bur"?" (it needs a memo scored by the Rater)":""))+'"><span class="emr-g emr-gN">&ndash;</span></span>';
     if(e.old)return '<span class="emr-p3" title="'+esc(nm+": "+e.g+" from a memo written before the Rater. It has no percentile and feeds no result.")+'"><span class="emr-g emr-hollow emr-g'+letter(e.g)+'">'+esc(e.g)+'</span><span class="emr-pc emr-old">older</span></span>';
     var tt=nm+": "+e.g+(e.v!=null?", rating "+Math.round(+e.v)+"/100":"")+", "+ordn(e.pc)+" percentile";
     if(e.on)tt+=". Rests on "+name(e.on)+"; "+(k==="hi"?"the single highest set aside: ":"the single lowest set aside: ")+name(e.as)+". The rating is the percentile it rests on";
     if(e.w)tt+=". "+e.w;
-    return '<span class="emr-p3" title="'+esc(tt)+'"><span class="emr-l1"><span class="emr-g emr-g'+letter(e.g)+'">'+esc(e.g)+'</span>'
+    if(e.sb&&e.on)tt+=". "+name(e.sb)+" is a stand-in, so this result rests on the lowest real rating: a stand-in never raises it";
+    return '<span class="emr-p3" title="'+esc(tt)+'"><span class="emr-l1"><span class="emr-g emr-g'+letter(e.g)+(e.sb&&!e.on?' emr-hollow':'')+'">'+esc(e.g)+'</span>'
       +(e.v!=null?'<span class="emr-n emr-t'+band(e.v)+'">'+Math.round(+e.v)+'</span>':'')+'</span><span class="emr-pc emr-t'+band(e.pc)+'">'+ordn(e.pc)+'</span></span>';
   }
   function famNames(fam){var ks=fam==="bu"?BU:TD,a=[];for(var i=0;i<ks.length;i++)a.push(name(ks[i],true));return a.join(", ");}
@@ -8389,17 +8397,17 @@ function ssemHeatClass(v) {
 // Net-off: L1M test = raw L1M, L3M test = (L3M - L1M), L6M test = (L6M - L3M).
 // Each test: positive=+1, zero=0, negative=-1, null=0. Returns object with sub_score and net values.
 function ssemDimScore(L1M, L3M, L6M) {
+  /* 1-Dec-2026 (SA - Eight Master Ratings, D-EMR-129 as amended): a test that needs a missing reading scores nil (before, a
+     missing reading was read as 0, so L3M minus a missing L1M became the whole L3M). Mirrors ssem_dim_score in
+     databases/scripts/build-ratings-snapshot.py. */
   function sgn(v) { if (v == null) return 0; if (v > 0) return 1; if (v < 0) return -1; return 0; }
-  var l1 = (L1M == null) ? 0 : L1M;
-  var l3 = (L3M == null) ? 0 : L3M;
-  var l6 = (L6M == null) ? 0 : L6M;
-  var test_l1m = l1;
-  var test_l3m = l3 - l1;
-  var test_l6m = l6 - l3;
+  var test_l1m = (L1M == null) ? null : L1M;
+  var test_l3m = (L3M == null || L1M == null) ? null : L3M - L1M;
+  var test_l6m = (L6M == null || L3M == null) ? null : L6M - L3M;
   var sub = sgn(test_l1m) + sgn(test_l3m) + sgn(test_l6m);
-  // Count nulls for null-aware rating eligibility
   var nullCount = (L1M == null ? 1 : 0) + (L3M == null ? 1 : 0) + (L6M == null ? 1 : 0);
-  return {sub: sub, l1m_net: test_l1m, l3m_net: test_l3m, l6m_net: test_l6m, nulls: nullCount};
+  var usable = (test_l1m == null ? 0 : 1) + (test_l3m == null ? 0 : 1) + (test_l6m == null ? 0 : 1);
+  return {sub: sub, l1m_net: test_l1m, l3m_net: test_l3m, l6m_net: test_l6m, nulls: nullCount, usable: usable};
 }
 
 // FINANCIALS: EBITDA NOT RELEVANT (9-Oct-26, Richard: "For the SSEMs for Financials, EBITDA ("n.a.") is not
@@ -8431,29 +8439,25 @@ function ssemEnrichRow(r) {
     {key: "tp", l1: r.tp_1m, l3: r.tp_3m, l6: r.tp_6m},
     {key: "buy", l1: r.buy_1m, l3: r.buy_3m, l6: r.buy_6m}
   ];
-  var total = 0, totalNulls = 0;
+  /* ONE RULE FOR A MEASURE WITH NO READINGS (1-Dec-2026, D-EMR-129 as amended; Richard's EBITDA ruling of 30-Sep-26, D-EMR-70,
+     applied to every measure): a measure with no usable test is left out and the rest are rescaled to -15..+15 (x 15 / (3 x
+     the measures that count)); a Financial's EBITDA never counts (9-Oct-26). Graded when at least 2 measures count.
+     Mirrored EXACTLY in databases/scripts/build-ratings-snapshot.py (ssem_measures, ssem_enrich, ssem_gradable). */
+  r.ssem_financial = ssemIsFinancial(r.ticker);
+  var total = 0, totalNulls = 0, kept = 0, ebitdaKept = false;
   for (var d = 0; d < dims.length; d++) {
     var ds = ssemDimScore(dims[d].l1, dims[d].l3, dims[d].l6);
     r["ssem_dim_" + dims[d].key] = ds.sub;
     r["ssem_l3m_net_" + dims[d].key] = ds.l3m_net;
-    total += ds.sub;
-    totalNulls += ds.nulls;
+    if (dims[d].key === "ebitda" && r.ssem_financial) continue;
+    if (!ds.usable) continue;
+    kept += 1; total += ds.sub; totalNulls += ds.nulls;
+    if (dims[d].key === "ebitda") ebitdaKept = true;
   }
-  // FOUR MEASURES FOR COMPANIES THAT REPORT NO EBITDA (30-Sep-26, Richard "A5 = A"; D-EMR-70 in the
-  // SA - Eight Master Ratings project): all three EBITDA readings missing (banks and insurers) -> graded
-  // on the other four measures, rescaled to the -15..+15 range (x 15/12), the EBITDA gaps not counted
-  // towards the ">= 3 missing: not graded" rule. Mirrored EXACTLY in databases/scripts/build-ratings-snapshot.py.
-  // Extended 9-Oct-26: every Financial too (ssemIsFinancial above), its EBITDA readings, present or missing,
-  // neither scored nor counted as missing.
-  var ebitdaNulls = (r.ebitda_1m == null ? 1 : 0) + (r.ebitda_3m == null ? 1 : 0) + (r.ebitda_6m == null ? 1 : 0);
-  r.ssem_financial = ssemIsFinancial(r.ticker);
-  if (ebitdaNulls === 3 || r.ssem_financial) {
-    total = (total - r.ssem_dim_ebitda) * 1.25;
-    totalNulls = totalNulls - ebitdaNulls;
-    r.ssem_four_measures = true;
-  } else {
-    r.ssem_four_measures = false;
-  }
+  if (kept) total = total * 15 / (3 * kept);
+  r.ssem_measures = kept;
+  r.ssem_gradable = kept >= 2;
+  r.ssem_four_measures = r.ssem_financial || !ebitdaKept;
   r.ssem_score = total;
   r.ssem_nulls = totalNulls;
 }
@@ -8487,7 +8491,7 @@ function ssemAssignRatings(rows) {
   var eligible = [];
   var ineligible = [];
   for (var j = 0; j < rows.length; j++) {
-    if (rows[j].ssem_nulls >= 3) ineligible.push(rows[j]);
+    if (!rows[j].ssem_gradable) ineligible.push(rows[j]);
     else eligible.push(rows[j]);
   }
   // Sort eligible by score descending; ties broken by ticker ascending for stability.
@@ -8495,20 +8499,26 @@ function ssemAssignRatings(rows) {
     if (b.ssem_score !== a.ssem_score) return b.ssem_score - a.ssem_score;
     return (a.ticker || "").localeCompare(b.ticker || "");
   });
-  var n = eligible.length;
-  // Cut points (10% / 15% / 25% / 25% / 25%) — assign by ordinal rank.
-  var cutA = Math.ceil(n * 0.10);
-  var cutB = cutA + Math.ceil(n * 0.15);
-  var cutC = cutB + Math.ceil(n * 0.25);
-  var cutD = cutC + Math.ceil(n * 0.25);
+  /* 1-Dec-2026 (SA - Eight Master Ratings, second re-check): the letter comes from Richard's written percentile, the share
+     of graded stocks below plus half the ties (before: ordinal rank with ties broken by ticker, so equal scores got different
+     letters by the alphabet). And the ratings store's Current SS Earnings Momentum letter WINS wherever the page has the
+     store: the store also leaves out stocks with no share price for over 5 trading days, which this page cannot see. */
+  var n = eligible.length, scores = [];
+  for (var q = 0; q < n; q++) scores.push(eligible[q].ssem_score);
+  scores.sort(function(x, y) { return x - y; });
+  function below(v) { var lo = 0, hi = scores.length; while (lo < hi) { var m = (lo + hi) >> 1; if (scores[m] < v) lo = m + 1; else hi = m; } return lo; }
+  function upto(v) { var lo = 0, hi = scores.length; while (lo < hi) { var m = (lo + hi) >> 1; if (scores[m] <= v) lo = m + 1; else hi = m; } return lo; }
+  var ST = (window.MASTER_DATA && window.MASTER_DATA.emr && window.MASTER_DATA.emr.s && window.MASTER_DATA.emr.h && window.MASTER_DATA.emr.h.set) ? window.MASTER_DATA.emr.s : null;
   for (var i = 0; i < n; i++) {
-    var rating;
-    if (i < cutA) rating = "A";
-    else if (i < cutB) rating = "B";
-    else if (i < cutC) rating = "C";
-    else if (i < cutD) rating = "D";
-    else rating = "F";
-    eligible[i].ssem_rating = rating;
+    var v = eligible[i].ssem_score, lo2 = below(v), hi2 = upto(v), p = 100 * (lo2 + 0.5 * (hi2 - lo2)) / n;
+    eligible[i].ssem_rating = p > 90 ? "A" : p > 75 ? "B" : p > 50 ? "C" : p > 25 ? "D" : "F";
+  }
+  if (ST) {
+    for (var z = 0; z < rows.length; z++) {
+      var se = ST[rows[z].ticker], e2 = se && se.r ? se.r.ss : null;
+      rows[z].ssem_rating = (e2 && e2.g && !e2.sb) ? e2.g : "-";
+    }
+    return;
   }
   for (var k = 0; k < ineligible.length; k++) {
     ineligible[k].ssem_rating = "-";

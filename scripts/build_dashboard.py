@@ -6425,7 +6425,7 @@ window.EMR = (function(){
     try{var mst=document.createElement("style");mst.textContent="col.pe-c-emrfam,table.pe-table.pe-emr-bn col.pe-c-emrfam{width:232px} col.pe-c-emrfamtd,table.pe-table.pe-emr-tn col.pe-c-emrfamtd{width:142px} col.pe-c-emrbl{width:96px} table.pe-table.pe-emr,table.pe-table.pe-emr.pe-emr-bn,table.pe-table.il-table.pe-emr{min-width:1840px}";document.head.appendChild(mst);}catch(e){}
   }
   var FAM={bu:"Bottom-up/Stock-driven",td:"Top Down/Exogenously-driven"};
-  var FLAGS=[["pool","In the Pool"],["worthy","Worthy of a new memo"]];   /* 1-Dec-2026 (D-EMR-151): the three rating flags removed */
+  var FLAGS=[["pool","In the Pool"]];   /* 1-Dec-2026 (D-EMR-152): Worthy of a new memo removed from the page (it repeated In the Pool and the memo status) */   /* 1-Dec-2026 (D-EMR-151): the three rating flags removed */
   var RANK={A:5,B:4,C:3,D:2,F:1};
   var MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
   function E(){var d=window.MASTER_DATA;return (d&&d.emr&&d.emr.s)?d.emr:null;}
@@ -6565,7 +6565,7 @@ window.EMR = (function(){
   }
   function gradeMap(t){var x=row(t),o={};for(var i=0;i<KEYS.length;i++){var e=x&&x.r?x.r[KEYS[i]]:null;o[KEYS[i]]=(e&&e.g&&RANK[letter(e.g)])?letter(e.g):"-";}return o;}
   /* The fixed block "How these flags and readings are set" (specification 8.7), drawn from the store header. */
-  var HOW_ORDER=[["pool_flag","In the Pool"],["memo_worthy","Worthy of a new memo"],
+  var HOW_ORDER=[["pool_flag","In the Pool"],
     ["bottom_up_weights",FAM.bu+" weights"],["top_down_weights",FAM.td+" weights"],["case_riskiness_legend","Case Riskiness"],["thematic_fit_momentum","Thematic Fit/Momentum"],["tsr_valuation","TSR/Valuation"],
     ["fragility_modifier","Fragility modifier"],["shrinkage","Shrinkage"],["staleness","Staleness"],["override_life","How long an override lasts"],["alert","Alert"]];
   var HOW_SUB={environment_layer:"Environment layer",stock_layer:"Stock layer",combination:"Combination",rule:"Rule"};
@@ -21881,7 +21881,7 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
     {id:"e_bu",g:"R",label:"Thesis's Change Forces' Strength, Foundations' Robustness, Setups' Fit/Crispness, Case Riskiness (A = simple and low-risk)",sh:"Bottom-up/​Stock-driven",key:"_e_bu",type:"emrfam",fam:"bu",w:"emrfam",gs:true,tip:"Set by the Investment Analyst when the memo is written; sorts on the Bottom-up/Stock-driven composite"},
     {id:"e_td",g:"R",label:"Sell-side Momentum, Thematic Fit/Momentum, Technical Momentum, TSR/Valuation",sh:"Top Down/​Exogenously-driven",key:"_e_td",type:"emrfam",fam:"td",w:"emrfamtd",tip:"Set by script every night or week, reassessed weekly by the Assistant Portfolio Manager; sorts on the Top Down/Exogenously-driven composite"},
     {id:"e_bl",g:"R",label:"Blended score and grade",sh:"Blended",key:"_e_bl",type:"emrbl",w:"emrbl",tip:"The two composites blended at this week's tilt"},
-    {id:"e_fl",g:"R",label:"In the Pool, Worthy of a new memo",sh:"Pool and memo",key:"_e_fl",type:"emrfl",w:"ilfl",tip:"The flags that are on, each in its own colour; sorts on how many"}
+    {id:"e_fl",g:"R",label:"In the Pool",sh:"Pool",key:"_e_fl",type:"emrfl",w:"ilfl",tip:"The flags that are on, each in its own colour; sorts on how many"}
   ];
   /* MASTER-SET-2026-11-27: with the Master Ratings set, the same four columns carry the new names; sorting reads the results' percentiles */
   if(window.EMR&&window.MASTER_DATA&&window.MASTER_DATA.emr&&window.MASTER_DATA.emr.h&&window.MASTER_DATA.emr.h.set){

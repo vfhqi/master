@@ -197,7 +197,7 @@
       ? '<div class="empty">No stock meets every choice. Choices in different dropdowns narrow each other.<br><button class="nb" id="keep1">Keep only the last choice</button></div>'
       : '<div class="empty">' + (document.querySelectorAll('select.f.on').length ? 'No stock in this list this week.' : 'Choose a population from any dropdown above.') + '</div>');
     var k1 = $('keep1'); if (k1) k1.onclick = keepLast;
-    var c = $('lst').querySelector('.it.cur'); if (c) c.scrollIntoView({ block: 'nearest' });
+    var c = $('lst').querySelector('.it.cur'); if (c && !(typeof PHONE === 'function' && PHONE())) c.scrollIntoView({ block: 'nearest' });   /* on a phone the list is part of the page: scrolling to it would move the page away from the charts */
   }
   function pager() {
     var n = POP.length;
@@ -324,7 +324,10 @@
     /* the next pair is fetched ahead, so the Down arrow shows it at once */
     [2, 3].forEach(function (k) { var t = POP[at + k]; if (t && !MODELS[t]) loadStock(t).catch(function () { /* shown when reached */ }); });
   }
-  function go(n) { var mx = Math.max(0, POP.length - 2); var to = Math.max(0, Math.min(mx, n)); if (to === at && $('row0').style.visibility === 'visible') return; at = to; show(); }
+  var PHONE = function () { return !!(window.matchMedia && window.matchMedia('(max-width:600px), (max-height:500px) and (max-width:1000px)').matches); };   /* PHONE-PORTRAIT-2026-12-05 */
+  function go(n) { var mx = Math.max(0, POP.length - 2); var to = Math.max(0, Math.min(mx, n)); if (to === at && $('row0').style.visibility === 'visible') return; at = to; show();
+    /* on a phone the page scrolls: after the next or previous pair, or a stock picked from the list, the first stock's chart comes to the top */
+    if (PHONE()) $('row0').scrollIntoView({ block: 'start' }); }
 
   /* ---------- the chart settings line: one set for both rows, kept for next time ---------- */
   function btns(host, list, cur, pick, dis) { host.innerHTML = list.map(function (k) { return '<button class="' + (k[0] === cur ? 'on' : '') + '" data-k="' + k[0] + '"' + (dis ? ' disabled' : '') + '>' + k[1] + '</button>'; }).join(''); host.onclick = function (e) { var b = e.target.closest('button'); if (b && !b.disabled) pick(b.dataset.k); }; }
@@ -376,7 +379,8 @@
     $('f-sort').value = SORTS[st.sort] ? st.sort : 'tma';
     cohNames(); if ($('f-grp')) $('f-grp').value = /^(coh|sec|ind)$/.test(st.grp || '') ? st.grp : '';
     controls(); refresh();
-    var tm; window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(redraw, 200); });
+    /* PHONE-PORTRAIT-2026-12-05: on a phone, Safari's address bar showing or hiding while scrolling changes only the height; the charts are redrawn only when the width changes */
+    var tm, lw0 = window.innerWidth; window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(function () { if (PHONE() && Math.abs(window.innerWidth - lw0) < 2) return; lw0 = window.innerWidth; redraw(); }, 200); });
     window.MC = { go: go, pop: function () { return POP; }, at: function () { return at; }, mark: mark };
   }
   fetch(BASE + 'ratings/pms/data/mechanical-volume-days.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && window.MCVOL && MCVOL.setMech) MCVOL.setMech(j); }).catch(function () { /* optional: only the hover note */ });

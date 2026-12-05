@@ -111,12 +111,70 @@
   #os.mc .strip .more .secn { flex:0 0 auto; }
   #os.mc .it .mk { width:7px; height:7px; border-radius:2px; flex:0 0 auto; }
   #os.mc .it .mk.cap { background:#1a7f37; } #os.mc .it .mk.sell { background:#cf222e; } #os.mc .it .mk.watch { background:#d4a72c; }
+  /* PHONE-PORTRAIT-2026-12-05 (Richard, 5-Dec-2026: "A - light browsing only of key charts. Adapt the layout so scrolling is used, and each page shows a chart
+     and little else"; then "If it helps, design the layout for landscape browsing, not portrait"): on a phone, held either way, the page scrolls: the drop-downs
+     fold behind a Filters button, each stock's price chart is about one screen and its four volume charts follow one under another, then the next stock,
+     then the list; the count and the previous and next buttons stay at the foot of the screen. A phone is a window under 600 pixels wide, or one under 500
+     pixels tall and 1,000 wide (on its side). Nothing here applies to the laptop, the office PC or the iPads. */
+  #os.mc #fbtn { display:none; }
+  @media (max-width:600px), (max-height:500px) and (max-width:1000px) {
+    html, body { height:auto; overflow-x:hidden; overflow-y:auto; }
+    #os.mc { height:auto !important; padding:4px 4px 58px; gap:6px; }
+    #os.mc .hd1 { padding:6px 8px; gap:6px; font-size:13px; }
+    #os.mc a.brand { font-size:15px; flex:1 1 auto; }
+    #os.mc #fbtn { display:inline-block; font:inherit; font-size:14px; height:32px; padding:0 12px; border:1px solid #d0d7de; border-radius:6px; background:#fff; color:#1f2328; font-weight:600; }
+    #os.mc #fbtn.on { background:#eef6ff; border-color:#0969da; color:#0969da; }
+    #os.mc:not(.fopen) #dds, #os.mc:not(.fopen) #andor, #os.mc:not(.fopen) #clear { display:none; }
+    #os.mc.fopen #dds { display:flex; flex-wrap:wrap; gap:6px; flex:1 1 100%; }
+    #os.mc select.f, #os.mc select.g, #os.mc select#f-des, #os.mc select#f-gk, #os.mc select#f-gv, #os.mc select.f[data-g] { width:calc(50% - 3px) !important; max-width:none; height:34px; font-size:16px; }   /* 16 pixels: Safari on an iPhone zooms the page into any box with smaller text when it is tapped */
+    #os.mc label.nw { font-size:13px; }
+    #os.mc .tg#andor button, #os.mc button.nb { height:32px; font-size:13px; padding:0 12px; }
+    #os.mc .hd2 { flex-wrap:wrap; white-space:normal; gap:6px 8px; font-size:12px; padding:0 2px; }
+    #os.mc .hd2 #notes { flex:1 1 100%; white-space:normal; font-size:12px; }
+    #os.mc .hd2 #band, #os.mc .hd2 #bside { display:none; }
+    #os.mc .hd2 .tg button, #os.mc .hd2 .lay1 button.ma { font-size:12px; padding:3px 7px; height:auto; line-height:16px; }
+    #os.mc .hd2 .tg .lb, #os.mc .hd2 .lay1 .lb { font-size:12px; }
+    #os.mc .hd2 .grp { flex-wrap:wrap; }
+    #os.mc .asof { font-size:11px; margin-left:0; }
+    #os.mc .body { display:block; }
+    #os.mc .rows { display:block; }
+    #os.mc .row { margin-bottom:10px; }
+    #os.mc .strip { flex-wrap:wrap; white-space:normal; row-gap:3px; padding:5px 8px; font-size:12.5px; }
+    #os.mc .strip .more { flex-wrap:wrap; row-gap:3px; flex:1 1 100%; overflow:visible; }
+    #os.mc .strip .nm { font-size:16px; }
+    #os.mc .strip .pill, #os.mc .strip .sg, #os.mc .strip .co, #os.mc .strip i { font-size:11.5px; }
+    #os.mc .pair { display:block; padding:2px 2px 4px; }
+    #os.mc .cp { height:calc(100svh - 110px); min-height:380px; max-height:720px; }
+    #os.mc .vp { border-left:0; border-top:1px solid #eaeef2; margin-top:6px; padding-top:6px; }
+    #os.mc .vp .q4 { position:relative; inset:auto; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:none; grid-auto-rows:45svh; gap:10px; }
+    #os.mc .side { margin-top:4px; }
+    #os.mc #lst { overflow:visible; font-size:14px; }
+    #os.mc .it { padding:7px 8px; }
+    #os.mc .it .no, #os.mc .it .dv { font-size:12.5px; }
+    #os.mc .it .hd { font-size:11px; }
+    #os.mc .gs, #os.mc .gh { font-size:12px; }
+    #os.mc .side .lh, #os.mc .side .sf { font-size:11.5px; }
+    #os.mc select#f-sort, #os.mc select#f-grp { height:34px; font-size:16px; }
+    /* the count and the previous and next buttons: always at the foot of the screen, in reach of a thumb */
+    #os.mc .side .sh:first-child { position:fixed; left:0; right:0; bottom:0; z-index:20; background:#fff; border-top:1px solid #d0d7de; padding:6px 10px calc(6px + env(safe-area-inset-bottom)); box-shadow:0 -2px 6px rgba(31,35,40,0.08); }
+    #os.mc .side .sh:first-child b { font-size:14px; }
+    #os.mc .side .sh:first-child #pg { font-size:14px; }
+    #os.mc .side .sh:first-child button.nb { height:38px; min-width:52px; font-size:16px; }
+  }
+  /* a phone on its side: wide but short, so each chart is one screen tall */
+  @media (max-height:500px) and (max-width:1000px) {
+    #os.mc .cp { height:calc(100svh - 70px); min-height:260px; max-height:none; }
+    #os.mc .vp .q4 { grid-auto-rows:calc(100svh - 70px); }
+    #os.mc .side .sh:first-child { padding-top:3px; padding-bottom:calc(3px + env(safe-area-inset-bottom)); }
+    #os.mc .side .sh:first-child button.nb { height:32px; }
+  }
 </style>
 </head>
 <body class="os-on v2">
 <div id="os" class="mc">
   <div class="hd1">
     <a class="brand" href="../" title="Back to the Master Dashboard">Multi-stock Dashboard</a>
+    <button id="fbtn" type="button" aria-expanded="false" title="Show or hide the drop-downs">Filters</button>
     <span id="dds"></span>
     <span class="tg" id="andor" title="AND: only stocks on every list chosen. OR: stocks on any list chosen. A Grouping (Cohort, Sector or Industry) and a list opened from a link always narrow the result."></span>
     <button class="nb" id="clear" title="Clear every choice">Clear</button>
@@ -148,6 +206,14 @@
 <script src="compare.js"></script>
 <script>/* MC-ANDOR-IPAD-2026-11-26: the page's height is the visible window's, read again whenever the window changes (Safari's bars, turning the tablet) */
 (function () { var os = document.getElementById('os');   /* MC-ANDOR-IPAD-v2: a pinch-zoomed window is left alone (its innerHeight is the zoomed-in part only) */
-  function fit() { if (window.visualViewport && window.visualViewport.scale > 1.01) return; var h = window.innerHeight; if (h > 0) os.style.height = h + 'px'; }
+  var PH = window.matchMedia ? window.matchMedia('(max-width:600px), (max-height:500px) and (max-width:1000px)') : null;   /* PHONE-PORTRAIT-2026-12-05: on a phone the page scrolls and its height is its content's */
+  function fit() { if (PH && PH.matches) { os.style.height = ''; return; } if (window.visualViewport && window.visualViewport.scale > 1.01) return; var h = window.innerHeight; if (h > 0) os.style.height = h + 'px'; }
+  /* the Filters button (phone only): opens and closes the drop-downs; its label counts the choices made */
+  var fb = document.getElementById('fbtn');
+  function fcount() { var n = document.querySelectorAll('#dds select.f.on').length + (document.getElementById('f-gv') && document.getElementById('f-gv').value ? 1 : 0) + (document.querySelector('#dds input[type=checkbox]:checked') ? 1 : 0);
+    fb.textContent = os.classList.contains('fopen') ? 'Hide filters' : 'Filters' + (n ? ' (' + n + ' chosen)' : ''); fb.classList.toggle('on', n > 0); fb.setAttribute('aria-expanded', os.classList.contains('fopen') ? 'true' : 'false'); }
+  fb.addEventListener('click', function () { os.classList.toggle('fopen'); fcount(); });
+  document.addEventListener('change', function () { setTimeout(fcount, 0); }); document.getElementById('clear').addEventListener('click', function () { setTimeout(fcount, 0); });
+  setTimeout(fcount, 1500);
   fit(); window.addEventListener('resize', fit); window.addEventListener('orientationchange', function () { setTimeout(fit, 250); }); })();</script>
 </body></html>

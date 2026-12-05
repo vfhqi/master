@@ -385,6 +385,6 @@
   }
   fetch(BASE + 'ratings/pms/data/mechanical-volume-days.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && window.MCVOL && MCVOL.setMech) MCVOL.setMech(j); }).catch(function () { /* optional: only the hover note */ });
   (window.MC_POP ? Promise.resolve(window.MC_POP) : fetch('populations.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('populations.json answered ' + r.status); return r.json(); }))
-    .then(start)
+    .then(function (P) { window.MD_OFFERS = (P && P.offers) || {}; return start(P); })   /* SHOUT-2026-12-05: the stocks he may buy, for shout.js */
     .catch(function (e) { $('notes').innerHTML = '<span class="err">The populations could not be loaded (' + esc(e.message) + '). They are rebuilt with the Master Dashboard each evening.</span>'; });
 })();

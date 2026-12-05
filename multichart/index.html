@@ -121,7 +121,7 @@
      come from compare.js; the bar from the PHONE-PAGED script at the foot of this page. */
   #os.mc #fbtn, #os.mc #phbar { display:none; }
   @media (max-width:600px), (max-height:500px) and (max-width:1000px) {
-    html, body { height:100%; overflow:hidden; }
+    html, body { height:100%; overflow:hidden; overscroll-behavior:none; }   /* no Safari pull-to-refresh or bounce on a page that does not scroll */
     #os.mc { padding:4px 4px 0; gap:4px; }
     /* Filters: the drop-downs and the chart settings, a screen of their own */
     #os.mc:not(.fopen) .hd1, #os.mc:not(.fopen) .hd2 { display:none; }

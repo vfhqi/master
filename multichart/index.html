@@ -253,5 +253,8 @@
     else if (Math.abs(dy) > 60 && Math.abs(dy) > 1.5 * Math.abs(dx) && window.MC_PHONE) window.MC_PHONE.panel(dy < 0 ? 1 : -1); }, { passive: true });
   document.addEventListener('change', function () { setTimeout(fcount, 0); }); document.getElementById('clear').addEventListener('click', function () { setTimeout(fcount, 0); });
   fcount(); setTimeout(fcount, 1500);
+  /* a turn of the phone: besides the browser's own resize signal, watch the page's frame, so the chart is redrawn for the new width even where no
+     resize signal comes (seen in the desktop app's browser pane, 5-Dec-2026) */
+  var fw0 = os.clientWidth; if (window.ResizeObserver) new ResizeObserver(function () { var w = os.clientWidth; if (Math.abs(w - fw0) < 2) return; fw0 = w; setTimeout(function () { fit(); window.dispatchEvent(new Event('resize')); }, 60); }).observe(os);
   fit(); window.addEventListener('resize', fit); window.addEventListener('orientationchange', function () { setTimeout(fit, 250); }); })();</script>
 </body></html>

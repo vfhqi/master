@@ -192,7 +192,7 @@
       return '<div class="gs" title="' + esc(g) + '"><span class="gt">' + esc(g || 'none') + '</span><span class="gn">' + cnt[g] + '</span></div>'; }
     $('lst').innerHTML = POP.map(function (t, i) {
       var s = S[t], d = s.dist, dc = d == null ? '' : (d >= -0.01 && d <= 0.03) ? 'nr' : d < 0 ? 'neg' : '', mk = mark(t);
-      return head(t) + '<div class="it' + (i === at || i === at + 1 ? ' cur' : '') + '" data-i="' + i + '" title="' + esc(s.n + ' (' + t + '), ' + s.sec + (d == null ? '' : '. Price ' + sp1(d) + ' against its target moving average (' + (s.tma || '50D') + (s.tma_assumed ? ', assumed: none set' : '') + ')') + (MEMB[t] ? '. On: ' + MEMB[t].join('; ') : '')) + '"><span class="no">' + (i + 1) + '</span><span class="mk ' + mk + '"></span><span class="nm">' + esc(s.n) + (s.held ? ' <span class="hd">held</span>' : '') + '</span><span class="dv ' + dc + '">' + (d == null ? '' : sp1(d) + '') + '</span></div>';
+      return head(t) + '<div class="it' + (i === at || (i === at + 1 && !PHONE()) ? ' cur' : '') + '" data-i="' + i + '" title="' + esc(s.n + ' (' + t + '), ' + s.sec + (d == null ? '' : '. Price ' + sp1(d) + ' against its target moving average (' + (s.tma || '50D') + (s.tma_assumed ? ', assumed: none set' : '') + ')') + (MEMB[t] ? '. On: ' + MEMB[t].join('; ') : '')) + '"><span class="no">' + (i + 1) + '</span><span class="mk ' + mk + '"></span><span class="nm">' + esc(s.n) + (s.held ? ' <span class="hd">held</span>' : '') + '</span><span class="dv ' + dc + '">' + (d == null ? '' : sp1(d) + '') + '</span></div>';
     }).join('') || (st.mode === 'or' && document.querySelectorAll('select.f.on').length ? '<div class="empty">No stock is on any of the lists chosen' + ($('f-gv').value || LINK ? ' within the Grouping or the link' : '') + '.</div>' : '') || (LASTSEL && document.querySelectorAll('select.f.on').length > 1
       ? '<div class="empty">No stock meets every choice. Choices in different dropdowns narrow each other.<br><button class="nb" id="keep1">Keep only the last choice</button></div>'
       : '<div class="empty">' + (document.querySelectorAll('select.f.on').length ? 'No stock in this list this week.' : 'Choose a population from any dropdown above.') + '</div>');
@@ -201,8 +201,10 @@
   }
   function pager() {
     var n = POP.length;
-    $('pg').textContent = n ? (at + 1) + (at + 1 < n ? '-' + (at + 2) : '') + ' of ' + n : '';
-    $('prev').disabled = at <= 0; $('next').disabled = at + 2 >= n;
+    var ph = PHONE();   /* PHONE-PAGED-2026-12-05: one stock per screen on a phone */
+    $('pg').textContent = n ? (at + 1) + (!ph && at + 1 < n ? '-' + (at + 2) : '') + ' of ' + n : '';
+    $('prev').disabled = at <= 0; $('next').disabled = at + (ph ? 1 : 2) >= n;
+    var b = document.getElementById('phbar'); if (b) { b.querySelector('.ph-pos').textContent = n ? (at + 1) + ' of ' + n : ''; b.querySelector('.ph-prev').disabled = at <= 0; b.querySelector('.ph-next').disabled = at + 1 >= n; }
   }
 
   /* ---------- each stock's data: its Per-stock Dashboard file and its chart file ---------- */
@@ -308,6 +310,7 @@
     [0, 1].forEach(function (k) {
       var row = $('row' + k), t = POP[at + k];
       row.className = 'row';
+      if (k === 1 && PHONE()) { row.style.visibility = 'hidden'; return; }   /* PHONE-PAGED-2026-12-05: one stock per screen */
       if (!t) { row.style.visibility = 'hidden'; return; }
       row.style.visibility = 'visible';
       row.classList.add('mk-' + (mark(t) || 'none'));
@@ -322,17 +325,29 @@
         .catch(function (e) { if (seq !== drawSeq) return; pc.innerHTML = '<div class="nod">No chart for ' + esc(S[t].n) + ' (' + esc(t) + '): ' + esc(e.message) + '.</div>'; vc.innerHTML = ''; });
     });
     /* the next pair is fetched ahead, so the Down arrow shows it at once */
-    [2, 3].forEach(function (k) { var t = POP[at + k]; if (t && !MODELS[t]) loadStock(t).catch(function () { /* shown when reached */ }); });
+    (PHONE() ? [1, 2] : [2, 3]).forEach(function (k) { var t = POP[at + k]; if (t && !MODELS[t]) loadStock(t).catch(function () { /* shown when reached */ }); });
   }
   var PHONE = function () { return !!(window.matchMedia && window.matchMedia('(max-width:600px), (max-height:500px) and (max-width:1000px)').matches); };   /* PHONE-PORTRAIT-2026-12-05 */
-  function go(n) { var mx = Math.max(0, POP.length - 2); var to = Math.max(0, Math.min(mx, n)); if (to === at && $('row0').style.visibility === 'visible') return; at = to; show();
-    /* on a phone the page scrolls: after the next or previous pair, or a stock picked from the list, the first stock's chart comes to the top */
-    if (PHONE()) $('row0').scrollIntoView({ block: 'start' }); }
+  function go(n) { var mx = Math.max(0, POP.length - (PHONE() ? 1 : 2)); var to = Math.max(0, Math.min(mx, n)); if (to === at && $('row0').style.visibility === 'visible') return; at = to; show(); }
+  function stepN() { return PHONE() ? 1 : 2; }   /* PHONE-PAGED-2026-12-05: one stock at a time on a phone, two on larger screens */
+
+  /* ---------- PHONE-PAGED-2026-12-05: the five panels of a stock on a phone (1 the price chart, 2 to 5 the volume charts in their order) ----------
+     The panel shown is kept in this browser, so the next stock opens on the same panel (Richard, 5-Dec-2026: "Good ideas. I concur."). Panels 2 to 5
+     show the stock's name only, panel 1 its full line; the charts are redrawn when that changes the space they have. */
+  var MPN = ['SP and MAs', 'Daily volume', 'Average volume, up against down days', 'Up days against down days', 'Volatility'], MP = 1;
+  try { MP = parseInt(localStorage.getItem('mcPhonePanel'), 10) || 1; } catch (e) { /* none kept */ }
+  if (MP < 1 || MP > 5) MP = 1;
+  function setPanel(n) { var was = MP; MP = ((n - 1) % 5 + 5) % 5 + 1; var os = document.getElementById('os');
+    for (var i = 1; i <= 5; i++) os.classList.toggle('mp' + i, i === MP);
+    try { localStorage.setItem('mcPhonePanel', String(MP)); } catch (e) { /* not kept */ }
+    var b = document.getElementById('phbar'); if (b) b.querySelector('.ph-panel').textContent = 'Panel ' + MP + ' of 5: ' + MPN[MP - 1] + '  \u203a';
+    if (PHONE() && (was === 1) !== (MP === 1)) requestAnimationFrame(function () { redraw(); }); }
+  window.MC_PHONE = { panel: function (d) { setPanel(MP + d); }, redraw: function () { requestAnimationFrame(function () { redraw(); }); } };
 
   /* ---------- the chart settings line: one set for both rows, kept for next time ---------- */
   function btns(host, list, cur, pick, dis) { host.innerHTML = list.map(function (k) { return '<button class="' + (k[0] === cur ? 'on' : '') + '" data-k="' + k[0] + '"' + (dis ? ' disabled' : '') + '>' + k[1] + '</button>'; }).join(''); host.onclick = function (e) { var b = e.target.closest('button'); if (b && !b.disabled) pick(b.dataset.k); }; }
   var MAS = [['ma5', '5D', '#8b0000'], ['ma10', '10D', '#e88a9a'], ['ma20', '20D', '#e74c3c'], ['ma50', '50D', '#ff8c00'], ['ma100', '100D', '#2ca02c'], ['ma150', '150D', '#1a5276'], ['ma200', '200D', '#4a3d9e']];
-  function redraw() { [0, 1].forEach(function (k) { var t = POP[at + k]; if (t && MODELS[t]) drawRow(k, t, MODELS[t]); }); }
+  function redraw() { (PHONE() ? [0] : [0, 1]).forEach(function (k) { var t = POP[at + k]; if (t && MODELS[t]) drawRow(k, t, MODELS[t]); }); }
   function controls() {
     btns($('andor'), [['and', 'AND'], ['or', 'OR']], st.mode === 'or' ? 'or' : 'and', function (k) { st.mode = k; controls(); refresh(); });   /* MC-ANDOR-IPAD-2026-11-26 */
     btns($('zoom'), ['1W', '1M', '3M', '6M', '12M', '2Y', '3Y', '5Y'].map(function (k) { return [k, k]; }), chartZoom, function (k) { chartZoom = k; save(); controls(); redraw(); });
@@ -362,12 +377,13 @@
     $('f-sort').addEventListener('change', refresh);
     if ($('f-grp')) $('f-grp').addEventListener('change', refresh);
     $('clear').onclick = function () { if (LINK) { LINK = null; try { history.replaceState(null, '', location.pathname + location.hash); } catch (e) {} } document.querySelectorAll('select.f').forEach(function (s) { if (s.id !== 'f-grade') s.value = ''; }); $('f-new').checked = false; fillGroupValues(); refresh(); };
-    $('prev').onclick = function () { go(at - 2); }; $('next').onclick = function () { go(at + 2); };
+    $('prev').onclick = function () { go(at - stepN()); }; $('next').onclick = function () { go(at + stepN()); };
+    setPanel(MP);
     $('lst').onclick = function (e) { var it = e.target.closest('.it'); if (it) go(parseInt(it.dataset.i, 10)); };
     document.addEventListener('keydown', function (e) {
       if (/^(SELECT|INPUT)$/.test((document.activeElement || {}).tagName || '')) return;
-      if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === 'ArrowRight') { go(at + 2); e.preventDefault(); }
-      if (e.key === 'ArrowUp' || e.key === 'PageUp' || e.key === 'ArrowLeft') { go(at - 2); e.preventDefault(); }
+      if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === 'ArrowRight') { go(at + stepN()); e.preventDefault(); }
+      if (e.key === 'ArrowUp' || e.key === 'PageUp' || e.key === 'ArrowLeft') { go(at - stepN()); e.preventDefault(); }
     });
     /* a kept choice wins; otherwise it opens on the Ideas Bench, closest to its target moving average first */
     var kept = st.sel && Object.keys(st.sel).some(function (k) { return k !== 'fnew' && k !== 'f-grade' && st.sel[k]; });
@@ -380,7 +396,7 @@
     cohNames(); if ($('f-grp')) $('f-grp').value = /^(coh|sec|ind)$/.test(st.grp || '') ? st.grp : '';
     controls(); refresh();
     /* PHONE-PORTRAIT-2026-12-05: on a phone, Safari's address bar showing or hiding while scrolling changes only the height; the charts are redrawn only when the width changes */
-    var tm, lw0 = window.innerWidth; window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(function () { if (PHONE() && Math.abs(window.innerWidth - lw0) < 2) return; lw0 = window.innerWidth; redraw(); }, 200); });
+    var tm, lw0 = window.innerWidth, lh0 = window.innerHeight, ph0 = PHONE(); window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(function () { if (PHONE() && Math.abs(window.innerWidth - lw0) < 2 && Math.abs(window.innerHeight - lh0) < 40) return; lw0 = window.innerWidth; lh0 = window.innerHeight; if (PHONE() !== ph0) { ph0 = PHONE(); if (!ph0 && at > Math.max(0, POP.length - 2)) at = Math.max(0, POP.length - 2); show(); } else redraw(); }, 200); });   /* a change between phone and larger screen redraws both rows' pager and list */
     window.MC = { go: go, pop: function () { return POP; }, at: function () { return at; }, mark: mark };
   }
   fetch(BASE + 'ratings/pms/data/mechanical-volume-days.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && window.MCVOL && MCVOL.setMech) MCVOL.setMech(j); }).catch(function () { /* optional: only the hover note */ });

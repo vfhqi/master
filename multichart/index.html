@@ -111,65 +111,82 @@
   #os.mc .strip .more .secn { flex:0 0 auto; }
   #os.mc .it .mk { width:7px; height:7px; border-radius:2px; flex:0 0 auto; }
   #os.mc .it .mk.cap { background:#1a7f37; } #os.mc .it .mk.sell { background:#cf222e; } #os.mc .it .mk.watch { background:#d4a72c; }
-  /* PHONE-PORTRAIT-2026-12-05 (Richard, 5-Dec-2026: "A - light browsing only of key charts. Adapt the layout so scrolling is used, and each page shows a chart
-     and little else"; then "If it helps, design the layout for landscape browsing, not portrait"): on a phone, held either way, the page scrolls: the drop-downs
-     fold behind a Filters button, each stock's price chart is about one screen and its four volume charts follow one under another, then the next stock,
-     then the list; the count and the previous and next buttons stay at the foot of the screen. A phone is a window under 600 pixels wide, or one under 500
-     pixels tall and 1,000 wide (on its side). Nothing here applies to the laptop, the office PC or the iPads. */
-  #os.mc #fbtn { display:none; }
+  /* PHONE-PAGED-2026-12-05 (Richard, 5-Dec-2026: "A - light browsing only of key charts"; then "The multi stock needs to be one stock a page, not a pair.
+     And each main element should fit on a page and rather than scrolling, there is a button to cycle through the "panels" for each stock", and "Good
+     ideas. I concur." to the next stock keeping the panel and to swipes): on a phone, held either way, the page does not scroll. One stock fills the
+     screen, showing one of its five panels: 1 the share price and MAs, 2 Daily volume, 3 Average volume, up against down days, 4 Up days against down
+     days, 5 Volatility. The bar at the foot holds the panel button (1 to 5, then round), Filters, List, and the previous and next stock with its position.
+     Filters and List each open a screen of their own. A swipe left or right changes stock; up or down changes panel. A phone is a window under 600 pixels
+     wide, or under 500 tall and 1,000 wide (on its side). Nothing here applies to the laptop, the office PC or the iPads. The panel classes (mp1 to mp5)
+     come from compare.js; the bar from the PHONE-PAGED script at the foot of this page. */
+  #os.mc #fbtn, #os.mc #phbar { display:none; }
   @media (max-width:600px), (max-height:500px) and (max-width:1000px) {
-    html, body { height:auto; overflow-x:hidden; overflow-y:auto; }
-    #os.mc { height:auto !important; padding:4px 4px 58px; gap:6px; }
-    #os.mc .hd1 { padding:6px 8px; gap:6px; font-size:13px; }
+    html, body { height:100%; overflow:hidden; }
+    #os.mc { padding:4px 4px 0; gap:4px; }
+    /* Filters: the drop-downs and the chart settings, a screen of their own */
+    #os.mc:not(.fopen) .hd1, #os.mc:not(.fopen) .hd2 { display:none; }
+    #os.mc.fopen .body { display:none; }
+    #os.mc.fopen { overflow-y:auto; }   /* the Filters screen scrolls as a whole; the bar stays at the foot */
+    #os.mc.fopen .hd1, #os.mc.fopen .hd2 { flex:0 0 auto; }
+    #os.mc.fopen #phbar { position:sticky; bottom:0; z-index:10; margin-top:auto; }
+    #os.mc .hd1 { padding:6px 8px; gap:6px; font-size:13px; flex-wrap:wrap; }
     #os.mc a.brand { font-size:15px; flex:1 1 auto; }
-    #os.mc #fbtn { display:inline-block; font:inherit; font-size:14px; height:32px; padding:0 12px; border:1px solid #d0d7de; border-radius:6px; background:#fff; color:#1f2328; font-weight:600; }
-    #os.mc #fbtn.on { background:#eef6ff; border-color:#0969da; color:#0969da; }
-    #os.mc:not(.fopen) #dds, #os.mc:not(.fopen) #andor, #os.mc:not(.fopen) #clear { display:none; }
-    #os.mc.fopen #dds { display:flex; flex-wrap:wrap; gap:6px; flex:1 1 100%; }
+    #os.mc #dds { display:flex; flex-wrap:wrap; gap:6px; flex:1 1 100%; }
     #os.mc select.f, #os.mc select.g, #os.mc select#f-des, #os.mc select#f-gk, #os.mc select#f-gv, #os.mc select.f[data-g] { width:calc(50% - 3px) !important; max-width:none; height:34px; font-size:16px; }   /* 16 pixels: Safari on an iPhone zooms the page into any box with smaller text when it is tapped */
-    #os.mc label.nw { font-size:13px; }
     #os.mc select.f[data-g="pullback_retest"], #os.mc select#f-des { width:100% !important; }   /* the two long names get a line each rather than be clipped */
+    #os.mc label.nw { font-size:13px; }
     #os.mc .tg#andor button, #os.mc button.nb { height:32px; font-size:13px; padding:0 12px; }
     #os.mc .hd2 { flex-wrap:wrap; white-space:normal; gap:6px 8px; font-size:12px; padding:0 2px; }
     #os.mc .hd2 #notes { flex:1 1 100%; white-space:normal; font-size:12px; }
     #os.mc .hd2 #band, #os.mc .hd2 #bside { display:none; }
     #os.mc .hd2 .tg button, #os.mc .hd2 .lay1 button.ma { font-size:12px; padding:3px 7px; height:auto; line-height:16px; }
     #os.mc .hd2 .tg .lb, #os.mc .hd2 .lay1 .lb { font-size:12px; }
-    #os.mc .hd2 .grp { flex-wrap:wrap; }
+    #os.mc .hd2 .grp, #os.mc .hd2 .lay1 { flex-wrap:wrap; }
     #os.mc .asof { font-size:11px; margin-left:0; }
-    #os.mc .body { display:block; }
-    #os.mc .rows { display:block; }
-    #os.mc .row { margin-bottom:10px; }
-    #os.mc .strip { flex-wrap:wrap; white-space:normal; row-gap:3px; padding:5px 8px; font-size:12.5px; }
+    /* one stock per screen */
+    #os.mc .body { display:block; flex:1 1 auto; min-height:0; position:relative; }
+    #os.mc .rows { display:block; height:100%; }
+    #os.mc #row1 { display:none; }
+    #os.mc #row0 { height:100%; display:flex; flex-direction:column; margin:0; }
+    #os.mc .strip { flex:0 0 auto; flex-wrap:wrap; white-space:normal; row-gap:3px; padding:5px 8px; font-size:12.5px; }
     #os.mc .strip .more { flex-wrap:wrap; row-gap:3px; flex:1 1 100%; overflow:visible; }
     #os.mc .strip .nm { font-size:16px; }
     #os.mc .strip .pill, #os.mc .strip .sg, #os.mc .strip .co, #os.mc .strip i { font-size:11.5px; }
-    #os.mc .pair { display:block; padding:2px 2px 4px; }
-    #os.mc .cp { height:calc(100svh - 110px); min-height:380px; max-height:720px; }
-    #os.mc .vp { border-left:0; border-top:1px solid #eaeef2; margin-top:6px; padding-top:6px; }
-    #os.mc .vp .q4 { position:relative; inset:auto; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:none; grid-auto-rows:45svh; gap:10px; }
-    #os.mc .side { margin-top:4px; }
-    #os.mc #lst { overflow:visible; font-size:14px; }
-    #os.mc .it { padding:7px 8px; }
+    #os.mc:not(.mp1) .strip .more { display:none; }   /* panels 2 to 5: the stock's name only */
+    #os.mc .pair { display:block; flex:1 1 auto; min-height:0; position:relative; padding:0; }
+    #os.mc .cp, #os.mc .vp { position:absolute; inset:0; background:#fff; margin:0; padding:2px; border:0; height:auto; }
+    #os.mc .cp { z-index:2; } #os.mc .vp { z-index:1; }
+    #os.mc:not(.mp1) .cp { z-index:0; pointer-events:none; }
+    #os.mc .vp .q4 { position:absolute; inset:2px; display:block; }
+    #os.mc .vp .q4 > .sub { position:absolute; inset:0; opacity:0; pointer-events:none; background:#fff; }
+    #os.mc.mp2 .vp .q4 > .sub:nth-child(1), #os.mc.mp3 .vp .q4 > .sub:nth-child(2), #os.mc.mp4 .vp .q4 > .sub:nth-child(3), #os.mc.mp5 .vp .q4 > .sub:nth-child(4) { opacity:1; pointer-events:auto; }
+    /* List: a screen of its own */
+    #os.mc .side { display:none; }
+    #os.mc.lopen .side { display:flex; flex-direction:column; position:absolute; inset:0; z-index:5; background:#fff; margin:0; }
+    #os.mc.lopen #lst { flex:1 1 auto; min-height:0; overflow-y:auto; font-size:14px; }
+    #os.mc .side .sh:first-child { display:none; }
+    #os.mc .it { padding:8px 8px; }
     #os.mc .it .no, #os.mc .it .dv { font-size:12.5px; }
     #os.mc .it .hd { font-size:11px; }
     #os.mc .gs, #os.mc .gh { font-size:12px; }
     #os.mc .side .lh, #os.mc .side .sf { font-size:11.5px; }
     #os.mc select#f-sort, #os.mc select#f-grp { height:34px; font-size:16px; }
-    /* the count and the previous and next buttons: always at the foot of the screen, in reach of a thumb */
-    #os.mc .side .sh:first-child { position:fixed; left:0; right:0; bottom:0; z-index:20; background:#fff; border-top:1px solid #d0d7de; padding:6px 10px calc(6px + env(safe-area-inset-bottom)); box-shadow:0 -2px 6px rgba(31,35,40,0.08); }
-    #os.mc .side .sh:first-child b { font-size:14px; }
-    #os.mc .side .sh:first-child #pg { font-size:14px; }
-    #os.mc .side .sh:first-child button.nb { height:38px; min-width:52px; font-size:16px; }
+    /* the bar at the foot */
+    #os.mc #phbar { display:flex; flex:0 0 auto; flex-wrap:wrap; align-items:center; gap:6px 6px; padding:6px 8px calc(6px + env(safe-area-inset-bottom)); margin:0 -4px; border-top:1px solid #d0d7de; background:#fff; box-shadow:0 -2px 6px rgba(31,35,40,0.08); font-size:14px; }
+    #os.mc #phbar button { font:inherit; font-size:15px; height:38px; min-width:44px; padding:0 10px; border:1px solid #d0d7de; border-radius:8px; background:#fff; color:#1f2328; }
+    #os.mc #phbar button:disabled { opacity:0.35; }
+    #os.mc #phbar button.on { background:#eef6ff; border-color:#0969da; color:#0969da; }
+    #os.mc #phbar .ph-panel { flex:1 1 100%; order:-1; font-weight:600; background:#f6f8fa; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    #os.mc #phbar .ph-pos { flex:1 1 auto; text-align:center; font-weight:600; white-space:nowrap; }
   }
   /* the narrowest iPhones (SE): each drop-down takes a line, so no name is clipped */
   @media (max-width:385px) { #os.mc.fopen #dds select { width:100% !important; } }
-  /* a phone on its side: wide but short, so each chart is one screen tall */
+  /* a phone on its side: the bar is one row and the stock's line is kept short */
   @media (max-height:500px) and (max-width:1000px) {
-    #os.mc .cp { height:calc(100svh - 70px); min-height:260px; max-height:none; }
-    #os.mc .vp .q4 { grid-auto-rows:calc(100svh - 70px); }
-    #os.mc .side .sh:first-child { padding-top:3px; padding-bottom:calc(3px + env(safe-area-inset-bottom)); }
-    #os.mc .side .sh:first-child button.nb { height:32px; }
+    #os.mc #phbar { flex-wrap:nowrap; padding-top:3px; padding-bottom:calc(3px + env(safe-area-inset-bottom)); }
+    #os.mc #phbar .ph-panel { flex:0 1 240px; order:0; }
+    #os.mc #phbar button { height:32px; }
+    #os.mc .strip { padding:3px 8px; }
   }
 </style>
 </head>
@@ -210,14 +227,31 @@
 <script src="shout.js"></script>  <!-- SHOUT-2026-12-05 (D-FPA-MW-60) -->
 <script>/* MC-ANDOR-IPAD-2026-11-26: the page's height is the visible window's, read again whenever the window changes (Safari's bars, turning the tablet) */
 (function () { var os = document.getElementById('os');   /* MC-ANDOR-IPAD-v2: a pinch-zoomed window is left alone (its innerHeight is the zoomed-in part only) */
-  var PH = window.matchMedia ? window.matchMedia('(max-width:600px), (max-height:500px) and (max-width:1000px)') : null;   /* PHONE-PORTRAIT-2026-12-05: on a phone the page scrolls and its height is its content's */
-  function fit() { if (PH && PH.matches) { os.style.height = ''; return; } if (window.visualViewport && window.visualViewport.scale > 1.01) return; var h = window.innerHeight; if (h > 0) os.style.height = h + 'px'; }
-  /* the Filters button (phone only): opens and closes the drop-downs; its label counts the choices made */
-  var fb = document.getElementById('fbtn');
+  var PH = window.matchMedia ? window.matchMedia('(max-width:600px), (max-height:500px) and (max-width:1000px)') : null;   /* PHONE-PAGED-2026-12-05 */
+  function fit() { if (window.visualViewport && window.visualViewport.scale > 1.01) return; var h = window.innerHeight; if (h > 0) os.style.height = h + 'px'; }
+  /* PHONE-PAGED-2026-12-05: the bar at the foot of a phone's screen (hidden above a phone's size): the panel button, Filters (its label counts the
+     choices made), List, and the previous and next stock with its position. compare.js keeps the bar's position and panel label up to date (MC_PHONE). */
+  var bar = document.createElement('div'); bar.id = 'phbar';
+  bar.innerHTML = '<button type="button" class="ph-panel" title="Next panel"></button><button type="button" class="ph-f">Filters</button><button type="button" class="ph-l">List</button>'
+    + '<button type="button" class="ph-prev" title="Previous stock" aria-label="Previous stock">&#8249;</button><span class="ph-pos"></span><button type="button" class="ph-next" title="Next stock" aria-label="Next stock">&#8250;</button>';
+  os.appendChild(bar);
+  var bF = bar.querySelector('.ph-f'), bL = bar.querySelector('.ph-l');
   function fcount() { var n = document.querySelectorAll('#dds select.f.on').length + (document.getElementById('f-gv') && document.getElementById('f-gv').value ? 1 : 0) + (document.querySelector('#dds input[type=checkbox]:checked') ? 1 : 0);
-    fb.textContent = os.classList.contains('fopen') ? 'Hide filters' : 'Filters' + (n ? ' (' + n + ' chosen)' : ''); fb.classList.toggle('on', n > 0); fb.setAttribute('aria-expanded', os.classList.contains('fopen') ? 'true' : 'false'); }
-  fb.addEventListener('click', function () { os.classList.toggle('fopen'); fcount(); });
+    bF.textContent = os.classList.contains('fopen') ? 'Close' : 'Filters' + (n ? ' (' + n + ')' : ''); bF.classList.toggle('on', n > 0 || os.classList.contains('fopen')); bL.textContent = os.classList.contains('lopen') ? 'Close' : 'List'; bL.classList.toggle('on', os.classList.contains('lopen')); }
+  bF.onclick = function () { os.classList.remove('lopen'); os.classList.toggle('fopen'); fcount(); if (!os.classList.contains('fopen') && window.MC_PHONE) window.MC_PHONE.redraw(); };
+  bL.onclick = function () { os.classList.remove('fopen'); os.classList.toggle('lopen'); fcount(); if (os.classList.contains('lopen')) { var c = document.querySelector('#lst .it.cur'); if (c) c.scrollIntoView({ block: 'center' }); } };
+  bar.querySelector('.ph-panel').onclick = function () { if (window.MC_PHONE) { os.classList.remove('lopen', 'fopen'); fcount(); window.MC_PHONE.panel(1); } };
+  bar.querySelector('.ph-prev').onclick = function () { document.getElementById('prev').click(); };
+  bar.querySelector('.ph-next').onclick = function () { document.getElementById('next').click(); };
+  /* a stock picked from the list closes the list */
+  document.getElementById('lst').addEventListener('click', function (e) { if (e.target.closest('.it') && PH && PH.matches) { os.classList.remove('lopen'); fcount(); } });
+  /* a swipe on the chart: left or right for the next or previous stock, up or down for the next or previous panel */
+  var bd = os.querySelector('.rows'), x0 = null, y0 = 0;
+  bd.addEventListener('touchstart', function (e) { if (!(PH && PH.matches) || e.touches.length !== 1) { x0 = null; return; } x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  bd.addEventListener('touchend', function (e) { if (x0 == null) return; var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy)) document.getElementById(dx < 0 ? 'next' : 'prev').click();
+    else if (Math.abs(dy) > 60 && Math.abs(dy) > 1.5 * Math.abs(dx) && window.MC_PHONE) window.MC_PHONE.panel(dy < 0 ? 1 : -1); }, { passive: true });
   document.addEventListener('change', function () { setTimeout(fcount, 0); }); document.getElementById('clear').addEventListener('click', function () { setTimeout(fcount, 0); });
-  setTimeout(fcount, 1500);
+  fcount(); setTimeout(fcount, 1500);
   fit(); window.addEventListener('resize', fit); window.addEventListener('orientationchange', function () { setTimeout(fit, 250); }); })();</script>
 </body></html>

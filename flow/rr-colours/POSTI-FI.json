@@ -1,2454 +1,3634 @@
 {
  "_meta": {
-  "version": "1.6-2026-12-07",
-  "made": "2026-12-07T16:42:00Z",
-  "what": "Richard's five colours on the summaries of the research reports (scripts/rr_colour.py); a background only"
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-07T18:34:37Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
  },
  "bf": {
-  "exec": [
-   null,
-   null,
-   null,
-   null,
-   "orange",
-   null,
-   null,
-   null,
-   "orange",
-   null,
-   null,
-   "green",
-   "orange",
-   null,
-   null,
-   null,
-   null,
-   null,
-   "green",
-   "orange",
-   "orange",
-   "orange",
-   null,
-   null,
-   null
-  ],
-  "sections": {
-   "sec-1": [
-    null
-   ],
-   "sec-2": [
-    "orange",
-    null,
-    null,
-    "orange"
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    "orange"
-   ],
-   "sec-5": [
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    "orange"
-   ],
-   "sec-10": [
-    null,
-    "orange",
-    null
-   ]
-  },
-  "paras": {
-   "sec-1": [
-    null,
-    "lightgreen",
-    null,
-    "orange",
-    null,
-    null,
-    "orange"
-   ],
-   "sec-2": [
-    "orange",
-    "orange",
-    null,
-    "yellow",
-    null,
-    null,
-    "yellow",
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    "lightgreen",
-    "yellow",
-    "lightgreen",
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    null,
-    "yellow"
-   ],
-   "sec-3": [
-    null,
-    "yellow",
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    "lightgreen",
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    "yellow",
-    "yellow"
-   ],
-   "sec-4": [
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    "orange",
-    null,
-    null,
-    null,
-    "yellow",
-    "yellow"
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "orange",
-    null,
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    "green",
-    null,
-    null,
-    null,
-    "lightgreen",
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    "yellow",
-    null,
-    "green",
-    "lightgreen",
-    "yellow",
-    "yellow"
-   ],
-   "sec-8": [
-    null,
-    null,
-    "yellow",
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    "yellow"
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    "yellow",
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    null,
-    "orange",
-    "orange",
-    "orange",
-    null,
-    "orange",
-    "yellow",
-    null,
-    "orange",
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    "orange",
-    "orange",
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    "lightgreen",
-    "yellow",
-    null,
-    null,
-    "yellow"
-   ]
-  },
-  "paras_k": {
-   "sec-1": [
-    null,
-    "Strategic growth segments reached over 67% of Group net sales in Q2 2026, up from 65% in Q2 2025",
-    null,
-    "Addressed letter volumes fell 24% in Q2 2026",
-    null,
-    null,
-    "Accelerating postal volume decline outpaces delivery network cost rationalization"
-   ],
-   "sec-2": [
-    "revenue shrank by 4.8% to EUR 1,447.6 million in fiscal year 2025",
-    "Addressed letter volumes fell 24% in the second quarter of 2026",
-    "Adjusted EBITDA margin reached 13.6% in 2025",
-    "Adjusted EBIT was EUR 69.3 million in 2025, while reported EBIT fell to EUR 52.3 million",
-    "Effective tax rate remained high at 34.1% in 2025",
-    "effective tax rate of 37.0% in H1 2026",
-    "EUR 285.8 million of lease liabilities out of EUR 563.0 million total interest-bearing debt",
-    "Net debt to adjusted EBITDA ratio reached 2.6x at the end of June 2026",
-    "financial net debt to adjusted EBITDA ratio of 1.1x",
-    null,
-    "EUR 150.0 million in undrawn committed revolving credit facilities",
-    null,
-    "Negative working capital represented -2.9% of net sales, providing structural cash flow advantages",
-    "Operative free cash flow improved to positive EUR 12.6 million in H1 2026 from negative EUR 50.6 million",
-    null,
-    "Capital expenditure decreased following the completion of major strategic sorting center developments in 2025",
-    "Total cash outflow from lease contracts remained elevated at EUR 112.5 million in 2025",
-    "distributed a dividend of EUR 33.0 million, representing EUR 0.83 per share for 2024",
-    null,
-    "Return on capital employed declined to 7.8% in 2025, down from 11.2% in 2024",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "post-tax returns remain compressed below the sector median due to the legacy fixed network",
-    "If Posti successfully hits its Astra targets, margins could expand by 2029",
-    "A prolonged downturn in consumer parcel volumes would fully offset cost savings from the Astra restructuring program"
-   ],
-   "sec-3": [
-    null,
-    "B2C volumes grew 6% CAGR from 2019 to 2024, but B2B contracted at a 4% CAGR",
-    "Baltic parcel market expanded from EUR 0.2 billion to EUR 0.4 billion over 2019-2024",
-    "Baltic B2C parcel revenues expanded at a 15% CAGR from 2019 to 2024",
-    null,
-    "top five logistics operators control over 50% of the entire Nordic market",
-    null,
-    null,
-    null,
-    "DHL acquired Venipak in July 2026 to establish a fully owned Baltic infrastructure network",
-    "Posten Bring wound down all operational activities in Finland during 2026 due to lack of scale",
-    "High Western European labor costs restrict last-mile delivery EBIT margins to a tight 3-5%",
-    "Contract logistics operators achieve EBIT margins of 6-9%",
-    null,
-    null,
-    "stagnant B2B freight pricing amid slow global trade recovery",
-    null,
-    null,
-    "Long-term triple-net leases and massive capital requirements keep vacancy structurally low and protect incumbents",
-    "Intense wage inflation and carbon compliance regulations put pressure on legacy B2B logistics networks",
-    "aggressive price-cutting by DHL-backed networks will erode margin buffers across the Baltic region"
-   ],
-   "sec-4": [
-    null,
-    null,
-    "Strategic growth divisions eCommerce and Fulfillment generated 63% of net sales in 2025",
-    "automated network of over 3,300 service points",
-    null,
-    "capping typical industry EBIT margins at 3% to 5%",
-    null,
-    null,
-    null,
-    null,
-    "The value pool in Postal Services is contracting rapidly as digitalization drives a 24% annual mail decline",
-    "Overcapacity in Finnish and Swedish warehousing markets has triggered pricing erosion",
-    null,
-    "pass fuel cost volatility directly to customers through flexible surcharge pricing mechanisms",
-    "parcel operators face constraints in passing cost increases to shippers",
-    "If Posti successfully implements its Astra consolidation program, combined network synergies should expand EBIT margins through 2029",
-    "A systemic price war in B2C parcel delivery could compress last-mile yields"
-   ],
-   "sec-5": [
-    "broad base of regional business and retail customers",
-    null,
-    null,
-    null,
-    "Approximately 90 percent of top groupage freight customers also utilize Posti's parcel services",
-    null,
-    "secure long- term service agreements",
-    "Persistent overcapacity in Swedish and Finnish warehousing triggers pricing pressure during contract renewals",
-    null,
-    "Corporate clients remain highly price-sensitive due to intense competition in e- commerce markets",
-    null,
-    null,
-    "OmaPosti mobile application improves customer engagement and builds a digital ecosystem barrier",
-    "Finland's largest parcel locker network, representing a major physical barrier to customer defection",
-    "Deep software integration within customer warehouses makes switching to alternative carriers operationally disruptive",
-    null,
-    null,
-    null,
-    "E-retailers offering multiple shipping options can bypass Posti entirely"
-   ],
-   "sec-6": [
-    null,
-    "relies heavily on third-party transportation partners to perform essential long-distance line-haul",
-    "Suspended subcontractor services expose the network to severe delivery interruptions",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Unrest in the Baltic Sea exposes partners to surging fuel and energy costs",
-    null,
-    "operates over 2,000 automated parcel lockers in Finland",
-    "Self-service parcel lockers enable Posti to optimize unit delivery costs versus doorstep shipping",
-    "Automated lockers successfully processed 34% of Posti's total parcel volumes",
-    "secure Posti's checkout dominance",
-    "OmaPosti platform serves 2.7 million active registered users",
-    "if partners fail, Posti's entire delivery network faces immediate bottlenecking"
-   ],
-   "sec-7": [
-    "Posti maintains a 51% B2C parcel market share and a 44% B2B parcel market share in Finland",
-    "PostNord represents the largest operator in Sweden and Denmark",
-    null,
-    "capturing a market share of less than 5% in warehousing",
-    "Swedish logistics overcapacity showed signs of relief as CEVA exited and closed warehouses in Sweden",
-    "Slow economic recovery and warehouse overcapacity continue to depress contract logistics pricing in Finland and Sweden",
-    "proprietary Reima AI sorting robot",
-    "Sorting automation rates reached 89% in H1 2025",
-    null,
-    null,
-    "OmaPosti digital application serves 2.8 million users, representing 77% of Finland's working-age population",
-    null,
-    "Major e-commerce platforms increasingly establish independent shipping capabilities, capturing larger shares of overall delivery volumes",
-    null,
-    "parcel locker capacity in Finland is three times larger than its nearest competitor",
-    "Competitors face restricted growth due to limited capacity available in shared locker networks",
-    "Competitor network expansions and pricing pressure pose market share challenges in B2C delivery",
-    "Large e-commerce platforms bypassing Posti's locker network would erode last-mile scale benefits and trigger destructive parcel price wars"
-   ],
-   "sec-8": [
-    null,
-    null,
-    "operating income of SEK 189 million in Q2 2026, down from SEK 262 million in Q2 2025",
-    "adjusted operating margin of 3.1% for the first half of 2026, down from 3.9% in the prior year",
-    null,
-    null,
-    "expected credit losses remained very low at EUR 1.2 million in 2025",
-    null,
-    null,
-    "If customer payment terms lengthen further, Posti's structural cash conversion of 80% could face headwinds",
-    "A sudden tightening of credit terms by subcontractors would compress Posti's negative working capital advantage"
-   ],
-   "sec-9": [
-    "extensive executive experience from UPM and Amer Sports",
-    null,
-    null,
-    "provides strong financial continuity",
-    null,
-    null,
-    null,
-    "targets EUR 40 million in cost-efficiency improvements by the end of 2029",
-    null,
-    null,
-    null,
-    "Board remuneration policies use EPS and ROCE targets to align leadership with shareholder value",
-    "projects 2026 net sales of EUR 1,400-1,500 million and adjusted EBIT of EUR 63-79 million",
-    "organic net sales growth above 5% outside of Postal Services over the mid-term",
-    "growth outside Postal Services can offset the structural paper drag",
-    "continuously increasing ordinary dividend with at least 60% payout ratio",
-    "Net debt to adjusted EBITDA rose to 2.6x by late 2025 due to lease liabilities and extra dividends",
-    null,
-    "divesting real estate assets, yielding a EUR 12.4 million gain in Q1 2026",
-    "over three times larger than its nearest competitor",
-    "Incumbent physical locker presence in Finland is over three times larger than any potential challenger",
-    "Over 3,300 service points and lockers secure the highest e-commerce checkout presence nationally",
-    "OmaPosti mobile application serves approximately 3 million registered users",
-    null,
-    null,
-    "Universal service obligations represent only 3.6% of group net sales",
-    null,
-    "Postal Act requires a post office in every municipality, which artificially inflates structural operating costs",
-    null,
-    "return on capital employed (ROCE) declined to 7.8% in 2025, down from 11.2% in 2024",
-    "Operative free cash flow slipped to negative EUR 37.0 million in 2025 due to elevated lease payments",
-    "Traditional postal volume declines accelerated to a 23.9% contraction in the second quarter of 2026",
-    "Mitigating margin erosion relies on heroic operational restructuring",
-    "persistent warehousing overcapacity in Finland and Sweden",
-    "Aggressive pricing by DHL-backed Baltic competitors could fully erode the costefficiency gains delivered by the Astra consolidation program",
-    "Confidence in business quality: MEDIUM",
-    "Astra integration failure (TC1) where delivery network consolidation fails to offset accelerating letter volume declines",
-    null
-   ],
-   "sec-10": [
-    "Establishing regional sorting networks demands massive infrastructure investments",
-    null,
-    "Posti leverages over 3,300 service points in Finland compared to Baltic competitor networks averaging 1,200 points",
-    null,
-    null,
-    null,
-    "inflate exit costs for legacy postal networks",
-    null,
-    null,
-    null,
-    "Paper mail volumes suffer unrelenting structural declines",
-    "legislation accelerates letter decline by prioritizing digital official communications",
-    "Denmark's complete cessation of letter delivery on December 30, 2025",
-    "Rapid peer-to-peer secondhand transactions generate massive low- weight parcel volumes that drive last-mile network utilization",
-    null,
-    "shifting scale advantages from businesses to locker networks",
-    "Self-driving logistics platforms present a highly credible mechanism to bypass driver shortages",
-    null,
-    null,
-    "Smart out-of-home networks shift from retail centers to standalone, solar- powered residential lockers",
-    "intensifying last-mile competition",
-    null,
-    null,
-    "Nordic e-commerce markets offer substantial long-term headroom as parcel volumes per capita trail global benchmarks",
-    "Industry parcel volumes are projected to expand as regional online retail penetration moves toward 20%",
-    null,
-    null,
-    "Reaching fossil-free transport by 2030 requires substantial capital deployment in electric and biogas vehicles",
-    "Regional logistics flows are consolidating around scale leaders with automated sorting infrastructure",
-    "International giants like DHL consolidate the Baltic last-mile by acquiring regional networks like Venipak",
-    null,
-    null,
-    "unfunded carbon-reduction mandates and rapid autonomous technology obsolescence could turn high-density physical networks into stranded legacy liabilities"
-   ]
-  },
-  "paras_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "paras_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    "a decade-long paper volume contraction of approximately 75%",
-    null,
-    null,
-    "if Astra savings lag, fixed-cost deleverage will compress group margins"
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ]
-  },
-  "exec_k": [
-   null,
-   "Strategic growth segments reached over 67% of Group net sales in Q2 2026",
-   "Addressed letter volumes fell 24% in Q2 2026",
-   "targeting EUR 40 million in cost efficiency by 2029",
-   "revenue shrank by 4.8% to EUR 1,447.6 million in fiscal year 2025",
-   null,
-   "pushing net debt to adjusted EBITDA ratio to 2.6x at June 2026",
-   "Operative free cash flow improved to positive EUR 12.6 million in H1 2026 from negative EUR 50.6 million",
-   "post-tax returns remain compressed below the sector median due to legacy fixed network",
-   "B2C volumes grew 6% CAGR from 2019 to 2024, but B2B contracted at a 4% CAGR",
-   "last-mile delivery EBIT margins to a tight 3-5%",
-   "51% B2C parcel market share and a 44% B2B parcel market share in Finland",
-   "Overcapacity in Finnish and Swedish warehousing markets has triggered pricing erosion",
-   "broad base of regional business and retail customers",
-   "major physical and digital barriers to customer defection",
-   "relies heavily on third-party transportation partners to perform essential long- distance line-haul",
-   "over 2,000 automated parcel lockers in Finland",
-   "deep transformation experience from UPM and Amer Sports",
-   "parcel locker capacity in Finland is over three times larger than its nearest competitor",
-   "Return on capital employed declined to 7.8% in 2025",
-   "Astra integration failure where delivery network consolidation fails to offset accelerating letter volume declines represents the single largest business-quality risk",
-   "Paper mail volumes suffer unrelenting structural declines",
-   "Self-driving logistics platforms present a highly credible mechanism to bypass driver shortages",
-   null,
-   "dominant parcel locker scale and digital platform lock-in provide defensible moats, but structurally depressed returns and accelerating postal decline demand heroic Astra execution"
-  ],
-  "exec_top": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  "exec_i": [
-   null,
-   "up from 65% in Q2 2025",
-   "total parcel volumes grew 12% to 19.0 million units",
-   null,
-   null,
-   null,
-   null,
-   null,
-   "Return on capital employed declined to 7.8% in 2025",
-   null,
-   "contract logistics operators achieve 6-9%",
-   null,
-   null,
-   null,
-   null,
-   null,
-   "34% of total parcel volumes",
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  "sections_k": {
-   "sec-1": [
-    null
-   ],
-   "sec-2": [
-    "declining revenue trajectory and compressed margins",
-    "Balance sheet leverage remains elevated",
-    "supported by positive working capital developments and reduced capital expenditure",
-    "Returns on capital remain significantly below the long-term cost of capital"
-   ],
-   "sec-3": [
-    "Baltic postal markets exhibit rapid double-digit parcel expansion",
-    null,
-    "severe labor-driven margin caps of 3-5%",
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    "Warehousing overcapacity and digital mail decline pressures regional pricing power"
-   ],
-   "sec-5": [
-    "highly diversified customer base",
-    null,
-    "creates structural customer switching costs that protect market share"
-   ],
-   "sec-6": [
-    "third-party logistics dependency",
-    null,
-    "blocks digital disintermediation"
-   ],
-   "sec-7": [
-    "holds dominant market shares in Finland",
-    "AI-driven sorting and automated robotics differentiate Posti",
-    "e-commerce giants building locker networks pose a potential risk"
-   ],
-   "sec-8": [
-    "weakened cash cycle"
-   ],
-   "sec-9": [
-    "credentialed and structurally aligned to deliver the Astra cost-efficiency targets",
-    null,
-    "structural moat is exceptionally deep in last-mile parcel locker scale",
-    "Financial returns remain structurally depressed and below WACC"
-   ],
-   "sec-10": [
-    "prohibitive capital and density barriers that deter new entrants",
-    "rapid terminal decline in paper mail",
-    "long-term market growth is anchored by e-commerce expansion and ESG integration"
-   ]
-  },
-  "sections_top": {
-   "sec-1": [
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0
-   ]
-  },
-  "sections_i": {
-   "sec-1": [
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "parcel, freight, postal, and contract logistics provider",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "620,000 square meters of warehouse space",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "generating 90.2% of net sales in Finland",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Postal Services EUR 529.6 million (37%)",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Strategic growth segments reached over 67% of Group net sales in Q2 2026, up from 65% in Q2 2025.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "B2C parcel and postal revenues are transactional and volume-sensitive",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Universal service obligations accounted for just 3.6% of Group net sales",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "the fourth-quarter peak season driving annual operating profit",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "offering combined warehousing, freight, and last-mile parcel delivery",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "over 3,300 service points",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "digital lock-in deepens following the April 2026 acquisition of Kivra’s Finnish digital post business",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Public sector demand is accelerating digital channel adoption following the April 2026 'Digital First' legislative reform.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Addressed letter volumes fell 24% in Q2 2026, accelerating a decade-long paper volume contraction of approximately 75%.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "Total parcel volumes delivered in Finland and the Baltics grew 12% in Q2 2026 to 19.0 million units",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "targeting EUR 40 million in cost efficiency by 2029",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "transferring 9,000 operational employees into a single synergistic structure",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "completed its initial public offering on Nasdaq Helsinki in October 2025",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Yrjö Eskola was appointed Chief Operations Officer on April 1, 2026",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Management targets organic growth >=2% at Group level (>=5% outside Postal) and adjusted EBIT growth >5% through 2029.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "if Astra savings lag, fixed-cost deleverage will compress group margins",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Accelerating postal volume decline outpaces delivery network cost rationalization",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Posti's revenue shrank by 4.8% to EUR 1,447.6 million in fiscal year 2025",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Addressed letter volumes fell 24% in the second quarter of 2026",
+     "c": "red",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Adjusted EBITDA margin reached 13.6% in 2025",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Adjusted EBIT was EUR 69.3 million in 2025, while reported EBIT fell to EUR 52.3 million.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Effective tax rate remained high at 34.1% in 2025",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "EUR 285.8 million of lease liabilities out of EUR 563.0 million total interest-bearing debt",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Net debt to adjusted EBITDA ratio reached 2.6x at the end of June 2026.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "financial net debt to adjusted EBITDA ratio of 1.1x",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "providing structural cash flow advantages",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "-2.9% of net sales",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Operative free cash flow improved to positive EUR 12.6 million in H1 2026 from negative EUR 50.6 million.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "EUR 15.0 million from the divestment of a Vantaa investment property",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Capital expenditure decreased following the completion of major strategic sorting center developments in 2025.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "EUR 112.5 million in 2025",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "EUR 0.83 per share for 2024",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "extra dividend of EUR 150.0 million in late 2024",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Return on capital employed declined to 7.8% in 2025, down from 11.2% in 2024.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "PostNL achieved a lower return on invested capital of 4.7% in 2025.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "approximately 15.0% in its Supply Chain segment",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "failing to exceed its cost of capital on Radial",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:25": [
+    {
+     "p": "Posti's post-tax returns remain compressed below the sector median due to the legacy fixed network.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:26": [
+    {
+     "p": "If Posti successfully hits its Astra targets, margins could expand by 2029.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:27": [
+    {
+     "p": "A prolonged downturn in consumer parcel volumes would fully offset cost savings from the Astra restructuring program.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "EUR 0.6 billion in value by 2025",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "B2C volumes grew 6% CAGR from 2019 to 2024, but B2B contracted at a 4% CAGR.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "from EUR 0.2 billion to EUR 0.4 billion over 2019-2024",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Baltic B2C parcel revenues expanded at a 15% CAGR from 2019 to 2024.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "The top five logistics operators control over 50% of the entire Nordic market.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Posti ranks third in the Baltics with 1,060 parcel lockers and service points.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "DHL acquired Venipak in July 2026 to establish a fully owned Baltic infrastructure network.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Posten Bring wound down all operational activities in Finland during 2026 due to lack of scale.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "restrict last-mile delivery EBIT margins to a tight 3-5%",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Contract logistics operators achieve EBIT margins of 6-9%",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "stagnant B2B freight pricing amid slow global trade recovery",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "dense, automated sorting networks",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "protect incumbents",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Intense wage inflation and carbon compliance regulations put pressure on legacy B2B logistics networks.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "aggressive price-cutting by DHL-backed networks will erode margin buffers across the Baltic region",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "fully integrated logistics and postal operator",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Strategic growth divisions eCommerce and Fulfillment generated 63% of net sales in 2025",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "sorting hubs and the automated network of over 3,300 service points",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "heavily utilizes third-party subcontractors for long-distance upstream line-haul",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "capping typical industry EBIT margins at 3% to 5%",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "superior typical gross margins near 25%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "EBIT margins of 5% to 9%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "thin typical EBIT margins of only 2%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "healthcare can reach 15%",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "The value pool in Postal Services is contracting rapidly as digitalization drives a 24% annual mail decline.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Overcapacity in Finnish and Swedish warehousing markets has triggered pricing erosion, offsetting volume recoveries.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "prioritizing high-margin complex logistics",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "pass fuel cost volatility directly to customers",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "parcel operators face constraints in passing cost increases to shippers",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "combined network synergies should expand EBIT margins through 2029",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "A systemic price war in B2C parcel delivery could compress last-mile yields",
+     "c": "red",
+     "s": "b"
+    },
+    {
+     "p": "wipe out any structural cost efficiencies from Posti's automation investments",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "minor credit risk concentrations",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Wulff Group represents a key contract customer",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "62,661 packages in the Baltics in 2025",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Approximately 90 percent of top groupage freight customers also utilize Posti's parcel services.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "slowing down the overall digitalization-driven postal decline",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "triggers pricing pressure during contract renewals",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "fuel surcharges",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Corporate clients remain highly price-sensitive",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "more profitable customer contracts",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "builds a digital ecosystem barrier",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Posti maintains Finland's largest parcel locker network, representing a major physical barrier to customer defection.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "makes switching to alternative carriers operationally disruptive",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "retailers must provide diverse carrier choices",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:18": [
+    {
+     "p": "if competitors expand their own lockers, Posti's switching moat dissolves",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Posti relies heavily on third-party transportation partners",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "severe delivery interruptions",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "prohibitive operational cost overruns",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "45 days net baseline",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "low volume-contract prices",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Unrest in the Baltic Sea exposes partners to surging fuel and energy costs.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "over 2,000 automated parcel lockers in Finland",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Self-service parcel lockers enable Posti to optimize unit delivery costs versus doorstep shipping.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-6:14": [
+    {
+     "p": "Automated lockers successfully processed 34% of Posti's total parcel volumes.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:15": [
+    {
+     "p": "secure Posti's checkout dominance",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:16": [
+    {
+     "p": "OmaPosti platform serves 2.7 million active registered users",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "if partners fail, Posti's entire delivery network faces immediate bottlenecking",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Posti maintains a 51% B2C parcel market share and a 44% B2B parcel market share in Finland.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "PostNord represents the largest operator in Sweden and Denmark",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Posti ranks third in the Baltics with an 18% B2C parcel share",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "a market share of less than 5% in warehousing",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Swedish logistics overcapacity showed signs of relief as CEVA exited and closed warehouses in Sweden.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "warehouse overcapacity continue to depress contract logistics pricing in Finland and Sweden",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Sorting automation rates reached 89% in H1 2025",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "strengthening its market position in digital messaging",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "The OmaPosti digital application serves 2.8 million users, representing 77% of Finland's working-age population.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "PostNord implements route optimization in Finland",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Major e-commerce platforms increasingly establish independent shipping capabilities",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "PostNord TPL taking control of Zalando's Stockholm warehouse",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "Posti's parcel locker capacity in Finland is three times larger than its nearest competitor.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "limited capacity available in shared locker networks",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Competitor network expansions and pricing pressure pose market share challenges in B2C delivery.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "Large e-commerce platforms bypassing Posti's locker network would erode last-mile scale benefits and trigger destructive parcel price wars.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "standardized 45 days net payment term",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Peer PostNord reports operating income of SEK 189 million in Q2 2026, down from SEK 262 million in Q2 2025, confirming regional margin pressure.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "an adjusted operating margin of 3.1% for the first half of 2026, down from 3.9% in the prior year",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "EUR 154.7 million in 2025, compared to EUR 151.6 million in 2024",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Posti's expected credit losses remained very low at EUR 1.2 million in 2025",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "If customer payment terms lengthen further, Posti's structural cash conversion of 80% could face headwinds.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "compress Posti's negative working capital advantage and drain operational liquidity",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "President and CEO Antti Jääskeläinen leads Posti's transformation",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "extensive executive experience from UPM and Amer Sports",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "deep transformation experience",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "provides strong financial continuity",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "to execute the critical Astra program",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "The Astra program targets EUR 40 million in cost-efficiency improvements by the end of 2029.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "realize gradually during the second half of 2026",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "merges the distribution networks of Postal Services and eCommerce and Delivery Services into one unit",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "in June 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "use EPS and ROCE targets to align leadership with shareholder value",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Management projects 2026 net sales of EUR 1,400-1,500 million and adjusted EBIT of EUR 63-79 million.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "organic net sales growth above 5% outside of Postal Services",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "If parcel volume recovery continues, growth outside Postal Services can offset the structural paper drag.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "The dividend policy targets a continuously increasing ordinary dividend with at least 60% payout ratio.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Net debt to adjusted EBITDA rose to 2.6x by late 2025",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "yielding a EUR 12.4 million gain in Q1 2026",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "over three times larger than its nearest competitor",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "over three times larger than any potential challenger",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "secure the highest e-commerce checkout presence nationally",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "approximately 3 million registered users",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "serves over 77% of Finland's working-age population",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:25": [
+    {
+     "p": "Universal service obligations represent only 3.6% of group net sales, minimizing unprofitable regulatory exposure.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "adapts to declining paper mail volumes",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "artificially inflates structural operating costs",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:28": [
+    {
+     "p": "Nordic Swan Ecolabel",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:29": [
+    {
+     "p": "Posti's return on capital employed (ROCE) declined to 7.8% in 2025, down from 11.2% in 2024.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:30": [
+    {
+     "p": "Operative free cash flow slipped to negative EUR 37.0 million in 2025",
+     "c": "red",
+     "s": "b"
+    },
+    {
+     "p": "due to elevated lease payments",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:31": [
+    {
+     "p": "Traditional postal volume declines accelerated to a 23.9% contraction in the second quarter of 2026.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:32": [
+    {
+     "p": "relies on heroic operational restructuring rather than comfortable, mechanical gravitational pull",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:33": [
+    {
+     "p": "persistent warehousing overcapacity in Finland and Sweden",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-9:34": [
+    {
+     "p": "could fully erode the costefficiency gains delivered by the Astra consolidation program",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:35": [
+    {
+     "p": "Confidence in business quality: MEDIUM, as Posti's massive parcel locker network scale is offset by structural, margin-dilutive paper mail declines.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:36": [
+    {
+     "p": "Astra integration failure (TC1) where delivery network consolidation fails to offset accelerating letter volume declines",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:37": [
+    {
+     "p": "Accelerating letter mail volume decline outpacing the realization rate of Astra's EUR 40 million cost-efficiency milestones.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "massive infrastructure investments in automated warehouses",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "a substantial ongoing financial burden for new challengers",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Posti leverages over 3,300 service points in Finland compared to Baltic competitor networks averaging 1,200 points.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "preventing challengers from gaining sufficient baseline volume",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "national universal service obligations",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "inflate exit costs for legacy postal networks",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "PostNord laying off 1,500 employees",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "AI-powered route optimization and machine vision sorting",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Paper mail volumes suffer unrelenting structural declines",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Finland's 'Digital First' legislation accelerates letter decline",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Denmark's complete cessation of letter delivery on December 30, 2025, represents the end-state paradigm.",
+     "c": "red",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Rapid peer-to-peer secondhand transactions generate massive low- weight parcel volumes that drive last-mile network utilization.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "over 80% monthly active user share in Sweden",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "shifting scale advantages from businesses to locker networks",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Self-driving logistics platforms present a highly credible mechanism to bypass driver shortages.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-10:18": [
+    {
+     "p": "20% grocery delivery penetration in Finland",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:20": [
+    {
+     "p": "intensifying last-mile competition",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:21": [
+    {
+     "p": "a secondary threat to traditional last-mile transport",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:23": [
+    {
+     "p": "Nordic e-commerce markets offer substantial long-term headroom as parcel volumes per capita trail global benchmarks.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:25": [
+    {
+     "p": "a license to operate in highly regulated Nordic tender markets",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:27": [
+    {
+     "p": "requires substantial capital deployment in electric and biogas vehicles",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:28": [
+    {
+     "p": "Regional logistics flows are consolidating around scale leaders with automated sorting infrastructure.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:29": [
+    {
+     "p": "International giants like DHL consolidate the Baltic last-mile",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:31": [
+    {
+     "p": "Proprietary platforms like OmaPosti secure consumer relationships",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:32": [
+    {
+     "p": "could turn high-density physical networks into stranded legacy liabilities",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "Postal Services–across Finland, Sweden, and the Baltics",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Strategic growth segments reached over 67% of Group net sales in Q2 2026",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Addressed letter volumes fell 24% in Q2 2026",
+     "c": "red",
+     "s": "b"
+    },
+    {
+     "p": "total parcel volumes grew 12% to 19.0 million units driven by C2C recommerce",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "targeting EUR 40 million in cost efficiency by 2029",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Posti's revenue shrank by 4.8% to EUR 1,447.6 million in fiscal year 2025",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "despite accelerating letter volume declines.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "pushing net debt to adjusted EBITDA ratio to 2.6x at June 2026",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Operative free cash flow improved to positive EUR 12.6 million in H1 2026 from negative EUR 50.6 million",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "boosted by EUR 15.0 million property divestment",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Return on capital employed declined to 7.8% in 2025",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "compressed below the sector median due to legacy fixed network",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "B2C volumes grew 6% CAGR from 2019 to 2024, but B2B contracted at a 4% CAGR",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "restrict last-mile delivery EBIT margins to a tight 3-5%",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Posti maintains a 51% B2C parcel market share and a 44% B2B parcel market share in Finland.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "triggered pricing erosion, offsetting volume recoveries",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "minor credit risk concentrations",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "Finland's largest parcel locker network represent major physical and digital barriers to customer defection",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "exposing the network to interruption risks",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "successfully processed 34% of total parcel volumes",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "deep transformation experience from UPM and Amer Sports",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:18": [
+    {
+     "p": "Posti's parcel locker capacity in Finland is over three times larger than its nearest competitor",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "exec:19": [
+    {
+     "p": "mitigating margin erosion relies on heroic operational restructuring",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "Astra integration failure where delivery network consolidation fails to offset accelerating letter volume declines",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Paper mail volumes suffer unrelenting structural declines",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "exec:22": [
+    {
+     "p": "Self-driving logistics platforms present a highly credible mechanism to bypass driver shortages",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "exec:23": [
+    {
+     "p": "Decarbonization is a license to operate in highly regulated Nordic tender markets",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:24": [
+    {
+     "p": "Foundation Quality Verdict: Adequate–dominant parcel locker scale and digital platform lock-in provide defensible moats, but structurally depressed returns and accelerating postal decline demand heroic Astra execution to offset margin compression.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "driving transformation via its Astra program and integrated operations unit to offset structural mail declines",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "a declining revenue trajectory and compressed margins",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Balance sheet leverage remains elevated due to IFRS 16 lease liabilities",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "Operative cash flows are supported by positive working capital developments and reduced capital expenditure.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "Returns on capital remain significantly below the long-term cost of capital",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Baltic postal markets exhibit rapid double-digit parcel expansion",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "the Finnish B2B sector remains structurally challenged",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "five dominant national operators",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "severe labor-driven margin caps of 3-5%",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "the margin ceiling of 9% in contract logistics",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "leveraging high-density sorting hubs and fulfillment centers to defend margins",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "contract logistics warehousing yields a superior margin profile",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "Warehousing overcapacity and digital mail decline pressures regional pricing power",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "mitigating single-client concentration risks",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "face pricing pressure from warehouse overcapacity",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "creates structural customer switching costs that protect market share",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "third-party logistics dependency",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "Finland's leading automated parcel locker network which blocks digital disintermediation",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Posti holds dominant market shares in Finland",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "established regional peers like PostNord",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Technology investments in AI-driven sorting and automated robotics differentiate Posti",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "e-commerce giants building locker networks pose a potential risk",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "a weakened cash cycle",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "credentialed and structurally aligned to deliver the Astra cost-efficiency targets",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "Guidance and mid-term targets remain highly conservative",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Posti's structural moat is exceptionally deep in last-mile parcel locker scale",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "Financial returns remain structurally depressed and below WACC",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "prohibitive capital and density barriers that deter new entrants",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "structural digitalization drives rapid terminal decline in paper mail",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "long-term market growth is anchored by e-commerce expansion",
+     "c": "green",
+     "s": "bu"
+    }
    ]
   }
  },
  "cf": {
-  "exec": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   "orange",
-   "orange",
-   "green",
-   null,
-   null
-  ],
-  "sections": {
-   "sec-1": [
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null
-   ]
-  },
-  "paras": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null
-   ],
-   "sec-2": [
-    "lightgreen",
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-3": [
-    "orange",
-    "green",
-    "orange",
-    null,
-    "yellow",
-    null,
-    null,
-    "orange",
-    "orange",
-    "orange",
-    null,
-    null,
-    "orange",
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-4": [
-    "lightgreen",
-    null,
-    null,
-    "orange",
-    "lightgreen",
-    "green",
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    "green",
-    "green",
-    "yellow",
-    null,
-    null,
-    null,
-    "yellow",
-    "orange"
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    "green",
-    "lightgreen",
-    "orange",
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    "orange"
-   ],
-   "sec-6": [
-    "green",
-    "lightgreen",
-    null,
-    null,
-    "green",
-    "orange",
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    "lightgreen",
-    null,
-    "green",
-    null,
-    "lightgreen",
-    null,
-    "orange",
-    "yellow",
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    "yellow",
-    "lightgreen",
-    "lightgreen",
-    "orange",
-    "yellow",
-    "orange",
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "orange",
-    "yellow",
-    "yellow"
-   ],
-   "sec-10": [
-    "orange",
-    "orange",
-    "green",
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    "yellow"
-   ]
-  },
-  "paras_k": {
-   "sec-1": [
-    null,
-    "The leadership shift signals a strong push for operational excellence",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Her departure could delay non-core asset sales planned for capital recycling",
-    null,
-    null,
-    "concluded change negotiations in February 2026 that resulted in a total reduction of 121 employees",
-    "State ownership of 65.8% introduces political risks that can disrupt rational capital allocation decisions"
-   ],
-   "sec-2": [
-    "increased their share of group net sales to 70% in the third quarter of 2026 compared to 66% in the previous year's third quarter",
-    "average organic net sales growth of at least 2% at the group level and over 5% outside Postal Services",
-    "Posti Group acquired Kivra's digital post services in Finland in April 2026 to strengthen its long-term competitive position in digital communications",
-    "sale of an investment property located in Vantaa in March 2026, which generated a significant cash flow of EUR 15.0 million",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Achieving these savings will substantially boost future earnings per share as cost structures are aligned with parcel volume growth",
-    "Chief Financial Officer Timo Karppinen stated in April 2026 that the majority of cost savings will arrive in 2027",
-    "initial cost savings and synergy benefits were already visible in the third quarter of 2026",
-    null,
-    null,
-    null,
-    "sharp 25.9% decline in addressed letter volumes in the third quarter of 2026",
-    "Posti Group expanded its OmaPosti digital platform to reach 2.8 million registered users, representing approximately 80% of Finland's working-age population",
-    null,
-    "These efforts require significant capital resources to deploy electric and alternative fuel vehicles",
-    "A prolonged economic downturn or slower consumer spending recovery could negate the cost benefits achieved through the Astra renewal program"
-   ],
-   "sec-3": [
-    "addressed letter volumes fell by 25.9% in the third quarter of 2026",
-    "14.2% increase in total parcel volumes during the third quarter of 2026",
-    "Posti Group encountered weak demand in its warehousing and logistics operations as corporate clients focused heavily on inventory optimization",
-    "Posti Group faces persistent headwinds as Finnish consumer confidence remains below historical averages despite early signs of economic recovery",
-    "Major rivals are expanding their delivery networks in Finland, which threatens Posti Group's market share",
-    null,
-    "The company faces strong competition from established operators including Omniva, DPD, and Venipak",
-    "Posti Group continues to suffer from persistent overcapacity in the Finnish and Swedish warehousing markets",
-    "growing structural threat from platform economy companies that utilize flexible gig-worker models for last-mile delivery",
-    "paper mail business is experiencing rapid obsolescence due to digital multichannel communication alternatives",
-    "the platform does not yet generate significant revenues",
-    null,
-    "postal business faces regulatory disruption from the Finnish Ministry of Finance's Digital First initiative",
-    "agreement with the Digital and Population Data Services Agency to deliver authority letters to OmaPosti starting February 2027",
-    "requires the group to maintain delivery standards that are not commercially viable",
-    null,
-    "labor peace was secured through an agreement between Service Sector Employers PALTA and the Finnish Post and Logistics Union PAU",
-    "upward pressure on its cost structure due to salary increases negotiated in union agreements",
-    "Posti Group faces persistent volatility in fuel and energy prices, driven by elevated geopolitical tensions",
-    null,
-    "freight and warehousing revenues remain highly sensitive to regional gross domestic product fluctuations",
-    "Posti Group's Postal Services segment exhibits a highly predictable, structural decline driven by irreversible digitalization",
-    "Posti Group's B2C parcel business benefit from the long-term secular expansion of the e- commerce market",
-    null,
-    "Posti Group operates in an environment where the Finnish economy has slowly started to recover from recent recessionary periods",
-    "ECB deposit facility rate was raised by 0.25 percentage points to 2.50% in September 2026",
-    null,
-    "remains sensitive to heightened geopolitical tensions and trade uncertainties in the Baltic Sea region",
-    "Posti Group's strategic transition to e-commerce and delivery growth segments could fail if consumer spending remains severely constrained",
-    "cost efficiency improvements under the Astra program could be completely wiped out by persistent supply-side cost inflation"
-   ],
-   "sec-4": [
-    "net sales projected to reach EUR 1,466.3 mm in 2026 compared to EUR 1,447.5 mm in 2025",
-    "Margin expansion directly drives higher earnings per share over the next three years",
-    "adjusted operating result margin of 12.2% in its Postal Services segment as of 2025",
-    "Swedish logistics margins declined to negative 3.6% in 2025",
-    "annual capital expenditure to stabilize at around EUR 120 mm over the next three years",
-    "significant free cash flow expansion with projections of over EUR 70 mm in the medium term",
-    "generated EUR 12.6 mm in operative free cash flow during the first half of 2026",
-    "property portfolio represents EUR 1.6 per share in potential cash inflows",
-    "net debt to adjusted EBITDA ratio of 2.5x in the third quarter of 2026",
-    "Financial net debt calculated without lease liabilities fell to EUR 220.1 mm in the third quarter of 2026",
-    "dividend payouts will reach EUR 0.90 per share for 2026 and EUR 1 per share for 2027",
-    "estimated average annual dividend yield of 8% to 9% over the 2026 to 2028 forecast window",
-    "PostNL's projected growth is higher than Posti Group's average growth rate of 1% to 2%",
-    null,
-    "Inderes analysts highlighted on April 27, 2026, that peer profitability levels indicate significant scope for structural improvement",
-    "Posti Group launched the Astra renewal program in March 2026 to target EUR 40 million in annual cost-efficiency savings by 2029",
-    "High debt levels at Posti Group could restrict capital allocation flexibility if the Finnish economy suffers a prolonged recession",
-    "high dividend payout ratio of 80% to 90% is heavily dependent on nonrecurring commercial real estate asset sales"
-   ],
-   "sec-5": [
-    null,
-    "First-quarter adjusted EBIT in 2026 fell to EUR 6.5 million from EUR 10.5 million",
-    null,
-    "Group sales rose by 1.6% year-on-year in the second quarter of 2026 to end twelve consecutive quarters of decline",
-    "Growth operations outside Postal Services expanded to represent 70% of group net sales in the third quarter of 2026",
-    "Posti Group's reported operating results during the 2026 fiscal year were significantly elevated by non- operational real estate gains",
-    "Personnel restructuring expenses rose to EUR 6.8 million in the first nine months of 2026 compared to EUR 4.2 million",
-    "A massive goodwill write-down of EUR 57 million was recorded in 2023 to reflect the deteriorating valuation of Aditro Logistics",
-    "Operative free cash flow surged to EUR 70 million in 2026 compared to a negative EUR 217.2 million in the 2025 fiscal year",
-    "adjusted operating margin is projected to reach 5.0% in 2026 compared to 4.8% in the 2025 fiscal year",
-    "Posti Group has maintained more stable operating profitability compared to struggling regional postal peers",
-    "Posti Group's financial performance lacks the extensive diversification advantages enjoyed by larger European carriers",
-    "consistent earnings beats may stem primarily from management's habit of setting guidance ranges artificially low",
-    "high dividend yield of 8% to 9% remains unsustainable over the medium term due to its reliance on non-recurring asset liquidations"
-   ],
-   "sec-6": [
-    "adjusted EBIT rose by 17.0% year-on-year to reach EUR 20.1 million",
-    "adjusted EBIT of EUR 20.1 million beat the market projection of EUR 19.1 million by 5.2%",
-    "DNB Carnegie analysts slightly modified their expectations for Posti Group Corporation by reducing their adjusted EBIT estimate for 2026 by 2.0%",
-    "increasing their earnings projections for Posti Group Corporation for the coming years",
-    "Posti Group Corporation experienced robust top-line momentum in its eCommerce and Delivery Services segment with sales expanding by 10.5% to EUR 175.3 million",
-    "Posti Group Corporation faced ongoing structural pressure in its Postal Services segment as net sales contracted by 9.2% to EUR 106.9 million",
-    "weak operating profitability in its Fulfillment and Logistics Services segment due to widespread market overcapacity",
-    null,
-    "Posti Group Corporation maintained solid liquidity during the first nine months of 2026 by generating operating cash flow of EUR 88.0 million",
-    null,
-    "Posti Group Corporation is well-positioned to achieve its full-year objectives because cumulative nine-month adjusted EBIT reached EUR 39.1 million",
-    null,
-    "remains highly vulnerable to execution failures if the ongoing integration of separate delivery networks under the Astra program causes operational bottlenecks",
-    "using non-recurring asset liquidations to sustain high dividend payouts is unsustainable"
-   ],
-   "sec-7": [
-    null,
-    "Posti Group registered net sales expansion of 2.4% in the third quarter of 2026 compared to the prior-year period",
-    "adjusted operating margin of 5.7% in the third quarter of 2026 compared to 5.0% in the prior-year period",
-    null,
-    "Consumer stamp prices rose by approximately 10% annually in Finland from 2012 to 2024",
-    "51% share in B2C parcels and an 80% share in traditional postal services",
-    "boosted its operational cash flow to EUR 88.0 million in the first nine months of 2026, up from EUR 50.0 million previously",
-    null,
-    "overcapacity depressing logistics margins to 0.5% in the third quarter of 2026",
-    "Legacy carriers remain highly vulnerable to sudden reversals in parcel volume momentum if regional consumption stays subdued",
-    "Extensive reliance on property divestments to support shareholder returns introduces long-term capital sustainability risks"
-   ],
-   "sec-8": [
-    "Posti Group attracts extremely narrow research coverage with only two active sell-side institutions maintaining regular updates in AlphaSense",
-    "They forecast a strong return to earnings growth driven by ecommerce expansion",
-    "Bullish analysts at Inderes emphasize the strong structural growth within the eCommerce and Delivery Services segment",
-    "Neutral analysts at DNB Carnegie remain concerned about the severe structural headwinds in the Postal Services business",
-    null,
-    "DNB Carnegie analysts Pia Rosqvist-Heinsalmi and Matti Riikonen have steadily raised their target price over the last twelve months",
-    "balances steady e-commerce parcel growth against the ongoing decline in postal volumes",
-    null,
-    "Inderes raised the target to EUR 13.0 on August 17, 2026, and to EUR 13.5 on October 30, 2026",
-    "Posti Group trades at a significant discount relative to its key European transportation peers",
-    "valuation multiples decline to highly attractive levels when adjusted for IFRS 16 lease items",
-    "stock trades at a premium to its peer group on forward EV/EBIT multiples",
-    "may represent herd thinking that underestimates the speed of postal service volume declines"
-   ],
-   "sec-9": [
-    null,
-    "require average organic net sales growth of at least 2% at group level and at least 5% outside Postal Services",
-    "Strong commercial performance and new customer accounts will drive segment net sales growth to an average of 5% annually",
-    "expects the segment to almost double its operating earnings over the forecast horizon",
-    "intense price competition from agile regional delivery rivals challenges the company's market share",
-    "target EUR 40 million in annual cost-efficiency savings by the end of 2029",
-    "However, the clearest and most meaningful earnings impact will materialize from 2027 onwards",
-    null,
-    "EUR 40 million cost-savings program to provide room for moderately growing earnings in 2026 to 2028",
-    "Delays in network integration could severely depress operating margins and dilute EPS",
-    "expects Postal Services segment revenues to decrease by approximately 5% annually driven by structural volume declines",
-    "Postal Services did better than anticipated in Q1 2026 with an adjusted EBIT margin of 12.4%",
-    "raised its sorting automation rate from around 60% in 2022 to over 90% in 2025",
-    "weak operating profitability in its Fulfillment and Logistics Services segment due to widespread market overcapacity and high competition",
-    "lowered its near-term earnings estimates because overcapacity weighing on industry profitability will be resolved more slowly than previously assumed",
-    "segment margins declined to negative 3.6% in 2025 due to speculative warehouse additions",
-    "Posti Group strengthened its commercial position through major new customer wins and multi-year contract logistics agreements",
-    "sale of an investment property in Vantaa in March 2026, which generated significant cash flow of EUR 15.0 million",
-    "The cash inflows from these non-operational property sales are expected to support a robust dividend yield of up to 10% over the medium term",
-    "non-core property portfolio represents approximately EUR 1.6 per share in potential cash inflows",
-    "net fair value of EUR 61 million after land cleaning costs are deducted",
-    "The company expanded its OmaPosti digital platform to reach 2.8 million registered users, representing approximately 80% of Finland's working-age population",
-    "Inderes notes that digital services are actively replacing the declining demand for postal delivery and supporting future operating margins",
-    null,
-    "agreement to distribute official government authority letters directly to OmaPosti starting in February 2027",
-    null,
-    null,
-    "The combined probability of simultaneous success is medium because it depends on several distinct external factors",
-    "forward earnings per share would decline significantly if two or three major drivers fail together",
-    "forward earnings are highly vulnerable to a single point of failure within the domestic Finnish consumer economy",
-    "ambitious cost-saving plans could disappoint if persistent supply-side labor cost inflation completely neutralizes the Astra program benefits"
-   ],
-   "sec-10": [
-    "net sales of EUR 1447.6 million in 2025, which fell from EUR 1521.4 million in 2024",
-    "adjusted EBIT of EUR 69.3 million in 2025, down from EUR 80.1 million in 2024",
-    "requiring only EUR 24.0 million in the fourth quarter of 2026 to hit the lower bound",
-    null,
-    "0.5 percentage point adjustment to the EBIT margin impacts operating profit by EUR 7.55 mm (calculated) and shifts EPS by 11.72% (calculated)",
-    null,
-    "Sell-side consensus estimates are closely aligned with Posti Group Corporation's updated guidance ranges",
-    "financial guidance remains highly vulnerable to rapid digitalization and economic deterioration in Finland",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    "Posti Group successfully achieved its historical financial targets by the end of 2024, demonstrating a highly reliable execution record under its previous strategic phase",
-    "Posti Group established a consistent record of beating consensus expectations through conservative target setting and cautious short-term guidance ranges",
-    "continues to execute its structural pivot toward eCommerce and Delivery Services on schedule",
-    "progressing exactly on schedule with its Astra renewal program to secure EUR 40 million in cost savings by 2029",
-    "Posti Group exhibits stable operating profitability compared to European legacy postal carriers facing severe structural headwinds",
-    "financial targets remain highly vulnerable to external Nordic macroeconomic shocks that lie outside management's control"
-   ]
-  },
-  "paras_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-11": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "paras_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    "much worse than the 18% decline recorded in the previous year's third quarter",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "negative EUR 50.6 mm in the first half of 2025",
-    null,
-    "improved from 2.6x in the previous year's third quarter",
-    "compared to EUR 240.3 mm in the prior period",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Posti Group's 2.9x leverage recorded in the same period",
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    "operating margin of 5.7%",
-    null,
-    null,
-    null,
-    "Total parcel delivery volumes grew by 14.2% in the third quarter of 2026",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "EUR 24.0 million in adjusted EBIT during the final quarter of 2026",
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    "raised to EUR 12.7 on August 17, 2026, and finally to EUR 13.0 on October 14, 2026",
-    null,
-    null,
-    null,
-    "annual dividend yield of up to 10%",
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    "EUR 31.0 million operating profit recorded in the prior year period",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ]
-  },
-  "exec_k": [
-   "growth segments reached 70% of group net sales in the third quarter of 2026, up from 66% a year earlier",
-   "points to gradual rather than rapid recovery",
-   "meeting the lower bound requires only EUR 24.0 million of adjusted EBIT in Q4 2026",
-   "strong commercial momentum, contract extensions and expanding parcel volumes make the transition highly plausible",
-   "segment revenue to fall about 5% annually while earnings stay stable",
-   "segment sits near break-even because saturated Finnish and Swedish warehousing markets keep fill rates low",
-   null,
-   "Coverage is extremely narrow, with only two active sell-side institutions in AlphaSense",
-   "higher leverage than PostNL's 1.99x",
-   "25.9% fall in addressed letter volumes against a 14.2% rise in parcel volumes in Q3 2026",
-   null,
-   "Dividend sustainability is exposed because DNB Carnegie calls the use of asset divestments to support payouts unsustainable over the long term",
-   "pending Finnish Competition Authority antitrust investigation is flagged by DNB Carnegie as a critical downside risk",
-   "adjusted EBIT up 17.0% to EUR 20.1 million, a 5.7% margin, beating consensus of EUR 19.1 million by 5.2%",
-   "eCommerce and Delivery Services sales up 10.5% to EUR 175.3 million and adjusted EBIT more than doubling to EUR 15.3 million",
-   "stated nine-month EBIT of EUR 42.1 million exceeded adjusted EBIT of EUR 39.1 million on real estate gains"
-  ],
-  "exec_top": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  "exec_i": [
-   null,
-   null,
-   "well below the EUR 31.0 million recorded in Q4 2025",
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  "sections_k": {
-   "sec-1": [
-    null,
-    null
-   ],
-   "sec-2": [
-    "osti Group is actively transforming its business portfolio toward growth-oriented ecommerce and logistics segments while executing property divestments to recycle capital",
-    null,
-    null,
-    null,
-    "he Astra renewal program targets substantial cost-efficiency savings to defend group earnings per share over the next three years",
-    "will materialize gradually with the largest cost improvements expected from next year",
-    null,
-    "apid digitalization of official government communications accelerates paper mail volume declines but expands digital platform opportunities",
-    null,
-    "perational execution risks and severe macroeconomic sensitivity in the domestic Finnish market could undermine planned cost-efficiency benefits"
-   ],
-   "sec-3": [
-    "ynamic e-commerce parcel expansion offsets accelerating structural declines in postal volumes, though overcapacity and macroeconomic headwinds pressure warehousing margins",
-    "ntense price competition and capacity expansion by domestic and regional delivery rivals challenge Posti Group's market share and parcel pricing power",
-    "latform-based gig logistics and the rapid expansion of digital communications pose structural threats to traditional delivery and mail operations",
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    "osti Group targets moderate top-line expansion and significant operating margin improvements through 2028 to counter traditional mail declines",
-    "unlock substantial free cash flow to fund Posti Group's progressive dividend policy",
-    "olid leverage metrics and robust capital structures allow Posti Group to distribute generous ordinary dividends from recurrent earnings",
-    "osti Group outperforms peers in domestic mail profitability and holds enormous margin recovery potential within its underperforming logistics segment"
-   ],
-   "sec-5": [
-    "osti Group's seasonal earnings concentration in the fourth quarter remains high, though a critical revenue turnaround in 2026 ended a three-year sales contraction",
-    "Structural growth in e-commerce parcel deliveries has successfully offset the continuous decline of traditional paper mail",
-    "ivestment gains on commercial properties frequently elevate reported earnings, though operational profitability remains weighed down by high personnel restructuring provisions",
-    "trong cash conversion driven by disciplined working capital management supports Posti Group's generous dividend distribution despite historical goodwill impairment write-downs",
-    "onservative target setting enables frequent earnings beats against consensus, positioning the group's operational resilience above struggling European legacy carriers",
-    "enerous dividend yields are temporarily shielded by ongoing commercial property liquidations, presenting medium-term risks when those nonoperational resources are fully exhausted"
-   ],
-   "sec-6": [
-    "osti Group delivered solid net sales and adjusted EBIT expansion in the third quarter of 2026, exceeding analyst expectations despite persistent postal volume declines",
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    "tructural overcapacity in warehousing and heavy reliance on non-recurring property divestments pose persistent risks to peer cash flow sustainability"
-   ],
-   "sec-8": [
-    null,
-    "overing analysts have systematically adjusted their targets upward to reflect a stronger regional parcel delivery environment and real estate liquidation potential",
-    null
-   ],
-   "sec-9": [
-    null,
-    "perational network integration and headcount adjustments under the Astra program will generate substantial cost savings to defend operating margins",
-    null,
-    "ew contract wins in in-house logistics support a gradual turnaround in warehousing profitability despite persistent market overcapacity",
-    "ivesting the commercial real estate portfolio unlocks substantial liquidity to support generous ordinary dividend distributions",
-    null,
-    null
-   ],
-   "sec-10": [
-    "osti Group's financial guidance remains highly conservative and achievable, with future earnings demonstrating strong sensitivity to operating margins rather than volume fluctuations",
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    "can be trusted to deliver on mid-term targets due to a strong history of operational cost control",
-    "hile internal operational milestones remain on track, external macroeconomic headwinds and regional overcapacity present key downside risks"
-   ]
-  },
-  "sections_top": {
-   "sec-1": [
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-11": [
-    0,
-    0
-   ]
-  },
-  "sections_i": {
-   "sec-1": [
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "became President and Chief Executive Officer on August 1, 2024",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Enhanced cost controls and strategic execution under his leadership are expected to expand margins, directly benefiting long-term Earnings Per Share (EPS).",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "EVP) of UPM Raflatac since 2016",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "The segment reorganization will lower segment expenses and support incremental EPS expansion over the next 18 months.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Elevating an experienced insider ensures the continuous rollout of the Astra program.",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Achieving the targeted EUR 40 million cost-efficiency improvement by 2029 will serve as a primary catalyst for future EPS growth.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Her departure could delay non-core asset sales planned for capital recycling.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Stable oversight minimizes governance risks",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "employee satisfaction scores continued an upward trend",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "Lowering personnel expenses supports Earnings Before Interest, Taxes, Depreciation, and Amortization (EBITDA) expansion and acts as a primary driver for forward EPS growth.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "a total reduction of 121 employees",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "State ownership of 65.8% introduces political risks that can disrupt rational capital allocation decisions.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "EUR 6.8 million recorded in January-September 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "These strategic growth segments increased their share of group net sales to 70% in the third quarter of 2026 compared to 66% in the previous year's third quarter.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "the severe decline of paper-based letters",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "average organic net sales growth of at least 2% at the group level and over 5% outside Postal Services",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "average adjusted operating result growth exceeding 5% over a three-year to five-year period",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "The integration of digital post solutions is expected to improve service profitability by capturing higher-margin digital delivery flows.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "generated a significant cash flow of EUR 15.0 million",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "these gradual property divestments enhance the company's financial flexibility",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "The fair value of these properties decreased to EUR 85.0 million at the end of September 2026 due to geopolitical factors.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Selling these plots within the next five years will provide substantial liquidity for core operations without requiring additional debt.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Chief Executive Officer Antti Jääskeläinen reported that this combined delivery network is progressing exactly as planned and already showing initial operational benefits.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Lowering personnel expenses is essential to defend operating margins amid the ongoing structural decline of traditional letter delivery.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "121 permanent employees",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "This move reduces fixed overhead costs while expanding self-service parcel locker access for consumers.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Helsinki and Rovaniemi",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "This optimization measure is expected to support incremental margin expansion as the group streamlines its support functions.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Achieving these savings will substantially boost future earnings per share as cost structures are aligned with parcel volume growth.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Chief Financial Officer Timo Karppinen stated in April 2026 that the majority of cost savings will arrive in 2027.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "rather than delivering immediate results in 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "The initial cost savings and synergy benefits were already visible in the third quarter of 2026.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "EUR 6.8 million in personnel restructuring and reorganization costs",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "they pave the way for structural cost reductions that will expand margins in future years",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Posti Group secured multi-year contract logistics agreements and strategic digital partnerships to expand its business portfolio during 2026.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Seinäjoki logistics center in September 2026",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Investing in sorting capabilities enables more cost-effective delivery models and helps mitigate rising labor costs across Finland.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Posti Group experienced a sharp 25.9% decline in addressed letter volumes in the third quarter of 2026 due to rapid digitalization.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "Finnish legislation in April 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "2.8 million registered users, representing approximately 80% of Finland's working-age population",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "This technological deployment has directly improved delivery reliability and customer service efficiency.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "These efforts require significant capital resources to deploy electric and alternative fuel vehicles.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "A prolonged economic downturn or slower consumer spending recovery could negate the cost benefits achieved through the Astra renewal program.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "This steep reduction was much worse than the 18% decline recorded in the previous year's third quarter.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "addressed letter volumes fell by 25.9% in the third quarter of 2026",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Operational adjustments and price increases only partially cushioned this structural postal volume loss.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "driven by a 14.2% increase in total parcel volumes during the third quarter of 2026",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Persistent recommerce trends and smaller parcel sizes continue to propel volume growth in Finland and the Baltic markets.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "High pricing pressure and low utilization will continue to restrain warehouse profits unless a broad industrial turnaround occurs.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Finnish household consumption has not yet shown a meaningful recovery because cautious consumers continue to maintain elevated savings rates.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Slower private consumption recovery could weigh heavily on domestic parcel volumes",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "This competitive pressure is particularly acute at online checkouts, where rivals actively challenge Posti Group's parcel delivery dominance.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "an 18% share in Finland's highly competitive warehousing and outsourced logistics market",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Fragmented market structures limit the group's pricing power",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "However, intense price competition from these local players could restrain regional margin expansion and delay profitability targets.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "This overcapacity has negatively impacted Posti Group's Fulfillment and Logistics Services segment profitability.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "until a broad economic recovery absorbs the excess warehouse capacity",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "For example, Wolt's express delivery partnerships have eroded Posti's market share in small consumer parcels.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "This structural decline will permanently shrink the high-margin postal foundation, forcing a rapid portfolio shift toward lower-margin logistics businesses.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "However, the platform does not yet generate significant revenues because private sector senders often prefer their own proprietary digital channels.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "2.9 million registered users",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "This corporate action strengthens Posti's digital offering against rival platform channels.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "This regulatory shift permanently reduces paper mail and exerts severe pressure on Posti's core operating margins.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Posti Group signed an agreement with the Digital and Population Data Services Agency to deliver authority letters to OmaPosti starting February 2027.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "This restrictive regulation requires the group to maintain delivery standards that are not commercially viable in a declining market.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "5.1% of all Posti's delivered mail",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "These customs duties could depress import parcel volumes, directly impacting Posti Group's international e-commerce revenues.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "A new handling fee of EUR 2",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "This collective bargaining agreement limits the risk of strike disruptions, ensuring operational continuity.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Continual labor cost inflation requires aggressive efficiency measures to protect consolidated operating margins.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "These rising operating expenses cannot always be immediately transferred to contract logistics clients.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "This 10-year collaboration involved transferring 88 professionals to CGI",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "The freight business is deeply linked with industrial cycles, making top-line growth unpredictable.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Unlike cyclical logistics, the contraction in traditional paper letters does not recover during economic upturns.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "the accelerating pace of substitution prevents any volume stabilization",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Retail spending shifting online represents a structural trend rather than a purely cyclical development.",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "consumer-to-consumer recommerce networks",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Peak delivery volumes during the holiday season generate a substantial portion of the group's annual operating profit.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "This gradual turnaround is expected to stimulate delivery volumes and support the group's mid-term growth targets.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "Sustained high borrowing costs could delay the consumption rebound and restrict e-commerce growth across the region.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "raised by 0.25 percentage points to 2.50% in September 2026",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "In contrast, the recovery in Finland has progressed much slower, keeping discretionary household consumption subdued.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-3:27": [
+    {
+     "p": "Regional conflicts and potential trade wars could disrupt transportation routes and escalate subcontractor operating costs.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:28": [
+    {
+     "p": "Depressed parcel volumes combined with accelerating paper mail declines would trigger severe pressure on earnings per share.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:29": [
+    {
+     "p": "Posti Group's cost efficiency improvements under the Astra program could be completely wiped out by persistent supply-side cost inflation.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Group revenues are forecasted to expand further to EUR 1,510.2 mm in 2027 and EUR 1,541.1 mm in 2028.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "EUR 1,466.3 mm in 2026 compared to EUR 1,447.5 mm in 2025",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Margin expansion directly drives higher earnings per share over the next three years.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Posti Group has achieved an outstanding adjusted operating result margin of 12.2% in its Postal Services segment as of 2025.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "the typical 5% to 16% EBIT margin range of European peers",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Swedish logistics margins declined to negative 3.6% in 2025 compared to negative 3.2% in the prior year.",
+     "c": "red",
+     "s": "i"
+    },
+    {
+     "p": "Warehouse consolidation aims to restore positive operating margins by 2028.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Lower capital intensity improves cash flexibility to support progressive shareholder payouts.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "around EUR 120 mm over the next three years",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Free cash flow is expected to improve to EUR 70.0 mm in 2026 and EUR 79.6 mm in 2027.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Management highlighted on August 14, 2026, that this represents a major turnaround from negative EUR 50.6 mm in the first half of 2025.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "the property portfolio represents EUR 1.6 per share in potential cash inflows",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Chief Financial Officer Timo Karppinen confirmed on October 29, 2026, that leverage improved from 2.6x in the previous year's third quarter.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "a stable net debt to adjusted EBITDA ratio of 2.5x",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Financial net debt calculated without lease liabilities fell to EUR 220.1 mm in the third quarter of 2026 compared to EUR 240.3 mm in the prior period.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "dividend payouts will reach EUR 0.90 per share for 2026 and EUR 1 per share for 2027",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "at least 60% of net income",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Posti Group offers an estimated average annual dividend yield of 8% to 9% over the 2026 to 2028 forecast window.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "PostNL's projected growth is higher than Posti Group's average growth rate of 1% to 2% over the same period.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "adjusted EBIT guidance to EUR 3.4 bn for 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Logistics optimization represents the highest margin improvement potential for the group.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Posti's segment has struggled around break-even",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Astra cost savings protect earnings per share from accelerating postal volume declines.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "the largest cost reductions arriving in 2027",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "PostNL NV maintains a leverage ratio of 1.99x at year-end 2025, which remains well below Posti Group's 2.9x leverage recorded in the same period.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:17": [
+    {
+     "p": "Posti Group's high dividend payout ratio of 80% to 90% is heavily dependent on nonrecurring commercial real estate asset sales.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "Once the EUR 85.0 million real estate portfolio is fully liquidated",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "High seasonal dependency means Q4 execution determines whether the group achieves its full-year guidance.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "First-quarter adjusted EBIT in 2026 fell to EUR 6.5 million from EUR 10.5 million in the first quarter of 2025.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Fourth-quarter earnings in 2024 fell far below fourth-quarter results of both 2022 and 2023 due to low parcel margins.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Group sales rose by 1.6% year-on-year in the second quarter of 2026 to end twelve consecutive quarters of decline.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "group net sales rose by 2% year-on-year to EUR 352 million",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "High-growth parcel operations now dictate overall group profitability rather than declining paper communications.",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "70% of group net sales in the third quarter of 2026 compared to 66%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Asset liquidations mask the underlying operational profitability of the core shipping business.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "a substantial gain of EUR 12.4 million in the first half of 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Personnel restructuring expenses rose to EUR 6.8 million in the first nine months of 2026 compared to EUR 4.2 million in the prior-year period.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Historical write-downs highlight persistent integration risks associated with noncore expansion.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "A massive goodwill write-down of EUR 57 million was recorded in 2023",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Operative free cash flow surged to EUR 70 million in 2026 compared to a negative EUR 217.2 million in the 2025 fiscal year.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Segment margins in Postal Services remained resilient at 12.2% in 2025 because of automated sorting processes.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "projected to reach 5.0% in 2026 compared to 4.8%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Posti Group systematically improved its adjusted EBIT margin while peer operating margins deteriorated.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Heavy reliance on domestic freight leaves Posti Group highly vulnerable to cyclical Nordic industrial trends.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Posti Group's consistent earnings beats may stem primarily from management's habit of setting guidance ranges artificially low.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "requiring only EUR 24 million in the fourth quarter to meet the lower bound",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Posti Group's high dividend yield of 8% to 9% remains unsustainable over the medium term due to its reliance on non-recurring asset liquidations.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Stated adjusted EBIT rose by 17.0% year-on-year to reach EUR 20.1 million, which corresponds to an operating margin of 5.7%.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "EUR 352.1 million in the third quarter of 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "adjusted EBIT of EUR 20.1 million beat the market projection of EUR 19.1 million by 5.2%",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "a better e-commerce delivery mix and cost efficiencies",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "reducing their adjusted EBIT estimate for 2026 by 2.0%",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "maintained a Hold rating and a fair target price of EUR 13.0 on October 30, 2026",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Inderes analysts responded to the third-quarter results by increasing their earnings projections for Posti Group Corporation for the coming years.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "The segment's adjusted EBIT more than doubled to EUR 15.3 million compared to the prior-year period, representing a record-high operating margin of 8.7%.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "sales expanding by 10.5% to EUR 175.3 million",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Segment adjusted EBIT declined to EUR 7.6 million, representing an operating margin of 7.1% compared to 9.2% in the prior year's third quarter.",
+     "c": "red",
+     "s": "b"
+    },
+    {
+     "p": "net sales contracted by 9.2% to EUR 106.9 million",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Segment adjusted EBIT landed at EUR 0.4 million, representing a modest improvement after three consecutive quarters of operating losses.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Replacing declining physical mail with higher-margin digital delivery options will defend future earnings per share.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "generating operating cash flow of EUR 88.0 million",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Operative free cash flow reached EUR 8.7 million",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "visibility remains limited into peak seasons due to soft consumer confidence",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "adjusted EBIT of EUR 63 million to EUR 79 million",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Meeting the lower bound of guidance requires the company to generate EUR 24.0 million in adjusted EBIT during the final quarter of 2026.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "significantly lower than the EBIT of EUR 31.0 million recorded in the fourth quarter of 2025",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Recycling capital from mature property assets reduces leverage and provides immediate downside protection for shareholders.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "If last-mile service quality deteriorates during the merger of delivery units, the company risks losing major retail shipping contracts to more agile competitors.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "using non-recurring asset liquidations to sustain high dividend payouts is unsustainable over the long term",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Operational momentum placed Posti Group in the fiftieth percentile of European carriers due to balanced parcel performance.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Posti Group relied on its eCommerce segment to reverse twelve consecutive quarters of contraction.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "net sales expansion of 2.4% in the third quarter of 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Posti Group reported an adjusted operating margin of 5.7% in the third quarter of 2026 compared to 5.0% in the prior-year period.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "an adjusted EPS of EUR 0.28, surpassing cautious analyst consensus estimates",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Cautious target adjustments indicate that analysts anticipate gradual rather than rapid near-term growth.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Consumer stamp prices rose by approximately 10% annually in Finland from 2012 to 2024, demonstrating solid long-term pricing capabilities.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "a 51% share in B2C parcels and an 80% share in traditional postal services",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "EUR 88.0 million in the first nine months of 2026, up from EUR 50.0 million previously",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Solid balance sheets are vital to support progressive dividends.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "overcapacity depressing logistics margins to 0.5% in the third quarter of 2026",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Rising labor and subcontractor costs could quickly squeeze margins unless cost synergy benefits materialize on schedule.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "these nonoperational resources will eventually be exhausted, forcing dividend coverage to rely entirely on volatile shipping cash flows",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Posti Group attracts extremely narrow research coverage with only two active sell-side institutions maintaining regular updates in AlphaSense.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "the share's risk/reward remains highly attractive",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "the ongoing liquidation of the company's real estate portfolio supports generous ordinary dividend payouts over the medium term",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Accelerating digital transition across Finland has triggered a steep 26% yearon-year drop in letter volumes during the third quarter of 2026.",
+     "c": "red",
+     "s": "i"
+    },
+    {
+     "p": "These structural declines prevent the company from achieving meaningful group sales growth over the next three years.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "finally to EUR 13.0 on October 14, 2026",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "They maintained a Hold rating because the stock trades at a clear premium to European peers.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "However, the pending antitrust investigation by the Finnish Competition Authority remains a critical downside risk to their valuation.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "and to EUR 13.5 on October 30, 2026",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "The research team maintains an Accumulate rating because the valuation multiples remain highly attractive.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Capital recycling through the real estate liquidation is expected to support an outstanding annual dividend yield of up to 10%.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "a return to earnings growth during the 2027 to 2028 fiscal years",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "the stock trades at a massive discount relative to European legacy peers like PostNL",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "the stock trades at a premium to its peer group on forward EV/EBIT multiples",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Moreover, if real estate liquidations fail to materialize, the high dividend yield will collapse as organic cash flows cannot support the payouts.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Posti Group expects eCommerce and Delivery Services to remain the primary top-line engine",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Improving consumer demand in regional markets and major new customer wins will support this segment's future top-line momentum.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Inderes raised its eCommerce and Delivery segment earnings estimates after Q3 2026 volume growth scaled surprisingly strongly into operating earnings.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "an average of 5% annually",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "The broker expects the segment to almost double its operating earnings over the forecast horizon.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "intense price competition from agile regional delivery rivals challenges the company's market share",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "EUR 40 million in annual cost-efficiency savings by the end of 2029",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "However, the clearest and most meaningful earnings impact will materialize from 2027 onwards.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Achieving these cost reductions is highly plausible because Posti has demonstrated strong capabilities in managing its cost base.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Delays in network integration could severely depress operating margins and dilute EPS.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "However, the broker forecasts segment earnings to remain stable due to effective cost structures and price increases.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "decrease by approximately 5% annually",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "an adjusted EBIT margin of 12.4%",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Posti Group has raised its sorting automation rate from around 60% in 2022 to over 90% in 2025.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "keeping segment operating margins near break-even",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "successful new sales and a cyclical turnaround create conditions for future earnings growth and margin expansion",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "overcapacity weighing on industry profitability will be resolved more slowly than previously assumed",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Persistent overcapacity in Sweden could put pressure on Posti's financial targets.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "However, the loss of a significant customer who exited the outsourcing market will suppress logistics earnings unless offset by new accounts.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "EUR 15.0 million",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "a robust dividend yield of up to 10% over the medium term",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "approximately EUR 1.6 per share in potential cash inflows",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "This asset monetization is highly plausible because the land cleaning project was nearly completed by September 2026.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "a net fair value of EUR 61 million",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Replacing physical mail with digital channels permanently alters the postal business model.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "digital services are actively replacing the declining demand for postal delivery and supporting future operating margins",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "The company's postal and parcel networks are synergistic",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "However, a potential failure in the commercialization of OmaPosti could restrict high-margin revenue.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "The combined probability of simultaneous success is medium because it depends on several distinct external factors.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Astra cost savings and real estate liquidations remain highly within management's control",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:28": [
+    {
+     "p": "Posti Group's forward earnings per share would decline significantly if two or three major drivers fail together.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:29": [
+    {
+     "p": "Posti Group's forward earnings are highly vulnerable to a single point of failure within the domestic Finnish consumer economy.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:30": [
+    {
+     "p": "Unanticipated labor market disputes in Finland could disrupt the integrated delivery network and severely depress EPS.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Posti Group Corporation generated net sales of EUR 1447.6 million in 2025, which fell from EUR 1521.4 million in 2024.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "selective price increases and network optimizations",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Operative free cash flow deteriorated to negative EUR 37.0 million in 2025 from negative EUR 2.9 million in 2024.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Strong spring and summer volume momentum supports potential full-year earnings beats above the cautious baseline projections.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "requiring only EUR 24.0 million in the fourth quarter of 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "the bear-case scenario involves accelerated mail declines and delayed economic recovery in Finland that prevents positive operating leverage",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "a 0.5 percentage point adjustment to the EBIT margin impacts operating profit by EUR 7.55 mm (calculated) and shifts EPS by 11.72% (calculated)",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Managing the operational cost structure is the most critical lever for earnings stability.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "expands EPS by approximately EUR 0.04 or 3.13% (calculated)",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Sell-side consensus estimates are closely aligned with Posti Group Corporation's updated guidance ranges, reflecting high reporting credibility.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "2026 net sales is EUR 1.46 billion and adjusted EBIT is EUR 72.0 million",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "A faster-than-expected 25.9% drop in addressed letter volumes would severely compress high-margin postal profits before eCommerce margins can scale.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "falling below the 90% level indicates operational inefficiencies",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "a growth rate below the 5% baseline signals weak consumer confidence",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "declines exceeding 20% annually indicate accelerated e-substitution",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "rates dipping below the 80% mark highlight persistent overcapacity in Sweden",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "stagnation below 2.8 million users",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Delivering on the EUR 40 million efficiency plan supports margins",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "This strong historical track record indicates that management can be trusted to deliver on promises.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "an adjusted EBITDA margin of 13.6% in 2024, which exceeded its established target of 13.0%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Posti Group established a consistent record of beating consensus expectations through conservative target setting and cautious short-term guidance ranges.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "While traditional addressed letter volumes declined by 25.9%, parcel volumes expanded by 14.2% to support the transition.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "These operational adjustments yielded immediate cost benefits in the third quarter of 2026.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Posti Group maintained its EBIT margins above PostNL in the historical period of 2020 to 2024.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "External macroeconomic headwinds could overwhelm internal cost-saving efforts and prevent the group from achieving its mid-term targets.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "growth segments reached 70% of group net sales in the third quarter of 2026, up from 66% a year earlier",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "with the clearest earnings payoff arriving from 2027 onwards",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "2026 net sales of EUR 1.46 billion and adjusted EBIT of EUR 72.0 million",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Inderes raised medium-term profit estimates after Q3 while DNB Carnegie trimmed its 2026 adjusted EBIT estimate by 2.0%",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "meeting the lower bound requires only EUR 24.0 million of adjusted EBIT in Q4 2026, well below the EUR 31.0 million recorded in Q4 2025",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "external macroeconomic headwinds could overwhelm internal cost-saving efforts",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "strong commercial momentum, contract extensions and expanding parcel volumes make the transition highly plausible",
+     "c": "green",
+     "s": "u"
+    },
+    {
+     "p": "the program targets EUR 40 million in annual savings by the end of 2029, and the most meaningful earnings impact is expected from 2027",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "earnings stay stable on cost structure and price increases",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "sorting automation rising from around 60% in 2022 to over 90% in 2025",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "the segment sits near break-even because saturated Finnish and Swedish warehousing markets keep fill rates low",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "about EUR 1.6 per share in potential cash inflows",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "authority letters will flow to OmaPosti from February 2027",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Coverage is extremely narrow, with only two active sell-side institutions in AlphaSense",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "DNB Carnegie holds a Hold rating on a balanced thesis, while Inderes holds an Accumulate rating",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "its EBIT margins stayed above PostNL's across 2020 to 2024",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "higher leverage than PostNL's 1.99x",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "The decisive demand split is a 25.9% fall in addressed letter volumes against a 14.2% rise in parcel volumes in Q3 2026",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "the ECB deposit rate was raised to 2.50% in September 2026",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "the State of Finland's 65.8% holding effectively prevents activist influence on strategy",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Astra execution is the largest controllable risk, because deteriorating last-mile quality during the network merger could cost major retail shipping contracts.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "dividend growth relying on organic cash generation once the EUR 85.0 million property portfolio is liquidated",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Domestic consumer weakness is a single point of failure",
+     "c": "red",
+     "s": "b"
+    },
+    {
+     "p": "a pending Finnish Competition Authority antitrust investigation",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "adjusted EBIT up 17.0% to EUR 20.1 million, a 5.7% margin, beating consensus of EUR 19.1 million by 5.2%",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "adjusted EBIT more than doubling to EUR 15.3 million",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "Postal Services sales down 9.2%",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "stated nine-month EBIT of EUR 42.1 million exceeded adjusted EBIT of EUR 39.1 million on real estate gains",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "a 0.5 percentage point EBIT margin change shifts EPS by about 11.72%",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "strengthen Posti Group's execution capability",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "ongoing headcount cuts create near-term restructuring provisions",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "actively transforming its business portfolio toward growth-oriented ecommerce and logistics segments",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "eliminates operational redundancies",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "substantial cost-efficiency savings to defend group earnings per share",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "the largest cost improvements expected from next year",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-2:6": [
+    {
+     "p": "offset rising labor costs and enable highly efficient delivery models",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-2:7": [
+    {
+     "p": "accelerates paper mail volume declines",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "sec-2:9": [
+    {
+     "p": "severe macroeconomic sensitivity in the domestic Finnish market could undermine planned cost-efficiency benefits",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Dynamic e-commerce parcel expansion offsets accelerating structural declines in postal volumes",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "overcapacity and macroeconomic headwinds pressure warehousing margins",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "challenge Posti Group's market share and parcel pricing power",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "pose structural threats to traditional delivery and mail operations",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "significant operating margin improvements through 2028",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "unlock substantial free cash flow to fund Posti Group's progressive dividend policy",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "holds enormous margin recovery potential within its underperforming logistics segment",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "a critical revenue turnaround in 2026 ended a three-year sales contraction",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "has successfully offset the continuous decline of traditional paper mail",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "Divestment gains on commercial properties frequently elevate reported earnings",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-5:4": [
+    {
+     "p": "Conservative target setting enables frequent earnings beats against consensus",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-5:5": [
+    {
+     "p": "presenting medium-term risks when those nonoperational resources are fully exhausted",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "exceeding analyst expectations despite persistent postal volume declines",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "near-term consumer uncertainty limits Q4 visibility",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "heavy reliance on non-recurring property divestments",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Covering analysts have systematically adjusted their targets upward",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Valuation multiple differences represent the main debate between covering brokers",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "will generate substantial cost savings to defend operating margins",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Proactive tariff increases and rapid sorting automation shield the high-margin postal segment",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "support a gradual turnaround in warehousing profitability",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "unlocks substantial liquidity to support generous ordinary dividend distributions",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "Posti Group's financial guidance remains highly conservative and achievable",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "Operating margin improvements represent the primary driver of earnings per share growth",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "management can be trusted to deliver on mid-term targets",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "sec-11:1": [
+    {
+     "p": "external macroeconomic headwinds and regional overcapacity present key downside risks",
+     "c": "orange",
+     "s": "bu"
+    }
    ]
   }
  }

@@ -1,0 +1,1 @@
+var VAL_INDEX={"generated":"","data_to":"","months":[],"stocks":{},"cohorts":{},"sectors":{},"industries":{},"no_data":[]};

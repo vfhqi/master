@@ -1,2275 +1,3709 @@
 {
  "_meta": {
-  "version": "1.6-2026-12-07",
-  "made": "2026-12-07T16:42:00Z",
-  "what": "Richard's five colours on the summaries of the research reports (scripts/rr_colour.py); a background only"
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-07T18:04:44Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
  },
  "bf": {
-  "exec": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   "orange",
-   null,
-   null,
-   null,
-   "green",
-   null,
-   null,
-   "green",
-   null,
-   null,
-   null,
-   null,
-   null,
-   "green",
-   "orange"
-  ],
-  "sections": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    "green"
-   ]
-  },
-  "paras": {
-   "sec-1": [
-    null,
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "yellow",
-    "green",
-    null,
-    "green",
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    "green",
-    "lightgreen",
-    "green",
-    null,
-    "green",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "green",
-    null,
-    "orange"
-   ],
-   "sec-4": [
-    null,
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    null,
-    "orange",
-    null
-   ],
-   "sec-5": [
-    "yellow",
-    null,
-    null,
-    "green",
-    "yellow",
-    "green",
-    null,
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    "green",
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-6": [
-    null,
-    "yellow",
-    "orange",
-    "yellow",
-    "yellow",
-    "orange",
-    null,
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    "orange",
-    "yellow",
-    "yellow"
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    "orange"
-   ],
-   "sec-8": [
-    null,
-    null,
-    "orange",
-    null,
-    "green",
-    "green",
-    null,
-    "lightgreen",
-    "yellow",
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-9": [
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    "lightgreen",
-    "lightgreen",
-    "green",
-    "lightgreen",
-    null,
-    null,
-    null,
-    "green",
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    null,
-    "orange",
-    null,
-    "yellow"
-   ],
-   "sec-10": [
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    "green",
-    null,
-    null,
-    "orange"
-   ]
-  },
-  "paras_k": {
-   "sec-1": [
-    null,
-    null,
-    "climbing the defense value chain from a simple components provider into a complete systems integrator",
-    "MilDef is leveraging its unique OneCIS deployment software program to drive higher-margin sales and standardize military IT infrastructure",
-    "shifting its sales distribution from predominantly Nordic-focused sales operations toward a highly diversified total European market footprint",
-    null,
-    "substantial volatility in order intake and net sales",
-    null,
-    "grow sales by at least 25% annually and achieve an operating margin of 15%",
-    "adjusted operating margin reached a record level of 21.8%",
-    "The company commenced a major extension of its headquarters in Helsingborg to double its local production capacity by autumn 2027",
-    "record order backlog of SEK 5.65 billion as of September 2026",
-    null,
-    "This acquisition immediately strengthened MilDef's market share in Central Europe, particularly in the critical DACH region",
-    null,
-    "MilDef's aggressive expansion and record order backlog expose the company to execution risks and working capital strains"
-   ],
-   "sec-2": [
-    "net sales growth of 70% in the full year of 2025",
-    "strong organic sales growth of 54% during the first nine months of 2026",
-    "discontinue its less profitable civil business in order to focus exclusively on defense products",
-    "historically high order backlog of SEK five thousand six hundred and fifty-four million as of September 2026",
-    null,
-    "adjusted operating profit before amortization rose by 113% to reach SEK 180.5 million",
-    "operates with lower operating margins than specialized peers such as INVISIO AB",
-    "MilDef Group AB could achieve sustained EBITA margins above 20% in the coming years according to Chief Executive Officer Daniel Ljunggren",
-    "return on capital employed of 28.7% for the rolling twelve months ending September 2026",
-    null,
-    null,
-    "MilDef Group AB reported a return on equity of 11.3% in the full year of 2025, recovering from a negative 22.6% in 2024",
-    "negative free cash flow of SEK 33.5 million during the full year of 2025",
-    "increased its inventory balance to SEK 885.3 million as of September 2026",
-    null,
-    "working capital in relation to net sales of 31.2% as of September 2026",
-    "This borrowing contributed to an increase in interest-bearing liabilities, which raised net debt to SEK 611.9 million as of September 2026",
-    null,
-    "dividend of SEK 0.75 per share for the full year of 2025",
-    null,
-    null,
-    null,
-    "MilDef Group AB is valued at 19 to 24 times EV/EBITA multiples by analyst Hugo Lisj\u00f6 in July 2026",
-    "MilDef's aggressive physical capacity expansions and high working capital requirements pose substantial mid-term execution risks to cash flow sustainability"
-   ],
-   "sec-3": [
-    "grow from $32.8 Billion in 2025 to $39.1 Billion by 2032",
-    "spend more than 500 BEUR on defense software from 2026 to 2030",
-    "Contract awards among NATO manufacturers excluding the United States and Canada rose by 62%",
-    "rugged laptops and notebooks will hold the largest share of military rugged computing in 2026",
-    "Panasonic is the dominant player with a 60% share of the global market",
-    "MilDef Group occupies a leading position in the Nordic tactical IT market but lacks complete market share data",
-    null,
-    "forecasted to reach 32.97 billion USD by 2030, growing at a compound rate of 6.9%",
-    "protected by multi-year accreditations and lengthy procurement cycles of 18 to 36 months",
-    "This integration strategy allows the company to win larger, higher-margin framework agreements directly with defense ministries",
-    "MilDef Group exhibits high operating leverage as delivery volumes rise under major framework agreements",
-    "could achieve sustained EBITA margins above 20% if sales volumes continue to grow",
-    null,
-    "NATO's capability targets dictate that member nations increase defense and security investments to 5% of GDP by 2035",
-    "Rapid industry consolidation and the reliance on irregular government framework contracts introduce high cash flow volatility for specialized IT providers",
-    "Ongoing semiconductor component shortages and supply chain bottlenecks threaten to delay hardware deliveries and compress margins"
-   ],
-   "sec-4": [
-    null,
-    null,
-    "climbing the value chain by transforming from a pure hardware supplier into a systems integrator",
-    "MilDef Group AB retains higher margin potential by acting as a prime contractor",
-    "profit pools are increasingly concentrated in specialized military software and complex system integration layers",
-    "Proprietary software licenses like OneCIS command our highest estimated margins of over 80%",
-    "Government logistics agencies hold high bargaining power over tactical IT providers due to highly concentrated procurement channels",
-    "Component sub-suppliers exert significant pricing pressure on tactical hardware manufacturers during global semiconductor shortages",
-    "European defense platform primes are actively acquiring niche subsystem suppliers to eliminate supply chain bottlenecks",
-    "Military vehicle value is rapidly shifting from physical steel hulls to software, connectivity, and electronic systems",
-    "signed a SEK 1.5 billion framework agreement with the Swedish Defence Materiel Administration",
-    "acquisition of Germany's roda computer in 2025 immediately secured direct framework channels with the Bundeswehr",
-    "In contrast, MilDef Group AB operates with a hardware-heavy product mix",
-    "The most damaging structural threat to MilDef Group AB is potential direct insourcing of tactical IT integration by massive platform primes",
-    "severe margin dilution when acting as a subsupplier of low-margin third-party hardware under large German contracts",
-    "Large platform primes and global rugged tech giants can bypass specialized integrators by developing direct relationships with national procurement bodies"
-   ],
-   "sec-5": [
-    "two individual accounts each representing more than 10% of total group revenues in 2025",
-    "lacks comprehensive disclosures regarding its precise top-three, top-five, and top-ten customer revenue shares",
-    "seven-year framework agreement worth up to SEK 1.5 billion for command-and-control support systems",
-    "seven-year framework agreement extension with the German Armed Forces procurement authority, potentially worth up to EUR 527 million",
-    "Framework contracts signed by MilDef do not legally commit defense customers to place specific orders",
-    "record SEK 553 million contract in July 2026 with an unnamed NATO country for army digitalization",
-    "MilDef won a SEK 52 million contract with L3Harris Technologies to deliver customized 19\"/2 rugged hardware for an armored vehicle program",
-    "placed a SEK 225 million order for rugged IT equipment to support army digitalization starting in 2026",
-    "high customer switching costs because military IT products are custom-configured for hostile environments",
-    "MilDef has maintained close, uninterrupted cooperation with Sweden's Defence Materiel Administration since 1997",
-    "Standardization of military IT architectures around MilDef's proprietary OneCIS software creates powerful customer lock-in",
-    "Government procurement agencies impose intensive regulatory background checks and security agreements that deter customer churn",
-    "substantial pricing power during high-demand defense cycles and has successfully passed through rising electronic component costs",
-    "open-book contracts where standard margins are guaranteed on top of component acquisition costs",
-    "MilDef's heavy customer concentration exposes the group to severe budget reallocation risks",
-    "Extended bureaucratic approvals and administrative bottlenecks can delay MilDef's critical customer call- offs"
-   ],
-   "sec-6": [
-    null,
-    "maintains a crucial long-term supplier relationship with Taiwan- based MilDef Crete for core computing platforms",
-    "Geopolitical tensions between Taiwan and China could disrupt component shipments and impair physical deliveries",
-    "Potential Chinese influence or control over critical component vendors represents a long-term supply chain risk",
-    "continues to face challenges in global supply chains for electronic components regarding both lead times and elevated price levels",
-    "Surging demand from the artificial intelligence industry has driven up memory component prices and extended supplier lead times",
-    "Analyst Viktor Lindeberg of DNB Carnegie noted that the company's contractual arrangements protect gross margins from sudden component price changes",
-    null,
-    "distributes its tactical IT portfolio through direct business-to-government sales and global business-to-business partnerships",
-    null,
-    "acquisition of Germany's roda computer GmbH in 2025 to expand Central European sales channels",
-    null,
-    null,
-    "Shortages of semiconductor components caused delivery delays of SEK 100 million in the fourth quarter of 2022",
-    "heavy dependence on Taiwanese sub-assembly manufacturing exposes the group's delivery capacity to intense geopolitical risks",
-    "Hyperscale technology companies are actively outbidding aerospace and defense manufacturers for limited memory chip supply capacity",
-    "Price spikes or extended lead times for DRAM and NAND components could cause delivery bottlenecks that delay MilDef's large framework contract execution"
-   ],
-   "sec-7": [
-    "Financial research from Jefferies shows that Panasonic holds a dominant 60% share of the global rugged market, followed by Getac Technology Corporation with nearly 20%",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "BAE Systems is actively expanding its manufacturing capabilities to support massive regional digitalization programs",
-    "European defense primes are pursuing vertical integration strategies to secure critical sensor and electronic capabilities",
-    null,
-    null,
-    "Platform primes like Saab and Kongsberg require independent and agile systems integrators",
-    "Sweden's Defence Materiel Administration signed a massive SEK 1.5 billion framework agreement directly with MilDef to secure its command-and-control support systems",
-    "transition from a pure hardware vendor to a comprehensive systems integrator creates higher thresholds for competitors",
-    "If prime contractors decide to insource secure communication systems, MilDef Group could be disintermediated from critical vehicle projects",
-    "heavy reliance on Taiwan-based partners for core rugged computer manufacturing exposes its competitive positioning to extreme geopolitical risks"
-   ],
-   "sec-8": [
-    null,
-    null,
-    "ongoing supply chain challenges regarding electronic component lead times and elevated price levels",
-    null,
-    "signed a seven-year framework agreement worth up to SEK 1.5 billion for command support systems",
-    "seven-year framework agreement extension with the German Armed Forces potentially worth up to EUR 527 million",
-    "placed a SEK 225 million order for tactical IT equipment with MilDef",
-    "solid pricing power because customers increasingly demand complete system solutions rather than individual products",
-    "dominate the global rugged computer market with a combined share of nearly 80%",
-    null,
-    "This margin dilution represents a negative, medium-sized effect that mirrors MilDef's lower gross margins after acquiring roda",
-    null,
-    "increased its inventory balance to SEK 885.3 million in September 2026 to guarantee delivery capacity",
-    null,
-    "working capital in relation to sales of 31.2% as of September 2026",
-    "structural cash conversion cycle strain that could worsen if component shortages intensify during peak delivery periods"
-   ],
-   "sec-9": [
-    "successfully secured transformative seven-year framework contracts with both the Swedish and German defense forces during the summer of 2026",
-    "Chief Executive Officer Daniel Ljunggren successfully prioritized integrating Germany's roda computer GmbH into the consolidated business after completing the transaction in March 2025",
-    null,
-    "To align the management team's incentives with shareholder interests, the annual general meeting approved a performancebased stock option program in May 2025",
-    null,
-    "maintained a prudent cash dividend payout ratio of 20% to 40% of net profits",
-    "successfully navigated severe global component shortages during the fiscal years of 2024 and 2025",
-    "established dual-sourcing purchasing channels in early 2026 to mitigate intense geopolitical supply chain risks",
-    "MilDef's competitive advantage is anchored by exceptional customer switching costs and multi- year product qualification processes",
-    "retains all intellectual property rights for its custom-developed rugged computing and networking components",
-    "rapidly growing addressable market driven by NATO interoperability requirements and fleet digitalization",
-    "MilDef's customized IT solutions are deeply embedded within prime platforms and sovereign military fleets",
-    "MilDef exercises substantial pricing power through collaborative open-book contracts during inflationary procurement cycles",
-    "MilDef demonstrates exceptional organic sales growth of 54% in late 2026, matching top Nordic defense peers",
-    "aggressive physical capacity expansions and massive inventory build-ups to secure deliveries severely restrict free cash flow",
-    "MilDef's competitive advantage is structurally widened by sustained European defense budget increases",
-    "Government military accreditations and security audits create high structural entry thresholds for new commercial tech competitors",
-    "significant scope to improve its consolidated gross profit margin toward the 50% target",
-    null,
-    "single largest business-quality risk lies in the Part B operational dependency on Taiwanese hardware manufacturing",
-    null,
-    "Extreme customer concentration with sovereign organizations exposes MilDef to severe budget reallocations and procurement delays"
-   ],
-   "sec-10": [
-    "ormidable technical requirements and substantial upfront capital expenditures prevent smaller companies from competing in the defense electronics sector",
-    null,
-    "High exit barriers and platform integration complexities discourage sovereign defense customers from replacing their established suppliers",
-    "Military replacement cycles have contracted from the historical 20 years down to 5 to 10 years",
-    "shifting defense value away from traditional physical hardware toward software and autonomy",
-    null,
-    "Strong pricing power enables MilDef to successfully insulate its operating profitability from severe electronic component price inflation",
-    "Lifetime aftermarket revenues can reach three to four times the original price of land platforms over a thirty-year lifecycle",
-    "xpanding digital capabilities in naval and land systems create extensive validation and integration opportunities for tactical IT hardware",
-    "order backlog grew by 61% to reach SEK 5,654 million as of September 2026",
-    "MilDef's high physical capacity investments and aggressive geographic expansion expose the company to significant margin dilution and operational headwinds",
-    "ermany has already depressed group gross margins to approximately 45%",
-    "Ongoing electronic component shortages and severe geopolitical dependencies in East Asia represent critical vulnerabilities for MilDef's long-term delivery capability"
-   ]
-  },
-  "paras_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "paras_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    "historically generating 46% of company net sales",
-    null,
-    "large procurements at irregular intervals",
-    null,
-    "adjusted operating margin was 13.5%",
-    "compared with 15.7% in the prior year's third quarter",
-    null,
-    "an increase of 61% compared to the prior year",
-    null,
-    "largest transaction in March 2025",
-    null,
-    null
-   ],
-   "sec-2": [
-    "Organic growth accounted for only 6%",
-    null,
-    null,
-    "61% increase compared to the prior year",
-    null,
-    null,
-    "13.5% adjusted operating margin before amortization in 2025",
-    null,
-    "12.6% recorded at the end of 2025",
-    null,
-    null,
-    "return on equity figures above 20%",
-    "positive SEK 127.7 million in 2024",
-    "up from SEK 620.2 million in the prior year",
-    null,
-    "compared to 38.9% in the prior year",
-    "net debt to adjusted EBITDA to 2.0x",
-    null,
-    "up from SEK 0.50 in the prior year",
-    null,
-    null,
-    null,
-    "fair value estimate to SEK 176 to 224 per share",
-    null
-   ],
-   "sec-3": [
-    "compound annual growth rate of 2.5%",
-    null,
-    "over the last twelve months",
-    null,
-    "holding nearly 20% of the market",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Customized tactical hardware carries higher gross margins of 53%",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "gross margins consistently exceeding 70%",
-    "Such risk remains low",
-    null,
-    null
-   ],
-   "sec-5": [
-    "second customer generated SEK 235.5 million",
-    null,
-    "dating back to 1997",
-    null,
-    null,
-    "deliveries scheduled for 2027",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    "some of its core tactical electronics are manufactured in Taiwan",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    "initial call-off order of EUR 95.4 million",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "management's long-term comfortable target of equal to or less than 25%",
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "expanding adjusted EBITA margins to 21.8%",
-    "return on capital employed recovered strongly to 28.7% in late 2026",
-    null,
-    null,
-    "initially diluted consolidated gross margins to 45%",
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ]
-  },
-  "exec_k": [
-   "a record SEK 5.65 billion backlog now underpins its climb up the defense value chain",
-   "almost entirely acquisition-driven through roda",
-   "free cash flow remains volatile and weak as rapid growth ties up cash in inventory",
-   "MilDef occupies an above-average profit-retaining stage, and its share is rising through integration services",
-   "CEO Daniel Ljunggren has delivered capacity expansion, roda integration and governance upgrades, disciplined execution through the 2025\u20132026 rearmament cycle, while managing component shortages",
-   "competes in specialised niches protected by multi-year accreditation",
-   "Two customers each exceeded 10% of 2025 revenue",
-   "Core rugged platforms depend on Taiwan-based MilDef Crete",
-   "insourcing the main adjacent-stage threat",
-   "working capital of 31.2% of sales, above management's target",
-   "13.5% adjusted operating margin trails INVISIO above 20%",
-   "Qualification, OneCIS lock-in and Swedish ties since 1997 create an advantage that widens with rearmament budgets",
-   "capacity expansion and inventory build restrict cash conversion relative to specialised peers",
-   "Shortening modernisation cycles favour suppliers that can upgrade fielded equipment quickly, while basic hardware makers risk ceding share to software specialists",
-   "A SEK 5,654 million backlog and doubled capacity make MilDef a winner in Europe's rearmament cycle",
-   null,
-   "gross margin fell to 45%",
-   null,
-   null,
-   ",959 BEUR, outpacing economic growth, with software spending exceeding 500 BEUR",
-   "Switching costs, accreditation and OneCIS lock-in anchor sovereign relationships",
-   "Dependence on Taiwanese hardware manufacturing through MilDef Crete exposes core deliveries to geopolitical disruption"
-  ],
-  "exec_top": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  "exec_i": [
-   null,
-   "only 6% organic",
-   null,
-   null,
-   null,
-   "precise market shares remain unquantified",
-   "frameworks carry no firm purchase guarantees",
-   "partly offset by contractual margin protection",
-   "turnkey bundling hinders insourcing of specialised tactical IT design",
-   "Inventory of SEK 885.3 million",
-   "third-quarter 2026 margin reached 21.8%",
-   null,
-   null,
-   null,
-   "roda's margin dilution and fixed-cost drag could erode that fit",
-   null,
-   "the 13.5% adjusted margin missed the target",
-   null,
-   null,
-   null,
-   "SEK 5.65 billion backlog",
-   null
-  ],
-  "sections_k": {
-   "sec-1": [
-    null,
-    null,
-    "utilizing operating leverage and substantial capacity expansions to deliver its record backlog",
-    null
-   ],
-   "sec-2": [
-    "ilDef Group AB balances rapid acquisition-led growth with volatile cash flows, utilizing high operating leverage to expand margins while managing inventory strains",
-    null,
-    null,
-    "orking capital tie-up to secure delivery timelines creates volatile cash flows, though accounts receivable collections support quarterly cash conversion",
-    null,
-    "mortization of acquired intangibles lowers reported profits, while the counter-view highlights execution risks and working capital strains from rapid capacity scaling"
-   ],
-   "sec-3": [
-    "lobal rugged and defense software markets are expanding rapidly, driven by a sixty-two percent increase in European NATO procurement contract awards",
-    "hile Panasonic and Getac dominate global rugged hardware, MilDef lacks complete market-share data within its highly specialized secure communications niche",
-    "Multi-year accreditation barriers and a strategic shift toward systems integration support high operating leverage",
-    "hile long-term NATO budget targets support structural industry growth, semiconductor supply constraints and lumpy procurement cycles introduce significant cash-flow volatility"
-   ],
-   "sec-4": [
-    "ilDef Group AB occupies a specialist tactical IT stage that retains above-average profits, and its share is rising through integration services",
-    null,
-    "alue shifts from mechanical hardware to software-defined systems enable MilDef Group AB to secure direct framework contracts and scale",
-    "igh barriers protect MilDef's niche from direct prime integration, though third-party product deliveries dilute margins and pose disintermediation risks"
-   ],
-   "sec-5": [
-    "ilDef maintains a highly concentrated customer base, with Sweden's FMV and Germany's Bundeswehr anchoring its multi-billion Kronor order backlog",
-    "ulti-year framework agreements provide MilDef with strong revenue visibility, though lumpy call-off timelines introduce near-term delivery fluctuations",
-    "eeply embedded hardware qualifications and proprietary OneCIS software deployment create high customer switching costs that protect MilDef's market share",
-    "ilDef exercises solid pricing power through open-book contracts and collaborative customer discussions, shielding group operating profitability from component-cost inflation"
-   ],
-   "sec-6": [
-    "ilDef Group AB manages critical sub-assembly dependencies through Taiwanese strategic partnerships while expanding Western sourcing to mitigate geopolitical bottlenecks and secure delivery timelines",
-    "Open-book contracts protect MilDef's gross margins from semiconductor and memory cost inflation",
-    null,
-    "ubstantial capacity investments at Helsingborg and Rosersberg support record delivery execution, though historic semiconductor shortages highlight persistent quarterly shipment volatility"
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    "irect procurement framework agreements and turnkey capabilities protect MilDef's integration margins, though prime insourcing and geopolitical risks threaten deliveries"
-   ],
-   "sec-8": [
-    "ndependent supplier and partner signals show that MilDef Group AB faces persistent electronic component constraints despite robust capacity scaling",
-    "Customer adoption signals are strong, driven by large multi-year framework agreements in Sweden and Germany",
-    null,
-    "trained cash conversion cycles from inventory build-ups to secure deliveries highlight a temporary balance of power shift toward suppliers"
-   ],
-   "sec-9": [
-    "adaptive leadership drives MilDef's strategic expansion and transition into a high-value defense systems integrator",
-    null,
-    "anagement demonstrates disciplined capital allocation and robust corporate governance while executing complex international integrations and navigating global supply challenges",
-    null,
-    "Lengthy military accreditations, high product switching costs, and proprietary OneCIS software lock-in secure MilDef's dominant regional defense position",
-    "enable MilDef to pass through component price inflation and protect consolidated margins",
-    "igh organic sales growth and strong operating leverage match top peers, although physical capacity investments temporarily restrict group cash conversion",
-    null,
-    "elling proprietary hardware through acquired Central European channels and optimizing global payment processes offer substantial scope to improve margins",
-    "Managing critical Taiwanese supply dependencies and volatile cash conversion cycles remains crucial"
-   ],
-   "sec-10": [
-    "igh regulatory accreditations and multi-year procurement cycles insulate MilDef from new entrants, securing its long-term growth as European defense expenditures accelerate",
-    null,
-    "xpanding NATO defense expenditures and rising software content drive long-term structural sector growth, allowing MilDef to pass through component inflation to customers",
-    "position MilDef as a primary beneficiary of Europe's long-term digital rearmament super-cycle"
-   ]
-  },
-  "sections_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "sections_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "This concentrated coverage implies that investor perceptions of the company's future earnings per share are heavily reliant on a single broker's valuation range.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Strong hardware: MilDef generates the majority of its sales through customized tactical hardware products that are designed for demanding military environments.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "The remaining revenue is split between solutions and systems integration services representing 25% and software licenses accounting for 5% of the total mix.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "These larger systems deals support higher margins and build deeper customer relationships that protect future earnings per share.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Scalable software: MilDef is leveraging its unique OneCIS deployment software program to drive higher-margin sales and standardize military IT infrastructure.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "MilDef won a major framework agreement worth up to SEK 1.5 billion with the Swedish Defence Materiel Administration to install OneCIS across the Swedish Armed Forces.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "However, the European continent has expanded rapidly to represent 43% of total sales, while North America accounts for 7%.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "The Nordic region remains the largest territory, historically generating 46% of company net sales.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "The company acts as a prime contractor when selling directly to Nordic defense logistics organizations, but also serves as a subcontractor supplying rugged hardware to global Tier 1 integrators.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "High quarter-on-quarter: MilDef experiences substantial volatility in order intake and net sales because the military market is characterized by large procurements at irregular intervals.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Unified reporting: MilDef manages its business activities under a single operating segment that reflects its centralized monitoring and governance structure.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "This unified structure consists of twenty legal entities with over 500 total employees globally.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "financial: MilDef has established long-term targets to grow sales by at least 25% annually and achieve an operating margin of 15%.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "However, the corresponding adjusted operating margin was 13.5%, which improved by one percentage point from 2024 but missed the long-term profitability target.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "During the third quarter of 2026, the company's adjusted operating margin reached a record level of 21.8%, compared with 15.7% in the prior year's third quarter.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "Additionally, MilDef decided to expand its Rosersberg integration facility by 7,600 square meters, aiming for completion in the first quarter of 2028.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "The company commenced a major extension of its headquarters in Helsingborg to double its local production capacity by autumn 2027.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "Record order: MilDef has accumulated a record order backlog of SEK 5.65 billion as of September 2026, marking an increase of 61% compared to the prior year.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:12": [
+    {
+     "p": "Integration Execution Expanded group: MilDef expanded its Group Management team in December 2026 to support its rapid international growth and operational execution.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "While roda has driven strong sales growth, its lower margin business model initially diluted MilDef's consolidated gross margins down to around 45%.",
+     "c": "green",
+     "s": "u"
+    },
+    {
+     "p": "The company completed its largest transaction in March 2025 by acquiring 100% of Germany's roda computer GmbH.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:15": [
+    {
+     "p": "Furthermore, higher inventory investments to secure deliveries and rising accounts receivable have severely pressured free cash flow, which fell to negative SEK 112 million in the third quarter of 2026.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Transformative expansion: MilDef Group AB achieved exceptional net sales growth of 70% in the full year of 2025 by expanding total revenue to two thousand and forty-five million Swedish Kronor (SEK).",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Organic growth accounted for only 6% of the expansion, representing a temporary deceleration before organic sales accelerated by 54% in the third quarter of 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Organic outperformance: MilDef Group AB generated strong organic sales growth of 54% during the first nine months of 2026.",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "According to analyst Hugo Lisjö in April 2026, MilDef Group AB is projected to continue showing sector-leading sales expansion as military IT budgets materialize.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "This restructuring followed the acquisition of Handheld Group AB in 2022, which initially depressed margins and led to a large restructuring reserve.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Backlog visibility: MilDef Group AB accumulated a historically high order backlog of SEK five thousand six hundred and fifty-four million as of September 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "This backlog represents a substantial 61% increase compared to the prior year's level of SEK three thousand five hundred and seven million.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "margin remained robust at 53.5%.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "This leverage allowed the adjusted operating margin to reach a record 21.8% compared to 15.7% in the previous year.",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "Net sales increased organically by 54%, while adjusted operating profit before amortization rose by 113% to reach SEK 180.5 million.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "104 105 106 107 108 109 This structural profitability gap reflects MilDef's higher share of hardware and distribution activities compared to INVISIO's high-margin headsets.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Scalable profitability expectations: MilDef Group AB could achieve sustained EBITA margins above 20% in the coming years according to Chief Executive Officer Daniel Ljunggren.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Peer defense companies like Hensoldt AG also target operating margins near 21% by 2030 through operational scaling.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Capital Recovering capital returns: MilDef Group AB achieved a return on capital employed of 28.7% for the rolling twelve months ending September 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Investments in property, plant, and equipment increased to SEK 40 million during the first nine months of 2026, up from SEK 14.7 million in the previous year.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Capital spending was focused on doubling the Rosersberg integration area by adding 7,600 square meters to handle rising European defense volume.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Depressed equity returns: MilDef Group AB reported a return on equity of 11.3% in the full year of 2025, recovering from a negative 22.6% in 2024.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Volatile cash generation: MilDef Group AB experienced a negative free cash flow of SEK 33.5 million during the full year of 2025, down from positive SEK 127.7 million in 2024.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Peer defense tech companies like W5 Solutions AB also experienced negative operating cash flow due to inventory build-up.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Rising inventory investment: MilDef Group AB increased its inventory balance to SEK 885.3 million as of September 2026, up from SEK 620.2 million in the prior year.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Back-ended delivery collection: MilDef Group AB exited 2025 with a high accounts receivable balance of SEK 513.9 million, driven by strong deliveries late in the fourth quarter.",
+     "c": "green",
+     "s": "i"
+    },
+    {
+     "p": "This anticipated cash collection materialized, helping the company report a historically strong free cash flow of SEK 159 million in the first quarter of 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Reducing capital tied up in the business is a primary lever to boost free cash flow and support earnings per share growth.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "The increased borrowing raised net debt to adjusted EBITDA to 2.0x, staying within the company's target cap of 2.5x.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "This borrowing contributed to an increase in interest-bearing liabilities, which raised net debt to SEK 611.9 million as of September 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Growing lease liabilities: MilDef Group AB recorded lease liabilities of SEK 201.1 million as of September 2026, compared to SEK 148.2 million in the previous year.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Disciplined dividend payout: MilDef Group AB maintains a dividend policy to distribute 20-40% of its net profit after tax to shareholders.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "The company paid a dividend of SEK 0.75 per share for the full year of 2025, up from SEK 0.50 in the prior year.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Strategic equity financing: MilDef Group AB raised SEK 500 million in capital through a directed share issue implemented in the fourth quarter of 2024.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "The lower tax rate in 2025 was due to the utilization of historical loss carryforwards, which were fully exhausted during that year.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "View Divergent tax rates: MilDef Group AB reported an effective tax rate of 20.6% during the first nine months of 2026, compared to 15.2% in 2025.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Intangible amortization drag: MilDef Group AB recorded amortization of acquired intangible noncurrent assets of SEK 57.3 million during the first nine months of 2026.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "This valuation range is broadly in line with close defense peers whose multiples declined slightly during early 2026.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "Reconciled valuation estimates: MilDef Group AB is valued at 19 to 24 times EV/EBITA multiples by analyst Hugo Lisjö in July 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "Furthermore, massive inventory build-ups to secure raw materials have already driven free cash flow into a negative SEK 112 million deficit as of late 2026.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "This global market is estimated to grow from $32.8 Billion in 2025 to $39.1 Billion by 2032, representing a compound annual growth rate of 2.5%.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "This spending represents approximately 6% of the cumulative defense budget of 1,959 BEUR forecasted for the period.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Analysts project that these nations will cumulatively spend more than 500 BEUR on defense software from 2026 to 2030.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Contract awards among NATO manufacturers excluding the United States and Canada rose by 62% over the last twelve months.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "This demand is supported by vehicle modernization programs and the rollout of secure C4ISR mission command networks.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Industry analysis indicates that rugged laptops and notebooks will hold the largest share of military rugged computing in 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Shares Extreme concentration: The global rugged computer market exhibits high consolidation at its upper tiers.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Getac Technology Corporation ranks as the second largest manufacturer, holding nearly 20% of the market.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Unquantified shares: MilDef Group occupies a leading position in the Nordic tactical IT market but lacks complete market share data.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Relationship clients now account for over 50% of Getac's sales, enhancing order visibility during defense budget expansions.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Expanding systems: The military tactical communications market is growing rapidly as defense forces integrate autonomous systems and satellite networks.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "This market is forecasted to reach 32.97 billion USD by 2030, growing at a compound rate of 6.9%.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "The defense software and hardware markets are protected by multi-year accreditations and lengthy procurement cycles of 18 to 36 months.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Subcontractors that only supply boards or modules remain vulnerable to price squeeze from larger primes.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "During high-volume quarters, such as the third quarter of 2026, the adjusted operating margin reached a record 21.8%.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Analysts note that MilDef Group could achieve sustained EBITA margins above 20% if sales volumes continue to grow.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Kitron reported a massive defense and aerospace order backlog of 794 million EUR in 2026, showing the scale of second-order demand.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "NATO's capability targets dictate that member nations increase defense and security investments to 5% of GDP by 2035.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Other side of the story: Rapid industry consolidation and the reliance on irregular government framework contracts introduce high cash flow volatility for specialized IT providers.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "232 233 236 - Earnings Calls These persistent supply constraints could restrict the company's near-term delivery execution and limit margin expansion.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Deep technical expertise in these domains secures stable earnings per share as regional defense forces upgrade land platforms.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Successful upward transition increases the average contract size and creates multi-year recurring maintenance revenues.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Securing direct government contracts increases order backlog visibility and isolates earnings per share from subcontractor margin squeeze.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Bargaining Power Highly lucrative: Value chain profit pools are increasingly concentrated in specialized military software and complex system integration layers.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Proprietary software licenses like OneCIS command our highest estimated margins of over 80% due to minimal incremental delivery costs.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Customized tactical hardware carries higher gross margins of 53%.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Extreme buyer: Government logistics agencies hold high bargaining power over tactical IT providers due to highly concentrated procurement channels.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Persistent supplier: Component sub-suppliers exert significant pricing pressure on tactical hardware manufacturers during global semiconductor shortages.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Consolidation Trends Rapid downward: European defense platform primes are actively acquiring niche subsystem suppliers to eliminate supply chain bottlenecks.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Software-defined infrastructure allows MilDef Group AB to command premium pricing and expand margins over time.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Growing direct: Defense ministries are prioritizing direct procurement of modular IT solutions that support NATO's federated mission networking standards.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "MilDef Group AB signed a SEK 1.5 billion framework agreement with the Swedish Defence Materiel Administration to deploy OneCIS software.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "The acquisition of Germany's roda computer in 2025 immediately secured direct framework channels with the Bundeswehr.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "INVISIO AB focuses on high-margin personal audio headsets with gross margins consistently exceeding 70%.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Significant competitive: The most damaging structural threat to MilDef Group AB is potential direct insourcing of tactical IT integration by massive platform primes.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Other side of the story: MilDef Group AB faces severe margin dilution when acting as a subsupplier of low-margin third-party hardware under large German contracts.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Other side of the story: Large platform primes and global rugged tech giants can bypass specialized integrators by developing direct relationships with national procurement bodies.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "customer: MilDef reports a highly concentrated customer base, with two individual accounts each representing more than 10% of total group revenues in 2025.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "The concentration has intensified compared to 2024, when only one customer exceeded the 10% revenue threshold with sales of SEK 123.8 million.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Despite this disclosure gap, the group's core growth is visibly driven by approximately 10 to 20 key accounts.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "The long-standing relationship was solidified in June 2026 through a seven-year framework agreement worth up to SEK 1.5 billion for command-and-control support systems.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Durable public: Sweden's Defence Materiel Administration represents MilDef's most established customer relationship, dating back to 1997.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Rapidly expanding: German defense customer relationships have expanded dramatically following the acquisition of roda computer, which was rebranded as MilDef GmbH in 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "The German subsidiary secured a sizable seven-year framework agreement extension with the German Armed Forces procurement authority, potentially worth up to EUR 527 million.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "A positive historical conversion trend helps derisk MilDef's long-term sales estimates.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "MilDef signed a record SEK 553 million contract in July 2026 with an unnamed NATO country for army digitalization, with deliveries scheduled for 2027.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Strategic partner: Global defense primes act as critical commercial channels for MilDef's customized hardware products.",
+     "c": "red",
+     "s": "u"
+    },
+    {
+     "p": "Analyst Karl-Johan Bonnevier of DNB Carnegie stated that the relationship with L3Harris represents an important step in strengthening MilDef's North American footprint.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Analyst Hugo Lisjö highlighted that strong B2B prime partnerships with prime contractors enable MilDef to bypass lengthy direct government bidding.",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "Kongsberg Defence & Aerospace placed a SEK 225 million order for rugged IT equipment to support army digitalization starting in 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Embeddedness High switching: MilDef benefits from high customer switching costs because military IT products are custom-configured for hostile environments.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Having an established, decades-long track record makes Sweden highly dependent on MilDef for military IT upgrades.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "MilDef has maintained close, uninterrupted cooperation with Sweden's Defence Materiel Administration since 1997.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Scalable software: Standardization of military IT architectures around MilDef's proprietary OneCIS software creates powerful customer lock-in.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "325 329 330 331 334 - Conference Analyst Scott Deuschle of Deutsche Bank noted that navigating these bureaucratic barriers is slow but creates massive customer stickiness.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Cost Pass-Through Strong pricing: MilDef possesses substantial pricing power during high-demand defense cycles and has successfully passed through rising electronic component costs.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Contractual margin: MilDef utilizes structured contractual arrangements to insulate its profitability from sudden electronic component price fluctuations.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Other side of the story: MilDef's heavy customer concentration exposes the group to severe budget reallocation risks.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Other side of the story: Extended bureaucratic approvals and administrative bottlenecks can delay MilDef's critical customer call- offs.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Taiwanese Dependencies Persistent sourcing: MilDef Group AB relies on specialized local subcontractors and global vendors to manufacture its tactical hardware products.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Strategic cooperation helps MilDef Crete invest in expanding its own manufacturing capabilities to meet surging European defense demand, protecting future earnings per share.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Geopolitical exposure: MilDef Group AB faces structural supply chain risks because some of its core tactical electronics are manufactured in Taiwan.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Systemic bottlenecks: MilDef Group AB actively manages operational risks associated with supplier dependencies and single-sourced components.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Margin Safeguards Strained delivery: MilDef Group AB continues to face challenges in global supply chains for electronic components regarding both lead times and elevated price levels.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Volatile pricing: MilDef Group AB experiences increased procurement volatility from the global market for dynamic random-access memory and NAND flash components.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Disruptions in supply chains are projected to cause short-term delivery delays rather than permanent contract losses, ensuring that deferred revenue eventually contributes to earnings per share.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "The company targets paying at least 95% of supply-chain invoices within 60 days to support vendor cash flows.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Access Dual channels: MilDef Group AB distributes its tactical IT portfolio through direct business-to-government sales and global business-to-business partnerships.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Under B2B contracts, MilDef Group AB acts as a sub-supplier to global prime contractors such as BAE Systems and Kongsberg Gruppen.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Strategic partners sell directly to local end-users or coordinate with regional distributors in over 40 countries.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "German channels: MilDef Group AB executed the acquisition of Germany's roda computer GmbH in 2025 to expand Central European sales channels.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Rebranding the German operations as MilDef GmbH in 2026 consolidates the group's marketing presence under a single brand.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Lower gross margins from third-party reselling are expected to offset over time as proprietary software solutions scale inside the mix.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "The roda subsidiary generates approximately 35% of its sales from reselling Panasonic TOUGHBOOK and rugged MilDef Crete products.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "Expanding the Rosersberg integration facility by an additional 7,600 square meters is planned to accommodate growing Nordic demand.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Resolving these component bottlenecks enabled the company to largely deliver the deferred shipments in 2026, stabilizing the trailing earnings per share profile.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Similar integration challenges and assembly delays postponed major deliveries from the second quarter of 2025 into the third quarter.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:14": [
+    {
+     "p": "Other side of the story: MilDef's heavy dependence on Taiwanese sub-assembly manufacturing exposes the group's delivery capacity to intense geopolitical risks.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:15": [
+    {
+     "p": "Other side of the story: Surging global demand from artificial intelligence data centers is increasing competitive sourcing pressures for critical electronics.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:16": [
+    {
+     "p": "411 Joseph Moore of Morgan Stanley highlighted that AI-related export regulations and compute constraints could lead to prolonged component lead times.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Extreme consolidation: MilDef Group operates in a highly bifurcated rugged computing landscape where top-tier global manufacturers dominate massmarket supply.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Specialized regional: MilDef Group faces competition from highly specialized regional providers that target specific defense segments.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "415 - Analyst/Investor 419 422 Additionally, Finnish peer Bittium possesses a technological edge in tactical backbone networks and softwaredefined radios.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Both companies stand out as second-order winners within the European Union's defense industrial strategy.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Defensive positioning: Competitors in the German defense sector are expanding their partnerships to capture rising local rearmament spending.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Progressive software: Global rugged computing competitors are expanding their software capabilities to improve pricing power and customer lock-in.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Management is successfully executing its pivot to growth strategy by expanding capital, equipment, and infrastructure capacity.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Prime defense contractor BAE Systems is actively expanding its manufacturing capabilities to support massive regional digitalization programs.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "433 434 435 437 438 439 - Earnings Calls BAE Systems' platforms division delivers next-generation military communications systems and electronics to allied nations.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Dynamics Growing integration: European defense primes are pursuing vertical integration strategies to secure critical sensor and electronic capabilities.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Strategic partnership: MilDef Group manages its key computing platform supply through close cooperation with its strategic partner.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Critical manufacturing: Specialized electronics manufacturing services (EMS) providers act as critical capacity enablers for major defense companies.",
+     "c": "red",
+     "s": ""
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Collaborative partnerships create high entry barriers for new commercial IT entrants.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Sweden's Defence Materiel Administration signed a massive SEK 1.5 billion framework agreement directly with MilDef to secure its command-and-control support systems.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "Rising barriers: MilDef Group's transition from a pure hardware vendor to a comprehensive systems integrator creates higher thresholds for competitors.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "Other side of the story: Large global defense platform primes possess the financial resources to develop proprietary tactical IT integration capabilities internally.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Other side of the story: MilDef Group's heavy reliance on Taiwan-based partners for core rugged computer manufacturing exposes its competitive positioning to extreme geopolitical risks.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "impair future deliveries unless alternative Western sourcing options are established.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Kitron reported a massive defense and aerospace order backlog of 794 million EUR in 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Rising prices for dynamic random-access memory and NAND flash components can squeeze gross profit margins.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Growing regional budgets support the long-term demand for digital military networks.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "frameworks: The Swedish Defence Materiel Administration signed a seven-year framework agreement worth up to SEK 1.5 billion for command support systems.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Expanded presence: MilDef GmbH secured a major seven-year framework agreement extension with the German Armed Forces potentially worth up to EUR 527 million.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "An initial call-off order of EUR 95.4 million provides strong delivery visibility.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Strong partnerships: Kongsberg Defence & Aerospace placed a SEK 225 million order for tactical IT equipment with MilDef.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Robust pricing: MilDef Group AB maintains solid pricing power because customers increasingly demand complete system solutions rather than individual products.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "concentration: Panasonic and Getac Technology Corporation dominate the global rugged computer market with a combined share of nearly 80%.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Sustained execution is critical to prevent pricing pressures or loss of market position.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "Compressed profitability: Espey Manufacturing & Electronics Corp experienced slight gross margin declines due to a shift in its product mix.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Progressive integration: FORTEC Elektronik AG is expanding its own product ranges and system solutions to increase its depth of added value.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Working Capital Elevated inventory: MilDef Group AB increased its inventory balance to SEK 885.3 million in September 2026 to guarantee delivery capacity.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "Delayed collection: MilDef Group AB experiences high accounts receivable balances following strong net sales growth in the third quarter.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "This elevated metric signals a negative, medium-sized effect that reflects the integration of roda computer GmbH.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "High ratios: MilDef Group AB reported working capital in relation to sales of 31.2% as of September 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "side of the story: MilDef Group AB faces a structural cash conversion cycle strain that could worsen if component shortages intensify during peak delivery periods.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Under his direction, MilDef successfully secured transformative seven-year framework contracts with both the Swedish and German defense forces during the summer of 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Rapid progression: President and Chief Executive Officer Daniel Ljunggren steered the group's strategic transition in late 2026 to capture surging European rearmament demand.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Adaptive integration: Chief Executive Officer Daniel Ljunggren successfully prioritized integrating Germany's roda computer GmbH into the consolidated business after completing the transaction in March 2025.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "The German entity was officially rebranded as MilDef GmbH in September 2026 to establish a uniform European marketing platform.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Onboarding these critical resources ensures direct business unit representation during key strategic decision-making sessions.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "To align the management team's incentives with shareholder interests, the annual general meeting approved a performancebased stock option program in May 2025.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Purposeful culture: President Daniel Ljunggren promoted a unified corporate culture in 2025 based on accountability, ownership, and the shared values of the common MilDef Way.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Robust investment: Chief Executive Officer Daniel Ljunggren authorized unprecedented capital expenditure increases in early 2026 to address severe physical manufacturing constraints.",
+     "c": "red",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Delivering on these balanced financial targets proves management's capability to expand operations while preserving a healthy capital structure.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Disciplined expansion: President Daniel Ljunggren executed disciplined capital allocation strategies during the 2025 and 2026 rearmament cycles.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Resilient governance: Chief Executive Officer Daniel Ljunggren successfully navigated severe global component shortages during the fiscal years of 2024 and 2025.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Proactive safeguards: Chief Executive Officer Daniel Ljunggren established dual-sourcing purchasing channels in early 2026 to mitigate intense geopolitical supply chain risks.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "switching: MilDef's competitive advantage is anchored by exceptional customer switching costs and multi- year product qualification processes.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Concentrated niche positioning allows the group to avoid direct volume competition while maintaining high margin potential.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Expanding market: MilDef operates within a rapidly growing addressable market driven by NATO interoperability requirements and fleet digitalization.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "European governments are projected to invest heavily in defense software and digital infrastructure through 2030.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Customer Stickiness Solid adoption: MilDef's customized IT solutions are deeply embedded within prime platforms and sovereign military fleets.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Robust pricing: MilDef exercises substantial pricing power through collaborative open-book contracts during inflationary procurement cycles.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Conversion Profiles Superior leverage: MilDef demonstrates exceptional organic sales growth of 54% in late 2026, matching top Nordic defense peers.",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "Operating margins exhibit strong leverage during peak delivery periods, expanding adjusted EBITA margins to 21.8%.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Volatile cash: MilDef's return on capital employed recovered strongly to 28.7% in late 2026.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Accreditation Leads Structural expansion: MilDef's competitive advantage is structurally widened by sustained European defense budget increases.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Impenetrable barriers: Government military accreditations and security audits create high structural entry thresholds for new commercial tech competitors.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Procurement Synergies Profitability potential: MilDef possesses significant scope to improve its consolidated gross profit margin toward the 50% target.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "The acquisition of roda computer GmbH initially diluted consolidated gross margins to 45% due to its distribution-heavy mix.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Streamlining these administrative purchasing processes reduces operational overhead to support the long-term operating margin target.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Primary risk: MilDef's single largest business-quality risk lies in the Part B operational dependency on Taiwanese hardware manufacturing.",
+     "c": "red",
+     "s": ""
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Early warning: Monitoring the rolling cash conversion cycle serves as the critical early warning indicator of deteriorating operational efficiency.",
+     "c": "red",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Other side of the story: Extreme customer concentration with sovereign organizations exposes MilDef to severe budget reallocations and procurement delays.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Software-defined systems allow military equipment to maintain robust communications in highly contested and jammed environments.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Military replacement cycles have contracted from the historical 20 years down to 5 to 10 years as jamming capabilities evolve.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "However, this influx does not represent a zero-sum battle, as both legacy defense primes and new software entrants are positioned to expand.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Strong pricing power enables MilDef to successfully insulate its operating profitability from severe electronic component price inflation.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "This highly recurring service mix provides MilDef with a predictable financial foundation that persists independent of initial hardware sales.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Expanding digital capabilities in naval and land systems create extensive validation and integration opportunities for tactical IT hardware.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "This robust book-to-bill trajectory supports MilDef's long-term financial target to grow net sales by at least 25% annually.",
+     "c": "green",
+     "s": "iu"
+    },
+    {
+     "p": "The company's order backlog grew by 61% to reach SEK 5,654 million as of September 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Other side of the story: MilDef's high physical capacity investments and aggressive geographic expansion expose the company to significant margin dilution and operational headwinds.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Germany has already depressed group gross margins to approximately 45%.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Other side of the story: Ongoing electronic component shortages and severe geopolitical dependencies in East Asia represent critical vulnerabilities for MilDef's long-term delivery capability.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "Section 1 Business model: MilDef is shifting from hardware supplier toward systems integrator, and a record SEK 5.65 billion backlog now underpins its climb up the defense value chain.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Section 2 Growth quality: 2025 growth of 70% was almost entirely acquisition-driven through roda, contributing 64 points against only 6% organic, before organic growth accelerated to 54%.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Section 2 Cash and leverage: Returns have recovered, but free cash flow remains volatile and weak as rapid growth ties up cash in inventory, while leverage of 2.0x stays inside the 2.5x cap.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Section 4 Value chain: MilDef occupies an above-average profit-retaining stage, and its share is rising through integration services.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Section 9 Management: CEO Daniel Ljunggren has delivered capacity expansion, roda integration and governance upgrades, disciplined execution through the 2025–2026 rearmament cycle, while managing component shortages.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Section 3 Industry: Panasonic and Getac hold roughly 80% of global rugged computing, so MilDef competes in specialised niches protected by multi-year accreditation, although precise market shares remain unquantified.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Section 5 Customers: Two customers each exceeded 10% of 2025 revenue, up from one, yet high switching costs and open-book pricing cushion the exposure, although frameworks carry no firm purchase guarantees.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Section 6 Suppliers: Core rugged platforms depend on Taiwan-based MilDef Crete, so geopolitical and component-shortage risk to deliveries persists despite dual sourcing, partly offset by contractual margin protection.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Section 7 Competitors: Primes such as Rheinmetall are integrating vertically, making insourcing the main adjacent-stage threat, though turnkey bundling hinders insourcing of specialised tactical IT design.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "Section 8 Independent signals: Inventory of SEK 885.3 million and working capital of 31.2% of sales, above management's target, mean the balance of power could shift against MilDef within eighteen months.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Section 2 Peer margins: MilDef's 13.5% adjusted operating margin trails INVISIO above 20%, a structural gap from hardware and distribution mix, though the third-quarter 2026 margin reached 21.8%.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Section 9 Sources of advantage: Qualification, OneCIS lock-in and Swedish ties since 1997 create an advantage that widens with rearmament budgets without exceptional management effort.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Section 9 Pricing versus cash: Open-book contracts let MilDef pass component inflation through to customers, yet capacity expansion and inventory build restrict cash conversion relative to specialised peers.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "Section 10 Disruption: Shortening modernisation cycles favour suppliers that can upgrade fielded equipment quickly, while basic hardware makers risk ceding share to software specialists.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "Section 10 Growth fit: A SEK 5,654 million backlog and doubled capacity make MilDef a winner in Europe's rearmament cycle, though roda's margin dilution and fixed-cost drag could erode that fit.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "Section 1 Coverage: AlphaSense holds research from one broker and four relevant analysts, DNB Carnegie's Lindeberg, Develius, Granström and Tecle, while Arvid Necander and Erik Hultgård have none.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Section 2 Reported results: 2025 net sales growth of 70% included 64 points from roda, gross margin fell to 45%, and the 13.5% adjusted margin missed the target.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "alongside a SEK 500 million directed issue and a SEK 0.75 dividend.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:18": [
+    {
+     "p": "Section 9 Leadership actions: In December 2026 Ljunggren expanded management with a new CIO, CRO and hardware and systems heads, and committed in September 2026 to enlarging Rosersberg by 7,600 square meters.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:19": [
+    {
+     "p": "1,959 BEUR, outpacing economic growth, with software spending exceeding 500 BEUR.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "Key strength: Switching costs, accreditation and OneCIS lock-in anchor sovereign relationships, and a SEK 5.65 billion backlog shows the advantage converting into orders.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Key weakness: Dependence on Taiwanese hardware manufacturing through MilDef Crete exposes core deliveries to geopolitical disruption, with rolling cash conversion the early warning indicator.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "MilDef leverages a hardware-dominated portfolio and scalable OneCIS software to climb the defense value chain, supported by concentrated broker coverage.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "MilDef is expanding its geographic sales footprint from the Nordics into Europe, utilizing a dual-channel prime and subcontractor model.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-1:2": [
+    {
+     "p": "MilDef targets high growth and fifteen percent margins, utilizing operating leverage and substantial capacity expansions to deliver its record backlog.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "MilDef Group AB balances rapid acquisition-led growth with volatile cash flows, utilizing high operating leverage to expand margins while managing inventory strains.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Lower gross margins from product mix are offset by strong operating leverage, which expands operating profitability during high-volume periods.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "Working capital tie-up to secure delivery timelines creates volatile cash flows, though accounts receivable collections support quarterly cash conversion.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "Bank loans for acquisitions increase leverage, but equity offerings help fund transformative transactions while keeping debt below targets.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "Amortization of acquired intangibles lowers reported profits, while the counter-view highlights execution risks and working capital strains from rapid capacity scaling.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Global rugged and defense software markets are expanding rapidly, driven by a sixty-two percent increase in European NATO procurement contract awards.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Multi-year accreditation barriers and a strategic shift toward systems integration support high operating leverage and a twenty percent EBITA margin ceiling.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "While long-term NATO budget targets support structural industry growth, semiconductor supply constraints and lumpy procurement cycles introduce significant cash-flow volatility.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "MilDef Group AB occupies a specialist tactical IT stage that retains above-average profits, and its share is rising through integration services.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Software and customized hardware generate high profit margins, while raw component shortages and buyer concentration restrict pricing power.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "High barriers protect MilDef's niche from direct prime integration, though third-party product deliveries dilute margins and pose disintermediation risks.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "MilDef maintains a highly concentrated customer base, with Sweden's FMV and Germany's Bundeswehr anchoring its multi-billion Kronor order backlog.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "Multi-year framework agreements provide MilDef with strong revenue visibility, though lumpy call-off timelines introduce near-term delivery fluctuations.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "Deeply embedded hardware qualifications and proprietary OneCIS software deployment create high customer switching costs that protect MilDef's market share.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "MilDef exercises solid pricing power through open-book contracts and collaborative customer discussions, shielding group operating profitability from component-cost inflation.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "MilDef Group AB manages critical sub-assembly dependencies through Taiwanese strategic partnerships while expanding Western sourcing to mitigate geopolitical bottlenecks and secure delivery timelines.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "Open-book contracts protect MilDef's gross margins from semiconductor and memory cost inflation, though physical component availability remains a persistent delivery risk.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "MilDef expands its European market access by balancing direct government framework contracts with high-volume business-to-business partnerships with Tier 1 defense primes.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-6:3": [
+    {
+     "p": "Substantial capacity investments at Helsingborg and Rosersberg support record delivery execution, though historic semiconductor shortages highlight persistent quarterly shipment volatility.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "MilDef Group occupies a highly specialized military tactical IT niche, insulated from high-volume global rugged duopolists.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Global rugged competitors integrate cloud software, while specialized defense peers maintain robust capital allocations to expand tactical IT capabilities.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "European primes expand vertical integration, but MilDef secures its niche through Taiwan supply partnerships and collaborative prime subcontractor roles.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-7:3": [
+    {
+     "p": "Direct procurement framework agreements and turnkey capabilities protect MilDef's integration margins, though prime insourcing and geopolitical risks threaten deliveries.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Independent supplier and partner signals show that MilDef Group AB faces persistent electronic component constraints despite robust capacity scaling.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Customer adoption signals are strong, driven by large multi-year framework agreements in Sweden and Germany that support high delivery volumes.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Competitors prioritize customer relationship stickiness and vertical integration, which drives pricing pressure on standalone tactical hardware suppliers.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "MilDef scales its engineering team, doubles manufacturing facilities, and aligns long-term management incentive programs to support its record-high order backlog.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Management demonstrates disciplined capital allocation and robust corporate governance while executing complex international integrations and navigating global supply challenges.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "Divesting volatile civil segments and expanding dual-sourcing purchasing networks fortify MilDef's resilience against economic recessions and geopolitical supply disruptions.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "Lengthy military accreditations, high product switching costs, and proprietary OneCIS software lock-in secure MilDef's dominant regional defense position.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "Multi-decade sovereign relationships and collaborative open-book contracts enable MilDef to pass through component price inflation and protect consolidated margins.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-9:6": [
+    {
+     "p": "High organic sales growth and strong operating leverage match top peers, although physical capacity investments temporarily restrict group cash conversion.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "sec-9:7": [
+    {
+     "p": "Long-term geopolitical spending commitments and multi-year government certification barriers structurally expand MilDef's lead with minimal management effort.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-9:8": [
+    {
+     "p": "Selling proprietary hardware through acquired Central European channels and optimizing global payment processes offer substantial scope to improve margins.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-9:9": [
+    {
+     "p": "Managing critical Taiwanese supply dependencies and volatile cash conversion cycles remains crucial to shielding MilDef from customer budget changes.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "High regulatory accreditations and multi-year procurement cycles insulate MilDef from new entrants, securing its long-term growth as European defense expenditures accelerate.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "Expanding NATO defense expenditures and rising software content drive long-term structural sector growth, allowing MilDef to pass through component inflation to customers.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-10:3": [
+    {
+     "p": "Strategic physical capacity investments and a multi-billion Kronor backlog position MilDef as a primary beneficiary of Europe's long-term digital rearmament super-cycle.",
+     "c": "lightgreen",
+     "s": "b"
+    }
    ]
   }
  },
  "cf": {
-  "exec": [],
-  "sections": {
-   "sec-1": [
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    "green",
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    "green",
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null
-   ]
-  },
-  "paras": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "green",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "green",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null
-   ],
-   "sec-3": [
-    "green",
-    "yellow",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    "yellow",
-    "orange",
-    "yellow",
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    "green",
-    null,
-    null,
-    "orange",
-    "orange"
-   ],
-   "sec-4": [
-    "green",
-    "orange",
-    "green",
-    null,
-    "yellow",
-    "orange",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "yellow",
-    "yellow",
-    "yellow"
-   ],
-   "sec-5": [
-    "green",
-    null,
-    null,
-    null,
-    "orange",
-    null,
-    null,
-    "green",
-    "green",
-    null,
-    "yellow",
-    "yellow",
-    null
-   ],
-   "sec-6": [
-    "green",
-    null,
-    null,
-    "green",
-    "green",
-    "green",
-    null,
-    "green",
-    "lightgreen",
-    null,
-    "lightgreen",
-    "yellow"
-   ],
-   "sec-7": [
-    null,
-    "green",
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    "lightgreen",
-    "lightgreen",
-    null,
-    "lightgreen",
-    "lightgreen",
-    "yellow",
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    "green",
-    null,
-    null,
-    "yellow",
-    null,
-    "lightgreen",
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "yellow",
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "orange",
-    "yellow",
-    "orange"
-   ],
-   "sec-10": [
-    "lightgreen",
-    "green",
-    null,
-    "green",
-    "lightgreen",
-    null,
-    null,
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange"
-   ],
-   "sec-11": [
-    "green",
-    "lightgreen",
-    null
-   ]
-  },
-  "paras_k": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    "expanded its employee base to over 500 professionals across seven countries in late 2026",
-    "Compensation is linked to achieving at least 30% adjusted earnings per share growth over three years",
-    "The expansion of the Group Management Team and board turnover could signal execution risks and coordination friction as MilDef Group AB integrates new businesses"
-   ],
-   "sec-2": [
-    "MilDef Group AB shifted its corporate focus entirely toward the highgrowth defence sector in late 2024 to capture surging European military expenditures",
-    null,
-    "However, the consolidation generated annual cost savings of SEK 50 mm, which began materialising in the second quarter of 2025",
-    null,
-    null,
-    "MilDef Group AB secured the roda computer GmbH transaction at an attractive valuation of approximately six times EBITDA based on 2024 financial results",
-    "MilDef Group AB gained direct access to critical Central European procurement channels through roda's established market presence since 1987",
-    "expanded its consolidated order backlog to a historically high level of SEK 3,595 mm at year-end 2025",
-    null,
-    null,
-    null,
-    "planned drop in its consolidated gross margin to 47% in the second quarter of 2025",
-    null,
-    null,
-    null,
-    "record-high quarterly sales of SEK 829 mm in the third quarter of 2026, up 54% organically",
-    null,
-    "delivering a 70% increase in net sales to SEK 2,045 mm",
-    "Operating leverage subsequently pushed the adjusted EBITA margin to 21.8% in the third quarter of 2026",
-    "reduced this ratio to 2.0x by the end of 2025, well below the target ceiling",
-    null,
-    "significant operational overheads that could dilute group profitability if military demand fluctuates or procurement processes stall",
-    "Integrating transformative acquisitions like roda computer GmbH increases exposure to Taiwan-based component manufacturers and heightens critical supply chain vulnerabilities for electronic parts"
-   ],
-   "sec-3": [
-    "seven-year framework agreement extension with the German Bundeswehr in late 2026 potentially worth up to EUR 527 mm",
-    "faced revenue headwinds in its crucial United Kingdom subsidiary during 2025 due to government spending reviews",
-    "MilDef Group AB is experiencing a clear trend where military customers demand integrated system solutions rather than individual hardware components",
-    "While major defense prime contractors like Saab AB and Kongsberg Gruppen act as partners, they also maintain internal electronics capabilities",
-    "protected by substantial entry barriers that prevent commercial electronic firms from entering the military market",
-    "Onboarding a new supplier requires customerspecific approvals and part qualification that typically takes three to five years",
-    null,
-    "Traditional suppliers face pressure as state funding shifts toward software-led platforms",
-    "Traditional military contractors must adapt to these compressed technology cycles or risk losing market share",
-    null,
-    null,
-    "increases the EU-wide procurement thresholds for supplies and services contracts to EUR 2 million",
-    null,
-    "United Kingdom is expected to implement new UK offset requirements from April 2027 on foreign defense contracts",
-    "Lack of progress toward a single defense market makes it difficult for small defense firms to scale up",
-    "Westernsourced semiconductors cost twice as much as Chinese alternatives because localized supply remains constrained",
-    "Ramping up military production is gated by scarce energetics chemicals, specialized sensors, and qualified electronic components",
-    "limit the rate at which MilDef can translate its massive backlog into realized revenue",
-    null,
-    "MilDef Group AB is positioned in a late-cycle phase of the broader European defense rearmament supercycle",
-    "A typical military vehicle contract takes at least two years from parliament budget approval to supplier revenue recognition",
-    null,
-    "Germany is leading European defense budget growth by targeting total military expenditures of 3.5% of GDP by 2029",
-    "Chancellor John Healey shelved the target of 3% of GDP for defense by 2030 in the October budget",
-    "Eurozone headline inflation reached 4% in October, driven by persistent Middle East energy shocks",
-    "A peaceful resolution to the conflict in Ukraine or a sudden shift in European political leadership could lead to a rapid deceleration of defense spending",
-    "Correlated supply chain shocks and extreme semiconductor inflation could quickly erode MilDef's operating margins"
-   ],
-   "sec-4": [
-    "MilDef Group AB grew net sales by 70% to SEK 2,045 million in 2025 from SEK 1,201 million in 2024",
-    "MilDef Group AB experienced a gross margin decline to 45.0% in 2025 from 49.0% in 2024",
-    "adjusted EBITA margin to a record 21.8%",
-    "MilDef Group AB achieves faster revenue growth than specialized Nordic defense peer Invisio AB, which grew its second-quarter 2026 revenue by 20% year-on-year",
-    "quarterly free cash flow deficit of SEK 112 million was recorded in the third quarter of 2026",
-    "negative operating cash flow of SEK 3.0 million in 2025",
-    "MilDef Group AB exhibits higher cash flow volatility than Invisio AB, which enjoys less cyclicality and more predictable customer payment flows",
-    null,
-    "reduced the leverage ratio to 2.0x by the end of 2025, falling below the long-term limit of 2.5x",
-    "annual dividend of SEK 0.75 per share in May 2026",
-    null,
-    "MilDef Group AB demonstrated resilient organic demand during recent macroeconomic downturns because global defense budgets remained insulated from civil market fluctuations",
-    "expanded operating expenses to SEK 711 million in 2025 from SEK 477 million in 2024",
-    null,
-    null,
-    "plans to taper its elevated capacity spending program once the Helsingborg and Rosersberg facilities are fully operational by early 2028",
-    "Under-utilized manufacturing space could ultimately pressure near-term earnings per share over the next three years",
-    "Persistent global semiconductor supply chain volatility could lock up substantial working capital and restrict free cash flow conversion"
-   ],
-   "sec-5": [
-    "MilDef Group AB experienced a sharp profitability recovery in the last two years following the strategic restructuring of underperforming civil operations",
-    null,
-    null,
-    null,
-    "negative cash flow from operating activities of SEK 3.0 million for the full year of 2025",
-    null,
-    "MilDef Group AB exhibits more volatile cash flows than specialized Nordic defense peer Invisio AB, which benefits from more predictable customer payment cycles",
-    "issued a positive profit warning in the third quarter of 2026",
-    "MilDef Group AB achieved record-high organic sales growth of 54% in the third quarter of 2026, driven primarily by the Swedish and German markets",
-    null,
-    "structural gross margin ceiling due to the higher proportion of lower-margin reseller revenues from acquired businesses",
-    "company will face severe idle capacity costs and margin dilution from its doubled physical facility footprint",
-    "could lock up substantial working capital and constrain MilDef Group AB's free cash flow"
-   ],
-   "sec-6": [
-    "MilDef Group AB generated exclusively organic sales growth of 54% in the third quarter of 2026, without any contribution from acquisitions",
-    "gross margin of 45.4% in the third quarter of 2026",
-    "negative free cash flow of SEK 112 million in the third quarter of 2026",
-    "record quarterly order intake of SEK 2,091 million in the third quarter of 2026",
-    "MilDef Group AB expanded its backlog by securing a seven-year German framework agreement extension potentially worth EUR 527 million in late 2026",
-    "hardware contract worth approximately SEK 553 million from an unnamed European NATO member country in July 2026",
-    null,
-    "MilDef Group AB announced on October 15, 2026, that preliminary third-quarter sales and earnings would significantly exceed market expectations",
-    "EBITA margins above twenty percent are achievable if sales volumes and the mix develop favorably",
-    "MilDef Group AB successfully managed supply chain volatility by pricing contracts at the time of quoting to absorb component inflation",
-    "High order backlogs and long-term European NATO framework agreements ensure highly predictable revenue streams through 2027",
-    "Delays in national defense procurement budgets could quickly create idle capacity and downward earnings pressure"
-   ],
-   "sec-7": [
-    null,
-    "delivered fifty-four percent organic revenue growth and a record twenty-one point eight percent adjusted EBITA margin",
-    "Secular European rearmament drives a structural expansion in defense budgets rather than a temporary cyclical improvement",
-    "MilDef delivered fifty-four percent organic growth over both the latest three and nine months",
-    null,
-    "demonstrates high pricing power by using open-book contracts to pass component inflation directly to customers",
-    "delivered a record twenty-one point eight percent adjusted EBITA margin in the third quarter of 2026",
-    "earnings per share growth was driven exclusively by organic sales volume rather than dilutive acquisitions",
-    "consensus earnings per share estimates were revised upward following its third- quarter positive profit warning",
-    null,
-    "earnings quality remains exceptionally high, as Q3 growth was entirely organic and free of non-recurring charges",
-    "trades at an undemanding valuation, representing a discount to premium listed peers like Invisio and Saab",
-    "spectacular top-line growth has historically depended heavily on the German acquisition of Roda rather than pure organic volume",
-    "Invisio represents the peer best placed to outperform MilDef over the next twelve months"
-   ],
-   "sec-8": [
-    "Fair Value Range: SEK 258\u2013332",
-    "Fair Value Range: SEK 258\u2013332",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "raised the fair value range to SEK 258 to SEK 332 on November 10, 2026",
-    "raised their adjusted EBITA forecasts by four percent for the 2026 to 2028 fiscal period",
-    null,
-    "Cautious analysts at DNB Carnegie highlight that quarterly delivery timing creates volatility in sales and short-term cash flows",
-    "Analysts Lisj\u00f6 and Brismar at DNB Carnegie raised their fair value to SEK 258\u2013332 on November 10, 2026",
-    "Their core view is driven by the massive EUR 527 million German Bundeswehr framework contract",
-    null,
-    "The core view emphasizes that 65% of 2027 sales are already covered by the backlog",
-    "They argue that a 17.1% EBITA margin indicates excellent operational scalability",
-    "Any failure to execute these complex deliveries represents the main risk to his target",
-    "The consensus fair value range might represent excessive optimism regarding margin scaling under fixed-price contracts"
-   ],
-   "sec-9": [
-    "SEK 5,654 million order backlog will directly expand consolidated net sales over the next eighteen months",
-    "combined a record order backlog with high delivery capacity, improved profitability and an organization",
-    "Successful delivery of these active programs is more than eighty percent likely",
-    "Delays in customer manufacturing schedules represent the primary pathway where scheduled deliveries could slide into later years",
-    "estimated to drive fifteen percentage points of EPS growth",
-    "our investments in increased capacity are yielding clear results and it also confirms the operational leverage",
-    "medium plausibility rating of fifty to eighty percent for immediate earnings conversion due to long defense product lead times",
-    "faces elevated operational overheads if defense procurement cycles stall and create underutilized facility space",
-    "projected to drive twelve percentage points of EPS growth over the next eighteen months",
-    null,
-    "MilDef Group AB's mix shift achieves a medium plausibility rating because software sales remain highly irregular and contract-dependent",
-    "vulnerable to lumpy revenue recognition because software contracts are typically tied to specific platform milestones",
-    "estimated to drive ten percentage points of EPS growth over the midterm",
-    null,
-    "MilDef Group AB's synergy realization carries a medium plausibility rating because combining different technical sales structures takes considerable time",
-    "could face headwinds if roda's lower-margin product distribution business continues to dominate the sales mix",
-    "estimated to drive eight percentage points of EPS growth by lowering interest expenses on outstanding debt",
-    null,
-    "MilDef Group AB has a medium plausibility rating of fifty to eighty percent for working capital reduction because supply chain lead times remain volatile",
-    "Ongoing component shortages would force the company to maintain elevated buffer stock levels, locking up substantial operational cash",
-    null,
-    "MilDef Group AB faces structural trade-offs because rapid backlog delivery initially prevents the reduction of net working capital",
-    "low combined probability of around thirty percent that all five positive earnings drivers will succeed simultaneously over the next eighteen months",
-    "projected earnings expansion could completely derail if European defense ministries defer active procurement programs due to fiscal constraints",
-    "Extreme semiconductor inflation would erode gross profit margins because contractual price caps prevent cost pass-through to state customers under legacy frameworks"
-   ],
-   "sec-10": [
-    "targets annual net sales growth of at least 25% and an operating margin (EBITA) of at least 15% over time",
-    "MilDef Group AB demonstrated excellent execution by repeatedly beating consensus expectations in the first and third quarters of 2026",
-    "Any disruption in Taiwan-based component supplies represents the primary risk to delivery execution schedules",
-    "more than SEK 3.2 billion of the current order book is already scheduled for 2027 deliveries",
-    "Net sales of SEK 630 million in the second quarter of 2026 beat consensus expectations of SEK 597 million",
-    "DNB Carnegie analysts support management's growth story by continuously raising their fair value estimates in late 2026",
-    "MilDef Group AB exhibits substantial operating leverage where small top-line changes heavily impact profitability",
-    "Unrealized exchange losses of SEK 13 million in early 2025 demonstrated how currency moves can pressure short-term margins",
-    "cash flow guidance remains less reliable than its top-line forecasts due to intense inventory build-ups",
-    "MilDef Group AB's financial targets are highly dependent on the pace of national military procurement programs",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "MilDef Group AB's financial targets could prove entirely unachievable if global component lead times deteriorate further"
-   ],
-   "sec-11": [
-    "MilDef Group AB established a highly reliable record of exceeding financial expectations in 2026, driven by improved delivery capacity",
-    "Management completed the shutdown of Handheld's non-defense commercial operations by the second quarter of 2025",
-    "maintained organic growth of 54% in the third quarter of 2026"
-   ]
-  },
-  "paras_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-11": [
-    0,
-    0,
-    0
-   ]
-  },
-  "paras_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    "20% workforce increase in 2025 that created organizational pressure",
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    "reduced its annual net sales by approximately SEK 70 mm",
-    null,
-    null,
-    null,
-    null,
-    "up from SEK 2,055 mm in 2024",
-    null,
-    null,
-    null,
-    "roda's lower-margin reseller business, which recorded a 34% gross margin",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "grow net sales over time by at least 25% per year",
-    null,
-    "temporarily rose to 2.9x in 2025",
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    "call-off order worth EUR 95.4 mm",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "42-day standard deadline",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "EUR 139.6 billion for defense spending in 2027",
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    "consolidated order backlog grew 61% to SEK 5,654 million",
-    null,
-    "compared to 15.7% in the same quarter of 2025",
-    null,
-    "Free cash flow recovered to positive SEK 55 million during the first nine months of 2026",
-    "positive SEK 144.4 million in 2024",
-    null,
-    null,
-    null,
-    "increase from SEK 0.50 in the previous year",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    "rose from 12.5% in 2024 to 13.5% in 2025",
-    null,
-    null,
-    null,
-    "positive SEK 144.4 million in 2024",
-    null,
-    null,
-    "preliminary sales of SEK 825 million significantly exceeded market expectations",
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    "up slightly from 45.0% in the prior year period",
-    "compared with negative SEK 53 million in 2025",
-    "book-to-bill ratio reached an all-time high of two point five times",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    "Earnings per share rose one hundred and fortythree percent to SEK 2.34",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    "raised on 10 November 2026 from SEK 176\u2013224",
-    "raised on 10 November 2026 from SEK 176\u2013224",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "share price of SEK 278.3 reported on December 3, 2026",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "EPS would drop significantly to approximately SEK 3.16",
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Negative free cash flow of SEK 112 million in the third quarter of 2026 occurred despite record-high profitability",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null,
-    null
-   ]
-  },
-  "sections_k": {
-   "sec-1": [
-    null,
-    "apid scaling of the workforce to over 500 employees poses cultural integration risks that could impact operational performance and future earnings",
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    "provided MilDef Group AB with critical DACH market access and a massive multi-year defence framework",
-    "he consolidation of roda computer GmbH in 2025 significantly increased the company's order intake, adding billions in German Bundeswehr contracts",
-    null,
-    null,
-    null,
-    null,
-    "xpanding production capacity and integrating complex European acquisitions introduces execution risks that could dilute margins if demand fluctuates"
-   ],
-   "sec-3": [
-    "ising European military expenditures and large-scale digitalization contracts provide MilDef Group AB with structurally supportive, long-term order visibility",
-    null,
-    null,
-    null,
-    "evere semiconductor volatility and strict allied sourcing mandates pressure supply chain economics and constrain near-term manufacturing margins",
-    "he late-cyclical nature of tactical IT systems leads to volatile quarterly revenues despite highly predictable long-term military budgets",
-    null
-   ],
-   "sec-4": [
-    "rapid net sales expansion and rising adjusted EBITA margins, supported by high forward visibility from a historic order backlog",
-    "levated working capital needs for inventory build-up create temporary free cash flow pressures, despite robust underlying profitability and cash generation",
-    "isciplined capital management successfully reduced net debt leverage below target ceilings, while supporting growing dividend payouts and defensive cyclical resilience",
-    null
-   ],
-   "sec-5": [
-    null,
-    "Tying up substantial capital in inventory and accounts receivable has pressured MilDef's short-term free cash flow",
-    "trong delivery performance driven by capacity investments has enabled MilDef to repeatedly beat market expectations and prompt upward earnings revisions"
-   ],
-   "sec-6": [
-    "ilDef Group AB delivered record sales and profit margins in the third quarter of 2026, driven by high capacity investments and organic expansion",
-    "nprecedented order intake and strategic European framework agreements expanded MilDef's backlog to SEK 5.6 billion, boosting long-term revenue visibility",
-    "reliminary third-quarter results significantly exceeded market expectations, prompting positive broker revisions and confirming a structural defense spending signal"
-   ],
-   "sec-7": [
-    "ilDef Group AB achieved superior earnings momentum in late 2026, ranking in the eighty-third percentile against tactical communications and defense peers",
-    null,
-    "ilDef Group AB\u2019s superior earnings quality and positive consensus revisions support valuation catch- up against premium-priced tactical communications peers"
-   ],
-   "sec-8": [
-    null,
-    "Upward revisions to fair value ranges, reaching SEK 258 to SEK 332 in late 2026"
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    "igh positive correlation among delivery drivers means failure in physical capacity scaling would significantly suppress overall earnings growth"
-   ],
-   "sec-10": [
-    "ilDef Group AB\u2019s long-term financial targets are highly reliable due to robust order backlog coverage and conservative forecasting",
-    null,
-    null,
-    "uffer stock build-ups to secure large deliveries temporarily constrain MilDef's operating cash conversion and free cash flows",
-    null
-   ],
-   "sec-11": [
-    "ilDef Group AB built a strong record of delivering on strategic promises and beating consensus forecasts, supported by conservative guidance",
-    null
-   ]
-  },
-  "sections_top": {
-   "sec-1": [
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-11": [
-    0,
-    0
-   ]
-  },
-  "sections_i": {
-   "sec-1": [
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Board election: Nicolas Hassbjer was elected to MilDef’s board on May 21, 2026, succeeding Jan Andersson who declined re-election.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Board election: Åsa Sundberg was elected to MilDef’s board on May 21, 2026, succeeding Bengt-Arne Molin who declined re-election.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Executive transition: Fredrik Persson was appointed Chief Commercial Officer on December 1, 2026, succeeding himself as Chief Technical Officer.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Strategic board reinforcement: MilDef Group AB reformed its board of directors at the May 2026 Annual General Meeting by electing technology veterans Nicolas Hassbjer and Åsa Sundberg.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Management team expansion: MilDef Group AB expanded its Group Management Team on December 1, 2026, to manage increased operational complexity and support global business focus.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Workforce scaling risks: MilDef Group AB expanded its employee base to over 500 professionals across seven countries in late 2026, representing substantial growth from 479 employees at year-end 2025.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "The rapid scaling follows a 20% workforce increase in 2025 that created organizational pressure.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "incentive program: MilDef Group AB established the cash-based LTIP 2026/2029 on May 21, 2026, to align executive compensation directly with shareholder value.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Compensation is linked to achieving at least 30% adjusted earnings per share growth over three years, with maximum payout at 60% growth.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Furthermore, if the company fails to meet the strict 30% minimum earnings per share growth target, the LTIP 2026/2029 will not pay out, potentially harming executive retention.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Security Strategic alignment: MilDef Group AB shifted its corporate focus entirely toward the highgrowth defence sector in late 2024 to capture surging European military expenditures.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Decisive restructuring: MilDef Group AB initiated a comprehensive shutdown of its Handheld subsidiary's commercial operations in the fourth quarter of 2024.",
+     "c": "red",
+     "s": "i"
+    },
+    {
+     "p": "Management recorded a restructuring reserve of SEK 310 mm in the 2024 year-end accounts to cover write-offs and staff reductions.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Profitable consolidation: MilDef Group AB reduced its annual net sales by approximately SEK 70 mm through the Handheld shutdown, compared to prior consolidated sales levels.",
+     "c": "red",
+     "s": ""
+    },
+    {
+     "p": "The operating result improved by approximately SEK 20 mm per year relative to the un-restructured financial baseline.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "The corporate sales team secured a major SEK 69 mm military contract in the second quarter of 2024 using these newly acquired tactical products.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Such concentrated efforts protect the company from industrial cyclicality and secure higher margins.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Targeted focus: Daniel Ljunggren, the Chief Executive Officer of MilDef Group AB, highlighted the company's strategic focus on April 10, 2026, in the annual report.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Excellent valuation: MilDef Group AB secured the roda computer GmbH transaction at an attractive valuation of approximately six times EBITDA based on 2024 financial results.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Accelerated penetration: MilDef Group AB gained direct access to critical Central European procurement channels through roda's established market presence since 1987.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Sensational momentum: MilDef Group AB expanded its consolidated order backlog to a historically high level of SEK 3,595 mm at year-end 2025, up from SEK 2,055 mm in 2024.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Roda recorded nearly SEK 1.4 bn in standalone order intake during its first ten months under group ownership.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Successful execution of these cross-selling initiatives will directly enhance group profit margins.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Strategic integration: Daniel Ljunggren, Chief Executive Officer, expressed immense optimism regarding the German acquisition during the Q1 2025 earnings call on April 29, 2025.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Unified branding: MilDef Group AB consolidated its international market presence on September 23, 2026, by rebranding roda computer GmbH and Westek Technology Ltd.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Local workforce scaling from 18 to 23 personnel in 2025 supports future production expansion.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "The UK subsidiary prioritised delivering its heavy order backlog for major programs including the Boxer and Challenger 3 armored vehicles.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Temporary dilution: MilDef Group AB experienced a planned drop in its consolidated gross margin to 47% in the second quarter of 2025.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Commercial consolidation: Daniel Ljunggren, the Chief Executive Officer, detailed the corporate brand strategy during the Q3 2026 earnings call on October 22, 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Massive expansion: MilDef Group AB partnered with real estate firm Wihlborgs in April 2026 to expand its headquarters in Helsingborg.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "The project will increase operational floorspace from 6,000 to 10,000 square metres once completed.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "The existing 6,500 square metre facility, which opened in early 2025, is expanding by an additional 7,600 square metres.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Strategic scaling: MilDef Group AB approved a major expansion of its production and systems integration facility in Rosersberg, north of Stockholm, in September 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Improved efficiency: MilDef Group AB achieved record-high quarterly sales of SEK 829 mm in the third quarter of 2026, up 54% organically compared to the prior year, by leveraging these capacity upgrades.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Sustained scaling: Daniel Ljunggren, the Chief Executive Officer, emphasized the necessity of expanding facilities during the Q3 2026 earnings call on October 22, 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Ramping up physical production facilities ensures the group can easily digest major framework agreements like the SEK 1.5 bn Swedish Defence Materiel Administration contract.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Targets Ambitious growth: MilDef Group AB established a long-term corporate target to grow net sales over time by at least 25% per year, including acquisitions.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Rising profitability: MilDef Group AB targets an operating margin (EBITA) over time of at least 15% to demonstrate operational leverage.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Operating leverage subsequently pushed the adjusted EBITA margin to 21.8% in the third quarter of 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Strong cash generation successfully reduced this ratio to 2.0x by the end of 2025, well below the target ceiling.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Optimistic outlook: Daniel Ljunggren, the Chief Executive Officer, expressed high confidence in the company's long-term targets on September 18, 2025, during the Capital Markets Day.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Delays in component procurement or platform integrations by end customers could create idle capacity and harm short-term earnings per share.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "Furthermore, if cross-selling synergies fail to materialise as planned in DACH regions, the high Goodwill and intangible assets could face future impairment charges.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Massive expansion: MilDef Group AB secured a seven-year framework agreement extension with the German Bundeswehr in late 2026 potentially worth up to EUR 527 mm.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Deliveries under this suborder began in late 2026 and are scheduled to continue throughout 2027.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Stalled procurement: MilDef Group AB faced revenue headwinds in its crucial United Kingdom subsidiary during 2025 due to government spending reviews.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Climbing the system integration value chain allows MilDef to command superior pricing power and expand its operating margins.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "125 - Conference This competitive landscape pressures MilDef to accelerate its capacity expansions to defend its market share.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "128 129 & Securities These stringent requirements isolate MilDef from low-cost commercial competitors and secure its long-term pricing power.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "High protection: Incumbent military suppliers maintain a protected position because customer switching costs are extremely high in defense electronics.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "131 132 's long-standing customer relationships are highly secure because of these steep technical friction barriers.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Incumbency moats: Incumbent defense technology suppliers benefit from substantial customer friction that limits supplier replacement.",
+     "c": "green",
+     "s": "iu"
+    },
+    {
+     "p": "Long validation and qualification timelines follow closely at 20% of responses.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "This rapid software iteration threatens traditional hardware models but expands the market for flexible IT systems.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Traditional military contractors must adapt to these compressed technology cycles or risk losing market share.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "140 141 & Co Redburn This hardware-software convergence accelerates the demand for MilDef's secure tactical command and control networks.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "143 144 structural transition directly benefits MilDef's OneCIS software and modular computer architectures.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "This product-led shift increases the addressable market for MilDef's rugged switches, routers, and tactical edge computers.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "This new legislative framework increases the EU-wide procurement thresholds for supplies and services contracts to EUR 2 million.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Procurement reform: The European Union approved the Omnibus V defense package in late 2026 to accelerate military rearmament.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Tighter screening protects established domestic players like MilDef but complicates international merger and acquisition strategies.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "National security concerns drove defense and aerospace to account for 62% of sensitive technology reviews in late 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "These protectionist rules require MilDef to maintain strong local subsidiaries and supply chains to secure regional contracts.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Market fragmentation: Divergent national procurement practices across European Union member states continue to create administrative bottlenecks.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "These strict regulations increase raw material costs but protect long-term national security.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Furthermore, Brussels is offering low-interest loans that mandate a minimum 65% Europeanallied sourcing threshold.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Input bottlenecks: Defense manufacturers face severe production constraints due to a lack of specialized manufacturing inputs.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "These persistent manufacturing bottlenecks limit the rate at which MilDef can translate its massive backlog into realized revenue.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Onboarding friction: Global aerospace and defense original equipment manufacturers face severe workforce constraints as older workers retire.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "This late-cyclical timing means MilDef is just entering the beginning of a multiyear sales ramp-up.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Delayed conversion: Defense budgets translate into realized manufacturing revenues with a significant multi-year time lag.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "This staggered delivery profile dampens near-term revenue spikes but provides highly predictable longterm earnings visibility.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Budget expansion: Germany is leading European defense budget growth by targeting total military expenditures of 3.5% of GDP by 2029.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Germany has also exempted defense spending above 1% of GDP from its constitutional debt brake.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "These fiscal restrictions limit incremental program awards and pressure UK-exposed defense suppliers.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "Persistent inflation: Eurozone headline inflation reached 4% in October, driven by persistent Middle East energy shocks.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "To combat sticky inflation, the European Central Bank raised interest rates in September 2026 to restrictive levels.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "Other side of the story: A peaceful resolution to the conflict in Ukraine or a sudden shift in European political leadership could lead to a rapid deceleration of defense spending.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "Other side of the story: Correlated supply chain shocks and extreme semiconductor inflation could quickly erode MilDef's operating margins.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Margin Trajectory Rapid expansion: MilDef Group AB grew net sales by 70% to SEK 2,045 million in 2025 from SEK 1,201 million in 2024.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "High forward sales visibility is secure because the consolidated order backlog grew 61% to SEK 5,654 million as of September 30, 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Weakening mix: MilDef Group AB experienced a gross margin decline to 45.0% in 2025 from 49.0% in 2024.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Consolidated gross margin recovered slightly to 46.9% during the first nine months of 2026 due to higher growth in software and system integration solutions.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Rising profitability: MilDef Group AB increased its adjusted EBITA margin to 13.5% in 2025 from 12.5% in 2024.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Competitive positioning: MilDef Group AB achieves faster revenue growth than specialized Nordic defense peer Invisio AB, which grew its second-quarter 2026 revenue by 20% year-on-year.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Valuation analysis by Hugo Lisjö of DNB Carnegie on March 10, 2026, shows that larger Nordic defense peers trade at premium multiples due to higher near-term visibility.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "A quarterly free cash flow deficit of SEK 112 million was recorded in the third quarter of 2026 because the group built up inventory ahead of fourth-quarter deliveries.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Trapped capital: MilDef Group AB generated negative operating cash flow of SEK 3.0 million in 2025, down from positive SEK 144.4 million in 2024, due to rapid expansion.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Working capital in relation to net sales improved to 31.2% in late 2026, down from 38.9% in the prior year, indicating better asset efficiency.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Structural differences: MilDef Group AB exhibits higher cash flow volatility than Invisio AB, which enjoys less cyclicality and more predictable customer payment flows.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "High accounts receivable of SEK 514 million at year-end 2025 represented a temporary timing delay, which converted back to cash during early 2026.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Shareholder Returns Controlled leverage: MilDef Group AB increased its interest-bearing net debt to EBITDA leverage ratio to 2.9x in mid-2025 to finance the acquisition of roda computer GmbH.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Strong cash flow and debt amortization successfully reduced the leverage ratio to 2.0x by the end of 2025, falling below the long-term limit of 2.5x.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Consistent returns: MilDef Group AB distributed an annual dividend of SEK 0.75 per share in May 2026, representing an increase from SEK 0.50 in the previous year.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "The cash dividend payment totaled SEK 35.3 million in 2026, which represented 24% of the consolidated net profit for the year.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Specialized peer Invisio AB maintains a strong net cash position that supports both geographic expansion and organic growth investments.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Operating performance in 2023 was pressured by underperforming non- defense operations within the legacy Handheld subsidiary, which was subsequently restructured.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Capacity Scaling Rising overheads: MilDef Group AB expanded operating expenses to SEK 711 million in 2025 from SEK 477 million in 2024.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Third-quarter 2026 operating expenses rose by 21% year-on-year to SEK 215 million, reflecting critical investments in capacity and headcount.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Capacity scaling: MilDef Group AB recorded property, plant, and equipment investments of SEK 28.6 million in 2025, which rose to SEK 40.0 million during the first nine months of 2026.",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "Helsingborg HQ space will grow to 10,000 square meters by late 2027, while the Stockholm integration facility will expand to 14,100 square meters by 2028.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Directing capital toward proprietary intellectual property will enhance longterm gross margins and protect earnings per share.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Streamlining administrative functions across consolidated European business units represents the main scope for margin improvement over the next three years.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Investment rationalization: MilDef Group AB plans to taper its elevated capacity spending program once the Helsingborg and Rosersberg facilities are fully operational by early 2028.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "delay and create idle capacity.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:17": [
+    {
+     "p": "267 - Earnings Calls - Earnings Calls Procurement delays or platform concentration risks inside the key German and British markets might stall project execution.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "High operational leverage from organic volume growth directly supported this margin expansion, boosting earnings per share (EPS) to SEK 2.34 in that quarter.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Operating profit before amortization (EBITA) margins rose from 12.5% in 2024 to 13.5% in 2025, eventually reaching a record 21.8% in the third quarter of 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Eliminating the low-margin Handheld commercial division successfully removed SEK 70 million in annual non-defense sales but added SEK 20 million to annual operating profits.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Non-cash write-offs made up approximately SEK 285 million of the total charge, which resulted in a reported net loss of SEK 249.5 million for the quarter.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Consolidating roda's lower-margin distribution business initially diluted the group gross margin to 45.0% in 2025 compared to 49.0% in 2024.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Deliveries shifted from the second quarter to the third quarter of 2025 created a temporary profit warning but ultimately boosted subsequent quarters.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Volatile cash generation: MilDef Group AB reported negative cash flow from operating activities of SEK 3.0 million for the full year of 2025, compared to positive SEK 144.4 million in 2024.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Strong profitability in early 2026 helped operating cash flow recover to positive SEK 96 million during the first nine months of the year.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Third-quarter 2026 free cash flow fell to negative SEK 112 million as the group rebuilt inventory ahead of subsequent deliveries.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "Cash collection for these late-year shipments occurred primarily in the first quarter of 2026, which supported a positive free cash flow of SEK 159 million in that period.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Less predictable cash: MilDef Group AB exhibits more volatile cash flows than specialized Nordic defense peer Invisio AB, which benefits from more predictable customer payment cycles.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Capacity investments made in prior quarters improved overall operational efficiency and smoothed out historical delivery bottlenecks.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Dynamics Frequent positive surprises: MilDef Group AB issued a positive profit warning in the third quarter of 2026 as preliminary sales of SEK 825 million significantly exceeded market expectations.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Strong organic momentum: MilDef Group AB achieved record-high organic sales growth of 54% in the third quarter of 2026, driven primarily by the Swedish and German markets.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Adjusting revenue recognition targets can influence near-term share performance even when the underlying structural demand remains robust.",
+     "c": "green",
+     "s": "i"
+    },
+    {
+     "p": "Seasonal model adjustments: Financial analysts at DNB Carnegie adjusted their quarterly models in early 2026 to shift projected revenues from the first quarter to the fourth quarter.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Legacy operations achieved organic gross margins of 53.5% in 2025, whereas consolidated gross margins fell to 45.0% due to roda's lower-margin profile.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "operating margin target.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Other side of the story: Persistent global semiconductor market volatility and extended lead times for memory components could lock up substantial working capital and constrain MilDef Group AB's free cash flow.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "Building up buffer stock to guarantee on-time deliveries prevents the company from reaching its target 25% net working capital ratio.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Organic expansion: MilDef Group AB generated exclusively organic sales growth of 54% in the third quarter of 2026, without any contribution from acquisitions.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "The integration of the German subsidiary formerly known as roda computer GmbH was completed in late 2026, which consolidated the single brand platform across Europe.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Rapid profitability: MilDef Group AB delivered a gross margin of 45.4% in the third quarter of 2026, up slightly from 45.0% in the prior year period.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Tight cash: MilDef Group AB reported negative free cash flow of SEK 112 million in the third quarter of 2026, compared with negative SEK 53 million in 2025.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "High sales volumes also expanded accounts receivable to more than SEK 500 million, delaying cash collection.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Explosive bookings: MilDef Group AB secured a record quarterly order intake of SEK 2,091 million in the third quarter of 2026, representing a 130% increase.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "German visibility: MilDef Group AB expanded its backlog by securing a seven-year German framework agreement extension potentially worth EUR 527 million in late 2026.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Deliveries under this initial order began in late 2026 and will continue throughout 2027 to modernize army vehicles.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Massive order: MilDef Group AB secured a hardware contract worth approximately SEK 553 million from an unnamed European NATO member country in July 2026.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Upgrading physical hubs is necessary to execute the historically high backlog and support future earnings.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Aggressive capacity: MilDef Group AB authorized a significant expansion of its production and systems integration facility in Rosersberg in September 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Sales of approximately SEK 825 million and an EBITA margin of 21% surpassed initial consensus models.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Upward revisions to earnings estimates will likely support the share price over the next eighteen months.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Positive consensus: MilDef Group AB received positive feedback from financial analyst Hugo Lisjö of DNB Carnegie on September 4, 2026, regarding its scaling potential.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Successful mitigation: MilDef Group AB successfully managed supply chain volatility by pricing contracts at the time of quoting to absorb component inflation.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "365 366 - Earnings Calls Structural demand: MilDef Group AB's record performance in the third quarter of 2026 represents a structural signal rather than short-term rearmament noise.",
+     "c": "green",
+     "s": "iu"
+    },
+    {
+     "p": "High order backlogs and long-term European NATO framework agreements ensure highly predictable revenue streams through 2027.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "for specialized semiconductors continue to threaten gross margins under fixed-price framework contracts.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Alignment Broad alignment: MilDef Group AB, Invisio AB, Bittium Corporation, W5 Solutions AB, and Saab AB all reported results for the third quarter ended September 30, 2026, while CeoTronics AG reported for the fiscal year ended May 31, 2026.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Superior ranking: MilDef ranks in the eighty-third percentile against its closest peers across four core earnings momentum measures.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Earnings per share rose one hundred and fortythree percent to SEK 2.34, outpacing peers and prompting upward analyst revisions.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Conversely, W5 Solutions faced a sharp delivery reversal due to late design changes and subcontractor delays.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Bittium achieved record growth in its tactical communications segment, while W5 Solutions lagged behind expectations.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "CeoTronics AG exhibits high concentration in Germany, which represents most of its critical communication revenues.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "W5 Solutions struggled with pricing adjustments, which depressed its margin profile during active capacity additions.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Excellent profitability: MilDef delivered a record twenty-one point eight percent adjusted EBITA margin in the third quarter of 2026.",
+     "c": "green",
+     "s": "iu"
+    },
+    {
+     "p": "Invisio reported a seven point nine percent EBIT margin, which was severely diluted by short-term component costs. - Conference 390 CeoTronics achieved a twenty-one percent EBITDA margin, which is highly comparable to Invisio’s historical average.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Accretive growth: MilDef’s latest earnings per share growth was driven exclusively by organic sales volume rather than dilutive acquisitions.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Saab enjoyed positive revisions as its backlog covered eightyfive percent of next year’s sales forecasts.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "W5 Solutions faced severe capital pressure, requiring a directed share issue to fund its inventory accumulation.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "High quality: MilDef’s earnings quality remains exceptionally high, as Q3 growth was entirely organic and free of non-recurring charges.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "405 408 In contrast, Kongsberg Gruppen reported mixed earnings quality due to temporary facility relocation costs and missile division dilution.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "This valuation gap offers substantial upside potential as MilDef converts its historic backlog into realized earnings.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Other side of the story: MilDef’s spectacular top-line growth has historically depended heavily on the German acquisition of Roda rather than pure organic volume.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "The specialized communications company maintains a highly profitable personal headset portfolio and recently secured a massive SEK 450 million framework contract with the Canadian Armed Forces.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Last Change: Fair value range raised on 10 November 2026 from SEK 176–224.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Last Change: Fair value range raised on 10 November 2026 from SEK 176–224.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Latest Note Date: 10 November 2026;",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Last Change: Fair value range raised on 24 July 2026 from SEK 200–250.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Last Change: Fair value range raised on 24 July 2026 from SEK 200–250.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Latest Note Date: 24 July 2026;",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Last Change: Fair value range raised on 17 April 2026 from SEK 176–224.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Last Change: Fair value range raised on 17 April 2026 from SEK 176–224.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Latest Note Date: 17 April 2026;",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Last Change: Fair value range raised on 17 July 2026 from SEK 200–250.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Last Change: Fair value range raised on 24 July 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Latest Note Date: 24 July 2026;",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "Sponsor-supported coverage structures mean there is no official buy, hold, or sell mix from a major consensus aggregator like Bloomberg.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Rising expectations: Analysts at DNB Carnegie raised the fair value range to SEK 258 to SEK 332 on November 10, 2026, compared to a previous range of SEK 200 to SEK 250 in July 2026.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Improved visibility into future revenues has driven the upward target trend over the past 12 months.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Positive revisions: Financial analysts at DNB Carnegie raised their adjusted EBITA forecasts by four percent for the 2026 to 2028 fiscal period on July 17, 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "Demonstrating better cost synergies from the roda computer GmbH acquisition could prompt analysts to eliminate this historical discount.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "The cyclical volatility was visible in the third quarter of 2026 when free cash flow dropped to negative SEK 112 million.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "Adjustments Strategic upgrade: Analysts Lisjö and Brismar at DNB Carnegie raised their fair value to SEK 258–332 on November 10, 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:16": [
+    {
+     "p": "Sensational momentum: Analysts Korsheden and Redin at DNB Carnegie raised the valuation range to SEK 230–285 on July 24, 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "The team focuses heavily on order backlog coverage and 2027 visibility as key re-rating catalysts.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:17": [
+    {
+     "p": "Encouraging execution: Analysts Deijenberg and Wettergren at DNB Carnegie raised their fair value to SEK 194–246 on April 17, 2026.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-8:18": [
+    {
+     "p": "Strengthened visibility: Analyst Jernström at DNB Carnegie raised the fair value range to SEK 230–285 on July 17, 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "The core view emphasizes that 65% of 2027 sales are already covered by the backlog.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:19": [
+    {
+     "p": "They argue that a 17.1% EBITA margin indicates excellent operational scalability.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:20": [
+    {
+     "p": "Record achievements: Analyst Savinovic at DNB Carnegie raised the valuation to SEK 230–285 on July 24, 2026.",
+     "c": "green",
+     "s": "i"
+    },
+    {
+     "p": "He notes that the initial call-off order provides unprecedented revenue security through 2027.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:21": [
+    {
+     "p": "Other side of the story: The consensus fair value range might represent excessive optimism regarding margin scaling under fixed-price contracts.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Securing the delivery of the SEK 1.1 billion German call-off order alone is estimated to drive twenty-five percentage points of EPS growth relative to the prior fiscal year baseline.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Backlogs Massive volume: MilDef Group AB anticipates that delivering the massive SEK 5,654 million order backlog will directly expand consolidated net sales over the next eighteen months compared to SEK 3,507 million in the prior year.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Broker projections for 2027 net sales reflect the strong contract coverage from the German Bundeswehr agreement which provides high mid-term visibility.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Successful delivery of these active programs is more than eighty percent likely because the funding is already legally allocated by state customers and supported by long-term budgets.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "Operational risk: MilDef Group AB remains dependent on physical vehicle availability and platform readiness controlled by third-party defense prime contractors.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Capital expenditures on property, plant, and equipment will rise in the near term but will eventually yield substantial operating leverage as volume scales.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Ambitious scaling: Daniel Ljunggren, Chief Executive Officer, stated on October 22, 2026, that \"our investments in increased capacity are yielding clear results and it also confirms the operational leverage\" in the business model.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Construction timelines schedule these capacity additions to become fully operational between late 2027 and early 2028, aligning with the major German and Swedish deliveries.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Translating this expanded floorspace into net income remains fifty to eighty percent likely because it depends on active customer call-off rates and vehicle delivery timings.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Fixed overheads: MilDef Group AB faces elevated operational overheads if defense procurement cycles stall and create underutilized facility space across its Swedish hubs.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "transition: MilDef Group AB is shifting its sales mix toward high-margin systems integration and software solutions to expand consolidated operating margins.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Value optimization: Daniel Ljunggren, Chief Executive Officer, noted on February 5, 2026, that MilDef Group AB is seeing \"increased software revenue... increased solutions revenues and things like that\" to support gross margins above fifty percent.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Varying plausibility: MilDef Group AB's mix shift achieves a medium plausibility rating because software sales remain highly irregular and contract-dependent.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Lumpy revenues: MilDef Group AB remains vulnerable to lumpy revenue recognition because software contracts are typically tied to specific platform milestones.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Synergy Realization Synergistic growth: MilDef Group AB is pursuing commercial cross-selling synergies following its completed acquisition of German rugged IT provider roda computer GmbH.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Commercial integration: Daniel Ljunggren, Chief Executive Officer, stated on April 29, 2025, that \"the integration project is now ongoing with full force and focusing on commercial synergies\" to drive continental sales.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Our confidence in the integration evidence is high due to the formal rebranding of the subsidiary to MilDef GmbH in late 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Dilutive mix: MilDef Group AB's operating profitability could face headwinds if roda's lower-margin product distribution business continues to dominate the sales mix.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Optimizing the capital structure directly affects the interest expense line and strengthens consolidated free cash flow generation over the next three years.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Broker projections assume that resolving global supply bottlenecks will eventually improve cash conversion back toward historical peer medians.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Moderate plausibility: MilDef Group AB has a medium plausibility rating of fifty to eighty percent for working capital reduction because supply chain lead times remain volatile.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Supply bottlenecks: MilDef Group AB's inventory reduction plans depend entirely on the stabilization of global semiconductor and electronic component markets.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Correlated drivers: MilDef Group AB's primary drivers exhibit strong positive correlation because capacity expansions directly enable the execution of the massive order backlog.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Profit tradeoffs: MilDef Group AB faces structural trade-offs because rapid backlog delivery initially prevents the reduction of net working capital.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "If both the capacity expansion and synergy realization drivers fail together, EPS would drop significantly to approximately SEK 3.16 compared to prior growth estimates.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Other side of the story: MilDef Group AB's projected earnings expansion could completely derail if European defense ministries defer active procurement programs due to fiscal constraints.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Other side of the story: Persistent global supply chain shocks for critical electronic components could restrict MilDef Group AB's ability to complete deliveries on schedule.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Earnings Reliability Ambitious targets: MilDef Group AB targets annual net sales growth of at least 25% and an operating margin (EBITA) of at least 15% over time.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Achieving these goals over the next eighteen months remains highly plausible because the massive SEK 5,654 million backlog provides robust forward revenue visibility.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Consistent delivery: MilDef Group AB demonstrated excellent execution by repeatedly beating consensus expectations in the first and third quarters of 2026.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Any disruption in Taiwan-based component supplies represents the primary risk to delivery execution schedules and could instantly delay projected revenue recognition.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "A delivery slippage of more than ten percent of scheduled backlog orders represents the threshold where forward earnings per share would fall below current consensus expectations.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "High confidence: MilDef Group AB's guidance receives a high reliability rating because more than SEK 3.2 billion of the current order book is already scheduled for 2027 deliveries.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "The largest quarterly beat occurred in the first quarter of 2026 when EBITA of SEK 121.6 million exceeded the prior year baseline of SEK 15.7 million by one hundred and six million kronor.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Net sales of SEK 630 million in the second quarter of 2026 beat consensus expectations of SEK 597 million by five point five percent (calculated).",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Strong backing: DNB Carnegie analysts support management's growth story by continuously raising their fair value estimates in late 2026.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Scenario Analysis Strong sensitivity: MilDef Group AB exhibits substantial operating leverage where small top-line changes heavily impact profitability.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Unrealized exchange losses of SEK 13 million in early 2025 demonstrated how currency moves can pressure short-term margins.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Negative free cash flow of SEK 112 million in the third quarter of 2026 occurred despite record-high profitability.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Delayed publication of the UK Ministry of Defence Investment Plan in 2025 demonstrated how administrative bottlenecks can stall local revenues.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Such operational choices support sustained customer trust and long-term earnings but result in highly volatile quarterly free cash flows.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Backlog delivery rate: The metric is reported quarterly with an expected upward path, while a drop below eighty percent of scheduled deliveries signals execution problems.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Physical capacity expansion: Helsingborg HQ progress is reported quarterly toward ten thousand square meters, while any construction delay beyond late 2027 indicates operational bottlenecks.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Order book book-to-bill: The ratio is reported quarterly with an expected path above one, while falling below one point zero times signals a demand slowdown.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Components lead times: Sourcing lead times are reported quarterly with an expected stable path, while lead times exceeding six months signal supply chain friction.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "below twelve percent of sales signals margin dilution.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "Other side of the story: MilDef Group AB's financial targets could prove entirely unachievable if global component lead times deteriorate further.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "Outstanding financial outperformance: MilDef Group AB established a highly reliable record of exceeding financial expectations in 2026, driven by improved delivery capacity.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Management completed the shutdown of Handheld's non-defense commercial operations by the second quarter of 2025, yielding SEK 20 million in annual operating profit improvements.",
+     "c": "red",
+     "s": "u"
+    },
+    {
+     "p": "Efficient operational scaling: MilDef Group AB delivered major strategic milestones over the last three years, demonstrating strong alignment between executive promises and results.",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "Moreover, persistent semiconductor shortages deferred SEK 120 million in sales from late 2025, which were fully delivered in early 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "If the massive SEK 5,654 million order backlog faces delays from customer vehicle integrations, the company's doubled physical facility footprint will quickly become a fixed cost burden.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Board refreshes in May 2026 and the expansion of the Group Management Team in December 2026 were executed smoothly to manage increased international complexity.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "While specialized peer W5 Solutions AB faced severe delivery reversals in late 2026 due to subcontractor delays, MilDef maintained organic growth of 54% in the third quarter of 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "MilDef Group AB refreshed its board of directors and expanded its Group Management Team in 2026 to manage complex international expansion.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "Rapid scaling of the workforce to over 500 employees poses cultural integration risks that could impact operational performance and future earnings.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-1:2": [
+    {
+     "p": "An earnings-linked cash-based incentive programme aligns executive compensation with a minimum 30% growth target without causing equity dilution.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "MilDef Group AB fully aligned its corporate activities with the defence domain in 2024 by restructuring its Handheld division to secure higher group margins.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Eliminating commercial business lines reduced low-margin revenues but added SEK 20 mm to the company's annual operating profit.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "Acquiring Germany's roda computer GmbH provided MilDef Group AB with critical DACH market access and a massive multi-year defence framework.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "The consolidation of roda computer GmbH in 2025 significantly increased the company's order intake, adding billions in German Bundeswehr contracts.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "Rebranding German and British acquisitions under the single MilDef brand created a unified commercial platform to cross-sell profitable systems integration solutions.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "Substantial capacity investments in Helsingborg and Rosersberg double MilDef's production areas to ensure on-time delivery of historically high order backlogs.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-2:6": [
+    {
+     "p": "Corporate financial targets of 25% annual revenue growth and 15% operating margin guide MilDef's aggressive expansion strategy.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-2:8": [
+    {
+     "p": "Expanding production capacity and integrating complex European acquisitions introduces execution risks that could dilute margins if demand fluctuates.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Rising European military expenditures and large-scale digitalization contracts provide MilDef Group AB with structurally supportive, long-term order visibility.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "Severe semiconductor volatility and strict allied sourcing mandates pressure supply chain economics and constrain near-term manufacturing margins.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "sec-3:5": [
+    {
+     "p": "The late-cyclical nature of tactical IT systems leads to volatile quarterly revenues despite highly predictable long-term military budgets.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-3:6": [
+    {
+     "p": "Structural increases in European defense budgets and persistent inflationary pressures shape MilDef's macroeconomic operating environment.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "MilDef Group AB delivers rapid net sales expansion and rising adjusted EBITA margins, supported by high forward visibility from a historic order backlog.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Elevated working capital needs for inventory build-up create temporary free cash flow pressures, despite robust underlying profitability and cash generation.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "Disciplined capital management successfully reduced net debt leverage below target ceilings, while supporting growing dividend payouts and defensive cyclical resilience.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "High operational and capital spending programs expand physical production facilities to double delivery capacity, paving the way for operating leverage.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "Pronounced seasonality and strategic restructuring of underperforming divisions shaped MilDef’s operating profit trajectory over the last three years.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "Tying up substantial capital in inventory and accounts receivable has pressured MilDef's short-term free cash flow during periods of rapid expansion.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "Strong delivery performance driven by capacity investments has enabled MilDef to repeatedly beat market expectations and prompt upward earnings revisions.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "MilDef Group AB delivered record sales and profit margins in the third quarter of 2026, driven by high capacity investments and organic expansion.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "Unprecedented order intake and strategic European framework agreements expanded MilDef's backlog to SEK 5.6 billion, boosting long-term revenue visibility.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "MilDef Group AB achieved superior earnings momentum in late 2026, ranking in the eighty-third percentile against tactical communications and defense peers.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Strong organic volume execution and flexible pricing terms protect MilDef Group AB’s record operating margins compared to tactical communications peers.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "MilDef Group AB’s superior earnings quality and positive consensus revisions support valuation catch- up against premium-priced tactical communications peers.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Ten named analysts from DNB Carnegie provide commissioned research coverage on MilDef Group AB without assigning traditional buy, hold, or sell ratings.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Upward revisions to fair value ranges, reaching SEK 258 to SEK 332 in late 2026, reflect improved long-term revenue visibility.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "MilDef Group AB's future earnings growth depends on executing its historic order backlog, scaling production capacity, and expanding high-margin software sales.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "Physical production capacity upgrades in Sweden will double manufacturing space to support large- scale tactical IT deliveries.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Shifting the product mix toward customized systems integration and OneCIS software licenses supports consolidated gross margin expansion.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "Optimizing inventory buffer stock and accounts receivable timing is expected to improve free cash flow and reduce interest expenses.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "High positive correlation among delivery drivers means failure in physical capacity scaling would significantly suppress overall earnings growth.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "MilDef Group AB’s long-term financial targets are highly reliable due to robust order backlog coverage and conservative forecasting.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "Financial analysts maintain strong confidence in MilDef’s mid-term targets, supported by substantial military framework contracts across Europe.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "MilDef Group AB exhibits high operating leverage and sensitivity to volume, margins, and currency rate fluctuations.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-10:3": [
+    {
+     "p": "Buffer stock build-ups to secure large deliveries temporarily constrain MilDef's operating cash conversion and free cash flows.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-10:4": [
+    {
+     "p": "Investors must monitor physical capacity milestones, supply chain lead times, and quarterly backlog delivery rates to assess guidance reliability.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "MilDef Group AB built a strong record of delivering on strategic promises and beating consensus forecasts, supported by conservative guidance.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "sec-11:1": [
+    {
+     "p": "Operational delays and inventory build-ups were driven by mixed factors including semiconductor shortages and integration activities rather than execution failures.",
+     "c": "orange",
+     "s": "u"
+    }
    ]
   }
  }

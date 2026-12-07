@@ -1,4 +1,4 @@
-/* dashboard.js: Blind Test copy of the Per-stock Dashboard file (md5 bf1ebd83d0ee6a581d9f1e2ad1e11542), patched by b5_vendor.py. DO NOT EDIT BY HAND. */
+/* dashboard.js: Blind Test copy of the Per-stock Dashboard file (md5 1e4d96f548a8fc1baf4571a3211f2460), patched by b5_vendor.py. DO NOT EDIT BY HAND. */
 /* dashboard.js: the PMS Per-stock Dashboard, version 1 (9-Oct-2026, Systems Architect, session 2).
    Built to Richard's choices of 9-Oct-2026 (decisions D-BB-11 to D-BB-33 in projects/SA - Position Management System/decisions.md):
    Treatment 4 with his seven additions; the Master Dashboard chart with the exit levels; Treatment B for volume under it on one time axis;
@@ -590,7 +590,7 @@
       sw('<svg width="26" height="22"><circle cx="5" cy="11" r="3.2" fill="' + C.industry + '"/><circle cx="13" cy="11" r="3.2" fill="' + C.sector + '"/><circle cx="21" cy="11" r="3.2" fill="' + C.stock + '"/></svg><span><b>Month-end dots</b> in their line\'s colour (' + fmtD(m.me3) + ', ' + fmtD(m.me1) + ', ' + fmtD(m.me0) + ' where shown); point at a dot for its date</span>'),
       t1 ? sw('<svg width="26" height="22"><circle cx="13" cy="11" r="5" fill="#fff" stroke="' + C.entry + '" stroke-width="2"/></svg><span><b>Purple ring:</b> the reading when tranche 1 was bought (' + d(t1.entry_date) + '); ◂ on the left edge when earlier than the time shown</span>') : '',
       sw('<svg width="26" height="22"><rect x="2" y="8" width="22" height="9" fill="rgba(207,34,46,.14)"/><line x1="2" x2="24" y1="8" y2="8" stroke="' + C.red + '" stroke-width="1.3" stroke-dasharray="5 3"/></svg><span><b>Dashed line, red band:</b> the line that sells and the selling zone (grey: information only for this class)</span>'),
-      sw('<svg width="26" height="22"><line x1="2" x2="24" y1="7" y2="7" stroke="' + trCol(1) + '" stroke-width="1.6" stroke-dasharray="3 3"/><line x1="2" x2="24" y1="16" y2="16" stroke="' + trCol(2) + '" stroke-width="1.6" stroke-dasharray="6 4"/></svg><span><b>Share price chart:</b> short dashes, each tranche\'s 30% level (30% below its highest close since bought); long dashes, a tranche\'s stop-loss; each in its tranche\'s colour, as on item 1, and in alternating dashes of each colour where tranches share a line</span>')
+      sw('<svg width="26" height="22"><line x1="2" x2="24" y1="7" y2="7" stroke="' + trCol(1) + '" stroke-width="1.6" stroke-dasharray="3 3"/>' + (m.partA ? '' : '<line x1="2" x2="24" y1="16" y2="16" stroke="' + trCol(2) + '" stroke-width="1.6" stroke-dasharray="6 4"/>') + '</svg><span><b>Share price chart:</b> short dashes, each tranche\'s 30% level (30% below its highest close since bought); ' + (m.partA ? '' : 'long dashes, a tranche\'s stop-loss; ') + 'each in its tranche\'s colour, as on item 1, and in alternating dashes of each colour where tranches share a line</span>')
     ].join('');
   }
 
@@ -1215,7 +1215,7 @@
     var sw = function (svg, t) { return '<span class="lk">' + svg + '<span>' + t + '</span></span>'; };
     return [sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.stock + '" stroke-width="2"/></svg>', 'Stock RS'), sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.sector + '" stroke-width="2"/></svg>', 'Sector RS'), sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.industry + '" stroke-width="2"/></svg>', 'Industry RS'),
       sw('<svg width="12" height="14"><circle cx="6" cy="7" r="3.4" fill="#57606a"/></svg>', 'a month-end reading'),
-      sw(ln(C.stock), '<b>70</b>: Stock RS below it sells, with Sector RS below 50'), sw(ln(C.sector), '<b>50</b>: Sector RS below it sells, with Stock RS below 70; SS Sales or SS PT Net Upgrade Breadth below zero AND Stock RS below it sells'), sw(ln(C.industry), '<b>30</b>: Industry RS below it sells (shaded)')].join('');
+      sw(ln(C.stock), m.partA ? '<b>70</b>: Stock RS below it, with Sector RS below 50, at the month-end: Sell Criterion 1' : '<b>70</b>: Stock RS below it sells, with Sector RS below 50'), sw(ln(C.sector), m.partA ? '<b>50</b>: Sector RS below it, with Stock RS below 70: Sell Criterion 1; Stock RS below it, with SS Sales or SS PT Net Upgrade Breadth below zero: Sell Criterion 2' : '<b>50</b>: Sector RS below it sells, with Stock RS below 70; SS Sales or SS PT Net Upgrade Breadth below zero AND Stock RS below it sells'), sw(ln(C.industry), m.partA ? '<b>30</b>: Industry RS, information (the old test is retired)' : '<b>30</b>: Industry RS below it sells (shaded)')].join('');
   }
   function volumeKey() {
     var sw = function (svg, t) { return '<span class="lk">' + svg + '<span>' + t + '</span></span>'; };
@@ -1341,7 +1341,7 @@
   function drawCloses(svg, F, top, h, CK, cp) {
     var y = function (v) { return top + h - v / 100 * h; }, x0 = F.pad.l, x1 = F.W - F.pad.r;
     tdGrid(svg, F, top, h);
-    (cp || h < 90 ? [0, 50, 100] : [0, 25, 50, 75, 100]).forEach(function (v) { el('line', { x1: x0, x2: x1, y1: y(v), y2: y(v), stroke: v === 50 ? '#d8dee4' : C.grid }, svg); txt(svg, x0 - (cp ? 4 : 6), y(v) + (cp ? 3 : 4), v + '%', { 'text-anchor': 'end', 'font-size': cp ? 9 : 10.5, fill: C.ink2 }); });
+    (h < 22 ? [50] : h < 34 ? [0, 100] : cp || h < 90 ? [0, 50, 100] : [0, 25, 50, 75, 100]).forEach(function (v) { el('line', { x1: x0, x2: x1, y1: y(v), y2: y(v), stroke: v === 50 ? '#d8dee4' : C.grid }, svg); txt(svg, x0 - (cp ? 4 : 6), y(v) + (cp ? 3 : 4), v + '%', { 'text-anchor': 'end', 'font-size': cp ? 9 : 10.5, fill: C.ink2 }); });
     CLK.forEach(function (k) { if (CLVIS.l3) tdPath(svg, F, CK.S[k[0] + '3'], y, k[3], cp ? 1.1 : 1.5, '5 3', 0.9); });
     CLK.forEach(function (k) { if (CLVIS.l1) tdPath(svg, F, CK.S[k[0] + '1'], y, k[3], cp ? 1.5 : 2.1); });
     el('line', { x1: x0, x2: x1, y1: top + h, y2: top + h, stroke: C.border }, svg);
@@ -1406,7 +1406,7 @@
     tdGrid(svg, F, sTop, sH);
     var nv = net.filter(function (v) { return v != null; }), sMax = Math.max(5, Math.ceil(Math.max.apply(null, nv.map(Math.abs).concat([0])) / 5) * 5), yS = function (v) { return sMid - v / sMax * (sH / 2 - 2); };
     el('line', { x1: x0, x2: x1, y1: sMid, y2: sMid, stroke: C.ink3, 'stroke-width': 0.8 }, svg);
-    txt(svg, x0 - (cp ? 4 : 6), sMid + 3.5, '0', { 'text-anchor': 'end', 'font-size': cp ? 9 : 10, fill: C.ink3 });
+    if (sH >= 34) txt(svg, x0 - (cp ? 4 : 6), sMid + 3.5, '0', { 'text-anchor': 'end', 'font-size': cp ? 9 : 10, fill: C.ink3 });
     [sMax, -sMax].forEach(function (v) { txt(svg, x0 - (cp ? 4 : 6), yS(v) + (v > 0 ? 6 : 1), v > 0 ? '+' + v : '(' + (-v) + ')', { 'text-anchor': 'end', 'font-size': cp ? 8.5 : 9.5, fill: v > 0 ? GREEN : C.red }); });
     for (var i3 = 0; i3 < F.n; i3++) { var v3 = net[i3]; if (v3 == null || v3 === 0) continue; el('rect', { x: F.edge(i3), y: Math.min(sMid, yS(v3)), width: F.bw + 0.4, height: Math.abs(yS(v3) - sMid), fill: v3 > 0 ? 'rgba(26,127,55,0.55)' : 'rgba(207,34,46,0.55)' }, svg); }
     el('line', { x1: x0, x2: x1, y1: sTop + sH, y2: sTop + sH, stroke: C.border }, svg);
@@ -1556,7 +1556,7 @@
     var itC = (lastQ && lastQ.dist25 != null ? [{ t: lastQ.dist25 + ' distribution day' + (lastQ.dist25 === 1 ? '' : 's') + ' now', c: C.red, w: 1.8 }, { t: '6: the warning level', c: C.red, dash: '5 3', w: 1.2 }] : [])
       .concat(uL ? [{ t: 'beneath: up days less down days, ' + uL.u + ' up, ' + uL.n + ' down', c: net[L] >= 0 ? GREEN : C.red, w: 6 }] : []);
     var lastD = null; for (var k3 = n - 1; k3 >= 0; k3--) if (rd[k3] != null) { lastD = k3; break; }
-    var itD = (lastD != null ? [{ t: (rd[lastD] >= 0 ? 'at' : '(' + Math.round(-rd[lastD]) + '%) below') + ' its 52W high now', c: C.rel, w: 1.9 }] : []).concat([{ t: '(25%): the sell line, read at the month-end', c: C.red, dash: '3 2', w: 1.4 }]);
+    var itD = (lastD != null ? [{ t: (rd[lastD] >= 0 ? 'at' : '(' + Math.round(-rd[lastD]) + '%) below') + ' its 52W high now', c: C.rel, w: 1.9 }] : []).concat([{ t: m.partA ? '(25%): the retired old test, information' : '(25%): the sell line, read at the month-end', c: C.red, dash: '3 2', w: 1.4 }]);
     var itE = rangeKey(m, dates, false).items, itF = closesKey(m, dates, false).items.concat(uL ? [{ t: 'bars: up days less down days, last 25 sessions: ' + uL.u + ' up, ' + uL.n + ' down', c: GREEN, w: 6 }] : []);
     var kr = Math.max(keyRows(itA, kx0, kx1), keyRows(itB, kx0, kx1), keyRows(itD, kx0, kx1), keyRows(itE, kx0, kx1), keyRows(itF, kx0, kx1));
     var pT = keyY + (kr - 1) * KEYLH + 9, hP = 170, H = pT + hP + DLB + FOOT + 4;

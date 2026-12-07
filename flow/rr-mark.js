@@ -2,7 +2,7 @@
    (B) the five colours and (C) underlining, bold and italics on the key points; no key or legend). Loaded by every family report page
    (render_family_engine.py template). Acts only on report-bf.html and report-cf.html. Reads master/flow/rr-colours/<ticker>.json
    (scripts/rr_colour.py). Bold: an item's key phrase. Underline: the key phrase of the three items that matter most in the report.
-   Italics: the item's caveat phrase. Colours: the item's background. No word of the report is changed. */
+   Italics: the figure, date or condition behind the key phrase. Colours: the item's background. No word of the report is changed. */
 (function () {
   'use strict';
   var m = /\/memos\/([^\/]+)\/report-(bf|cf)\.html/i.exec(location.pathname); if (!m) return;
@@ -17,16 +17,31 @@
       var t = run.trim().split(/\s+/), nums = t.filter(function (x) { return /^\d+$/.test(x); }).length, lets = t.filter(function (x) { return /^[A-Za-z]$/.test(x); }).length;
       return (nums >= 2 && lets >= 2) || lets >= 4 ? ' ' : run; }); if (v2 !== v) n.nodeValue = v2; });
   }
+  /* a phrase may run across the report's own bold or links (for example "a price deck of <strong>USD 60</strong> per barrel"):
+     match on the text with spaces collapsed, then wrap each text piece the phrase covers */
   function wrap(el, phrase, tag) {
-    if (!phrase) return; var p = phrase.toLowerCase(), w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), n;
-    while ((n = w.nextNode())) { var i = n.nodeValue.toLowerCase().indexOf(p); if (i < 0) continue;
-      var r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + phrase.length); var x = document.createElement(tag); r.surroundContents(x); return x; }
-    return null;
+    if (!phrase) return [];
+    var p = phrase.toLowerCase().replace(/\s+/g, ' ').trim(); if (!p) return [];
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), n, txt = '', map = [];
+    while ((n = w.nextNode())) { var v = n.nodeValue;
+      for (var o = 0; o < v.length; o++) { var ch = v.charAt(o);
+        if (/\s/.test(ch)) { if (!txt.length || txt.charAt(txt.length - 1) === ' ') continue; ch = ' '; }
+        txt += ch.toLowerCase(); map.push([n, o]); } }
+    var i = txt.indexOf(p); if (i < 0) return [];
+    var S = map[i], E = map[i + p.length - 1], segs = [], on = false;
+    w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    while ((n = w.nextNode())) { if (n === S[0]) on = true; if (!on) continue;
+      var s0 = n === S[0] ? S[1] : 0, e0 = n === E[0] ? E[1] + 1 : n.nodeValue.length;
+      if (e0 > s0 && n.nodeValue.slice(s0, e0).trim()) segs.push([n, s0, e0]); if (n === E[0]) break; }
+    var out = [];
+    for (var k = segs.length - 1; k >= 0; k--) { var r = document.createRange(); r.setStart(segs[k][0], segs[k][1]); r.setEnd(segs[k][0], segs[k][2]);
+      var x = document.createElement(tag); r.surroundContents(x); out.unshift(x); }
+    return out;
   }
   function paint(el, c, k, top, it) {
     if (!el || !c || !BG[c]) return;
     el.style.background = BG[c]; el.style.borderRadius = '3px'; el.style.padding = '1px 4px';
-    var b = wrap(el, k, 'b'); if (b && top) b.style.textDecoration = 'underline';
+    var b = wrap(el, k, 'b'); if (top) b.forEach(function (x) { x.style.textDecoration = 'underline'; });
     wrap(el, it, 'i');
   }
   var main = document.querySelector('.shell') || document.body;
@@ -36,7 +51,8 @@
     var st = document.createElement('style'); st.textContent = '.rrm .lead-list li{font-style:normal;font-weight:400}.rrm #sec-exec .finding .ftext{font-weight:400}.rrb .finding u{text-decoration:none}.rrb .finding b u,.rrb .finding u b{text-decoration:underline}'; document.head.appendChild(st);
     document.body.classList.add('rrm');
     var a = function (o, k, j) { return ((o || {})[k] || [])[j]; };
-    [].forEach.call(document.querySelectorAll('#sec-exec .finding .ftext'), function (el, j) {
+    var ex = document.querySelectorAll('#sec-exec .finding .ftext'); if (!ex.length) ex = document.querySelectorAll('#sec-exec p.plain');
+    [].forEach.call(ex, function (el, j) {
       paint(el, (C.exec || [])[j], (C.exec_k || [])[j], (C.exec_top || [])[j], (C.exec_i || [])[j]); });
     [].forEach.call(document.querySelectorAll('section[id^="sec-"]'), function (s) {
       if (s.id === 'sec-exec') return;

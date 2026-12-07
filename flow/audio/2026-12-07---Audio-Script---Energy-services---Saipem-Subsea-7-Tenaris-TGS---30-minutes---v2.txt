@@ -1,0 +1,165 @@
+Audio script, version two. Energy services and engineering contractors: Subsea 7, Saipem, Tenaris and TGS. Written Monday the seventh of December 2026 for Richard, by the Investment Analyst. A little over thirty minutes.
+
+This is the second version. It corrects four points in the first version and adds material the first version left out. The corrections are named where they occur.
+
+The script has six parts. First, the six messages that matter most. Second, how this industry works, told by following one offshore oil project from start to finish. Third, what has changed compared with the past, and how that change shows up in the companies' financial results. Fourth, how investors make money in this Sector and how they lose it. Fifth, the four stocks, one at a time, and their peers. Sixth, the probability of guidance and estimates being raised or cut over the next twelve to eighteen months, with the dates on which you will find out.
+
+One note on sources. Everything here comes from our own files: the Industry and Sector Share Price Drivers note on this Sector from October, the Industry Digest and the Sector Digest, the Triaging A&J Memos on Saipem and Subsea 7 dated the fourth of December, the Triaging A&J Memo on TGS dated the seventh of December, the Early-Stage Assessment memo on Tenaris dated the fourth of November, and the daily calculation on prices of the fourth of December. Where a probability is quoted, it is the memo writer's judgement, not a measured fact. Nothing in this script is a recommendation to trade.
+
+Part one. The six messages that matter most.
+
+Message one. The offshore part of this Sector rests on one idea, and the idea is scarcity. Oil companies have capped their own spending for several years. Because of that, nobody has ordered new deepwater construction ships, new rigs or new seismic vessels. Demand for offshore work has now risen against a fleet that cannot grow. When demand rises and supply cannot respond, the extra demand goes into price.
+
+Message two. Tenaris is a different kind of case from the other three. The first version of this script placed all four companies inside the offshore story. That was too simple. Only about a fifth of Tenaris's revenue is deepwater. Its profit growth in 2027 comes mostly from the price of steel pipe inside the United States, which is held up by a tariff and by distributors rebuilding their stocks. So you are looking at three offshore scarcity cases and one American pipe price case.
+
+Message three. The change has reached the four companies to very different degrees. At Subsea 7 the step-up in earnings has largely been delivered and largely been recognised by the market. At Saipem operating profit has roughly doubled since 2023, and the step-up in earnings per share is still ahead and mostly mechanical. At Tenaris a large rise in American pipe prices is reaching the income statement now. At TGS supply has been cut dramatically, and the demand that would pay for that scarcity has not yet arrived.
+
+Message four. On the question of upgrades, the evidence ranks the four stocks in a clear order: Tenaris first, Subsea 7 second, Saipem third and TGS last. Three separate readings agree on that order. I will give them in part six.
+
+Message five. The memos are cautious on price, and so far that caution has been early. The memos on Saipem and Subsea 7 judge the business case strong and the expected return from today's price close to zero, because they assume the valuation multiple falls back. Our October memo on Subsea 7 made the same judgement at three hundred and twenty-nine kroner. The shares are now three hundred and eighty-one kroner, about sixteen percent higher, and estimates have kept rising. That does not make the caution wrong for the next eighteen months. It does show that in this Sector the shares have kept rising for as long as estimates have kept rising.
+
+Message six. The risk that is most present today is the oil price, and our own house view on it is cautious. Brent crude has fallen from between one hundred and eleven and one hundred and fifteen dollars in October to about ninety dollars. The Assistant Portfolio Manager's note of the twenty-seventh of November says that buying energy at this point buys the end of the reason to own it, unless the conflict with Iran escalates. The level to watch is eighty-five dollars.
+
+Why these messages matter for you. The Investment Approach, Signed Off Dec-26 is offering you these stocks now. Subsea 7 and Saipem have met the Trigger Criteria. Tenaris is at the Late-stage Indicator. TGS is at the Early-stage Indicator. All four are on the Secondary/Backup List. The purpose of this script is that you understand what you would own, why it has been working, and what would tell you it has stopped working.
+
+Part two. How the industry works.
+
+The simplest way to understand the offshore part of this Sector is to follow one deepwater oil field from the decision to the first barrel.
+
+Step one is the decision to look. An oil company wants to know what is under the seabed before it spends money. It buys seismic data, which is a picture of the rock made by towing sound sources and sensors behind a ship. TGS is the company at this step. TGS owns the world's largest library of offshore seismic data, between sixty and seventy percent of all the data that is sold to more than one customer. Since it merged with a rival called PGS in July 2024, it also operates six of the roughly fifteen seismic vessels still active in the world. The economics are unusual. TGS shoots a survey once, largely paid for in advance by oil companies, and then sells the same data again and again. Each repeat sale is almost pure profit. Those repeat sales are called late sales, and they are the number that moves this stock.
+
+Step two is drilling the wells. Every well is lined with steel pipe from top to bottom. The pipe must survive enormous pressure, heat and corrosion, so the best of it is seamless pipe with precision threaded connections. Tenaris is the largest maker, with about forty percent of the premium seamless market. Vallourec of France has about twenty-six percent and Nippon Steel about eighteen. Tenaris's particular strength is a service model called Rig Direct. Instead of selling pipe to a distributor, Tenaris delivers it to the rig as it is needed and manages the customer's inventory. About seventy percent of its sales go this way, and its selling prices sit about a third above the published index as a result. Remember, though, that most of Tenaris's business is onshore, above all with American shale drillers. The offshore project in this story is the smaller part of what Tenaris does.
+
+Step three is connecting the wells. A deepwater well sits on the seabed, often two thousand metres down. It has to be connected to a production vessel on the surface by steel flowlines, flexible risers and control cables. Installing that equipment needs very large specialised ships that can lay rigid pipe in deep water. There are only twenty of these ships in the world, spread across nine operators, and none is being built. Subsea 7 and Saipem are the companies at this step. With an American company called TechnipFMC, they took about sixty-four percent of the awards in this market in 2025. These contractors sell their work as projects, mostly at a fixed price, agreed two to three years before the work is carried out.
+
+That last point is the key to reading their accounts. The price is fixed years ahead and the cost of the fleet is also largely fixed. So the profit margin you see this year reflects prices agreed two or three years ago. Subsea 7's 2027 result will reflect contracts priced in 2024 and 2025, which were excellent years to be selling. Its 2029 result will reflect contracts priced in 2026 and 2027, and those are being negotiated now. When the market tightens, reported margins keep rising for years after new contract prices stop rising. The reverse is also true. When the market weakens, reported margins look healthy for a long time after the damage has been done.
+
+Two more facts complete the picture. First, the customers are a small number of very large oil companies, and Petrobras of Brazil is the one testing the contractors' pricing hardest. A Petrobras director has said the company is being cornered on installation prices, and Petrobras is trying out chartering vessels directly. So Brazil is the place to watch for early signs that pricing power is weakening. Second, the Sector has split in two. Everything linked to offshore oil and gas has been strong. Everything linked to building onshore plant in the Gulf, or to offshore wind, has been weak. So the opportunity is not the Sector label. It is the ownership of scarce offshore capacity.
+
+Part three. What has changed, and how it shows up in the numbers.
+
+I will take the positive forces first, then the negative forces, then the financial results.
+
+There are four positive forces.
+
+The first is demand. Approvals of new deepwater projects are forecast to rise about thirty percent in 2027, to about one hundred and forty-nine billion dollars, which would be the highest since 2013. These projects make money at an oil price between thirty-five and forty-four dollars a barrel. So the projects do not need a high oil price. They need oil companies to keep approving them.
+
+The second is supply. A new pipelay ship would cost between seven hundred and fifty and nine hundred million dollars with half paid as a deposit. In the last cycle it cost less than half of that with a tenth paid up front. Customers are behaving as buyers do in a short market. Some now pay reservation fees for ship time before they have approved their own project. The seismic fleet has shrunk by about three quarters in a decade. In pipe, world capacity for seamless product has been flat since 2018, and Bernstein estimated in September that it was about three percent short of demand, the first shortage since 2013.
+
+The third is consolidation. In seismic, two owners now control about eighty percent of the active fleet. In subsea installation, Saipem and Subsea 7 have agreed to merge on equal terms into a company to be called Saipem7. That would leave three large contractors worldwide and put about forty percent of the world's deepwater pipelay ships under one owner.
+
+The fourth is American trade policy, and it applies to Tenaris. The United States charges a fifty percent tariff on imported steel pipe and has opened anti-dumping cases against several countries. Imports have fallen and distributors are short of stock. The American index price for seamless well pipe rose nine percent in October alone and a further six percent in November. Jefferies puts the rise at about thirty percent for the year to date.
+
+There are five negative forces.
+
+The first is the oil price. I gave the numbers in message six. Goldman Sachs expects Brent to average eighty-eight dollars in 2027 and to ease to seventy-eight dollars by December 2027. At seventy-eight dollars deepwater projects remain profitable. But one broker notes that offshore spending rarely improves when Brent is below the mid eighties, and the first things a cautious oil company defers are the purchases it can defer. Seismic data is the most deferrable purchase of all.
+
+The second is the Strait of Hormuz, which has been largely closed since March. The closure has raised costs and delayed deliveries for anyone working in the Gulf. Saipem has thirty-eight percent of its backlog in the Middle East and has absorbed about one hundred and forty million euros of extra transit cost in 2026. Tenaris has had Gulf shipments postponed. There is an awkward twist here. A reopening would remove those costs, and it would probably also lower the oil price.
+
+The third is that the offshore cycle has a visible plateau. Bernstein expects subsea investment to peak around 2028. Petrobras's spending plan declines after 2028. So the question investors are asking has moved from whether the upturn is real to how long it lasts.
+
+The fourth is the market itself. Our weekly environment reading has been risk-off since late October, with momentum as a style out of favour. In the first week of November the charts of the energy service stocks broke together while their estimates were still rising. Those charts repaired within about four weeks, and Saipem and Subsea 7 are now within two percent of their one-year highs. The daily calculation still labels the wider market as Uptrending. So the two readings disagree, and you should know that these stocks have already had one sharp shake-out this quarter.
+
+The fifth is the price already paid. Saipem's shares are up about one hundred and seventeen percent in twelve months and Subsea 7's about one hundred and five percent.
+
+Now the financial results, because this is where you can see that the change is real.
+
+Subsea 7's operating margin before depreciation was about sixteen percent in 2024, about twenty-one percent in 2025 and is about twenty-four and a half percent in 2026. Its earnings per share roughly doubled in 2026. This is a company that earned almost nothing on its capital between 2019 and 2023.
+
+Saipem lost two point four billion euros in 2021 and needed a rescue rights issue in 2022. Its operating profit before depreciation has since risen from about nine hundred million euros in 2023 to a guided one and three quarter billion in 2026. It now holds net cash before lease liabilities and pays a dividend again.
+
+Tenaris has averaged a margin of about twenty-one percent over a decade, held about twenty percent in each of the last three downturns, and holds three and a half billion dollars of net cash.
+
+TGS is the exception. Its fleet reached a record ninety-four percent utilisation in the second quarter of 2026, and it still produced negative free cash flow in that quarter. In seismic, the supply side has done its work and the demand side has not.
+
+Part four. How investors make money in this Sector, and how they lose it.
+
+There are five lessons.
+
+Lesson one. Own the capacity that cannot be replaced, and check that it really is tight. Scarcity is not uniform. Pipelay ships are full. Wind installation vessels are idle. Always compare utilisation with what the company said it would be.
+
+Lesson two. Watch the leading indicators, because in this Sector the future is visible before it is reported. For the contractors, read the backlog by the year in which the work will be carried out. The awards made during 2027 decide the earnings of 2029 and 2030, and those are the years on which the shares will be valued in eighteen months. For Tenaris, the American pipe price is published monthly, and the company's own selling prices follow it one to two quarters later.
+
+Lesson three. Favour managements that guide low. Fifteen of the eighteen research reports we hold on this Sector describe management as conservative or honest in its guidance. Signed backlog and cautious guidance have turned the better contractors into companies that surprise on the upside.
+
+Lesson four. In a cyclical industry, the valuation multiple usually moves against you at the top. When a cyclical company's earnings are depressed, the market pays a high multiple, because it expects recovery. When earnings are at their peak, the market pays a low multiple, because it expects decline. Tenaris shows this clearly. It traded above twenty times earnings in the years when its earnings were near zero. It traded at six to nine times earnings in 2022 and 2023, when its earnings were at their peak. Offshore service shares fell between sixty and eighty percent from 2014 to 2016, when oil fell and operators cancelled projects.
+
+Lesson five. The shares rise while estimates are still being raised, and that phase can run longer than a valuation model allows. This is the lesson of Subsea 7 since October. The practical signal is therefore the direction and breadth of estimate changes, not the level of earnings. That is a measure the Investment Approach, Signed Off Dec-26 already reads. One caveat on my own evidence. The record of another window states that the back-test of that approach used its rules alone, with no view on valuation. I have not checked the back-test myself.
+
+Part five. The four stocks, and their peers.
+
+Subsea 7 first.
+
+Subsea 7 is the purest owner of the scarce ships. It owns about twenty-nine high specification vessels. The merits are easy to state. The industry structure is as good as contracting gets. Management is the strongest in the group. It raised its 2026 margin guidance twice. It beat its first guidance by eleven to twelve percent two years running. It beat consensus for at least ten quarters in a row. The balance sheet holds net cash. On our dashboard it is the only stock in the Sector with the top grade for sell-side earnings momentum and a strong chart together. If the merger completes, holders receive special dividends worth about five percent of the share price.
+
+What has changed is that all of this is now known. Consensus earnings for 2027 have risen forty-one percent in twelve months. The share price equals the average sell-side target. Revenue grows only about one percent a year from here because the fleet is full.
+
+The real risks are three. The first is duration, which the 2027 awards will settle. The softer evidence sits there: Brazilian tender values have stopped rising, a rival from outside the three large contractors won a Brazilian contract, and one industry expert thinks pricing power has peaked. The second is a contract going wrong, because Subsea 7 carries the overrun on a fixed price. The third is the merger, which swaps a business earning a twenty-five percent margin for half of a group whose other half earned eleven percent.
+
+The memo's probability-weighted return over eighteen months is about minus four percent. The better case, at twenty-five percent probability, is about plus thirty percent. The worse case, also at twenty-five percent, is about minus thirty-five percent.
+
+Saipem second.
+
+Saipem is the same industry with a different story. It owns seventeen construction vessels and its offshore fleet is fully booked for 2026 and 2027. It is also a third onshore plant construction, at a margin of about two percent. The result is that Saipem earns about an eleven percent margin where Subsea 7 earns more than twenty.
+
+The positive case is that the improvement in earnings per share is ahead, and that most of it is mechanical. Three things happen on known dates. The last loss-making legacy contract, a French wind farm, hands over in the first quarter of 2027. The cash cost of chartered ships falls from between six hundred and fifty and seven hundred million euros in 2026 to below four hundred million by 2028. And the Hormuz transit costs should fade. Because these items sit below the operating profit line, a twenty-one percent rise in operating profit before depreciation becomes a rise in earnings per share from about fourteen cents in 2026 to about thirty-six cents in 2028. Consensus earnings for 2028 are up twenty-six percent in twelve months. The dividend yields about four percent and is covered twice by free cash flow.
+
+The real risks are four. In 2026 management cut guidance by eight percent because of the Strait, the first cut after three years of beating guidance. A legal claim of three point eight billion dollars over a Thai refinery contract has no provision against it and no verdict before 2028. The merger needs European approval. And the shares trade at about thirteen and a half times earnings two years ahead, against a two year median of about eight and a half.
+
+On the merger, the facts I could verify are these. The European Commission opened an in-depth review in July 2026 and said it had serious doubts about the effect on competition. It paused its timetable in late August. The Saipem memo expects the decision in January 2027. I found no final decision.
+
+The memo's probability-weighted return over eighteen months is about minus one percent. The better case is about plus twenty-nine percent. The worse case is about minus thirty-seven percent.
+
+Tenaris third.
+
+Tenaris is the highest quality business of the four. It has the largest share, the best balance sheet and a service model its customers find hard to leave. It has beaten consensus earnings in eighteen of the last twenty-one quarters.
+
+The positive case is unusually visible. The American pipe price has risen about thirty percent this year. Tenaris's selling prices follow with a lag of one to two quarters, and management guides only half a year ahead. The memo estimates that about two thirds of the 2027 profit increase is American price, about a fifth is Gulf shipments returning, and the rest is other volume. It expects consensus profit for 2027 to rise seven to ten percent, and the full year dividend to be well above what consensus assumed, a yield of about six percent on the November price. On the twenty-sixth of November, Jefferies called well pipe one of the brightest areas in resources.
+
+The first version of this script understated four risks at Tenaris. First, the tariff cuts both ways. Tenaris imports about twenty-eight percent of the steel for its North American mills and pays the tariff on it, at a cost of about one hundred and forty million dollars a quarter. Second, its raw material costs have risen sharply this year and reach its accounts about two quarters late. Third, its lead over Vallourec has closed. Vallourec matched Tenaris's margin in the second quarter of 2026 and trades at about eight times earnings against thirteen for Tenaris. Fourth, governance favours the controlling shareholder, which owns about two thirds of the company. Only four of ten directors are independent.
+
+The larger risks remain the ones I gave before. If the United States relaxed the tariff, the memo estimates 2027 earnings would fall by between nine and twenty-one percent. And the memo expects earnings to peak in 2027 and to be lower by 2029. It describes the case as front-loaded, with the favourable period running through the February results and the spring.
+
+Two limits on this evidence. The Tenaris memo was written on the morning of the third quarter results on the fourth of November, so those results are not in it, and some of the upgrade it expected may already have happened. It was also written when Brent was above one hundred and five dollars.
+
+TGS fourth.
+
+TGS has the strongest market position of the four and the least proven case. Its library and fleet cannot be rebuilt by anyone. Its vessels are booked into 2027, its backlog is up about fifty percent on a year ago, and management is raising prices for the 2027 season. The major oil companies' reserves have fallen to about nine years of production, which argues that exploration must recover. Goldman Sachs holds the stock on its conviction list with a target of one hundred and eighty kroner against a share price of one hundred and thirty-nine, and argues that oil companies will protect exploration even at sixty dollars.
+
+What is missing is the demand. Exploration is near a low of ten percent of oil companies' spending. The number of separate buyers of seismic work has fallen sixty percent since 2014 as customers merged. Late sales are the first thing a cautious oil company defers, and the company no longer reports them separately. In October management raised its cost base by one hundred million dollars. Consensus already expects earnings per share to rise thirty-nine percent in 2027, and the memo's own forecast is about nine percent below consensus. DNB Carnegie rates the stock a sell with a target of one hundred kroner. So two credible brokers disagree by almost two to one.
+
+The memo's probability-weighted return is about plus two percent, with a wide and balanced range from about plus forty percent to about minus thirty-one percent. TGS is a case about timing a recovery in exploration, and one strong quarter of late sales would change the picture quickly.
+
+A short word on the peers, because they tell you how selective the market is being. Among the offshore names, Odfjell Drilling has every rig contracted to late 2027 and strong estimate momentum, but a weak chart. Aker Solutions' own research report warned of a gap in its work in 2027, although its latest guidance for 2027 was above consensus. Among the pipe makers, Vallourec is cheaper than Tenaris and has caught up on margin, yet on the fourth of December its relative strength was near the bottom of our universe and far more analysts were cutting its sales estimates than raising them. Hunting cut its 2026 guidance by seven percent. Fugro, which depends on offshore wind, and Technip Energies, which builds plant in the Gulf, both score at the bottom on our momentum readings. The market is rewarding only the companies where the price rise is actually arriving in estimates.
+
+Part six. The probability of raises and cuts, and the dates.
+
+First, the three readings that agree on the order.
+
+The first reading is the memo writers' own probabilities, which follow below. The second is the Rater's independent score for scope for upgrades, where fifty is the typical listed European company. Tenaris scores seventy, Subsea 7 sixty-two, Saipem fifty and TGS thirty-one. The third is the daily calculation's measure of how many analysts are raising sales estimates against how many are cutting. On the fourth of December it was strongest at Tenaris, equal at Saipem and Subsea 7, and weakest at TGS, though still positive.
+
+Now the dates, in order.
+
+The sixteenth of December was the European Commission's deadline before it paused its review. Expect news on the merger between now and January.
+
+About the eighth of January 2027, TGS gives its fourth quarter update. Multi-client revenue of three hundred million dollars or more would be the first evidence of the demand turn. The memo puts the chance of consensus 2027 earnings being cut at the February results at forty-five percent, held at thirty percent and raised at twenty-five percent. TGS reports on the eleventh of February.
+
+On the eighteenth of February, Tenaris reports. The memo puts the chance of the outlook for the first half of 2027 being set above the second half of 2026 at about seventy percent, and the chance of a final dividend of a dollar or more at about sixty percent. After August 2027 the memo judges the odds even, and by February 2028 it judges a lower outlook more likely than a higher one. For 2027 as a whole, the memo gives thirty percent to a better outcome than its central case, fifty percent to the central case, and twenty percent to a worse one.
+
+On the second of March, Saipem reports and gives its first guidance for 2027. The memo puts fifty-five percent on guidance in line with consensus, twenty percent on guidance above, and twenty-five percent on guidance more than five percent below. A guide of at least two billion euros of operating profit before depreciation is the number to listen for. The memo adds a warning that fits your style. Saipem's habit is to guide a little below consensus and then beat. The first share price reaction to that kind of guide is often a fall, and the beat comes later.
+
+On the fourth of March, Subsea 7 reports. The memo expects the first 2027 guidance to be set low and then raised. It puts fifty-five percent on 2027 estimates rising over the following eighteen months, thirty percent on no change and fifteen percent on a fall. The size of the likely upgrade is two to five percent on 2027 earnings and nothing yet on 2028.
+
+Throughout, watch three things that cut across all four. Brent against eighty-five dollars. The monthly American pipe price. And whether Petrobras keeps awarding work to the three large contractors.
+
+To close.
+
+The merits of these cases are real and measurable. Offshore supply cannot respond for years, the customers' projects are profitable far below today's oil price, managements guide cautiously, and three of the four balance sheets are strong. The change is visible in reported margins, not only in forecasts. And the market has so far kept paying for it for as long as estimates have risen.
+
+The risks that are present today are also specific. Oil has fallen about twenty percent since October and our own house view on energy is cautious. The offshore cycle has a named plateau around 2028. The Tenaris price gain depends partly on a tariff. And the two contractors' shares have doubled in a year.
+
+The evidence leans most clearly towards further upgrades at Tenaris, then Subsea 7, then Saipem, with TGS the least certain. That is analysis of where the evidence leans. It is not a trade call. Every purchase decision is yours.
+
+Five limits on what I have told you. The third quarter releases of Saipem and Subsea 7 are reflected in consensus but are not in our files. The Tenaris results of the fourth of November are not in our files. The outcome of the merger review is not known. The figure for how full the subsea vessels are rests on a single channel check. And I worked from the memos, the Industry Digest, the Sector Digest and the drivers note. I did not read the summaries of research reports held for each of the four stocks or for their peers.
+
+End of script.

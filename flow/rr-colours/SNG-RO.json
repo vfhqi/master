@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "version": "1.0-2026-12-07",
-  "made": "2026-12-07T10:15:48Z",
+  "version": "1.2-2026-12-07",
+  "made": "2026-12-07T14:21:17Z",
   "what": "Richard's five colours on the summaries of the research reports (scripts/rr_colour.py); a background only"
  },
  "bf": {
@@ -10,7 +10,7 @@
    "orange",
    "lightgreen",
    "yellow",
-   "yellow",
+   "orange",
    "orange",
    null,
    "lightgreen",
@@ -18,21 +18,21 @@
    "orange",
    "yellow",
    "yellow",
-   null,
+   "yellow",
    "lightgreen",
    "yellow",
    "lightgreen",
    "lightgreen",
-   "yellow",
-   "yellow",
+   "orange",
+   "orange",
    "lightgreen",
    "orange"
   ],
   "sections": {
    "sec-1": [
     "yellow",
-    "yellow",
-    "green",
+    "orange",
+    "lightgreen",
     "yellow"
    ],
    "sec-2": [
@@ -42,11 +42,11 @@
     "yellow",
     "yellow",
     "orange",
-    "orange",
+    "yellow",
     "orange"
    ],
    "sec-3": [
-    "orange",
+    "yellow",
     "lightgreen",
     "orange",
     "lightgreen"
@@ -58,16 +58,16 @@
     "yellow"
    ],
    "sec-5": [
-    "orange",
-    null,
-    "orange",
-    "orange"
+    "yellow",
+    "lightgreen",
+    "yellow",
+    "yellow"
    ],
    "sec-6": [
     "yellow",
     "yellow",
     "lightgreen",
-    "lightgreen"
+    null
    ],
    "sec-7": [
     "lightgreen",
@@ -88,14 +88,293 @@
     "lightgreen",
     "lightgreen",
     "yellow",
-    "orange"
+    "yellow"
    ],
    "sec-10": [
     "lightgreen",
+    null,
     "lightgreen",
-    "lightgreen",
-    "lightgreen",
+    null,
     "orange"
+   ]
+  },
+  "exec_k": [
+   "give Romgaz predictable but strictly capped revenues",
+   "power plant currently earns negative EBITDA",
+   "49.99% EBITDA and 38.90% net margins",
+   "EUR 1.5 billion note programme",
+   "forcing payouts down to the 50% floor",
+   "regulated tariff cut to RON 110 contributed to a 9% gas revenue fall",
+   null,
+   "Romgaz holds 52.53% of domestic production",
+   "prolonged regulatory price intervention is the most severe threat to profit capture",
+   "giving large buyers growing bargaining leverage",
+   "primary contractor delays would defer first-gas revenues",
+   "customer-stage consolidation raises buyer bargaining power",
+   "leaving thin evidence on independent signals",
+   "credible adaptation and delivery progress",
+   "awaits first gas in the first half of 2027",
+   "RON 5.8 billion cash covering short-term debt",
+   "largely structural moat",
+   "restrains free cash flow",
+   "accelerating European gas demand decline and electrification could erode its domestic consumer base",
+   "A 52.53% production share, 90.54% storage control and a 49.99% EBITDA margin",
+   "chronic execution delays persist"
+  ],
+  "exec_top": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "exec_i": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "sections_k": {
+   "sec-1": [
+    "highly predictable but strictly capped revenues",
+    "heavily delayed power generation expansion",
+    "expected to double overall output by late 2027",
+    "chronic execution delays on major projects restrain near-term returns"
+   ],
+   "sec-2": [
+    "now transitioning into heavy leverage",
+    "massive capital commitments to offshore developments",
+    null,
+    "exposes earnings to domestic price caps",
+    "actively issuing multi-million euro bonds",
+    "continue to defer anticipated vertical integration returns",
+    "Credit risk concentration remains high",
+    "reduce its payout ratio"
+   ],
+   "sec-3": [
+    "severe macroeconomic headwinds and high inflation",
+    "control nearly the entire domestic gas production",
+    "restrict gas revenue upside",
+    "transform Romania into a net exporter"
+   ],
+   "sec-4": [
+    "retaining a dominant, rising share of national gas profits",
+    "Price regulations restrict supplier pricing power",
+    "major export corridor",
+    "most severe threat to profit capture"
+   ],
+   "sec-5": [
+    "high revenue concentration",
+    "heavily secured by financial guarantees",
+    "structural credit risks",
+    "Pervasive price caps restrict Romgaz's pricing power"
+   ],
+   "sec-6": [
+    "exposing its operating margins to indexed inflation adjustments",
+    "concentrate bargaining power in global engineering majors",
+    "relies on its storage monopoly to manage seasonal demand",
+    null
+   ],
+   "sec-7": [
+    "highly concentrated Romanian gas production oligopoly",
+    "Stable historical supply shares are set to expand offshore",
+    "restrict short-term pricing competition",
+    "customer-stage consolidation reshapes the domestic retail energy market"
+   ],
+   "sec-8": [
+    "Delayed engineering contractor mobilization pushes back domestic power generation",
+    "prevent suppliers from capturing high European hub spot prices",
+    null,
+    null
+   ],
+   "sec-9": [
+    "highly adaptive strategic direction",
+    "Massive capital funding is secured",
+    "ensure that major development projects remain on track",
+    "low balance sheet leverage protect Romgaz",
+    "durable competitive advantage over regional energy peers",
+    "temporarily restrain immediate free cash flows",
+    "primary risks to Romgaz's long-term business quality"
+   ],
+   "sec-10": [
+    "dominant, locked-in position",
+    null,
+    "insulate near-term revenues",
+    null,
+    "significant long-term capital risks"
+   ]
+  },
+  "sections_top": {
+   "sec-1": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-2": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-3": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-4": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-5": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-6": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-7": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-8": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-9": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-10": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sections_i": {
+   "sec-1": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-2": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-3": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-4": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-5": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-6": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-7": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-8": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-9": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-10": [
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   }
  },
@@ -104,13 +383,13 @@
   "sections": {
    "sec-1": [
     "yellow",
-    "lightgreen"
+    null
    ],
    "sec-2": [
     "lightgreen",
     "yellow",
     "yellow",
-    "lightgreen",
+    null,
     null
    ],
    "sec-3": [
@@ -120,7 +399,7 @@
     "orange",
     "yellow",
     null,
-    "orange"
+    "yellow"
    ],
    "sec-4": [
     "yellow",
@@ -132,7 +411,7 @@
    ],
    "sec-5": [
     "lightgreen",
-    "orange",
+    "yellow",
     null,
     "orange"
    ],
@@ -140,7 +419,7 @@
     "lightgreen",
     "lightgreen",
     "yellow",
-    "orange",
+    "yellow",
     "yellow"
    ],
    "sec-7": [
@@ -150,15 +429,15 @@
     "lightgreen"
    ],
    "sec-9": [
-    "green",
+    "lightgreen",
     "yellow",
     "yellow",
     "orange",
     "lightgreen",
-    "orange"
+    "yellow"
    ],
    "sec-10": [
-    "yellow",
+    "lightgreen",
     "yellow",
     "lightgreen",
     "yellow",
@@ -169,6 +448,216 @@
     "yellow",
     "orange",
     "yellow"
+   ]
+  },
+  "sections_k": {
+   "sec-1": [
+    "faces unprecedented transition risks",
+    null
+   ],
+   "sec-2": [
+    "accelerates major capital investments to secure future volume growth",
+    "new operational turnaround risks",
+    "Completing the Iernut power plant remains critical",
+    null,
+    null
+   ],
+   "sec-3": [
+    "heavily constrained by weak industrial performance",
+    null,
+    "significant compliance costs and operational disruptions",
+    "severely compress upstream profit margins",
+    "partially mitigated by high reserve replacement",
+    null,
+    "heighten macroeconomic risk"
+   ],
+   "sec-4": [
+    "unprecedented capital expenditure intensity over the next three years",
+    "Revenue decline is driven by lower domestic gas sales",
+    "Expanded debt issuance has increased leverage liabilities",
+    "strong financial flexibility",
+    "compressing free cash flow before first gas",
+    "Shareholder dividends have been reduced to historical lows"
+   ],
+   "sec-5": [
+    "strong resilience despite declining revenues",
+    "highly sensitive to regulatory price revisions",
+    null,
+    "constrained by a strict regulatory price ceiling"
+   ],
+   "sec-6": [
+    "net profit expanded despite regulatory price cap headwinds",
+    "Exceptionally robust margins",
+    "Onshore gas extraction decline",
+    "constraining corporate cash reserves",
+    "short-term turnaround and integration risks"
+   ],
+   "sec-7": [
+    "ranks behind regional CEE peers",
+    "Exceptionally high gas margins",
+    "flat near-term consensus revision momentum",
+    "Defensive working capital collection cycles"
+   ],
+   "sec-9": [
+    "unprecedented earnings expansion over the next three years",
+    "immediate operating cost headwinds",
+    "Finalizing the modern CCGT plant at Iernut is essential",
+    "Rigid price caps restrict upstream profit optimization",
+    "superior realized pricing",
+    "magnify execution risks"
+   ],
+   "sec-10": [
+    "strong historical reliability",
+    "conservative net income targets due to lower regulated domestic prices",
+    "significant revenue and margin outperformance",
+    "highly sensitive to minor volume and margin fluctuations",
+    null,
+    null
+   ],
+   "sec-11": [
+    "legacy infrastructure delays",
+    "persistent internal operational bottlenecks",
+    "consistent budget outperformance despite weak operational project completion rates"
+   ]
+  },
+  "sections_top": {
+   "sec-1": [
+    0,
+    0
+   ],
+   "sec-2": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-3": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "sec-4": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "sec-5": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-6": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-7": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-9": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-10": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-11": [
+    0,
+    0,
+    0
+   ]
+  },
+  "sections_i": {
+   "sec-1": [
+    null,
+    null
+   ],
+   "sec-2": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-3": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-4": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-5": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-6": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-7": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-9": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-10": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-11": [
+    null,
+    null,
+    null
    ]
   }
  }

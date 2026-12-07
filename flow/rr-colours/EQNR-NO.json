@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "version": "1.0-2026-12-07",
-  "made": "2026-12-07T10:15:48Z",
+  "version": "1.2-2026-12-07",
+  "made": "2026-12-07T14:21:17Z",
   "what": "Richard's five colours on the summaries of the research reports (scripts/rr_colour.py); a background only"
  },
  "bf": {
@@ -11,16 +11,16 @@
    "lightgreen",
    "yellow",
    "lightgreen",
-   "yellow",
+   "lightgreen",
    "orange",
    "orange",
    "yellow",
    "lightgreen",
-   "orange",
    "yellow",
    "yellow",
    "yellow",
    "yellow",
+   null,
    "yellow",
    "orange",
    "yellow",
@@ -35,9 +35,9 @@
     "lightgreen",
     null,
     "lightgreen",
-    "green",
     "lightgreen",
-    "lightgreen"
+    "yellow",
+    null
    ],
    "sec-2": [
     "yellow",
@@ -51,27 +51,27 @@
     "lightgreen"
    ],
    "sec-4": [
-    "green",
+    "lightgreen",
     "lightgreen",
     "yellow"
    ],
    "sec-5": [
     "yellow",
     "yellow",
-    "lightgreen"
+    "yellow"
    ],
    "sec-6": [
+    null,
     "lightgreen",
-    "lightgreen",
-    "green"
+    "lightgreen"
    ],
    "sec-7": [
-    "lightgreen",
+    "yellow",
     "orange",
-    "orange"
+    "yellow"
    ],
    "sec-8": [
-    "orange",
+    "yellow",
     "yellow",
     "yellow"
    ],
@@ -84,6 +84,249 @@
    ],
    "sec-10": [
     "yellow"
+   ]
+  },
+  "exec_k": [
+   "industry-leading upstream carbon intensity of 6.3 kg CO2/boe",
+   "exceptionally low lifting costs of approximately $6/boe",
+   "vital anchor for European energy security",
+   "slashed planned renewables and low-carbon investment by 50%",
+   "ranking in the first quartile of European peers",
+   "approximately $20 billion in cash reserves",
+   "cut its 2026 share buyback program to $1.5 billion from $5.0 billion",
+   "effective reported tax rate of 68.1% in 1Q26",
+   "over 90% of total revenue from high-margin upstream operations",
+   "capturing margin from price volatility through algorithmic optimization",
+   "extreme vulnerability when global LNG capacity expansions depress European spot gas prices",
+   "contracts structured around volatile spot pricing benchmarks",
+   "gradually erodes this advantage",
+   "threatening project cost escalation through premium pricing",
+   null,
+   "record equity production of 2,313 mboe/d",
+   "severe regulatory and permitting risks",
+   "strong operational capabilities and offshore project execution",
+   "highly stable predictable operating environment and licensing regime",
+   "growth in the international upstream portfolio is only sufficient to offset natural declines",
+   "Northern Lights cross-border facility starting operations in 2025",
+   "decided not to proceed with plans to produce blue hydrogen",
+   "rewards companies prioritizing capital discipline and shareholder returns"
+  ],
+  "exec_top": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "exec_i": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "sections_k": {
+   "sec-1": [
+    "highly profitable, state-backed Norwegian Continental Shelf position",
+    null,
+    "offsets upstream oil and gas price cyclicality",
+    "low-cost, low-carbon barrier to entry",
+    "slashes transition-related capital expenditures by $4 billion",
+    null
+   ],
+   "sec-2": [
+    "extreme sensitivity to European gas price fluctuations",
+    "strong balance sheet with $20 billion in cash",
+    "burdened by high tax rates and front-loaded wind capex",
+    "projected to normalize rapidly as commodity prices soften"
+   ],
+   "sec-3": [
+    "heavily dependent on Norwegian pipeline supply",
+    null,
+    "strict capital discipline and return of capital"
+   ],
+   "sec-4": [
+    "unrivalled high-margin upstream volumes",
+    "capture margin from power and gas volatility",
+    "dilute overall returns compared to pure-play upstream"
+   ],
+   "sec-5": [
+    "pricing remains linked to volatile spot benchmarks",
+    "unhedged spot indexing leaves revenues highly exposed",
+    "gradually lower long-term switching costs"
+   ],
+   "sec-6": [
+    null,
+    "78% tax cushion partially insulate upstream capital efficiency",
+    "dominant pipeline market power"
+   ],
+   "sec-7": [
+    "rising cost pressures from consolidations in subsea equipment supply chains",
+    "struggling to establish a profitable independent foothold in offshore wind markets",
+    "threats remain highly elevated"
+   ],
+   "sec-8": [
+    "oligopolistic supplier market that squeezes Equinor's cost flexibility",
+    "extreme volatility from derivative collateral cash requirements",
+    "unhedged spot indexing makes revenues highly volatile"
+   ],
+   "sec-9": [
+    "growing investor skepticism over its long-term strategic coherence",
+    "introduces political interference risks",
+    "remains highly conservative on buyback upgrades",
+    "highly inconsistent capital efficiency",
+    "dilute rapidly due to high Norwegian marginal tax rates"
+   ],
+   "sec-10": [
+    "carbon capture and storage emerges as the most scalable transition vector"
+   ]
+  },
+  "sections_top": {
+   "sec-1": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-3": [
+    0,
+    0,
+    0
+   ],
+   "sec-4": [
+    0,
+    0,
+    0
+   ],
+   "sec-5": [
+    0,
+    0,
+    0
+   ],
+   "sec-6": [
+    0,
+    0,
+    0
+   ],
+   "sec-7": [
+    0,
+    0,
+    0
+   ],
+   "sec-8": [
+    0,
+    0,
+    0
+   ],
+   "sec-9": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-10": [
+    0
+   ]
+  },
+  "sections_i": {
+   "sec-1": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-2": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-3": [
+    null,
+    null,
+    null
+   ],
+   "sec-4": [
+    null,
+    null,
+    null
+   ],
+   "sec-5": [
+    null,
+    null,
+    null
+   ],
+   "sec-6": [
+    null,
+    null,
+    null
+   ],
+   "sec-7": [
+    null,
+    null,
+    null
+   ],
+   "sec-8": [
+    null,
+    null,
+    null
+   ],
+   "sec-9": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-10": [
+    null
    ]
   }
  },
@@ -109,13 +352,13 @@
     null
    ],
    "sec-2": [
-    "yellow",
+    "lightgreen",
     "lightgreen",
     "yellow"
    ],
    "sec-3": [
-    "orange",
     "yellow",
+    "orange",
     "lightgreen",
     "orange",
     "lightgreen",
@@ -124,7 +367,7 @@
     "lightgreen",
     "orange",
     "orange",
-    "orange",
+    "yellow",
     "orange",
     "yellow",
     "yellow"
@@ -153,7 +396,7 @@
     "yellow",
     "orange",
     "yellow",
-    "orange",
+    "yellow",
     "orange",
     "orange",
     "orange"
@@ -169,6 +412,255 @@
    ],
    "sec-11": [
     "yellow"
+   ]
+  },
+  "exec_k": [
+   "increased strategic emphasis on returns and predictability",
+   "dropped its previous target to allocate at least half of investments",
+   "completely self-funded and equity-accounted",
+   "Net debt to capital employed adjusted fell sharply",
+   "reduced its organic capex outlook by USD 4 billion",
+   "beating the company-compiled consensus estimate",
+   "appears heavily sandbagged given 1H26 production expanded 6% year-on-year",
+   "consistently exceeded the conservative $400 million quarterly base target",
+   "progressively dismantled its hard ESG capacity goals",
+   "only 21% overweight ratings recorded",
+   "fundamental disagreement among analysts",
+   "2027e FCF yield is projected at 6.8% vs. a European major average of 11.2%",
+   null
+  ],
+  "exec_top": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "exec_i": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "sections_k": {
+   "sec-1": [
+    "highly experienced and stable",
+    null
+   ],
+   "sec-2": [
+    "pivoted from volume targets to returns",
+    "complete exits from US onshore operations",
+    "regulatory approvals and high-cost environments present headwinds"
+   ],
+   "sec-3": [
+    "declining by 8% to 10% through 2030",
+    "contracting sharply as high power prices erode industrial demand",
+    "strong competitive positioning in European pipeline gas",
+    "escalate competitive intensity and threaten project margins",
+    "establishing early leadership in European industrial decarbonization",
+    null,
+    "rising Norwegian carbon tax of NOK 2,000 per tonne by 2030",
+    "successfully insulates Equinor from severe near-term UK tax penalties",
+    "inflated Empire Wind capex and delayed key offshore wind milestones",
+    "significant overruns at Sn\u00f8hvit Future",
+    "impending post-2027 LNG supply wave threatens structural margins",
+    "rapid 30% share price pullbacks",
+    "highly sensitive to gas swings",
+    "stronger Euro creates a $314 million translation drag"
+   ],
+   "sec-4": [
+    "forward free cash flow yield screens less attractive than peers"
+   ],
+   "sec-5": [
+    "highly cyclical and volatile"
+   ],
+   "sec-6": [
+    "solid second-quarter earnings beat",
+    "shielded the balance sheet from heavy capital distribution outlays",
+    "severe international start-up drags",
+    "operational setbacks at Castberg and Roncador",
+    "structural post-2027 free cash flow erosion",
+    "overwhelmingly maintained at Hold"
+   ],
+   "sec-7": [
+    "middle-tier momentum position relative to European peers",
+    "structurally constrained by Norwegian tax lags"
+   ],
+   "sec-8": [
+    "overwhelmingly cautious on Equinor",
+    "wide dispersion",
+    "bull cases are highly cyclical",
+    "potential value-destructive M&A decisions",
+    "rather than strategic re-rating",
+    "capped by rigid capital allocation frameworks",
+    "international projects merely offset domestic Norwegian Continental Shelf declines",
+    "high vulnerability to rapid de-escalation in Middle East conflicts",
+    "Empire Wind stop-work orders complicate the renewables outlook"
+   ],
+   "sec-9": [
+    "highly geared to unhedged European spot gas exposure",
+    "2030 volume target of 2.3 million boe/d"
+   ],
+   "sec-10": [
+    "unhedged gas exposure introduces outsized cash flow sensitivity",
+    "minor market corrections instantly erode guided distribution buffers",
+    "normalising LNG capacity threatens to compress spot realizations"
+   ],
+   "sec-11": [
+    "consistent upstream volume over-delivery"
+   ]
+  },
+  "sections_top": {
+   "sec-1": [
+    0,
+    0
+   ],
+   "sec-2": [
+    0,
+    0,
+    0
+   ],
+   "sec-3": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-4": [
+    0
+   ],
+   "sec-5": [
+    0
+   ],
+   "sec-6": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-7": [
+    0,
+    0
+   ],
+   "sec-8": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-9": [
+    0,
+    0
+   ],
+   "sec-10": [
+    0,
+    0,
+    0
+   ],
+   "sec-11": [
+    0
+   ]
+  },
+  "sections_i": {
+   "sec-1": [
+    null,
+    null
+   ],
+   "sec-2": [
+    null,
+    null,
+    null
+   ],
+   "sec-3": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-4": [
+    null
+   ],
+   "sec-5": [
+    null
+   ],
+   "sec-6": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-7": [
+    null,
+    null
+   ],
+   "sec-8": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-9": [
+    null,
+    null
+   ],
+   "sec-10": [
+    null,
+    null,
+    null
+   ],
+   "sec-11": [
+    null
    ]
   }
  }

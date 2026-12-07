@@ -1,44 +1,44 @@
 {
  "_meta": {
-  "version": "1.0-2026-12-07",
-  "made": "2026-12-07T10:15:48Z",
+  "version": "1.2-2026-12-07",
+  "made": "2026-12-07T14:21:17Z",
   "what": "Richard's five colours on the summaries of the research reports (scripts/rr_colour.py); a background only"
  },
  "bf": {
   "exec": [
    "green",
-   "green",
    "lightgreen",
-   "green",
-   "yellow",
    "lightgreen",
-   "green",
-   "lightgreen",
-   "green",
-   "green",
    "lightgreen",
    "yellow",
    "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "green",
+   "lightgreen",
+   "yellow",
+   "green",
    "lightgreen",
    "yellow",
    "lightgreen",
    null,
    "lightgreen",
-   "green",
+   "lightgreen",
    null,
-   "green",
+   "lightgreen",
    "lightgreen",
    "lightgreen",
    "yellow",
    "lightgreen",
-   "orange",
+   "yellow",
    "lightgreen",
    "yellow",
-   "green",
    "lightgreen",
    "lightgreen",
    "lightgreen",
-   "green"
+   "lightgreen",
+   "lightgreen"
   ],
   "sections": {
    "sec-1": [
@@ -47,43 +47,43 @@
     "lightgreen",
     "yellow",
     "lightgreen",
-    "green",
     "lightgreen",
+    null,
     "yellow"
    ],
    "sec-2": [
-    "green",
-    "green",
+    "lightgreen",
+    "lightgreen",
     "lightgreen",
     null,
-    "green",
+    "lightgreen",
     "lightgreen",
     "yellow",
     null
    ],
    "sec-3": [
     "lightgreen",
-    "yellow",
-    "green",
-    "green",
-    "green",
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
     "lightgreen"
    ],
    "sec-4": [
     "lightgreen",
-    "green"
+    "lightgreen"
    ],
    "sec-5": [
     "lightgreen",
+    "yellow",
     "lightgreen",
-    "green",
     "yellow",
     "lightgreen",
     "lightgreen"
    ],
    "sec-6": [
     "lightgreen",
-    "green",
+    "lightgreen",
     null,
     "lightgreen",
     "lightgreen",
@@ -92,7 +92,7 @@
    "sec-7": [
     "lightgreen",
     null,
-    null
+    "yellow"
    ],
    "sec-8": [
     "yellow",
@@ -102,51 +102,375 @@
    ],
    "sec-9": [
     "lightgreen",
-    "green"
+    "lightgreen"
    ],
    "sec-10": [
-    "green",
-    "green",
     "lightgreen",
     "lightgreen",
+    "lightgreen",
+    null,
     "lightgreen",
     "lightgreen"
+   ]
+  },
+  "exec_k": [
+   "adjusted EBITDA expanding 36% to $1,480 million",
+   "22.6% EBITDA margin on $5.8 billion revenue",
+   "net cash position of $21 million",
+   "free cash flow of $1.2 billion",
+   "remains temporarily below WACC",
+   "seamless strategic continuity",
+   "raised 2026 adjusted EBITDA margin guidance to approximately 24%",
+   "specialized spoolbase infrastructure restricting client switching",
+   "forming prohibitive entry barriers",
+   "attractive 10-12% FCFE yield",
+   "high-margin deepwater SURF installations",
+   "Brazil accounts for 24% of group revenue",
+   "record backlog of $13.6 billion provides multi-year revenue coverage",
+   "substantial operational leverage during elevated utilisation",
+   "Phase 2 reviews remain outstanding",
+   "tight Tier 1 triopoly",
+   null,
+   "excluding smaller regional competitors",
+   "adding no new rigid pipelay capacity",
+   null,
+   "26.5% EBITDA margin in Q2 2026",
+   "fully integrated SPS and SURF offerings",
+   "maintain exceptionally high utilization",
+   "absorb substantial execution risk",
+   "sanction 6-8 subsea tie-backs annually through 2027",
+   "emerging buyer pushback against consolidated contractor pricing power",
+   "targeting $9 billion in bookings over 2026-2027",
+   "$200 million working capital outflow in H2 2026",
+   "effectively capping competitive fleet expansion",
+   "expand physical tieback range up to four times",
+   "cleared 8.2GW supporting wind demand",
+   "sanctioned projects rarely deferred",
+   "tight global vessel capacity and record backlog protect pricing power"
+  ],
+  "exec_top": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "exec_i": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "sections_k": {
+   "sec-1": [
+    "capture high-margin deepwater SURF contracts",
+    "increases direct awards",
+    "major geographical shift toward Brazil",
+    "creates material execution risks",
+    "substantial operational leverage during periods of elevated vessel utilisation",
+    "protect the group's pricing power and margin expansion",
+    null,
+    "faces prolonged Phase 2 regulatory reviews"
+   ],
+   "sec-2": [
+    "legacy contract roll-off drives sequential margin expansion",
+    "outperforming Saipem's 11.1% margin",
+    "net cash position of $21 million",
+    null,
+    "excellent cash conversion of 1.1x in 2025",
+    "structural working capital improvements",
+    "remains temporarily below the group's WACC of 9.5%",
+    null
+   ],
+   "sec-3": [
+    "tight Tier 1 triopoly",
+    "dominant 60% to 65% global market share",
+    "severe barrier to new entrants",
+    "protect the supply-demand balance for incumbents",
+    "substantial pricing power and extended backlog coverage",
+    "shut out non-integrated players"
+   ],
+   "sec-4": [
+    "favoring consolidated, high-barrier segments",
+    "highly protected, asset-heavy tier"
+   ],
+   "sec-5": [
+    "high-value project sanctioning from supermajors",
+    "Petrobras accounts for over 30% of global subsea backlog",
+    "unprecedented backlog visibility",
+    "transfer execution risk to the group",
+    "structural customer switching costs",
+    "secures sole-sourced deepwater awards"
+   ],
+   "sec-6": [
+    "shields the group from shipyard bottlenecks",
+    "preventing peer capacity additions",
+    null,
+    "mitigate the risk of input inflation",
+    "superior margin leverage",
+    "wage inflation and labor shortages remain the primary supply-side risks"
+   ],
+   "sec-7": [
+    "exclude smaller regional competitors",
+    null,
+    "Downstream integration from equipment manufacturers is led by TechnipFMC"
+   ],
+   "sec-8": [
+    "customer resistance to high pricing is beginning to emerge",
+    "shut out standalone subsea installation players",
+    "cash outflows over the next 18 months",
+    "structurally improving free cash flow conversion"
+   ],
+   "sec-9": [
+    "seamless strategic continuity",
+    "protect pricing power and sustain high utilization"
+   ],
+   "sec-10": [
+    "prevent any meaningful new capacity additions",
+    "unprecedented pricing power",
+    "enabling cost-effective brownfield expansions",
+    null,
+    "massive structural growth optionality",
+    "cementing their long-term paradigm fit"
+   ]
+  },
+  "sections_top": {
+   "sec-1": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-2": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-3": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-4": [
+    0,
+    0
+   ],
+   "sec-5": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-6": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-7": [
+    0,
+    0,
+    0
+   ],
+   "sec-8": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-9": [
+    0,
+    0
+   ],
+   "sec-10": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sections_i": {
+   "sec-1": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-2": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-3": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-4": [
+    null,
+    null
+   ],
+   "sec-5": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-6": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-7": [
+    null,
+    null,
+    null
+   ],
+   "sec-8": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-9": [
+    null,
+    null
+   ],
+   "sec-10": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   }
  },
  "cf": {
   "exec": [
-   "lightgreen",
-   "yellow",
-   "green",
-   "green",
-   "lightgreen",
-   "green",
-   "green",
-   "green",
-   "lightgreen",
-   "yellow",
+   null,
    "yellow",
    "lightgreen",
    "green",
+   "yellow",
+   "lightgreen",
    "green",
    "lightgreen",
    "lightgreen",
-   "green",
-   "green",
-   "green",
-   "green",
-   "green",
+   "yellow",
+   "yellow",
    "lightgreen",
    "green",
    "green",
+   "lightgreen",
+   null,
+   "green",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
    "green",
    null,
    null,
    null,
    null,
    "orange",
-   "orange",
+   null,
    "yellow",
    "yellow"
   ],
@@ -157,7 +481,7 @@
     null,
     "yellow",
     null,
-    "lightgreen"
+    null
    ],
    "sec-2": [
     "lightgreen",
@@ -167,73 +491,436 @@
     "lightgreen"
    ],
    "sec-3": [
-    "green",
+    "lightgreen",
     "yellow",
     "lightgreen",
     "lightgreen",
     "lightgreen",
     null,
-    "orange",
     "yellow",
-    "green",
     "yellow",
-    "green",
+    "lightgreen",
+    null,
+    "lightgreen",
     "lightgreen",
     null,
     null
    ],
    "sec-4": [
-    "green",
-    "green",
-    "green",
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
     "lightgreen",
     "lightgreen"
    ],
    "sec-5": [
-    "green",
-    "green",
+    "lightgreen",
+    "lightgreen",
     "yellow"
    ],
    "sec-6": [
-    "green",
-    "green",
-    "green",
     "lightgreen",
-    "green",
-    "green"
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "lightgreen"
    ],
    "sec-7": [
-    "green",
     "lightgreen",
     null,
+    "yellow",
     "lightgreen",
-    "green",
+    "lightgreen",
     "lightgreen"
    ],
    "sec-8": [
     null,
     "lightgreen",
-    "green",
+    "lightgreen",
     "lightgreen",
     "yellow",
     "yellow"
    ],
    "sec-9": [
     "lightgreen",
-    "green",
-    "green",
+    "lightgreen",
+    "lightgreen",
     "lightgreen"
    ],
    "sec-10": [
     "lightgreen",
-    "green",
+    "lightgreen",
     "lightgreen",
     "yellow",
     "yellow"
    ],
    "sec-11": [
     "lightgreen",
-    "lightgreen"
+    null
+   ]
+  },
+  "exec_k": [
+   null,
+   "Phase 2 reviews continue",
+   "triggering sell-side EBITDA estimate upgrades of 5%",
+   "over 97% revenue coverage of full-year consensus revenues",
+   "Phase 2 antitrust reviews in Europe and Australia remain outstanding",
+   "bookings exceeding $9 billion over the next 24 months",
+   "restricted to twenty vessels across nine operators",
+   "older low-margin subsea contracts being replaced by higher-priced contracts",
+   "major pipeline of wind projects expected to materialize in 2027",
+   "FPSO delays directly defer subsea",
+   "USD 100 million to USD 200 million unfavorable working capital movement",
+   "consistent quarterly cash distributions",
+   "beating Bloomberg consensus estimates by over 7%",
+   "94% increase compared with the prior year period",
+   "strong margin of 26.5% during the quarter",
+   null,
+   "beaten its initial annual EBITDA guidance for two consecutive years",
+   "raised full-year 2026 EBITDA margin guidance twice",
+   "beat EBITDA consensus for ten consecutive quarterly reporting periods",
+   "Record backlog coverage of 93% to 98%",
+   "DNB Carnegie upgraded the stock from Hold to BUY",
+   "45% overweight, 40% equal-weight, and 15% underweight",
+   "continues to trend structurally higher across the cycle",
+   "outpacing TechnipFMC's subsea guidance of 21% to 22%",
+   "Subsea 7 trades at 10-12% free cash flow yields",
+   null,
+   null,
+   null,
+   null,
+   "Petrobras filed a formal appeal with the CADE court",
+   null,
+   "FPSO construction bottlenecks cap offshore activity",
+   "expects a USD 100 million to USD 200 million unfavorable working capital movement"
+  ],
+  "exec_top": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "exec_i": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "sections_k": {
+   "sec-1": [
+    "seamless strategic continuity",
+    null,
+    null,
+    "special cash incentives for current board directors",
+    null,
+    null
+   ],
+   "sec-2": [
+    "support capital discipline",
+    "potential minority alignment risks",
+    "extended Phase 2 reviews in several jurisdictions",
+    "de-risk project execution and secure backlog",
+    "visible dividend income streams"
+   ],
+   "sec-3": [
+    "strong, multi-year expansion",
+    "remain flat at USD 1.2 billion",
+    "extreme sector consolidation among three dominant Tier 1",
+    "supporting strong industry-wide pricing power",
+    "rapidly emerging offshore commercial growth avenue",
+    null,
+    "heightened regulatory scrutiny",
+    "subject to administrative challenges and legal appeals",
+    "total lack of newbuilds",
+    null,
+    "unprecedented backlog visibility",
+    "deepwater breakevens tracking significantly below onshore alternatives",
+    null,
+    null
+   ],
+   "sec-4": [
+    "top-line growth is accelerating above previous estimates",
+    "expanding faster than peer averages",
+    "establishing a net cash position ahead of peers",
+    "tracking at superior levels compared to asset-heavy offshore drilling peers",
+    "reining in capital intensity relative to historical cycle peaks"
+   ],
+   "sec-5": [
+    "revenue growth is accelerating",
+    "legacy low-price contracts roll off",
+    "heavy seasonal fluctuations"
+   ],
+   "sec-6": [
+    "surpassed sell-side consensus across all major operating lines",
+    "lift full-year profit margins",
+    "record profitability and vessel utilization",
+    "without any cost inflation or supply-chain disruptions",
+    "exceptional cash flow generation",
+    "broad rating upgrades and higher price targets"
+   ],
+   "sec-7": [
+    "leads the peer group in fundamental revision momentum",
+    null,
+    "Subsea 7 experiencing seasonal headwinds",
+    "structural cash conversion advantages",
+    "strong pricing power",
+    "sustainable profitability growth"
+   ],
+   "sec-8": [
+    null,
+    "consensus sentiment remains highly constructive",
+    "positive estimate revisions are accelerating",
+    "lifting outer-year projections",
+    "risk dilution from Saipem's non-core segments",
+    "deteriorating wind installation returns"
+   ],
+   "sec-9": [
+    "substantial operational scale and annualized cost synergies",
+    "unprecedented backlog coverage",
+    "secular contract pricing power",
+    "de-risks forward earnings volatility"
+   ],
+   "sec-10": [
+    "consistently beating initial annual targets by double digits",
+    "exceptional revenue visibility",
+    "substantial upside under peak upcycle margins",
+    "bear cases assume severe energy transition constraints",
+    "sensitive to vessel utilization levels"
+   ],
+   "sec-11": [
+    "highly credible execution record",
+    null
+   ]
+  },
+  "sections_top": {
+   "sec-1": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-2": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-3": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-4": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-5": [
+    0,
+    0,
+    0
+   ],
+   "sec-6": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-7": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-8": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-9": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-10": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec-11": [
+    0,
+    0
+   ]
+  },
+  "sections_i": {
+   "sec-1": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-2": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-3": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-4": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-5": [
+    null,
+    null,
+    null
+   ],
+   "sec-6": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-7": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-8": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-9": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-10": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "sec-11": [
+    null,
+    null
    ]
   }
  }

@@ -44,10 +44,39 @@
     var b = wrap(el, k, 'b'); if (top) b.forEach(function (x) { x.style.textDecoration = 'underline'; });
     wrap(el, it, 'i');
   }
+  /* 2.0 (Researcher window, Richard 7-Dec-2026 17:41 and 17:52 UK): marks sit on sentences and terms inside a finding, never on a whole
+     finding. Each mark: p = the item's own words (at most one sentence), c = one of the five colours or null, s = any of b, i, u. Marks may
+     overlap. The report's own underline on every finding is set aside, so an underline is always one of these marks. */
+  function mark(el, L) {
+    if (!el || !L) return;
+    L.forEach(function (x) {
+      wrap(el, x.p, 'span').forEach(function (n) {
+        n.className = 'rrx';
+        if (x.c && BG[x.c]) { n.style.background = BG[x.c]; n.style.borderRadius = '2px'; n.style.padding = '0 1px'; n.style.webkitBoxDecorationBreak = 'clone'; n.style.boxDecorationBreak = 'clone'; }
+        var s = x.s || '';
+        if (s.indexOf('b') >= 0) n.style.fontWeight = '700';
+        if (s.indexOf('i') >= 0) n.style.fontStyle = 'italic';
+        if (s.indexOf('u') >= 0) { n.style.textDecoration = 'underline'; n.style.textDecorationThickness = '1.5px'; n.style.textUnderlineOffset = '2px'; }
+      });
+    });
+  }
+  function markAll(M) {
+    var st = document.createElement('style');
+    st.textContent = '.rrm .lead-list li{font-style:normal;font-weight:400}.rrm .finding .ftext{font-weight:400}.rrm .finding u{text-decoration:none}';
+    document.head.appendChild(st); document.body.classList.add('rrm');
+    var ex = document.querySelectorAll('#sec-exec .finding .ftext'); if (!ex.length) ex = document.querySelectorAll('#sec-exec p.plain');
+    [].forEach.call(ex, function (el, j) { mark(el, M['exec:' + j]); });
+    [].forEach.call(document.querySelectorAll('section[id^="sec-"]'), function (s) {
+      if (s.id === 'sec-exec') return;
+      [].forEach.call(s.querySelectorAll('.lead-list li'), function (li, j) { mark(li, M[s.id + ':' + j]); });
+      [].forEach.call(s.querySelectorAll('.finding .ftext'), function (p, j) { mark(p, M['P-' + s.id + ':' + j]); });
+    });
+  }
   var main = document.querySelector('.shell') || document.body;
   clean(main);
   fetch('/master/flow/rr-colours/' + encodeURIComponent(T) + '.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (D) {
     var C = D && D[K]; if (!C) return;
+    if (C.marks) { markAll(C.marks); return; }   /* 2.0 marks; the 1.x shape below stays readable until every stock is re-marked */
     var st = document.createElement('style'); st.textContent = '.rrm .lead-list li{font-style:normal;font-weight:400}.rrm #sec-exec .finding .ftext{font-weight:400}.rrb .finding u{text-decoration:none}.rrb .finding b u,.rrb .finding u b{text-decoration:underline}'; document.head.appendChild(st);
     document.body.classList.add('rrm');
     var a = function (o, k, j) { return ((o || {})[k] || [])[j]; };

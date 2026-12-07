@@ -1,13 +1,13 @@
 {
   "stamp_version": 1,
-  "data_generated": "2026-12-06 17:17",
+  "data_generated": "2026-12-07 17:35",
   "data_generated_read_from": "index.html",
   "price_source": "yfinance",
-  "filters_generated": "2026-12-06 17:18",
-  "universe_updated": "2026-12-07 17:15",
-  "chart_reference_date": "2026-12-04",
-  "index_bytes": 45317933,
-  "index_mtime_local": "2026-12-07 12:13",
-  "stamped_utc": "2026-12-07 17:24:32Z",
-  "stamped_local": "2026-12-07 17:24:32"
+  "filters_generated": "2026-12-07 17:36",
+  "universe_updated": "2026-12-07 17:32",
+  "chart_reference_date": "2026-12-07",
+  "index_bytes": 45297261,
+  "index_mtime_local": "2026-12-07 17:51",
+  "stamped_utc": "2026-12-07 17:52:05Z",
+  "stamped_local": "2026-12-07 17:52:05"
 }

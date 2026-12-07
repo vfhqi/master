@@ -74,10 +74,12 @@
   }
 
   /* ---------- the dropdowns ---------- */
-  var ORDER = ['live', 'watch', 'interest', 'priority', 'bespoke', 'range', 'pullback_retest', 'exit', 'events', 'ig'];   /* 'pullback_retest': S2 Pullback and Retest (Richard, 12-Nov-2026, D-MD-PBRT-1: in populations.json since then, shown from 26-Nov-2026) */   /* 'bespoke': Bespoke Lists (Richard, 23-Nov-2026, SA - Master Dashboard part 19) */   /* 'priority': Capital Deployment Priority (Richard, 19-Nov-2026, Message 135) */
+  var ORDER = ['system', 'tsteps', 'iclass', 'live', 'watch', 'interest', 'priority', 'bespoke', 'range', 'pullback_retest', 'exit', 'events', 'ig'];   /* 'pullback_retest': S2 Pullback and Retest (Richard, 12-Nov-2026, D-MD-PBRT-1: in populations.json since then, shown from 26-Nov-2026) */   /* 'bespoke': Bespoke Lists (Richard, 23-Nov-2026, SA - Master Dashboard part 19) */   /* 'priority': Capital Deployment Priority (Richard, 19-Nov-2026, Message 135) */
+  /* MD-MC-SYSTEM-2026-12-07: the Investment System's three groups first (Richard 7-Dec 05:28: "not updated to reflect the new lists"); short names in the bar, full name on hover */
+  var SHORT = { system: 'System Lists', tsteps: 'Trade Setups by step', iclass: 'Investment Classification' };
   function selectHTML(g) {
-    return '<select class="f" data-g="' + g.id + '" title="' + esc(g.label) + '"><option value="">' + esc(g.label) + '</option>' +
-      g.options.map(function (o) { return '<option value="' + o.id + '">' + esc(o.label) + ' (' + o.tickers.length + ')</option>'; }).join('') + '</select>';
+    return '<select class="f" data-g="' + g.id + '" title="' + esc(g.label) + '"><option value="">' + esc(SHORT[g.id] || g.label) + '</option>' +
+      g.options.map(function (o) { return '<option value="' + o.id + '" title="' + esc(o.label) + '">' + esc(g.id === 'system' ? o.label.replace('Primary List and Secondary/Backup List combined', 'Primary + Secondary/Backup') : o.label) + ' (' + o.tickers.length + ')</option>'; }).join('') + '</select>';
   }
   function desHTML() {
     var h = '<select class="f" id="f-des" title="Master Dashboard designation"><option value="">Master Dashboard designation</option>';

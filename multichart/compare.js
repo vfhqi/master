@@ -231,6 +231,7 @@
     var stg = s.s.map(function (r, i) { return r && r !== 'None' ? '<span class="sg s' + (i + 1) + '">Stage ' + (i + 1) + ' ' + r + '</span>' : ''; }).join('');
     return '<span class="nm">' + esc(s.n) + '</span><span class="tk">' + esc(t) + '</span>' + calloutHTML(t) +
       '<span class="more">' +
+      (s.sys ? '<span class="pill" style="background:#e6f2ea;color:#1d4f3a;font-weight:700" title="Investment Approach, Signed Off Dec-26">' + esc(s.sys) + '</span>' : '') +   /* AL-2026-12-07 R5 */
       (s.held ? '<span class="pill held" title="' + esc((s.exit && s.exit.kind) || 'Held') + '">Held</span>' : '<span class="pill">Not held</span>') +
       (s.int ? '<span class="pill int">Interest ' + s.int + '</span>' : '') +
       /* MD-PRIORITY-PILL-2026-11-27 (Richard, 27-Nov-2026 14:35: "if the stock has been given a "priority", would that appear next to not held, Interest A, etc.?"): Notion's Capital Deployment Priority */

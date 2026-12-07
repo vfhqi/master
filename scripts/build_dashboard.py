@@ -655,29 +655,35 @@ IMPLEMENTED_TABS = [
 # Source files and patcher: scripts/patch_md_fit_2026_11_11/. Decisions D-MD-FIT-1 onwards in the project.
 # MD-FILTER-ROW-2026-11-16 (SA - Master Dashboard): the shared filter row on the monitoring pages, and the retired
 # pages' redirects (MD-RETIRE-2026-11-16). Display only; one self-contained script and style, loaded after the page script.
-MD_TBD_JS = r"""/* MD-TBD-2026-12-07 (window AL; Richard 7-Dec-2026 06:48 UK #3: "delineate visually to me (e.g. MD) ... (A) keeping something that I have requested
+MD_TBD_JS = r"""/* MD-TBD-2026-12-07 v2 (window AL; Richard 7-Dec-2026 06:48 UK #3: "delineate visually to me (e.g. MD) ... (A) keeping something that I have requested
    for "FYI" ... if it is not obviously linked to the "Investment Approach, Signed Off Dec-26" vs. (B) things related to [it] ... Keep the former in the front end
    displayed to me, but you can note accordingly as "TBD - Possibly Tangential to Investment Approach, Signed Off Dec-26""). Tabs not obviously linked to the
-   Filters, the five Trade Setups, the Trigger Criteria, the Sell Criteria, the memos or the ratings carry a small grey TBD mark (his full words on hover), and the
-   same words sit in one grey line under the tab bar while such a tab is open. Nothing is removed. "Probing Bet" (a retired term) reads "Speculative Bet". */
+   Filters, the five Trade Setups, the Trigger Criteria, the Sell Criteria, the memos or the ratings carry a small grey TBD mark in the menus (a CSS mark, so no
+   page title or label copies it; his full words on hover), and his full words open the tab's page in one grey line. Nothing is removed. "Probing Bet" (a
+   retired term) reads "Speculative Bet". */
 (function () {
   var PHRASE = 'TBD - Possibly Tangential to Investment Approach, Signed Off Dec-26';
   var TBD = ['bp', 'mm99', 'summary', 'stage_1', 'stage_3', 'stage_4', 'neg_pre_indicators', 'post_indicators', 'post_indicators_bull', 'post_indicators_bear',
     'setups_s1pb', 'tests', 'pool_elig', 'ideas_lists', 'lifecycle_phases', 'ig_turning', 'flow_hc', 'flow_proven', 'flow_early', 'flow_inflecting2', 'flow_s1',
     'flow_s3', 'flow_s4', 'flow_s3rf', 'flow_igd', 'combos', 'qual_over_time'];
+  var fix = function (root) { [].forEach.call(root.querySelectorAll('button,h1,h2,h3,th,.md-navc-cur'), function (h) { [].forEach.call(h.childNodes, function (n) {
+    if (n.nodeType === 3 && /Probing Bet/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/Probing Bet/g, 'Speculative Bet'); }); }); };
+  function ensure() {
+    TBD.forEach(function (id) { var c = document.getElementById('tab-' + id); if (!c || c.querySelector('.tbd-line')) return;
+      var l = document.createElement('div'); l.className = 'tbd-line'; l.textContent = PHRASE; c.insertBefore(l, c.firstChild); });
+    fix(document.querySelector('.header') || document.body);
+    if (/Probing Bet/.test(document.title)) document.title = document.title.replace(/Probing Bet/g, 'Speculative Bet');
+  }
   function run() {
-    var nav = document.querySelector('.tab-nav'); if (!nav) return;
     var st = document.createElement('style');
-    st.textContent = '.tbd-chip{display:inline-block;margin-left:4px;padding:0 3px;font-size:8.5px;line-height:12px;font-weight:600;color:#6e7781;border:1px solid #c9ced4;border-radius:3px;background:#f3f4f6;vertical-align:1px}.tab-btn.tab-active .tbd-chip{color:#fff;border-color:rgba(255,255,255,.6);background:transparent}#tbd-line{display:none;font-size:11px;color:#6e7781;margin:2px 0 4px;font-style:italic}';
+    st.textContent = '.tbd-t::after{content:"TBD";display:inline-block;margin-left:5px;padding:0 3px;font-size:8.5px;line-height:12px;font-weight:600;color:#6e7781;border:1px solid #c9ced4;border-radius:3px;background:#f3f4f6;vertical-align:1px}.tab-active.tbd-t::after,.v2-nav-btn.active.tbd-t::after{color:#fff;border-color:rgba(255,255,255,.6);background:transparent}.tbd-line{font-size:11px;color:#6e7781;font-style:italic;margin:2px 0 6px}';
     document.head.appendChild(st);
-    [].forEach.call(document.querySelectorAll('.tab-btn[data-tab]'), function (b) {
-      [].forEach.call(b.childNodes, function (n) { if (n.nodeType === 3 && /Probing Bet/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/Probing Bet/g, 'Speculative Bet'); });
-      if (TBD.indexOf(b.getAttribute('data-tab')) >= 0 && !b.querySelector('.tbd-chip')) { var c = document.createElement('span'); c.className = 'tbd-chip'; c.textContent = 'TBD'; c.title = PHRASE; b.title = (b.title ? b.title + ' | ' : '') + PHRASE; b.appendChild(c); }
+    [].forEach.call(document.querySelectorAll('.tab-btn[data-tab],.v2-nav-btn[data-v2-tab]'), function (b) {
+      var id = b.getAttribute('data-tab') || b.getAttribute('data-v2-tab');
+      if (TBD.indexOf(id) >= 0) { b.classList.add('tbd-t'); b.title = PHRASE; }
     });
-    [].forEach.call(document.querySelectorAll('h1,h2,h3,th'), function (h) { [].forEach.call(h.childNodes, function (n) { if (n.nodeType === 3 && /Probing Bet/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/Probing Bet/g, 'Speculative Bet'); }); });
-    var line = document.createElement('div'); line.id = 'tbd-line'; line.textContent = PHRASE; nav.parentNode.insertBefore(line, nav.nextSibling);
-    var mark = function () { var a = document.querySelector('.tab-btn.tab-active[data-tab]'); line.style.display = (a && TBD.indexOf(a.getAttribute('data-tab')) >= 0) ? 'block' : 'none'; };
-    document.addEventListener('click', function () { setTimeout(mark, 60); }, true); mark();
+    fix(document.body); ensure();
+    document.addEventListener('click', function () { setTimeout(ensure, 400); }, true);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();"""

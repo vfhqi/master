@@ -39,8 +39,8 @@
     return out;
   }
   function paint(el, c, k, top, it) {
-    if (!el || !c || !BG[c]) return;
-    el.style.background = BG[c]; el.style.borderRadius = '3px'; el.style.padding = '1px 4px';
+    if (!el) return;
+    if (c && BG[c]) { el.style.background = BG[c]; el.style.borderRadius = '3px'; el.style.padding = '1px 4px'; }
     var b = wrap(el, k, 'b'); if (top) b.forEach(function (x) { x.style.textDecoration = 'underline'; });
     wrap(el, it, 'i');
   }

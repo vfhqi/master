@@ -1,0 +1,151 @@
+Audio memo. Banks, one of two: the Sector. Written Monday the seventh of December 2026 for Richard, by the Investment Analyst. About thirty minutes.
+
+This is the first of two audio memos on Banks. This one covers the Sector: how a bank makes money, what has changed compared with the past, how investors make and lose money in banks, and which risks are present today. The second audio memo covers the nine banks one at a time, and the dates on which you will learn more about each.
+
+There are two audio memos because nine banks from the Secondary/Backup List are at a Trade Setup step, and nine is too many for one sitting. Some material is repeated across the two on purpose.
+
+This audio memo has four parts, then a short section, then a close. Part one is the six messages that matter most. Part two is how a bank works, told by following one hundred euros from a saver's current account to a shareholder's dividend. Part three is what has changed, and how the change shows in the banks' results. Part four is how investors make money in banks and how they lose it. The short section asks whether bank share prices have been following earnings estimates. Then the close.
+
+One note on sources. The main source is our Value-chain A&J Memo on Banks, published today, with prices and consensus to the close of Friday the fourth of December. I also used the Sector Digest and the Industry Digest, the daily calculation of the Investment Approach, Signed Off Dec-26 on prices of the fourth of December, and our analysis of earnings momentum against share prices, run today. The lists move every day, so the steps I quote are Friday's.
+
+One note on three words. Probable means more likely than not, with the evidence stacked. Plausible means reasonable, on partial evidence. Possible means it cannot be ruled out. Where I use those words, they are the memo writer's judgement and not a measured fact. Nothing in this audio memo is a recommendation to trade.
+
+Part one. The six messages that matter most.
+
+Message one. A bank is a margin business, and the last four years were a transfer from depositors to shareholders. From 2022, central banks raised interest rates from zero. What banks earned on loans rose quickly. What banks paid on deposits rose slowly, because savers did not move their money. The difference went to profit. That one mechanism explains most of the rise in bank earnings, and most of that transfer has now been made.
+
+Message two. The share prices have already paid for that change. The median bank share in our universe rose ninety-five percent in the two years to the fourth of December. The Stoxx Europe 600 rose twenty-nine percent over the same two years. Eight of your nine banks have analyst estimates. Those eight trade between the eighty-third and the ninety-seventh percentile of their own five year valuation range.
+
+Message three. Upgrades have paused. Over the last twelve months, consensus earnings per share for 2027 rose by between twelve and twenty-eight percent at seven of those eight banks. Over the last four weeks, the same figure was flat or slightly lower at seven of the eight. It rose at one bank only, Banca Transilvania.
+
+Message four. The case for a new round of upgrades across the Sector rests on one variable, and that variable is contested. The variable is the policy rate. The European Central Bank and the Swedish Riksbank are raising rates again, which helps banks whose loans reprice faster than their deposits. But the next rate decisions are in doubt, and three other parties have gained the power to claim a share of bank profit. Those parties are depositors, governments and supervisors. Our memo therefore judges a repeated run of upgrades across the whole Sector to be possible, not probable.
+
+Message five. A bank is not one bet on the economy. This is the constructive message. A fair worry about banks is that owning them means guessing at interest rates and politics. The evidence says something more useful. Each of the nine banks has one dominant exposure, and that exposure can be named. For Swedbank and Credito Emiliano it is interest rates. For PKO Bank Polski and Bank Millennium it is a tax cut already in Polish law, and old legal charges that are ending. For Banca Transilvania it is the Romanian state. For Banca Monte dei Paschi di Siena and Raiffeisen Bank International it is an event. For Banco di Desio e della Brianza it is idle capital. For Liechtensteinische Landesbank it is a cost reduction that is already complete. So you can know what you would be relying on at each bank.
+
+Message six. Bank share prices have run well ahead of bank estimates, and banks move by country. For the median bank we could measure, estimates for 2027 rose about eleven percent in a year and the share price rose about forty percent. The rest was a higher valuation multiple. And two banks from the same country move together far more than two banks from different countries. I will come back to both points in the short section near the end.
+
+Why these messages matter for you now. The Investment Approach, Signed Off Dec-26 is offering you nine banks. All nine are on the Secondary/Backup List, and none is on the Primary List. Five are at the Late-stage Indicator and inside the purchase window on Friday's prices. They are Banca Transilvania, PKO Bank Polski, Banco di Desio e della Brianza, Banca Monte dei Paschi di Siena and Raiffeisen Bank International. Four are at the Early-stage Indicator. They are Swedbank, Bank Millennium, Liechtensteinische Landesbank and Credito Emiliano. A Triaging A&J Memo exists for each of the nine, published between the fifth and the seventh of December. The first events that test the Sector case arrive within two weeks. The purpose of this audio memo is that you understand the machine before you read about the nine banks.
+
+Part two. How a bank works.
+
+The simplest way to understand a bank is to follow one hundred euros through it. There are nine steps. At each step I will tell you who holds the pricing power, because that is what decides where the profit goes.
+
+Step one is funding. A saver leaves one hundred euros in a current account at an Italian bank. The account pays no interest. The saver keeps the money there to make payments, not to earn a return. That deposit is the bank's raw material, and the saver's inertia is the bank's most valuable asset. Here is why. When the central bank's rate is two and a half percent and the account pays nothing, the bank earns the whole two and a half percent once the money is lent or invested.
+
+The measure to learn at this step is deposit pass-through. Deposit pass-through is the share of a rate rise that the bank passes on to its depositors. In Italy it has been about one tenth. So when rates rose by one percentage point, Italian depositors received about a tenth of a point and the bank kept the rest. In Romania and Poland the figure is about one half. That single number explains why a rate rise is worth much more to an Italian bank than to a Romanian one.
+
+Step two is lending and the securities book. The bank lends most of the hundred euros to households and companies, and invests the rest in government bonds. Two things matter here. The first is how quickly the rate on each loan resets. A floating rate loan follows the central bank within months, in both directions. A fixed rate loan keeps its rate until it matures. Swedish mortgages are mostly floating, which is why the income of a Swedish bank follows the Riksbank almost at once. The second is that the government bonds tie the bank to its own state. When investors worry about a government's debt, the bonds fall in value and the bank's capital falls with them.
+
+One more point on lending, because it corrects a common belief. Loan growth is worth far less than margin. Our research on mBank of Poland sizes it. Half a percentage point of margin is worth about seven times as much profit as two extra percentage points of loan growth. And growth uses capital that could otherwise be paid out as dividends.
+
+Step three is net interest income. This is the interest earned at step two, less the interest paid at step one. It is the largest line in a bank's accounts. The same figure divided by the bank's interest earning assets is called the net interest margin. It averages about one point six percent for banks in the European Union. At PKO Bank Polski it is about four and a half percent, the widest of the nine.
+
+Four things move net interest income. The first is the policy rate, and how much faster loans reprice than deposits. The second is deposit pass-through, which decides who keeps the benefit. The third is hedging. Many banks invest the money from their cheapest deposits at fixed rates for several years, to smooth their income. A hedge set when rates were low holds income down while rates rise, and then lifts income for years afterwards as it is renewed. Swedbank and Credito Emiliano are described as unhedged. That is why those two banks show the largest sensitivity to rates among the nine. The fourth is the gap between long term and short term rates, because a bank borrows short and lends long. That gap has nearly closed. The German ten year yield is only about fourteen hundredths of a percentage point above the two year yield. A year ago the gap was about seventy-seven hundredths.
+
+There is one subtlety at this step that matters for today. A rate rise from two and a half percent is worth less than a rate rise from zero. At zero, the free deposit earned the bank nothing, so the first rises created a margin where none existed. At two and a half percent, the free deposit already earns a full margin, and each further rise also gives the saver a stronger reason to move. The effect can even be lopsided. Swedbank states that half a percentage point more on rates adds three billion kronor to its annual net interest income. Half a point less removes four point three billion. The loss is larger because a deposit that pays nothing cannot pay less when rates fall.
+
+Step four is fees. The bank also charges for payments, cards and above all for savings products: funds, life insurance and wealth management. Fees need very little capital, because the client's money sits in a fund and not on the bank's balance sheet. Markets value fee income more highly than lending income. Deutsche Bank's figures put lending at seven to nine times earnings, and wealth and asset management at twelve to eighteen times. But there is a catch. When our saver moves the hundred euros from the current account into the bank's own fund, the bank gains a fee and loses its cheapest deposit. Growth in fees and pressure on funding are two sides of one movement.
+
+Step five is costs. A bank's costs are mostly wages, then branches and technology. The measure is the cost to income ratio. It was forty-seven percent at twenty-five large and mid-sized European banks in the third quarter. That ratio improved from 2022 because income rose with rates. It did not improve because banks cut costs. Wage inflation is now running ahead of the cost plans that our research reviewed.
+
+Step six is loan losses. Each quarter the bank charges against profit its estimate of loans that will not be repaid. This charge, divided by total loans, is called the cost of risk. Today it sits at the low point of the cycle. Loans in default are about one point eight percent of all loans at European Union banks. This is the step with the least room to improve and the most room to worsen. PKO Bank Polski shows the point. Its cost of risk in the third quarter was twenty-one hundredths of a percent. Its own strategy assumes seventy to ninety hundredths.
+
+Step seven is tax. The state holds complete pricing power at this step. A government can change a bank's profit after tax by several percentage points in one budget. Italy's draft budget for 2027 raises the tax rate on banks to thirty and a half percent, from twenty-seven and a half, for two years. Brokers size that at roughly four to seven percent of 2027 profit. Romania doubled its tax on bank turnover to four percent. Austria extended its bank levy. Poland is the exception. Polish law lowers the tax rate on banks from thirty percent in 2026 to twenty-six percent in 2027, and to twenty-three percent from 2028.
+
+Step eight is capital. The supervisor decides how much of the profit must stay inside the bank. Banks must fund a minimum share of their assets with shareholders' money. Capital above that minimum is surplus, and only surplus can be paid out. European Union banks held about four percentage points more than they were required to hold in the middle of this year. That surplus funded the dividends and share buy-backs of recent years.
+
+Step nine is distribution. What is left is paid to shareholders or kept for growth. The people who decide are the controlling owner and the supervisor. At most of your nine banks the controlling owner is not an ordinary shareholder. It is the Polish state at PKO Bank Polski. It is the Principality at Liechtensteinische Landesbank. It is two families at Banco di Desio e della Brianza, and a foreign parent bank at Bank Millennium. No dividend on 2026 earnings has yet been declared at any of the nine.
+
+So here is the hundred euros in one sentence. Four parties stand between the saver's deposit and your dividend: the central bank, the depositor, the government and the supervisor. Keep those four in mind, because part three is about what each of them is doing now.
+
+Part three. What has changed, and how it shows in the numbers.
+
+I will take the past first, then the positive forces today, then the negative forces, then the results.
+
+The past is simple to state. Between 2022 and 2025, almost every one of the nine steps moved in the shareholder's favour at the same time. Rates rose from zero. Depositors did not ask for more. Loan losses stayed low. Governments had not yet reacted. Capital built up faster than supervisors required, and it was paid out. The STOXX Europe 600 Banks index rose sixty-seven percent in 2025 alone, its best year since 1987.
+
+There are five positive forces today.
+
+The first is that rates are rising again in the euro area and in Sweden. An energy price shock tied to the conflict in the Middle East pushed inflation up during 2026. The European Central Bank raised its deposit rate twice this year, to two and a half percent. The Riksbank raised to two percent on the fourth of November. This reverses the position of a year ago. Any research in our files that still describes falling rates as the main risk for euro area and Swedish banks is out of date.
+
+The second is that balance sheets are sound. Bad loans are low, capital is well above requirements, and funding is plentiful. The pressure today is on the price of deposits. It is not on their availability.
+
+The third is that profits are at or near records. The twenty-five large and mid-sized banks reported net profit up about fifteen percent in the third quarter.
+
+The fourth is Poland, where the state's share falls by law in 2027, and where the legal charges on old Swiss franc mortgages are running off.
+
+The fifth is that the starting price is a little lower than it was. The median bank share fell about five percent in the three months to the fourth of December. Over the same three months, estimates for 2027 rose between three and nine percent at four of your nine banks. Lower prices with higher estimates is a better starting point than September offered.
+
+There are six negative forces today.
+
+The first is that depositors now ask for a rate. Credito Emiliano's cost of customer funding rose by a tenth of a percentage point in a single quarter. At Banca Monte dei Paschi di Siena, customer funding fell by two point seven billion euros in the third quarter, and the bank borrowed more from other banks to replace it. The advantage at step one is moving back towards the saver.
+
+The second is the flat yield curve I described at step three.
+
+The third is the first sign of a turn in loan losses. Provisions rose at fifteen of the twenty-five large banks in the third quarter, by about sixteen percent on average. To be precise, this is a sign and not a credit cycle. No source in our files reports a cycle of rising bad loans, and Goldman Sachs expects no systemic credit event.
+
+The fourth is governments. Italy, Romania and Austria each raised their take from banks during 2026. The United Kingdom doubles its bank surcharge from January. One of our research notes puts it sharply. Banks have been marked as the first payer in the next fiscal shock.
+
+The fifth is supervisors. The average capital ratio of the twenty-five banks fell from fifteen percent to fourteen and a half percent in a year, and fell at eighteen of the twenty-five. Nordea and Skandinaviska Enskilda Banken paused their share buy-backs while supervisors review their models. The exception among your nine is the three Italian banks, which hold capital far above their requirements.
+
+The sixth is the most important for a holder of the shares. The market has changed how it reads higher bond yields. Between 2022 and 2024, higher yields meant higher margins, and bank shares rose with them. In October 2026, yields rose on worries about French politics and government debt, and the euro area bank index fell about ten percent in a month. Banks were reporting profits above forecasts during that fall. Our reading, which is an inference and not a reported fact, is that higher yields are now read as a risk to governments and to credit. When the variable that used to lift the shares now lowers them, the easy part of the rate cycle is over.
+
+Now the results, because this is where you can test the story.
+
+The first thing the results show is where the latest profit beats came from. They did not come from the core income line. PKO Bank Polski beat because its loan loss provisions were forty-eight percent below consensus. Swedbank's profit was in line only because it released provisions, while its net interest income missed consensus in both the second and the third quarter. Credito Emiliano beat on costs and credit costs, while its net interest income and fees both missed. A beat from low provisions is real money. But it cannot be repeated on demand.
+
+The second thing the results show is that the evidence on net interest income is split. On one side, thirteen of the thirty largest European banks raised their net interest income targets after the second quarter. Credito Emiliano's management moved its own guidance for 2026 from flat to growth of at least five percent within six months. So the rate rises of 2026 did reach income. On the other side, the two most rate sensitive banks of your nine fell short of consensus on that line. Guidance has risen, and delivery against consensus has fallen short.
+
+The third thing is the pause in estimates that I gave you in message three.
+
+Part four. How investors make money in banks, and how they lose it.
+
+There are six lessons.
+
+Lesson one. Know which step of the chain you are being paid for. Before buying any bank, name its dominant exposure in one sentence. If the sentence is about rates, the central bank decides your return. If it is about tax, a parliament decides. If it is about surplus capital, an owner and a supervisor decide. This is the most useful habit in the Sector, and it is why message five matters.
+
+Lesson two. An upgrade needs a surprise. It does not need good news. A favourable fact that is already in the forecasts produces reported growth without upgrades. Poland's tax cut is the clearest example. It is in law, so it is in consensus. PKO Bank Polski's earnings per share are forecast to rise about twenty-eight percent in 2027, and that rise is probable in delivery. But delivering what is already forecast does not raise the forecast. For a share that depends on estimates rising, the question is always what analysts have not yet counted. The cheapest running test is the change in consensus for 2027 over the latest four weeks.
+
+Lesson three. Read the quality of a beat. A beat that comes from net interest income says something about next year. A beat that comes from low provisions says much less. Also treat guidance with care. Our research found guidance set cautiously low at eight of eleven banks reviewed. So a beat against guidance carries little information. What moves the shares is whether consensus already sits above the guidance.
+
+Lesson four. Count surplus capital only where somebody will release it. Our research states the rule in one line. Surplus bank capital reaches shareholders only where an owner pushes for it and the regulator is not drawing on the same pool. This lesson cuts both ways. Capital return was the main support for bank shares in recent years. Pay-outs of eight to ten percent of market value a year, at single digit multiples of earnings, raise the value of each share whether or not the multiple moves. That is how patient investors made money in banks. It works only while supervisors and owners allow it.
+
+Lesson five. Buy the country and its story, not only the bank. Our Sector Digest makes this point, and today's numbers support it. Banks that share a central bank, a tax authority and a court system tend to be revalued together. So the first question is whether the country's story still has a dated event ahead of it. The second question is which bank in that country is most exposed to that event.
+
+Lesson six. Know the three ways investors lose money in banks. The first is the state: a new levy, a tax surcharge or a forced concession to borrowers. In 2022 the Polish government's holidays on mortgage payments cost PKO Bank Polski about three billion zloty. The second is the credit cycle. One broker estimates that a loan loss charge of up to three percent of loans would remove a full year of Sector profit. The third is paying a multiple near the top of a bank's own range just as the direction of the chain turns. Our memo frames today's position in exactly those terms. The favourable facts describe the level of profit. The unfavourable facts describe the direction of each step. A share near the top of its own range needs the direction to be favourable, and not only the level.
+
+Now the short section. Have bank share prices been following earnings estimates.
+
+I will give you the meaning first, and then a small number of figures.
+
+The first finding is that analysts are warmer on banks than the charts are. Among the eighty-one Sectors in our universe, Banks rank eleventh on the median Current SS Earnings Momentum rating. They rank only twenty-ninth on the median Current SP Technical Momentum rating. So for the Sector as a whole, estimate momentum is ahead of price momentum. Your nine banks are the exception. They were selected for price strength, and at most of them the chart is ahead of the estimates. The second audio memo gives that reading bank by bank.
+
+The second finding is that the market is ranking banks by estimate changes less tightly than it ranks most Sectors. Inside Banks, the two ratings line up loosely, with a correlation of nought point four four. The typical Sector is about a half, and Energy services was much higher. In plain words, knowing which bank has the best revisions tells you less about which bank has the best chart than it did in Energy services.
+
+The third finding is that banks move with the market and with their country. Over the last fifty-two weeks, the Sector's weekly returns moved closely with the Stoxx Europe 600, a correlation of nought point seven eight. Once the market is taken out, two banks in the same Cohort still move together strongly, a correlation of nought point five seven. Two banks from different Cohorts do so only weakly, at about a third of that strength.
+
+The fourth finding is that share prices rose mostly on the multiple. For the median of the forty-five banks we could measure, estimates for 2027 rose about eleven percent in twelve months and the share price rose about forty percent. And we found no sign that estimate changes lead the share price in banks. The link between the two in the same quarter is weaker in banks than in the universe as a whole.
+
+What this means for owning one bank against another. Two Polish banks, or two Italian banks, are close to one position. If you want two banks that behave differently, choose them from different countries. The second audio memo names the two of your nine that have moved almost independently of the rest.
+
+What this means for timing. Because the rise came mostly from the multiple, the shares can fall without any fall in estimates. October showed exactly that. Rising estimates are welcome, but in banks they have not been enough protection on their own.
+
+The counter-case on this evidence. A loose link between revisions and price can also mean that recent revisions are not yet in the price. That would leave room for the banks whose estimates are still rising. And the Investment Approach, Signed Off Dec-26 was back-tested on its rules alone, with no view on a thesis.
+
+The limits. The test of which moves first covers forty-five of the ninety-five banks. Fifty were left out, nearly all because we hold no financials file for them. It uses one financial year, 2027. A consensus average updates slowly. And the ratings are a single day's reading.
+
+To close.
+
+The merits are real. Rates are rising again in the euro area and Sweden. Balance sheets are sound and profits are near records. Multiples of eight to twelve times earnings, with dividend yields of three to seven percent, are low in absolute terms. Poland's tax falls by law. Italy has a live wave of mergers. And each bank's dominant exposure can be named, which makes these cases knowable.
+
+The risks that are present today are specific. The transfer from depositors has largely been made, and depositors now ask for a rate. The latest beats came from loan losses that cannot fall much further. Three governments raised their take in 2026. Supervisors are absorbing surplus capital. And eight of your nine banks sit near the top of their own five year valuation range while estimates have stopped rising.
+
+Where the evidence leans, for the Sector. A repeated run of upgrades across all banks is possible, not probable. Upgrades are plausible at the banks most sensitive to rates if central banks raise again. Among the nine, the strongest evidence of upgrades still to come is at Banca Transilvania. The strongest business with the most visible earnings step, largely in consensus, is PKO Bank Polski. The purest tests of the rate argument are Swedbank and then Credito Emiliano. Banca Monte dei Paschi di Siena and Raiffeisen Bank International are event cases. The thinnest evidence is at Banco di Desio e della Brianza, Raiffeisen Bank International and Liechtensteinische Landesbank. The two judged most likely to disappoint against their share prices are Bank Millennium and Banco di Desio e della Brianza. That is analysis of where the evidence leans. It is not a trade call. Every purchase decision is yours.
+
+The strongest counter-case deserves its full weight. Rates are going up again, and consensus may not yet hold the rises expected for December and February. Prices have fallen while estimates rose at four of the nine banks. The valuation percentiles look high partly because the last ten years include a long period of zero rates, when banks could not earn their cost of capital. And four years of outperformance is what a persistent trend looks like while it is under way. This counter-case does not need the whole Sector thesis to hold. It needs one variable, the policy rate, to go one way.
+
+You will not wait long for the first evidence. The Swiss National Bank decides on the tenth of December. The Riksbank decides on the sixteenth, and the European Central Bank on the seventeenth. Before the last inflation figure, markets put the chance of a European rise at ninety-four percent. Inflation then came in lower than expected, and our files hold no market pricing after that date. Italy's budget law is due for its final vote by the thirty-first of December. A Swedish inquiry into bank tax reports by the fifteenth of January. Intesa Sanpaolo's offer for Banca Monte dei Paschi di Siena closes on the twenty-second of January. Full year results, with the first guidance for 2027, run from the twenty-seventh of January to early March. In those results, listen above all for whether the beats come from net interest income or again from low provisions.
+
+Six limits on what I have told you. First, I read the Sector and Cohort sections of the Value-chain A&J Memo for this audio memo. I have not yet read its section on each of the nine banks. That reading is for the second audio memo. Second, no source tells us what path for rates is assumed inside consensus, so the size of any upgrade from a further rate rise cannot be calculated in advance. Third, we lack the size and make-up of the government bond holdings for most of the nine, so their exposure to their own government's debt cannot be sized. Fourth, no broker publishes estimates for Banco di Desio e della Brianza. Fifth, the Sector Digest's summary of the current picture was written on the thirteenth of October, before the fall in bank shares that month. Sixth, I did not re-read the Industry and Sector Share Price Drivers note on Banks, because the Value-chain A&J Memo was built from it.
+
+End of the first audio memo. The second covers the nine banks.

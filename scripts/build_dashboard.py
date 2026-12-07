@@ -21907,7 +21907,7 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
     {k:"is",label:"Industry/Sector"},
     {k:"M",label:"Metrics"},
     {k:"F",label:"Filter Tests for Middle Innings Pool"},
-    {k:"S",label:"Sell Criteria"},
+    {k:"S",label:"Sell Criteria (1 to 3 of the Investment Approach, Signed Off Dec-26, and three retired ones)"},
     {k:"R",label:((window.MASTER_DATA&&window.MASTER_DATA.emr&&window.MASTER_DATA.emr.h&&window.MASTER_DATA.emr.h.set)?"Master Ratings":"Eight Master Ratings")}
   ];
   var CG_DEFAULT={is:true,M:false,F:true,S:true,R:true};
@@ -21921,12 +21921,12 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
      Each cell shows the reading on the day the rule reads it (Friday or month-end, as the Tuesday order sheet acts on it);
      today's value is in the tooltip. Red = the criterion is met. */
   var SELL=[
-    {id:"s1",c:"C1",sh:"Industry RS",small:"met below 30",label:"Industry RS < 30",when:"F"},
-    {id:"s2",c:"C2",sh:"Relative 200D Slope",small:"met at 0% or below",label:"200D MA of relative price, MoM slope ≤ 0",when:"F"},
-    {id:"s3",c:"C3",sh:"Sector & Stock RS",small:"met below 50 and 70",label:"Sector RS < 50 and Stock RS < 70",when:"M"},
-    {id:"s4",c:"C4",sh:"Stock RS & SS",small:"met below 50, analysts cutting",label:"Stock RS < 50 and (SS Sales Net Upgrade Breadth < 0 or SS PT Net Upgrade Breadth < 0)",when:"M"},
-    {id:"s5",c:"C5",sh:"Relative P vs. 52W High",small:"met below (25)%",label:"Relative price > 25% below its 52W high",when:"M"},
-    {id:"s6",c:"C6",sh:"30% Fall",small:"holdings; met at (30)%",label:"Price ≥ 30% below highest close since purchase and Stock RS < 70 (per tranche, holdings only)",when:"D"}
+    {id:"s1",c:"C1",sh:"Industry RS",small:"retired; was met below 30",label:"Industry RS < 30",when:"F"},
+    {id:"s2",c:"C2",sh:"Relative 200D Slope",small:"retired; was met at 0% or below",label:"200D MA of relative price, MoM slope ≤ 0",when:"F"},
+    {id:"s3",c:"C3",sh:"Sell Criterion 1: Sector & Stock RS",small:"met below 50 and 70",label:"Sector RS < 50 and Stock RS < 70",when:"M"},
+    {id:"s4",c:"C4",sh:"Sell Criterion 2: Stock RS & SS",small:"met below 50, analysts cutting",label:"Stock RS < 50 and (SS Sales Net Upgrade Breadth < 0 or SS PT Net Upgrade Breadth < 0)",when:"M"},
+    {id:"s5",c:"C5",sh:"Relative P vs. 52W High",small:"retired; was met below (25)%",label:"Relative price > 25% below its 52W high",when:"M"},
+    {id:"s6",c:"C6",sh:"Sell Criterion 3: 30% Fall",small:"holdings; met at (30)%",label:"Price ≥ 30% below highest close since purchase and Stock RS < 70 (per tranche, holdings only)",when:"D"}
   ];
   /* The signed-off Pool tests: market value EUR 500m or more (shown here; the Pool page has no size column yet), then
      Stock RS, Sector RS and SS Sales Net Upgrade Breadth. Stock RS L18M is NOT a Pool test in the sign-off (D-100 uses it
@@ -22145,7 +22145,7 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
 
   /* Header: group row (one cell per visible group; click a group's name to hide it) and the column headings. */
   function header(C,RS){
-    var GN={I:"Information",M:"Metrics",F:"Filter Tests for Middle Innings Pool",S:"Sell Criteria",R:((window.MASTER_DATA&&window.MASTER_DATA.emr&&window.MASTER_DATA.emr.h&&window.MASTER_DATA.emr.h.set)?"Master Ratings":"Eight Master Ratings")};
+    var GN={I:"Information",M:"Metrics",F:"Filter Tests for Middle Innings Pool",S:"Sell Criteria (1 to 3 of the Investment Approach, Signed Off Dec-26, and three retired ones)",R:((window.MASTER_DATA&&window.MASTER_DATA.emr&&window.MASTER_DATA.emr.h&&window.MASTER_DATA.emr.h.set)?"Master Ratings":"Eight Master Ratings")};
     var GC={I:"pe-gi",M:"pe-gm",F:"pe-gf",S:"il-gsell",R:"pe-gr"};
     var M=(SD()||{})._meta||{};
     var GT={M:"Today's readings. Click to hide the Metrics",

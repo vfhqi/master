@@ -380,6 +380,9 @@
     $('f-sort').addEventListener('change', refresh);
     if ($('f-grp')) $('f-grp').addEventListener('change', refresh);
     $('clear').onclick = function () { if (LINK) { LINK = null; try { history.replaceState(null, '', location.pathname + location.hash); } catch (e) {} } document.querySelectorAll('select.f').forEach(function (s) { if (s.id !== 'f-grade') s.value = ''; }); $('f-new').checked = false; fillGroupValues(); refresh(); };
+    /* AL-2026-12-07 (R15 partner button): the same stocks in the Per-stock Dashboard with its slide-out list */
+    if ($('psd')) $('psd').onclick = function () { if (!POP.length) return; var t = POP[Math.max(0, Math.min(at, POP.length - 1))];
+      window.open(BASE + 'ratings/pms/holding.html?t=' + encodeURIComponent(t) + '&tickers=' + encodeURIComponent(POP.join(',')) + '&title=' + encodeURIComponent('From the Multi-stock Dashboard (' + POP.length + ' stocks)'), '_blank', 'noopener'); };
     $('prev').onclick = function () { go(at - stepN()); }; $('next').onclick = function () { go(at + stepN()); };
     setPanel(MP);
     $('lst').onclick = function (e) { var it = e.target.closest('.it'); if (it) go(parseInt(it.dataset.i, 10)); };

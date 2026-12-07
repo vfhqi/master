@@ -17,10 +17,11 @@ ul.ss{margin:2px 0 0;padding-left:20px}ul.ss li{margin:3px 0}
 .sign{font-weight:700}
 .c1{background:#f9c9c9}.c2{background:#fbdcb4}.c3{background:#fbf1b0}.c4{background:#dcefc9}.c5{background:#a9dc8f}
 .err{color:#9b1c1c;font-size:14px;margin:12px 0}
+u.kp{text-decoration-thickness:1.5px;text-underline-offset:2px}.top u.kp{font-weight:700}   /* AL-2026-12-07: key phrase underlined; the three most decision-relevant items of a report have it in bold */
 @media(max-width:600px){.shell{padding:14px 12px 40px}body{font-size:14.5px}}
 </style></head><body><div class="shell">
 <h1 id="ttl">Research reports</h1>
-<div class="key" id="key" style="display:none">Colours, for the case: <span class="c1">clear negative</span><span class="c2">negative</span><span class="c3">mixed or watch</span><span class="c4">positive</span><span class="c5">clear positive</span></div>
+<div class="key" id="key" style="display:none">Colours, for the case: <span class="c1">clear negative</span><span class="c2">negative</span><span class="c3">mixed or watch</span><span class="c4">positive</span><span class="c5">clear positive</span> &middot; <u class="kp">underlined</u>: the key point &middot; <b><u class="kp">bold</u></b>: one of the three that matter most</div>
 <div id="out"></div>
 </div>
 <script>
@@ -47,7 +48,16 @@ ul.ss{margin:2px 0 0;padding-left:20px}ul.ss li{margin:3px 0}
     });
   };
   var CLS = { red: 'c1', orange: 'c2', yellow: 'c3', lightgreen: 'c4', 'light green': 'c4', green: 'c5', stronggreen: 'c5', 'strong green': 'c5' };
-  var cl = function (c) { return c ? ' class="' + (CLS[String(c).toLowerCase()] || '') + '"' : ''; };
+  var cl = function (c, k, top) { return (c ? ' class="' + (CLS[String(c).toLowerCase()] || '') + (top ? ' top' : '') + '"' : '') + (c && k ? ' data-k="' + esc(k) + '"' : ''); };
+  /* AL-2026-12-07 (Richard 09:06: "(C) underlining, bolding and italicising (for key points). Goal: To help me pull out key items"): the colour run's
+     key phrase (the item's own words) is underlined where it appears in the item; in a top-three item it is also bold. No word is changed. */
+  var mark = function (root) {
+    [].forEach.call(root.querySelectorAll('span[data-k]'), function (sp) {
+      var k = sp.getAttribute('data-k'), kl = k.toLowerCase(), w = document.createTreeWalker(sp, NodeFilter.SHOW_TEXT), n;
+      while ((n = w.nextNode())) { var i = n.nodeValue.toLowerCase().indexOf(kl); if (i < 0) continue;
+        var r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + k.length); var u = document.createElement('u'); u.className = 'kp'; r.surroundContents(u); return; }
+    });
+  };
   var get = function (u, json) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return json ? r.json() : r.text(); }); };
   var NAMES = { bf: 'Business Foundations', cf: 'Change Forces' };
   Promise.all([get(BASE + 'report-bf.html').catch(function () { return null; }), get(BASE + 'report-cf.html').catch(function () { return null; }),
@@ -63,7 +73,7 @@ ul.ss{margin:2px 0 0;padding-left:20px}ul.ss li{margin:3px 0}
       var ex = d.querySelectorAll('#sec-exec .finding .ftext');
       if (ex.length) {
         html += '<h3>Executive summary</h3><ol class="ex">';
-        ex.forEach(function (f, j) { var c = (C.exec || [])[j]; if (c) any = true; html += '<li><span' + cl(c) + '>' + clean(f.innerHTML) + '</span></li>'; });
+        ex.forEach(function (f, j) { var c = (C.exec || [])[j]; if (c) any = true; html += '<li><span' + cl(c, (C.exec_k || [])[j], (C.exec_top || [])[j]) + '>' + clean(f.innerHTML) + '</span></li>'; });
         html += '</ol>';
       } else html += '<div class="warn">No executive summary on this report.</div>';
       d.querySelectorAll('section[id^="sec-"]').forEach(function (s) {
@@ -71,7 +81,7 @@ ul.ss{margin:2px 0 0;padding-left:20px}ul.ss li{margin:3px 0}
         var h = s.querySelector('h2'), lead = s.querySelectorAll('.lead-list li');
         if (!h || !lead.length) return;
         html += '<h3>' + esc(h.textContent.trim()) + '</h3><ul class="ss">';
-        lead.forEach(function (li, j) { var c = ((C.sections || {})[s.id] || [])[j]; if (c) any = true; html += '<li><span' + cl(c) + '>' + clean(li.innerHTML) + '</span></li>'; });
+        lead.forEach(function (li, j) { var c = ((C.sections || {})[s.id] || [])[j]; if (c) any = true; html += '<li><span' + cl(c, ((C.sections_k || {})[s.id] || [])[j], ((C.sections_top || {})[s.id] || [])[j]) + '>' + clean(li.innerHTML) + '</span></li>'; });
         html += '</ul>';
       });
       html += '</div>';
@@ -79,7 +89,7 @@ ul.ss{margin:2px 0 0;padding-left:20px}ul.ss li{margin:3px 0}
     document.title = name + ': research report summaries';
     document.getElementById('ttl').innerHTML = esc(name) + ' <span class="tk">[' + esc(T) + ']</span>';
     document.getElementById('key').style.display = any ? '' : 'none';
-    out.innerHTML = html;
+    out.innerHTML = html; mark(out);
   }).catch(function (e) { out.innerHTML = '<div class="err">The reports could not be loaded (' + esc(e.message) + ').</div>'; });
 })();
 </script></body></html>

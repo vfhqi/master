@@ -1,0 +1,175 @@
+{
+ "_meta": {
+  "version": "1.0-2026-12-07",
+  "made": "2026-12-07T10:15:48Z",
+  "what": "Richard's five colours on the summaries of the research reports (scripts/rr_colour.py); a background only"
+ },
+ "bf": {
+  "exec": [
+   "yellow",
+   "orange",
+   "lightgreen",
+   "yellow",
+   "yellow",
+   "orange",
+   null,
+   "lightgreen",
+   "yellow",
+   "orange",
+   "yellow",
+   "yellow",
+   null,
+   "lightgreen",
+   "yellow",
+   "lightgreen",
+   "lightgreen",
+   "yellow",
+   "yellow",
+   "lightgreen",
+   "orange"
+  ],
+  "sections": {
+   "sec-1": [
+    "yellow",
+    "yellow",
+    "green",
+    "yellow"
+   ],
+   "sec-2": [
+    "yellow",
+    "yellow",
+    null,
+    "yellow",
+    "yellow",
+    "orange",
+    "orange",
+    "orange"
+   ],
+   "sec-3": [
+    "orange",
+    "lightgreen",
+    "orange",
+    "lightgreen"
+   ],
+   "sec-4": [
+    "lightgreen",
+    "yellow",
+    "lightgreen",
+    "yellow"
+   ],
+   "sec-5": [
+    "orange",
+    null,
+    "orange",
+    "orange"
+   ],
+   "sec-6": [
+    "yellow",
+    "yellow",
+    "lightgreen",
+    "lightgreen"
+   ],
+   "sec-7": [
+    "lightgreen",
+    "lightgreen",
+    "yellow",
+    "yellow"
+   ],
+   "sec-8": [
+    "orange",
+    "orange",
+    null,
+    null
+   ],
+   "sec-9": [
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "yellow",
+    "orange"
+   ],
+   "sec-10": [
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "orange"
+   ]
+  }
+ },
+ "cf": {
+  "exec": [],
+  "sections": {
+   "sec-1": [
+    "yellow",
+    "lightgreen"
+   ],
+   "sec-2": [
+    "lightgreen",
+    "yellow",
+    "yellow",
+    "lightgreen",
+    null
+   ],
+   "sec-3": [
+    "yellow",
+    null,
+    "orange",
+    "orange",
+    "yellow",
+    null,
+    "orange"
+   ],
+   "sec-4": [
+    "yellow",
+    "orange",
+    "yellow",
+    "lightgreen",
+    "orange",
+    "orange"
+   ],
+   "sec-5": [
+    "lightgreen",
+    "orange",
+    null,
+    "orange"
+   ],
+   "sec-6": [
+    "lightgreen",
+    "lightgreen",
+    "yellow",
+    "orange",
+    "yellow"
+   ],
+   "sec-7": [
+    "orange",
+    "lightgreen",
+    "yellow",
+    "lightgreen"
+   ],
+   "sec-9": [
+    "green",
+    "yellow",
+    "yellow",
+    "orange",
+    "lightgreen",
+    "orange"
+   ],
+   "sec-10": [
+    "yellow",
+    "yellow",
+    "lightgreen",
+    "yellow",
+    null,
+    null
+   ],
+   "sec-11": [
+    "yellow",
+    "orange",
+    "yellow"
+   ]
+  }
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "_meta": {
+  "version": "1.0-2026-12-07",
+  "made": "2026-12-07T10:15:48Z",
+  "what": "Richard's five colours on the summaries of the research reports (scripts/rr_colour.py); a background only"
+ },
+ "bf": {
+  "exec": [
+   "yellow",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "yellow",
+   "yellow",
+   "lightgreen",
+   "lightgreen",
+   "orange",
+   "lightgreen",
+   "lightgreen",
+   "orange",
+   "yellow",
+   "lightgreen",
+   "yellow",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "orange",
+   "lightgreen",
+   "lightgreen",
+   "yellow",
+   "yellow",
+   "yellow",
+   "lightgreen",
+   "orange",
+   null,
+   "orange",
+   "lightgreen",
+   "lightgreen",
+   "orange"
+  ],
+  "sections": {
+   "sec-1": [
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "yellow"
+   ],
+   "sec-2": [
+    "lightgreen",
+    "lightgreen"
+   ],
+   "sec-3": [
+    "lightgreen",
+    "yellow"
+   ],
+   "sec-4": [
+    "lightgreen",
+    "lightgreen",
+    "lightgreen"
+   ],
+   "sec-5": [
+    "lightgreen",
+    "lightgreen"
+   ],
+   "sec-6": [
+    "yellow",
+    "lightgreen"
+   ],
+   "sec-7": [
+    "lightgreen",
+    "yellow"
+   ],
+   "sec-8": [
+    "lightgreen",
+    "lightgreen",
+    "lightgreen"
+   ],
+   "sec-9": [
+    "yellow",
+    "yellow",
+    "lightgreen",
+    "yellow",
+    "yellow"
+   ],
+   "sec-10": [
+    "lightgreen",
+    "yellow",
+    "lightgreen"
+   ]
+  }
+ },
+ "cf": {
+  "exec": [
+   "yellow",
+   null,
+   "yellow",
+   "orange",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "lightgreen",
+   "yellow",
+   "yellow",
+   "green",
+   "lightgreen",
+   "lightgreen",
+   "yellow",
+   null,
+   "lightgreen",
+   "orange",
+   "orange",
+   "yellow",
+   "orange",
+   null,
+   "yellow",
+   null,
+   "orange",
+   "orange",
+   "orange",
+   "orange",
+   "orange",
+   "orange"
+  ],
+  "sections": {
+   "sec-1": [
+    null,
+    "yellow",
+    "lightgreen",
+    "yellow"
+   ],
+   "sec-2": [
+    "orange",
+    "orange",
+    null,
+    "yellow",
+    "yellow",
+    "lightgreen",
+    "lightgreen",
+    "lightgreen"
+   ],
+   "sec-3": [
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "orange",
+    "orange",
+    "orange",
+    "yellow",
+    "orange",
+    "green",
+    "orange",
+    "yellow"
+   ],
+   "sec-4": [
+    "lightgreen",
+    "lightgreen",
+    "lightgreen",
+    "lightgreen"
+   ],
+   "sec-5": [
+    "yellow",
+    "yellow",
+    "yellow"
+   ],
+   "sec-6": [
+    "lightgreen",
+    "yellow",
+    "lightgreen",
+    "lightgreen",
+    "yellow",
+    "yellow"
+   ],
+   "sec-7": [
+    "yellow",
+    "yellow",
+    null,
+    null,
+    "lightgreen",
+    "yellow"
+   ],
+   "sec-8": [
+    "orange",
+    "orange",
+    "yellow",
+    "yellow",
+    "orange",
+    "orange"
+   ],
+   "sec-9": [
+    "yellow",
+    "lightgreen",
+    "lightgreen",
+    "orange",
+    "yellow",
+    "lightgreen",
+    "lightgreen",
+    "orange",
+    "lightgreen",
+    "orange",
+    "lightgreen",
+    "yellow",
+    "orange"
+   ],
+   "sec-10": [
+    null,
+    "yellow",
+    "lightgreen",
+    "lightgreen",
+    "yellow",
+    null,
+    "orange"
+   ],
+   "sec-11": [
+    "lightgreen",
+    "yellow",
+    "yellow",
+    "yellow"
+   ]
+  }
+ }
+}

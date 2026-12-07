@@ -1,0 +1,197 @@
+/* onescreen.css: Blind Test copy of the Per-stock Dashboard file, unchanged (md5 dc1fd21380bd21ff1c7f4873d09f49cf). */
+/* onescreen.css — the one-screen six-panel view (D-PMS-V4-151), scoped to #os so the full page is untouched */
+  html.os-on, body.os-on { height:100%; }
+  body.os-on { margin:0; overflow:hidden; background:#f6f8fa; }
+  #os { height:100vh; display:none; flex-direction:column; box-sizing:border-box; padding:6px 8px 8px; gap:6px; font-family:Segoe UI, system-ui, sans-serif; color:#1f2328; }
+  body.os-on #os { display:flex; }
+  body.os-on .wrap, body.os-on #ovbtn { display:none !important; }
+  #os .hdr { flex:0 0 auto; display:flex; align-items:center; gap:10px; background:#fff; border:1px solid #d0d7de; border-radius:8px; padding:5px 10px; min-height:0; font-size:12.5px; white-space:nowrap; overflow:hidden; }
+  #os .hdr .brand { font-weight:600; color:#57606a; font-size:12px; }
+  #os .hdr select { font:inherit; font-size:12.5px; padding:2px 6px; border:1px solid #d0d7de; border-radius:6px; background:#fff; }
+  #os .hdr h1 { font-size:16px; margin:0; font-weight:700; }
+  #os .hdr .tk { font-size:11.5px; color:#656d76; font-weight:500; margin-left:4px; }
+  #os .hdr .hsub { color:#57606a; font-size:12px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; min-width:0; flex:0 1 auto; }
+  #os .hdr .pill { white-space:nowrap; }
+  #os .hdr .sp { flex:1 1 auto; }
+  #os .hdr .asof { color:#656d76; font-size:11.5px; }
+  #os .hdr .tog { display:inline-flex; border:1px solid #d0d7de; border-radius:6px; overflow:hidden; }
+  #os .hdr .tog span { padding:2px 9px; font-size:11.5px; color:#57606a; cursor:pointer; }
+  #os .hdr .tog span.on { background:#1f2328; color:#fff; }
+  #os .ord { flex:0 0 auto; font-size:11.5px; color:#1f2328; background:#fff; border:1px solid #d0d7de; border-radius:8px; padding:4px 10px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  #os .ord .pill { font-size:10.5px; padding:1px 7px; }
+  #os .grid6 { flex:1 1 auto; min-height:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); grid-template-rows:repeat(2, minmax(0,1fr)); gap:6px; }
+  #os .pnl { background:#fff; border:1px solid #d0d7de; border-radius:8px; display:flex; flex-direction:column; min-width:0; min-height:0; overflow:hidden; }
+  #os .pnl > .ph { flex:0 0 auto; display:flex; align-items:center; gap:8px; padding:4px 8px 3px; border-bottom:1px solid #eaeef2; white-space:nowrap; }
+  #os .pnl > .ph b { font-size:12.5px; font-weight:650; }
+  #os .pnl > .ph .mut { font-size:10.5px; color:#656d76; overflow:hidden; text-overflow:ellipsis; min-width:0; }
+  #os .pnl > .ph .sp { flex:1 1 auto; }
+  #os .pnl > .pb { flex:1 1 auto; min-height:0; position:relative; padding:2px 4px 2px; }
+  #os .tg { display:inline-flex; gap:2px; flex:0 0 auto; }
+  #os .tg button { font:inherit; font-size:10.5px; padding:1px 6px; border:1px solid #d0d7de; background:#fff; color:#57606a; border-radius:5px; cursor:pointer; line-height:1.35; }
+  #os .tg button.on { background:#1f2328; color:#fff; border-color:#1f2328; }
+  #os .tg .lb { font-size:10.5px; color:#8b949e; margin-right:2px; align-self:center; }
+  /* sub-panels */
+  #os .q4 { position:absolute; inset:2px 4px 2px; display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); grid-template-rows:repeat(2, minmax(0,1fr)); gap:4px 8px; }
+  #os .q3 { position:absolute; inset:2px 4px 2px; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); grid-template-rows:minmax(0,1fr); gap:4px 8px; }
+  #os .sub { min-width:0; min-height:0; display:flex; flex-direction:column; }
+  #os .sub .st { flex:0 0 auto; font-size:11px; font-weight:600; color:#1f2328; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; border-left:3px solid #8b949e; background:#f6f8fa; padding:1px 6px; }
+  #os .sub .st .mut { font-weight:400; color:#656d76; font-size:10.5px; }
+  #os .sub .sb { flex:1 1 auto; min-height:0; position:relative; }
+  #os .sub .sb > svg { position:absolute; left:0; top:0; }
+  /* each mini-panel's title and key figures: a semi-transparent card in the corner away from the latest readings */
+  #os .ov6 { position:absolute; z-index:3; pointer-events:none; background:rgba(255,255,255,0.74); border:1px solid rgba(208,215,222,0.9); border-radius:5px; padding:2px 6px 3px; font-size:10.5px; line-height:1.35; color:#424a53; max-width:calc(100% - 40px); }
+  #os .ov6 b { color:#1f2328; font-weight:650; }
+  #os .ov6 .r { white-space:nowrap; display:flex; align-items:center; gap:4px; }
+  #os .ov6 .r .cg { font-size:9.5px; padding:0 4px; border-radius:7px; line-height:14px; }
+  #os .ov6 .r .v { font-weight:650; color:#1f2328; min-width:30px; }
+  #os .ov6 .hh { color:#8b949e; font-size:9px; }
+  #os .ov6 .tb { display:grid; grid-template-columns:auto auto repeat(3, minmax(0,1fr)); column-gap:5px; align-items:center; font-size:9.5px; line-height:1.3; font-variant-numeric:tabular-nums; }
+  /* PMSD-P4-0DP-2026-11-19 (Message 131): the three tables of section 4 one fixed width with fixed columns, so they line up one above the other; type no smaller than 10.5px */
+  #os .ov6.os-sum { box-sizing:border-box; padding:4px 7px 5px; background:rgba(255,255,255,0.92); }
+  #os .ov6.os-sum .tb { grid-template-columns:20px 34px repeat(3, 1fr); column-gap:4px; row-gap:2px; font-size:11px; line-height:1.35; }
+  #os .ov6.os-sum .tb .h { font-size:10.5px; }
+  #os .ov6.os-sum .tb .h.hc { grid-column:span 2; text-align:left; white-space:nowrap; }
+  #os .ov6.os-sum .tb svg { width:18px; }
+  #os .ov6 .tb .n { text-align:right; font-weight:650; }
+  #os .ov6 .tb .n.up { color:#1a7f37; } .ov6 .tb .n.dn { color:#cf222e; } .ov6 .tb .n.flat { color:#6e7781; }
+  #os .ov6 .tb .h { text-align:right; color:#8b949e; font-size:9px; }
+  #os .ov6 .tb .lab { font-weight:600; color:#1f2328; white-space:nowrap; }
+  #os .ov6 .t1 { white-space:normal; }
+  /* item 1 */
+  #os .ctl1 { display:flex; align-items:center; gap:6px; flex-wrap:nowrap; padding:1px 4px 0; font-size:10.5px; color:#656d76; }
+  #os .ctl1 .chart-width-btn { font-size:10px; padding:0 5px; line-height:16px; }
+  #os .lay1 { display:inline-flex; gap:1px; white-space:nowrap; align-items:center; flex:0 0 auto; }
+  #os .lay1 .lb { font-size:10px; color:#8b949e; margin:0 2px 0 4px; }
+  #os .lay1 button.ma { font:inherit; font-size:10px; font-weight:650; padding:0 3px; line-height:15px; background:#fff; border:1px solid transparent; border-radius:4px; cursor:pointer; text-decoration:line-through; opacity:0.45; }
+  #os .lay1 button.ma.on { text-decoration:none; opacity:1; }
+  #os #os-p1 > .ph { gap:4px; }
+  #os #os-p1 .tg button { padding:0 3px; font-size:10px; }
+  #os #os-p1 .lay1 button.ma { padding:0 2px; }
+  #os .pw.table table.tbl.peers2 td { padding:4px 6px !important; }
+  @media (max-width:1760px) { #os #os-p1 > .ph { flex-wrap:wrap; row-gap:2px; } }
+  #os #os-chart-container { position:absolute; left:0; right:0; bottom:0; }
+  /* RS key */
+  #os .rskey1 { display:flex; gap:10px; padding:1px 6px; font-size:10px; color:#57606a; white-space:nowrap; overflow:hidden; }
+  #os .rskey1 i { display:inline-block; width:14px; height:0; border-top:2px solid; vertical-align:middle; margin-right:3px; }
+  #os .rskey1 i.d { border-top-style:dashed; }
+  /* peers */
+  #os .pw { position:absolute; inset:2px 4px 2px; display:grid; grid-template-columns:minmax(0,1fr); gap:8px; }
+  #os .pw.chart .pr, #os .pw.table .pl { display:none; }
+  #os .pw.table .pr { overflow:hidden; }
+  #os .pw.table table.tbl.peers2 { font-size:12px; }
+  #os .pw.table table.tbl.peers2 th { font-size:10.5px !important; padding:4px 6px 5px !important; }
+  #os .pw.table table.tbl.peers2 td { padding:5px 6px !important; }
+  #os .pw.table table.tbl.peers2 tr.grp2 td .mut { display:inline !important; }
+  #os .pw .pl { min-width:0; min-height:0; position:relative; display:flex; flex-direction:column; }
+  #os .pw .pr { min-width:0; min-height:0; overflow:hidden; }
+  #os .pr { display:flex; flex-direction:column; }
+  #os .pr table.tbl.peers2 { font-size:11px; flex:1 1 auto; height:100%; }
+  #os .pr table.tbl.peers2 th { font-size:8.5px; padding:2px 3px 3px; line-height:1.12; }
+  #os .pr table.tbl.peers2 td { padding:2.5px 3px; }
+  #os .pr table.tbl.peers2 tr.grp2 td { padding:5px 3px 2px; font-size:10px; }
+  #os .pr table.tbl.peers2 tr.grp2 td .mut { font-size:9px; margin-left:3px; }
+  #os .pr .pfoot { font-size:9.5px; color:#656d76; padding-top:2px; }
+  #os .pr table.tbl.peers2 tr.grp2 td .mut { display:none; }
+  #os .pr table.tbl.peers2 col.c-co { width:27%; }
+  #os .pr .pkey { font-size:10px; color:#57606a; padding-top:3px; }
+  #os .pr .chip.held { font-size:8.5px; padding:0 3px; margin-left:3px; }
+  #os .tip { z-index:50; }
+  @media (max-width:1760px) { #os .ov6 { font-size:10px; padding:1px 5px 2px; } #os .ov6 .tb { font-size:8.5px; column-gap:3px; } #os .ov6 .tb .h { font-size:8px; } #os .ov6 .tb svg { width:10px; } #os .ov6.os-sum .tb { font-size:10.5px; } #os .ov6.os-sum .tb .h { font-size:10px; } #os .ov6.os-sum .tb svg { width:16px; } #os .pnl > .ph .mut, #os .tg .lb { display:none; } #os .hdr .asof { display:none; } }
+  /* below the first screen */
+#os .os-pill { font-size:10.5px; padding:1px 7px; }
+#os .hdr input { font:inherit; font-size:12px; padding:2px 7px; border:1px solid #d0d7de; border-radius:6px; min-width:170px; }
+#os .hdr a.btnlink { font-size:11.5px; }
+.vtog { display:inline-flex; border:1px solid #d0d7de; border-radius:6px; overflow:hidden; flex:0 0 auto; }
+.vtog button { font:inherit; font-size:11.5px; padding:2px 9px; border:0; background:#fff; color:#57606a; cursor:pointer; }
+.vtog button.on { background:#1f2328; color:#fff; }
+/* smaller screens: wrap onto a second line rather than clip (UI QC 6-Nov-2026: nothing cut off at 1490x905, 1536x730, 1366x657) */
+@media (max-width:1760px) { #os .pnl > .ph { flex-wrap:wrap; row-gap:2px; } #os .rskey1 { flex-wrap:wrap; row-gap:1px; white-space:normal; } }
+@media (max-width:1500px) { #os .hdr { flex-wrap:wrap; row-gap:3px; white-space:normal; } #os .hdr .hsub { white-space:normal; } }
+#os .q3.os-est-rows { grid-template-columns:minmax(0,1fr); grid-template-rows:repeat(3, minmax(0,1fr)); }
+#os .q3.os-est-grid { grid-template-columns:repeat(2, minmax(0,1fr)); grid-template-rows:repeat(2, minmax(0,1fr)); }
+/* the header wraps rather than clip a long industry or sector name (UI QC 6-Nov-2026, Volex) */
+#os .hdr { flex-wrap:wrap; row-gap:3px; white-space:normal; } #os .hdr .hsub { white-space:normal; } #os .hdr input { min-width:150px; }
+/* panel 6: Peers or Valuation (6-Nov-2026 15:42) */
+#os .pw .pv { display:none; min-width:0; min-height:0; position:relative; overflow:hidden; }
+#os .pw.val .pl, #os .pw.val .pr { display:none; }
+#os .pw.val .pv { display:block; }
+#os .pv iframe.osval { border:0; display:block; transform-origin:0 0; background:#fff; }
+#os #os-vallink { font-size:10.5px; color:#0969da; }
+/* r9b (7-Nov-2026): a multiple with no history for this stock: its button greyed out, with a tooltip saying so */
+#os .tg button:disabled { opacity:0.45; cursor:not-allowed; background:#f6f8fa; color:#8c959f; }
+/* r9b (7-Nov-2026): the peers table's shading note is left to the full page here; the panel needs the height (no scroll bar, Richard 6-Nov 14:14) */
+#os .pr .pkey .mut { display:none; }
+/* PHONE-PAGED-2026-12-05 (Richard, 5-Dec-2026: "A - light browsing only of key charts"; then "each main element should fit on a page and rather than
+   scrolling, there is a button to cycle through the "panels" for each stock" and, of the PMS Per-stock Dashboard working the same way and the next stock
+   keeping the panel, "Good ideas. I concur."): on a phone, held either way, the page does not scroll. One panel fills the screen under a short header;
+   the bar at the foot holds the panel button (it cycles 1 to 6 and round) and the previous and next stock; a swipe left or right changes stock, up or down
+   changes panel. A phone is a window under 600 pixels wide, or under 500 tall and 1,000 wide (on its side; iPads are 744 or more tall and 1,024 or more
+   wide). Nothing here applies to the laptop, the office PC or the iPads. The bar and the panel classes are made by holding.html's PHONE-PAGED script. */
+#os #phbar { display:none; }
+@media (max-width:600px), (max-height:500px) and (max-width:1000px) {
+  html.os-on, body.os-on { height:100%; overflow:hidden; overscroll-behavior:none; }   /* no Safari pull-to-refresh or bounce on a page that does not scroll */
+  #os:not(.mc) { height:100vh; height:100dvh; padding:4px 4px 0; gap:4px; }
+  #os:not(.mc) .hdr { padding:4px 8px; gap:3px 8px; font-size:13px; }
+  #os:not(.mc) .hdr .brand, #os:not(.mc) .hdr .sp, #os:not(.mc) .hdr a.btnlink, #os:not(.mc) .hdr .vtog, #os:not(.mc) .hdr input { display:none; }
+  #os:not(.mc) .hdr select { font-size:16px; min-width:0; flex:1 1 40%; padding:2px 4px; }   /* 16 pixels: Safari on an iPhone zooms the page into any box with smaller text when it is tapped */
+  #os:not(.mc) .hdr h1 { font-size:17px; flex:0 1 auto; order:3; }
+  #os:not(.mc) .hdr .os-pill { font-size:11px; order:3; }
+  #os:not(.mc) .hdr .hsub { order:4; flex:1 1 100%; font-size:12px; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  #os:not(.mc) .hdr .asof { order:5; display:block; flex:1 1 100%; font-size:11px; color:#656d76; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  /* one panel at a time: all six keep the full frame (so every chart is drawn at its true size), the one shown sits on top */
+  #os:not(.mc) .grid6 { display:block; position:relative; flex:1 1 auto; min-height:0; }
+  #os:not(.mc) .grid6 > .pnl { position:absolute; inset:0; z-index:0; pointer-events:none; }
+  #os.pp1 #os-p1, #os.pp2 #os-p2, #os.pp3 #os-p3, #os.pp4 #os-p4, #os.pp5 #os-p5, #os.pp6 #os-p6 { z-index:2; pointer-events:auto; }
+  #os .pnl > .ph { flex-wrap:wrap; row-gap:4px; white-space:normal; padding:5px 8px 4px; }
+  #os .pnl > .ph b { font-size:14px; flex:1 1 auto; }
+  #os .pnl > .ph .mut { display:none; }
+  #os .tg { flex-wrap:wrap; row-gap:3px; }
+  #os .tg button, #os #os-p1 .tg button { font-size:12px; padding:3px 8px; }
+  #os .tg .lb { display:none; }
+  #os .lay1 { flex:1 1 100%; flex-wrap:wrap; white-space:normal; row-gap:3px; }
+  #os .lay1 .lb, #os .lay1 button.ma { font-size:12px; }
+  #os .lay1 button.ma { padding:1px 4px; line-height:18px; }
+  #os #os-bands, #os #os-bsides { display:none; }   /* light browsing: the band drawing controls stay as last chosen and are not shown */
+  #os .sub .st { font-size:13px; padding:3px 8px; white-space:normal; }
+  #os .sub .st .mut { font-size:12px; }
+  #os .rskey1 { flex-wrap:wrap; white-space:normal; font-size:12px; row-gap:2px; }
+  /* Richard's principle 27, nothing under 11 pixels, for the page's own text on a phone: the chart cards, their tables and buttons */
+  #os .ov6, #os .ov6 .hh, #os .ov6.os-sum .tb, #os .ov6.os-sum .tb .h, #os .ov6.os-sum .tb .lab, #os .ov6.os-sum .tb .n { font-size:11px; }
+  #os .ov6.os-sum .tb { grid-template-columns:20px 40px repeat(3, 1fr); }
+  #os .vab button { font-size:11px !important; line-height:16px !important; padding:0 6px !important; }   /* their size is written on each button, so !important */
+  /* the bar at the foot */
+  #os #phbar { display:flex; flex:0 0 auto; flex-wrap:wrap; align-items:center; gap:6px 8px; padding:6px 8px calc(6px + env(safe-area-inset-bottom)); margin:0 -4px; border-top:1px solid #d0d7de; background:#fff; box-shadow:0 -2px 6px rgba(31,35,40,0.08); font-size:14px; }
+  #os #phbar button { font:inherit; font-size:15px; height:38px; min-width:46px; padding:0 12px; border:1px solid #d0d7de; border-radius:8px; background:#fff; color:#1f2328; }
+  #os #phbar button:disabled { opacity:0.35; }
+  #os #phbar .ph-panel { flex:1 1 100%; order:-1; font-weight:600; background:#f6f8fa; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  #os #phbar .ph-pos { flex:1 1 auto; text-align:center; font-weight:600; white-space:nowrap; }
+}
+/* the panels of several small charts (2, 4 and 5) are shown in parts: upright, two charts per screen, one above the other; on its side, one chart per
+   screen. Every small chart keeps its place and size whichever part is shown (so none is redrawn); the charts of other parts are only made invisible.
+   The part shown is a class on #os (pt1, pt2, ...) made by holding.html's PHONE-PAGED script. */
+@media (max-width:600px), (max-height:500px) and (max-width:1000px) {
+  #os:not(.mc) .q4, #os:not(.mc) .q3, #os:not(.mc) .q3.os-est-rows, #os:not(.mc) .q3.os-est-grid { display:block; }
+  #os:not(.mc) .q4 > .sub, #os:not(.mc) .q3 > .sub { position:absolute; left:0; right:0; top:0; bottom:0; opacity:0; pointer-events:none; }
+}
+@media (max-width:600px) {
+  #os:not(.mc) .q4 > .sub:nth-child(odd), #os:not(.mc) .q3 > .sub:nth-child(odd) { bottom:calc(50% + 5px); }
+  #os:not(.mc) .q4 > .sub:nth-child(even), #os:not(.mc) .q3 > .sub:nth-child(even) { top:calc(50% + 5px); }
+  #os:not(.mc) .q4 > .sub:nth-child(odd):last-child, #os:not(.mc) .q3 > .sub:nth-child(odd):last-child { bottom:0; }   /* a part of one chart: the whole screen */
+  /* panel 4's charts each carry a change table above them, so upright too it shows one chart per screen */
+  #os #os-p4 .q3 > .sub, #os #os-p4 .q4 > .sub { top:0; bottom:0; opacity:0; pointer-events:none; }
+  #os.pt1 #os-p4 .q3 > .sub:nth-child(1), #os.pt2 #os-p4 .q3 > .sub:nth-child(2), #os.pt3 #os-p4 .q3 > .sub:nth-child(3), #os.pt4 #os-p4 .q3 > .sub:nth-child(4),
+  #os.pt1 #os-p4 .q4 > .sub:nth-child(1), #os.pt2 #os-p4 .q4 > .sub:nth-child(2), #os.pt3 #os-p4 .q4 > .sub:nth-child(3), #os.pt4 #os-p4 .q4 > .sub:nth-child(4) { opacity:1; pointer-events:auto; }
+  #os.pt1 .q4 > .sub:nth-child(-n+2), #os.pt1 .q3 > .sub:nth-child(-n+2), #os.pt2 .q4 > .sub:nth-child(n+3):nth-child(-n+4), #os.pt2 .q3 > .sub:nth-child(n+3):nth-child(-n+4) { opacity:1; pointer-events:auto; }
+}
+@media (max-height:500px) and (max-width:1000px) {
+  #os.pt1 .q4 > .sub:nth-child(1), #os.pt1 .q3 > .sub:nth-child(1), #os.pt2 .q4 > .sub:nth-child(2), #os.pt2 .q3 > .sub:nth-child(2),
+  #os.pt3 .q4 > .sub:nth-child(3), #os.pt3 .q3 > .sub:nth-child(3), #os.pt4 .q4 > .sub:nth-child(4), #os.pt4 .q3 > .sub:nth-child(4) { opacity:1; pointer-events:auto; }
+}
+/* a phone on its side: wide but short, so the header is one line and the bar one row; the small charts keep the laptop's grid */
+@media (max-height:500px) and (max-width:1000px) {
+  #os:not(.mc) .hdr .hsub, #os:not(.mc) .hdr .asof { display:none; }
+  #os:not(.mc) .hdr select { flex:0 1 200px; }
+  #os #phbar { flex-wrap:nowrap; padding-top:3px; padding-bottom:calc(3px + env(safe-area-inset-bottom)); }
+  #os #phbar .ph-panel { flex:0 1 220px; order:0; }
+  #os #phbar button { height:32px; }
+}

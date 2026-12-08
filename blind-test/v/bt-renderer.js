@@ -1,6 +1,6 @@
-/* chart-renderer-dashboard.js: Blind Test copy of the Per-stock Dashboard file (md5 9478ef6cf0a166629568f63b9d688368), patched by b5_vendor.py. DO NOT EDIT BY HAND. */
+/* chart-renderer-dashboard.js: Blind Test copy of the Per-stock Dashboard file (md5 48915c6d28c739b2a0d329a62d6833ea), patched by b5_vendor.py. DO NOT EDIT BY HAND. */
 /* chart-renderer-dashboard.js: the PMS Per-stock Dashboard's copy of the Master Dashboard's share price chart.
- * Built by scripts/pms_dashboard_renderer_build.py v1.11 on 2026-12-07T17:52:04 from master-dashboard/index.html (md5 102e70a60d1c272a0e5e13ea63e49635),
+ * Built by scripts/pms_dashboard_renderer_build.py v1.11 on 2026-12-08T06:14:03 from master-dashboard/index.html (md5 fd291110bfd0dc0237116cac6de7ac1d),
  * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 26. DO NOT EDIT BY HAND: rebuild.
  */
 var CHART_REGISTRY=window.CHART_REGISTRY||{};window.CHART_REGISTRY=CHART_REGISTRY;

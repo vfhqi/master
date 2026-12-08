@@ -1,0 +1,99 @@
+Audio memo, recording one of two. Medtech consumables: the Sector. Written Tuesday the eighth of December 2026 for Richard, by the Investment Analyst. About twenty minutes.
+
+Written whole, this audio memo ran to about thirty-nine minutes, which is too long for one sitting. So it is split, not cut. This first recording holds parts one to four, on the Sector. The second recording holds parts five and six, on Demant, BioGaia and Alcon, with the dates, the section on earnings momentum against share prices, and the close.
+
+This is also the first of two audio memos on your five stocks. This one covers the Sector called Medtech consumables and three of the five stocks you named. The second will cover the Sector called Medtech capital goods, with Tecan and Careium.
+
+The audio memo has six parts, then a short section on earnings momentum against share prices, then a close. First, the six messages that matter most. Second, how this Sector works, told by following one family through three purchases. Third, what has changed compared with the past, and how that change shows up in the companies' financial results. Fourth, how investors make money in this Sector and how they lose it. Fifth, the three stocks, one at a time, and their peers. Sixth, the probability of guidance and estimates being raised or cut over the next twelve to eighteen months, with the dates on which you will find out.
+
+One note on sources. There is no Value-chain A&J Memo for this Sector yet, so this audio memo is written from our other files. They are the Triaging A&J Memo on Demant dated the fifth of December, the Early-Stage Assessment memo on BioGaia dated the seventh of December, the Early-Stage Assessment memo on Alcon dated the seventeenth of November, the Sector Digest and the Industry Digest, and the daily calculation on prices of Monday the seventh of December. The lists move every day, so what I say about the lists is true for that date. Where a probability is quoted, it is the memo writer's judgement, not a measured fact. Nothing in this audio memo is a recommendation to trade.
+
+Part one. The six messages that matter most.
+
+Message one. In this Sector, the question that explains most things is who pays. Where the patient pays out of their own pocket for a better product, the maker can charge more for it on the day it launches. Where a government or an insurer sets the price, the maker has to wait for the payer. All three of your stocks sit on the side where the patient pays. A hearing aid buyer pays for the premium model. A cataract patient pays for the premium lens. A parent pays for the probiotic drops. That is the common thread, and it is the reason these businesses earn gross margins above seventy percent.
+
+Message two. These are three different kinds of investment case, and it helps to hold them apart from the start. Demant is a case about change inside the company. New products, an acquisition being converted, a cost programme and a share buyback have all arrived together, and all are already visible in the accounts. BioGaia is a case about a first-rate franchise on a low valuation, where one worry, the expiry of a patent, can clear during 2027. Alcon is a case about valuation and time. It is a strong franchise priced at the bottom of its history because of one product line, and the evidence that the problem is ending cannot arrive before August 2027.
+
+Message three. None of the three is an upgrade story over the next six to twelve months, and all three memo writers say so. At Demant the upgrades have largely happened. At BioGaia estimates should rise in the first half of 2027 for reasons of currency, and then fall in the autumn. At Alcon estimates are more likely to drift down than up until the second half of 2027. I will give the probabilities in part six. The Rater's score for Investment Case - Probability of Upgrades agrees. Fifty is the typical listed European company. Demant scores forty-six, BioGaia forty-six and Alcon thirty-six.
+
+Message four. Over the last twelve months this Sector's share prices have been lifted mostly by higher valuation multiples, not by higher earnings estimates. For the median stock in the Sector, consensus earnings per share for 2027 fell about two percent over twelve months, while the share price rose about twenty-four percent. Inside the Sector, though, the market was selective. The stocks whose estimates rose are the stocks whose prices rose most. So the Sector has been a rising tide, and the tide has lifted the upgraded companies much further than the rest.
+
+Message five. The hearing aid industry runs on a two-year product cycle that is close to a contest with one winner. Demant and its Swiss rival Sonova have both launched new platforms into the same window, both are growing fast, and both shares have been re-rated as if both will win. Our own Sector Digest says plainly that they cannot both win this cycle. This is the single largest risk at Demant, and it has dates attached.
+
+Message six. Part of the strength in healthcare shares is defensive buying, and our house view is that this support is the least durable of the three behind the Industry. Over the last six months, the Sector's daily moves against the index have started to track Consumer staples. Deutsche Bank's reading of how much global investors hold in healthcare stood at the sixty-fourth percentile of its history in mid November, the largest overweight in nine months. Money that rotated in can rotate out. The Assistant Portfolio Manager's memo of the eighteenth of November expects the Industry tailwind to be supportive for about three months and to fade to neutral by twelve months, unless the guidance given in February and March lifts estimates.
+
+Why these messages matter for you. The Investment Approach, Signed Off Dec-26 is showing you these stocks now. All three are at the Late-stage Indicator. Demant is on the Primary List and is inside its purchase window. BioGaia is on the Secondary/Backup List and is inside its purchase window. Alcon is on neither List, because its Stock RS of sixty-one is below what either List requires, and it is not inside a purchase window. You named it, so it has a full part here. The purpose of this audio memo is that you understand what you would own, why it has been working, and what would tell you it has stopped working.
+
+Part two. How the Sector works.
+
+Medtech consumables is a label for twenty-two companies in ten different groups. They make hearing aids, contact lenses, ostomy bags, dental implants, bone substitutes, injection pens and probiotic drops. The products have little in common. The economics have a lot in common. The simplest way to see that is to follow one family through three purchases, and at each purchase to ask three things. Who chooses the product. Who pays for it. And how often it is bought again.
+
+The first purchase is a hearing aid for a grandmother aged seventy-two.
+
+She does not choose the brand. She visits an audiologist, who tests her hearing and fits a device using software supplied by the manufacturer. The audiologist has learned that software, and tends to stay with it. So the maker's real customer is the audiologist. Five makers hold more than eighty-five percent of a wholesale market worth about seven point seven billion dollars. They are Sonova, WS Audiology, Demant, GN and Starkey. In many markets the patient pays much of the price herself, particularly for the premium model. And she replaces the device every four to six years.
+
+Two features of this industry matter for an investor. The first is the platform cycle. About every two years each maker launches a new chip and new software. The maker with the best new platform takes share from the others quickly, and the maker with the weakest loses it quickly. GN's share of sales to American military veterans fell from twenty-one percent to ten percent over eight years. The second feature is that the shops are being bought up. Amplifon, the largest chain of hearing clinics, has bought GN's hearing aid business and intends to supply itself. Demant owns more than four thousand five hundred clinics, the second largest network in the world, and about half its sales now come from its own retail. Owning the shelf protects volume. It also dilutes the margin, because a clinic earns less than a factory.
+
+The second purchase is a cataract operation for the grandfather.
+
+Here the surgeon chooses. The clinic where he operates owns a surgical machine, called a console, and that console ties the clinic to its maker's single-use packs for seven to ten years. Alcon owns more than eighty percent of the cataract consoles in the United States. That part of Alcon's business behaves like an annuity. The basic replacement lens is paid for by the state or the insurer. But the grandfather can choose a premium lens that also corrects his reading vision, and he pays for that himself. The premium lens is the most profitable product in eye care, and it is the one place where Alcon's grip is loose. The surgeon picks the premium lens case by case, and switching costs him almost nothing. Alcon's share of premium lenses in the United States went from thirty-five percent in 2019 to more than eighty percent in 2021, and it is back toward sixty percent now, because Johnson and Johnson launched a better lens.
+
+The third purchase is for the newest member of the family, a baby with colic.
+
+The parents ask a paediatrician, and the paediatrician names a product. In many countries the product named is BioGaia's probiotic drops, because the clinical studies that paediatricians cite, about two hundred and ninety of them, were done on BioGaia's strain of bacteria. The parents pay the full price themselves. In Italy about three and a half bottles are sold for every baby born, against nought point six in the United States, which shows how far the habit can still spread. BioGaia does not ferment the bacteria itself. It owns the brand, the evidence and the relationships with the people who recommend, and it earns a gross margin of about seventy-three percent, which is three times or more what the raw producers earn.
+
+So the three purchases share a pattern. In each one a professional chooses or recommends, the patient pays, and the purchase repeats. That combination is what gives these companies pricing power in an Industry where most prices are set by governments.
+
+The pattern also shows you where each business is exposed. The hearing aid maker is exposed when a rival's platform is better. The lens maker is exposed when a rival's lens is better. The probiotic maker is exposed when its patent expires and a rival can sell the same strain and cite the same studies. In all three cases the professional's loyalty is to what works, and it has to be earned again with each product generation.
+
+Part three. What has changed, and how it shows up in the numbers.
+
+I will take the positive forces first, then the negative forces, then the financial results.
+
+There are four positive forces.
+
+The first is that the Sector started from a very low valuation. In the three years to May 2026 the median healthcare stock in our universe rose three percent, while the median stock overall rose thirty-seven percent. By late October the median multiple in this Sector was about seventeen times earnings, and the median stock sat near the very bottom of its own valuation range. Morgan Stanley's observation is that European medtech typically recovers from a sell-off through its multiple rising, before estimates rise.
+
+The second is that several large worries have cleared. The best example is in hearing aids. From 2023 to 2025 investors feared that cheap hearing aids sold over the counter, and technology companies such as Apple, would take the market. That has been disproved. Over the counter devices have about one percent of the market, Sony withdrew, and Apple's hearing feature turns out to send people to clinics. The hearing aid market grew six percent in units and seven percent in value in the third quarter of 2026, after a year of three to four percent.
+
+The third is the shift toward premium products that the patient pays for. In the United States, Medicare cut the surgeon's fee for cataract surgery by eleven percent in 2026 and will cut it again in 2027. Surgeons protect their income by offering premium lenses. The share of American cataract patients choosing a premium lens rose about two points in the first half of 2026, against half a point to one point a year before. In 2026 that extra volume went mostly to Alcon's rivals.
+
+The fourth is money returning to an Industry that had been out of favour. Brokers describe investors leaving crowded technology and bank shares for a cheaper sector with visible earnings.
+
+There are five negative forces.
+
+The first is the one I gave in message six. The defensive part of the buying is the least durable part.
+
+The second is the crowded launch window in hearing aids. Four of the five makers launched premium platforms into the same window in the second half of 2026. Sonova's has a new chip and a smaller casing. Demant's newest device runs on its existing chip. Sonova has taken wholesale share for eleven quarters in a row.
+
+The third is China. The Chinese state now buys medical products in bulk tenders that cut prices by thirty to fifty percent. For Alcon that starts in January 2027, on lens sales of between one hundred and twenty-five and one hundred and forty-three million dollars.
+
+The fourth is American tariffs. Alcon expects a gross cost of eighty to one hundred million dollars a year, with no refund in 2027 of the kind it received in 2026.
+
+The fifth is that hospital and insurer budgets are tight. American insurers are cutting hearing benefits, and Demant's own management expects the hearing aid market in 2027 to grow at the low end of four to six percent.
+
+Now the financial results.
+
+Demant shows the change most clearly. Its organic growth ran at nought, then two, six, nine and eleven percent over five quarters. It raised its guidance twice in 2026. Adjusted earnings per share were eleven kroner seventy-four in 2025 and should be about fifteen kroner twenty in 2026, a rise of thirty percent.
+
+BioGaia's accounts need more care. Operating profit rose fifty-four percent in the third quarter. But the memo's analysis is that four fifths of the rise in profit over nine months came from a swing in currency revaluation, which BioGaia books inside operating profit. The three real cost lines grew twelve percent. So the business is growing at about ten percent underneath, and the margin recovery that the headline shows is mostly currency.
+
+Alcon shows the opposite problem. It beat consensus earnings three times in 2026 and the shares did not rise on any of them. Its sales of implanted lenses turned negative in the third quarter. Earnings were delivered, and the market looked only at the lens line.
+
+Part four. How investors make money in this Sector, and how they lose it.
+
+There are five lessons.
+
+Lesson one. The market pays for upgrades or for a worry clearing. It does not pay for cheapness alone. Over the six months to mid November, the third of stocks in this Sector with the largest upgrades rose forty-three percent. The third with the largest downgrades fell one percent. How cheap a stock was at the start explained almost nothing. This matters for Alcon in particular.
+
+Lesson two. On results days, watch whether the day removes the stock's main worry, not whether guidance went up or down. In November, Coloplast rose three percent and Smith and Nephew rose six and a half percent on days when they cut guidance, because the cut ended an argument. Alcon fell about four percent after it narrowed its guidance, because the lens worry was still open.
+
+Lesson three. A launch premium lasts as long as the technical lead. Hearing aid shares have lost a third to a half of their valuation multiple three times, in 2018, in 2022 and across 2024 and 2025. Each episode began with one quarter of disappointing wholesale growth during a launch cycle. Demant's multiple fell from about thirty-one times to about eighteen times in five months of 2018.
+
+Lesson four. In the smaller companies, check two things before buying: how much of sales depends on one customer, and whether management has raised and then cut guidance before. Surgical Science fell about sixty percent in a day when one customer cancelled a licence. Xvivo fell a third in a day when one customer ran down its stock. Both were visible in advance.
+
+Lesson five. Medtech shares run on two clocks. Over months, a stock follows its own news. Only about a fifth to a quarter of a typical medtech stock's monthly movement is shared with the group. Over years, three things add up: the company's earnings growth, its own re-rating, and a wave of valuation that moves the whole group together. That wave has been rising since about May. A stock needs earnings growing fast enough to keep rising if the wave turns.
+
+That is the end of recording one. Recording two takes the three stocks one at a time, nearest to purchase first, then the dates, then the section on earnings momentum against share prices, and the close with the limits of the evidence.
+
+End of recording one.

@@ -1,0 +1,101 @@
+Audio memo, recording two of two. Medtech consumables: Demant, BioGaia and Alcon. Written Tuesday the eighth of December 2026 for Richard, by the Investment Analyst. About twenty minutes.
+
+Recording one covered the Sector: the six messages, how the Sector works, what has changed, and how investors make and lose money in it. This recording holds part five, the three stocks and their peers; part six, the probability of raises and cuts with the dates; the section on earnings momentum against share prices; and the close. The sources are the same: the Triaging A&J Memo on Demant dated the fifth of December, the Early-Stage Assessment memos on BioGaia dated the seventh of December and on Alcon dated the seventeenth of November, the Sector Digest and the Industry Digest, and the daily calculation on prices of the seventh of December. All three stocks are at the Late-stage Indicator. Where a probability is quoted, it is the memo writer's judgement. Nothing in this audio memo is a recommendation to trade.
+
+Part five. The three stocks, and their peers.
+
+Demant first.
+
+Demant is the number three hearing aid maker, with about nineteen percent of the market on one broker's figures, against twenty-nine percent for Sonova. It is Danish, and a foundation owns fifty-nine percent of it, so there will be no takeover and no activist.
+
+The merits are unusually concrete. Six things happened inside eighteen months. It launched a device called Zeal, which fits wholly inside the ear and is rechargeable. Zeal sells at a forty-two percent premium to Demant's older devices, took more than a quarter of its category at the Veterans Affairs department within months, and two thirds of its buyers had never worn a hearing aid. So it enlarges the market. It launched a second platform, called Reveal, which drove seventeen percent growth in sales to outside customers in the third quarter, against a consensus of nine and a half. It bought a German chain of six hundred and fifty clinics called KIND, and moved the share of Demant's own products sold there from about thirty percent to more than ninety-five percent in a year. It has a cost programme of five hundred million kroner running ahead of plan. It sold two side businesses that it had written down heavily. And it has restarted share buybacks of at least three billion kroner by the end of 2027, a year earlier than expected.
+
+The memo expects earnings per share to grow seventeen percent in 2027 and fifteen percent in 2028, and it describes the next steps as mechanical, meaning they depend on the company and not on the market.
+
+The real risks are three. The first is the product cycle against Sonova, described in recording one. The memo estimates that losing it would cost about ten percent of earnings and about a fifth of the share price. The second is stocking. Sonova has said publicly that rivals filled the distribution channel in late 2026. If that is right, Demant's growth in the fourth quarter and the first half of 2027 could look weak even if patients are still buying. The memo writer thinks this is the more likely cause of a wobble in the near term. The third is the record. Management cut guidance four times across 2024 and 2025, and one of those cuts was self-inflicted. The year 2026 was its best in a long time, and one good year does not erase two poor ones. Net debt is three times operating profit before depreciation, which would amplify a miss.
+
+On price, the shares are up about two thirds in twelve months and trade at eighteen times earnings two years ahead. Their ten-year median is about nineteen. The memo's probability-weighted return over eighteen months is about plus twenty-six percent. The central case, at fifty percent, is about plus thirty-two percent. The better case, at twenty percent, is about plus sixty-five. The worse case, at thirty percent, is about minus eleven. The memo's own summary is that the buyer today pays for earnings growth and receives the re-rating as an option.
+
+BioGaia second.
+
+BioGaia is a small Swedish company with sales of about one hundred and fifty million dollars. You heard a ten minute briefing on it yesterday, so I will concentrate on how it fits the Sector.
+
+The merits are the franchise and the starting valuation. The gross margin has sat between seventy-two and seventy-four percent for a decade. There is no debt. The business needs almost no capital. In 2020, when revenue fell, the margin held. The Rater scores its Foundations' Robustness at seventy-six, against seventy for Demant. And it trades in the bottom quarter of its own ten-year valuation range.
+
+What is changing is three things. The Swedish krona has weakened, and BioGaia invoices half its sales in dollars and hedges nothing. That turns currency from a headwind in 2026 into a tailwind in 2027, and the memo says no broker has yet marked it. The company has replaced distributors with its own sales forces in several countries, which has doubled revenue per bottle there and raised costs by about as much. And the strain patent has expired in the United States and expires in Europe in May 2027. Five months after the American expiry, no copy of the strain has been found on sale there.
+
+The real risks are these. The margin target of thirty-four percent has been missed since 2023, and the memo's forecasts do not reach it before 2030. Consensus margins for 2027 and 2028 are more than a point above the memo's. So the memo's earnings per share are two to seven percent below consensus. The currency can reverse, and the Swedish central bank decides on rates on the sixteenth of December. A copy of the strain from a brand with real distribution would hurt the valuation more than the earnings. And the stock is small and thinly traded, covered regularly by one broker.
+
+On price, the memo's view is that earnings and dividends alone return about thirteen percent a year over three years, with no change in the multiple. At the memo writer's own fair multiple of twenty-seven to thirty times, the return to March 2028 is about plus twenty-six to plus forty-two percent. A fair trough is a fifth to a quarter below the price.
+
+One caution on timing. BioGaia holds its Capital Markets Day in London today, the eighth of December. Nothing from it is in our files. The memo's point is that the stock is one board decision away from a properly positive skew: a cap on cost growth. If today's event brought a dated margin target or a cost commitment, that would matter. I could not find a report of the outcome before writing.
+
+Alcon third.
+
+Alcon is the world's largest eye care company, with about twenty-nine percent of a market worth thirty-five billion dollars. It is number one in cataract lenses, in surgical consoles and in the packs that run on them, and number two in contact lenses.
+
+The merits are the annuity and the price. About seventy percent of sales is repeat business that grows five to eight percent a year with little error. Contact lens wearers buy the same brand again about eighty percent of the time. The memo expects earnings per share to compound at ten to eleven percent a year to 2030, and judges 2027 earnings predictable to within about five percent. The shares trade at about seventeen times earnings two years ahead, which is the lowest point of their history since the company was listed in 2019.
+
+The memo's central insight is that Alcon's earnings and its share price have different drivers. Premium lenses in the United States are only four to five percent of group sales. A further five points of share loss there would cost less than two percent of earnings. But that one line sets the valuation of the whole company. So the fundamental risk is low, and the share price risk is concentrated in one product that is hard to measure, because Alcon does not disclose its premium share.
+
+Alcon's answer is a new lens called Vivity Pro, which launches in the United States in January. Each swing in premium lens share since 2019 has lasted twelve to twenty-four months and has ended with an Alcon launch.
+
+The real risks are about sequence. The three reports most likely to disappoint, in March, May and August 2027, come before the three with easy comparisons. China's price cuts start in January and will blur the reading on the new lens. A third rival lens, from Bausch and Lomb, arrives in 2027. Guidance holds no cushion. Sales guidance or margin guidance has been trimmed in each of the last three years. And revenue has missed consensus in seven of the last nine quarters, although earnings beat in seven, because management adjusts costs to land the earnings number.
+
+On price, with no change in the multiple, earnings and dividends return about seventeen percent by March 2028. The memo writer's probability-weighted reading is plus twenty to plus twenty-five percent. A fall to the lowest multiple, with estimates five percent lower, costs about six percent. So time works for the holder, and the question is how long the wait is.
+
+Two limits on the Alcon evidence. The memo was written on the seventeenth of November at a price of sixty-one Swiss francs thirty-six, and I have not re-priced it. And at that date the memo put the share's relative strength at the forty-fourth percentile. The Stock RS in the daily calculation is sixty-one now, so the shares appear to have strengthened since the memo.
+
+A short word on the peers. Two other List stocks in this Sector are at the Early-stage Indicator. Ambu, on the Primary List, makes single-use endoscopes. Fresenius, the hospital drugs and hospitals group, is on the Secondary/Backup List. Sonova, also on the Primary List, is Demant's rival, with a Stock RS of ninety-six and no Trade Setup step today. Its wholesale business grew eleven percent in its last half year and its gross margin rose more than two points, so the rival that must lose for Demant to win is also winning. Among the stocks on neither List, Convatec is the one that raised guidance in November and rose nine percent on the day. Coloplast and Smith and Nephew are the cheap, downgraded names that Alcon has been trading with.
+
+Part six. The probability of raises and cuts, and the dates.
+
+First, three readings side by side. The Rater's score for Investment Case - Probability of Upgrades, where fifty is the typical listed European company, is forty-six for Demant, forty-six for BioGaia and thirty-six for Alcon. The Current SS Earnings Momentum reading, which measures what analysts have done recently, ranks them differently: Demant is at about the seventy-eighth percentile of our universe, BioGaia at about the sixty-third, and Alcon at about the twelfth. And the daily calculation's count of analysts raising sales estimates against those cutting is positive for all three. The difference between the first reading and the other two is the difference between what has happened and what the memo writers expect next. At Demant in particular, the upgrades are behind you.
+
+Now the dates, in order.
+
+Today, the eighth of December, is BioGaia's Capital Markets Day.
+
+In January, three things happen. Alcon launches Vivity Pro. Johnson and Johnson reports in the middle of the month, which is the earliest hard evidence on the lens contest. And the first full quarter of Veterans Affairs data arrives for Demant. The tests there are Zeal's share of its category staying above twenty-five percent and Demant's total share by value above twenty-two percent.
+
+In early February, BioGaia may pre-announce. The memo puts the chance of a positive pre-announcement at twenty-five to thirty percent. Silence means the quarter is near expectations.
+
+On the ninth of February, Demant reports and gives its guidance for 2027. The memo puts fifty-five percent on that guidance looking cautious against consensus, and expects the shares to wobble on the day. The numbers to listen for are organic growth guided at five to eight percent and operating profit before special items of at least five point three billion kroner. Wholesale growth below five percent, with the gross margin down more than a point, is the test that the case has reversed. Over the following year the memo puts fifty-five percent on consensus earnings for 2027 drifting up two to five percent, and twenty percent on a cut of five percent or more.
+
+On the twelfth of February, BioGaia reports its fourth quarter.
+
+On the second of March, Alcon reports and gives its formal guidance for 2027. The memo puts fifty-five percent on guidance within one percent of where updated brokers already sit, thirty-five percent on guidance below, and ten percent on guidance above. During 2027 it puts twenty percent on a raise and twenty-five percent on a cut.
+
+In May, BioGaia's first quarter should show revenue up about twenty-eight percent and earnings per share up about fifty-five percent, for reasons of currency and the timing of orders. The European patent expires the same month.
+
+In August, Demant reports its first half on the twelfth, and Alcon gives the first report that can show a clean recovery in implants.
+
+In October, BioGaia's third quarter should show earnings per share down about twenty-six percent, again for mechanical reasons. The memo puts fifty percent on consensus for 2027 ending the period more than three percent lower, thirty percent on little change, and twenty percent on higher. That sequence, up first and down later, is knowable today.
+
+Now the section on earnings momentum against share prices. This comes from a calculation run this morning on prices of the seventh of December.
+
+The meaning first. This Sector's shares are strong and its estimates are ordinary. Out of eighty-one Sectors, Medtech consumables ranks fourth on Current SP Technical Momentum and forty-seventh on Current SS Earnings Momentum. So the Sector as a whole has been bought ahead of its earnings.
+
+Inside the Sector the picture is more disciplined. Stock by stock, the ones with stronger estimate momentum have the stronger charts. The two readings line up closely, a correlation of nought point seven three, which is tenth of the seventy Sectors that could be measured. Over twelve months the same holds: the stocks whose 2027 estimates rose are the ones whose prices rose most.
+
+What this means for owning one stock against another. The three stocks are spread along that line. Demant has both. Its 2027 estimates rose about seven percent in twelve months and its share price rose about sixty-seven percent, so most of its rise was the multiple, paid on top of real upgrades. BioGaia's estimates were flat and its price rose about thirty-seven percent, so its rise was entirely the multiple. Alcon's estimates fell about three percent and its price barely moved. The market has been consistent. It has paid for evidence of upgrades and has waited for it elsewhere.
+
+What this means for timing. In this Sector, share prices and estimate changes mostly move in the same quarter. There is also a small sign, stronger here than in the universe as a whole and resting on a small sample, that estimate changes in one quarter are followed by price moves in the next. So a turn in estimates at Alcon or BioGaia would be worth acting on when it appears, and you would not need to anticipate it.
+
+These stocks also move independently. Once the market's own movement is removed, the typical pair of stocks in this Sector shares little of its weekly movement. Demant and Alcon barely move together at all. So owning two of them is closer to owning two separate cases than it would be in a Sector that moves as a block.
+
+The counter-case. If the Sector's rise was mostly the multiple, then a rotation out of defensive shares would take the multiple back, and the stocks that rose most on the multiple would have the most to give up. On these figures that is Demant and BioGaia, not Alcon.
+
+The limits. This is one financial year of estimates over one twelve-month period. Nineteen of the twenty-two stocks could be measured. Dynavox and Surgical Science were left out of the estimate test, and Ottobock, which listed recently, was left out of the price test. A consensus average updates slowly, so it lags what analysts actually think.
+
+To close.
+
+The merits of these cases are real. In all three, a professional chooses, the patient pays and the purchase repeats, which gives pricing power that is rare in healthcare. Demant's change is already in its accounts and the next steps are in its own hands. BioGaia's franchise is among the best economic models in European healthcare and has no balance sheet risk. Alcon's earnings are dependable, and its valuation is at the lowest point of its listed life.
+
+The risks that are present today are also specific. Part of the Sector's rise is defensive money that can leave. Demant is in a product contest with a rival that is also winning, with a first verdict on the ninth of February. BioGaia's coming upgrades are low in quality and are followed by a weak autumn. Alcon's next three reports are more likely to confirm what is known than to resolve it.
+
+Where the evidence leans. On evidence of change that is already delivered, it leans most clearly to Demant. On the quality of the franchise against the price paid, it leans to BioGaia. On valuation alone it leans to Alcon, and the lesson of this Sector over the last six months is that valuation alone has not been paid. That is analysis of where the evidence leans. It is not a trade call. Every purchase decision is yours.
+
+Six limits on what I have told you. There is no Value-chain A&J Memo for this Sector, so the Sector parts rest on the Sector Digest, the Industry Digest and three stock memos. The Demant memo is a Triaging A&J Memo, lighter than the other two. The Alcon memo is three weeks old. The outcome of BioGaia's Capital Markets Day today is not known to me. I read the record that the Sector Digest and the Industry Digest keep of the Industry and Sector Share Price Drivers note and of the Healthcare Industry Memo, and I did not re-read those two documents themselves. And I did not read the research reports held for the three stocks or for their peers.
+
+End of audio memo.

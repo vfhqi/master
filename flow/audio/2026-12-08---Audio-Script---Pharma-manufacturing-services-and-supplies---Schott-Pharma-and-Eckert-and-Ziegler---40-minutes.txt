@@ -1,0 +1,189 @@
+Audio script. Pharma manufacturing services and supplies: Schott Pharma and Eckert and Ziegler. Written Tuesday the eighth of December 2026 for Richard, by the Investment Analyst. About forty minutes.
+
+The script has six parts. First, the six messages that matter most. Second, how this industry works, told by following one dose of an injectable drug from the factory to the patient, and then one cancer scan. Third, what has changed compared with the past, and how that change shows up in the companies' financial results. Fourth, how investors make money in this Sector and how they lose it. Fifth, the two stocks, one at a time, and a short word on their peers. Sixth, the probability of guidance and estimates being raised or cut over the next twelve to eighteen months, with the dates on which you will find out. After part six there is a short section on earnings momentum against share prices, and then the close.
+
+One note on sources. There is no Value-chain A&J Memo for this Sector, so this script is built from our other files. They are the Industry and Sector Share Price Drivers note on this Sector, dated the twenty-second of October. The Sector Digest and the Industry Digest. The Early-Stage Assessment memo on Schott Pharma, dated the thirteenth of November, and the pre-earnings memo on Schott Pharma, dated the thirtieth of November. The Early-Stage Assessment memo on Eckert and Ziegler, dated the third of December. And the daily calculation on prices of the seventh of December. The lists move daily, so the readings I quote are for that date. Where a probability is quoted, it is the memo writer's judgement, not a measured fact. Nothing in this script is a recommendation to trade.
+
+Hold one fact in mind from the start. Schott Pharma reports its full year results, and gives its first guidance for the new financial year, on Thursday the tenth of December. That is two days from now. This script was written before those results.
+
+Part one. The six messages that matter most.
+
+Message one. The Sector label hides six different kinds of business, and your two stocks sit in two that have almost nothing to do with each other. Schott Pharma makes the glass and plastic containers that injectable drugs are filled into. Eckert and Ziegler makes radioactive isotopes for cancer scans and cancer treatment. Over the last year their share prices have moved independently of each other. So you are looking at two separate cases that happen to share a Sector name.
+
+Message two. One idea does tie the Sector together, and the idea is approved capacity. A drug maker names its supplier in the file it sends to the regulator. Changing that supplier takes months or years of testing. So once a supplier is in, the revenue is very hard to dislodge. But there is a catch, and it applies to both of your stocks. That lock-in protects the volume a company already has. It does not set the price of the next contract.
+
+Message three. Neither stock is an upgrade case today, and both memos say so plainly. The Rater's score for Investment Case - Probability of Upgrades is thirty-five for Schott Pharma and forty-six for Eckert and Ziegler, where fifty is the typical listed European company. Both are cases about a worry clearing and a valuation multiple recovering, with moderate earnings growth underneath.
+
+Message four. Schott Pharma is a good business coming out of a bad four years. Its revenue grew sixteen percent over those years and its earnings per share stayed at about one euro. The memo expects earnings per share to grow about eight percent in the new financial year and about ten percent a year after that, for reasons that are mostly arithmetic. It also expects a small downgrade to consensus first, starting on Thursday.
+
+Message five. Eckert and Ziegler is a licence-protected niche business whose valuation multiple fell from about twenty-three times earnings to under fourteen times in a year. Three concerns caused that fall. The memo judges that two of them should clear on dated evidence by the middle of April 2027, and that the third cannot do much damage before 2028.
+
+Message six. Thursday matters, and the record is against it. Schott Pharma's shares fell on both of its December guidance days since it listed. Against that, the shares have already fallen about eighteen percent from late October to late November on a competitor's news. The pre-earnings memo reads the risk on the day as modestly skewed down.
+
+Why these messages matter for you. The Investment Approach, Signed Off Dec-26 is offering you Schott Pharma now. It is on the Secondary/Backup List, at the Late-stage Indicator, with the Trade Setup called Pull Back: Breakout after a Retest, and it is inside its purchase window. The share price was twenty-one euros on the seventh of December. Eckert and Ziegler is different, and you should know it before you listen further. It is also at the Late-stage Indicator, with the Trade Setup called Basing: Breakout from the Pivot Point. But it is on neither List. The daily calculation shows it passing neither Filter, with a Stock RS of sixty-four, and with the number of analysts raising sales estimates equal to the number cutting them. It is not inside a purchase window. It has a full part in this script because you asked for it. Four other stocks in the Sector are on a List, and none of them is at a Trade Setup step. Lonza, Sartorius Stedim Biotech and GVS are on the Primary List. Fagron is on the Secondary/Backup List. I mention them only where they help you understand your two.
+
+Part two. How the industry works.
+
+The simplest way to understand most of this Sector is to follow one dose of a weekly obesity injection from the factory to the patient.
+
+Step one is making the active ingredient. For an obesity drug that ingredient is a peptide, a short chain of amino acids. For many cancer and immune drugs it is a biologic, a large molecule grown in living cells. Drug makers produce some of this themselves and pay contract manufacturers for the rest. Lonza is the large contract manufacturer of biologic drugs. Bachem is the specialist in peptides.
+
+Step two is processing. A biologic drug is grown, filtered and purified using bags, filters and resins that are used once and thrown away. Sartorius Stedim Biotech and GVS sell those consumables. They are bought again with every batch, which is why that business recovers quickly when drug production rises.
+
+Step three is the container, and this is where Schott Pharma sits. The finished liquid drug has to go into something sterile that will not react with it. There are four main formats. A vial is a small glass bottle that a nurse draws from. An ampoule is a sealed glass capsule. A cartridge is a glass tube that sits inside an injection pen and holds several doses. And a prefillable syringe holds one dose, ready to inject. Schott Pharma sells vials, ampoules and cartridges, which together are about fifty-seven percent of its sales, and prefillable syringes, which are about forty-three percent.
+
+Three facts about containers explain the economics. First, the container costs less than one percent of the price of the drug inside it. So for an approved drug, the buyer cares about quality and security of supply far more than about price. Second, the container is written into the drug's registration. Changing it takes from six months to five years. That is why ninety-seven percent of Schott Pharma's revenue repeats from one year to the next. Third, contracts typically run for three years with volume guarantees. So price moves only when a contract is renewed or a new one is won.
+
+There is one more distinction, and it is the heart of the positive case. Most containers are still sold in bulk. The drug maker washes and sterilises them before filling. A ready-to-use container arrives clean and sterile. The drug maker saves a step, and the supplier carries the sterilisation risk. For that, a ready-to-use container sells for five to ten times the price of a bulk one. A standard cartridge sells for about three cents.
+
+Step four is filling the container and fitting it into a pen or injector, and then the dose reaches the patient.
+
+Now a point that will matter in part three. Think about what happens when a patient moves from a single-dose syringe to a multi-dose pen. Four single-dose syringes a month, at thirty to thirty-five American cents each, are replaced by one cartridge at five or six cents. The supplier keeps the customer and loses about ninety-five percent of the container revenue for that patient.
+
+And one point on how to read these accounts. This is a capital-heavy industry. Plants are built years before the volume arrives, and the depreciation starts when the plant opens, not when it fills. So profit swings with how full the plants are. Revenue can grow steadily while earnings go nowhere. That is exactly what happened at Schott Pharma.
+
+The second value chain is much shorter. Follow one scan for prostate cancer.
+
+A hospital wants to see where a man's prostate cancer has spread. It injects a tracer that sticks to the cancer cells and carries a radioactive isotope called Gallium-68, and then it scans him. The difficulty is that Gallium-68 loses half its strength in about an hour. That figure is general knowledge and is not from our files. Because it decays so fast, it cannot be shipped. So the hospital's pharmacy keeps a small shielded device called a generator, which holds a longer-lived parent isotope and yields a fresh dose of Gallium-68 on demand. Eckert and Ziegler makes those generators. Its memo estimates it holds sixty to eighty percent of the world market.
+
+Hospitals buy generators one hospital at a time, on tenders that run two to three years, and it takes six months or more to requalify a different supplier. Keep that in mind, because it decides how fast a competitor can do damage.
+
+The same company also sells isotopes used for treatment, above all Lutetium-177, to the drug developers running trials, and it manufactures under contract for them. It owns no drugs of its own. That neutrality is an advantage, because a developer who buys from it is not funding a rival. This Medical segment is about fifty-five percent of sales and about two thirds of profit, at a margin near thirty percent. The other forty-five percent of sales is a segment called Isotope Products. It sells radiation sources for industrial measurement and calibration, at a margin near twenty percent, and it is cyclical.
+
+Part three. What has changed, and how it shows up in the numbers.
+
+I will take the positive forces first, then the negative forces, then the financial results.
+
+There are four positive forces.
+
+The first is volume in injectable drugs. The market for injectable packaging is about three point nine billion euros and grows about nine percent a year in value. Biologic drugs are seventy-eight percent of new injectable approvals. Obesity and diabetes injections add to that. And the long run-down of customer stocks that followed the pandemic is over. Customers now hold three to four months of stock where they held nine.
+
+The second is the move to ready-to-use formats. Ready-to-use cartridges are under five percent of the cartridge market today. Experts expect about two thirds within ten years. European rules on sterile manufacturing push drug makers the same way, because they pass responsibility for sterilisation to the supplier.
+
+The third is regulation raising the barriers. An American draft rule of August 2026 increases the testing needed to change a container supplier.
+
+The fourth applies to Eckert and Ziegler. Prostate cancer staging is moving to the scan I described. American public health insurance has paid for these diagnostic isotopes separately since January 2025. Japan approved the company's generator in September 2025. That market is growing ten to fifteen percent a year. In treatment, the leading drug of this type, sold by Novartis, reached two billion dollars of sales in 2025, and more than one hundred and ninety trials using Lutetium-177 are active.
+
+There are five negative forces.
+
+The first is capacity in containers. The three leading suppliers, Schott Pharma, Stevanato of Italy and Gerresheimer, are all adding syringe and ready-to-use capacity at the same time. Glass syringe plants are running at about ninety percent full, against a healthy level of ninety-two to ninety-five. Experts project up to twenty percent too much capacity by 2030. And price is already giving way where capacity is loose. The standard ready-to-use vial roughly halved in price in 2026. Renewals of bulk glass contracts are conceding cuts of five to ten percent.
+
+The second is the obesity drugs themselves. On the third of November, Stevanato cut its 2027 growth outlook because one obesity drug maker reduced its syringe orders. Schott Pharma's shares fell fifteen to eighteen percent with no news of its own. The memo judges, with high confidence, that the customer was Novo Nordisk, which has lost share and is moving to multi-dose pens. About two thirds of Schott Pharma's obesity drug revenue is with Eli Lilly, the company that gained the share. That is reassuring for now. But if Lilly followed Novo to multi-dose pens, the syringe arithmetic I gave you would apply. Pills are the other threat. Bernstein expects pills to be half of this class of drug by 2028. So far the evidence points the other way. Injections were about ninety percent of American prescriptions in September, and about eighty percent of the patients starting Lilly's pill were new to this kind of drug.
+
+The third is competition in generators. In the second half of 2026 a company called Curium launched the first credible competing generator in ten years. Curium is merging with Lantheus, the leader in prostate imaging in the United States. A merged group could sell the generator and the imaging agent together. Separately, Telix, which is a customer of Eckert and Ziegler, is buying the largest independent producer of Lutetium-177, and is moving to a way of making Gallium-68 that does not need a generator.
+
+The fourth is China and the dollar. China is building its own supply, and Eckert and Ziegler's sales there fell forty-six percent in nine months. About a third of its sales are invoiced in dollars, and the dollar has weakened.
+
+The fifth is the Industry tailwind. Healthcare shares in Europe have been strong since the middle of the year. Our Healthcare Industry Memo judges that tailwind supportive and moderate over three months and fading to neutral by twelve. Much of it is money returning to an unloved Industry and defensive buying. So the Industry will help a stock less from here than the last six months suggest.
+
+Now the financial results, because this is where you can see what the forces have actually done.
+
+At Schott Pharma the pattern is volume without margin. In the quarter to June 2026, revenue grew eight point three percent against a consensus of about three and a half. In the same quarter the operating margin before depreciation fell to twenty-six point eight percent from thirty-two point three a year earlier. Over the financial year just ended, the memo estimates the underlying margin fell from about twenty-nine percent in the first half to about twenty-six in the second. And the return on the new plants has been poor. Operating profit rose about fourteen million euros between 2022 and 2025 on about three hundred and ten million euros of new capital. That is about five percent before tax.
+
+At Eckert and Ziegler the pattern is better earnings on slower growth. The operating margin rose from nineteen percent to twenty-five in three years. One-off licence fees were eighteen percent of operating profit in 2025 and will be about five percent in 2026. Profit without those fees is growing about fifteen percent this year on sales up five percent. The weakness is capture. Its medical markets are growing ten to fifteen percent, and its own medical sales without licences grew about five percent in nine months. And only about half of its net income turns into free cash flow.
+
+Part four. How investors make money in this Sector, and how they lose it.
+
+There are five lessons.
+
+Lesson one. Separate volume from price. Lock-in keeps the customer. It does not keep the price. A minimum purchase contract can protect revenue while the price for each unit falls. Before you credit a company with pricing power, look for a disclosed price increase. Neither of your two companies has ever disclosed one.
+
+Lesson two. Watch how full the plants are, not how fast revenue grows. In this Sector the profit is in the last ten percent of utilisation. Schott Pharma beat on revenue and missed on margin in the same quarter, because lines built for vaccines are standing partly idle. The numbers to follow are the margin and capital spending.
+
+Lesson three. A change of format can lift price where the basic product cannot, and that premium lasts only while capacity is short. Ready-to-use cartridges are still fully booked and still earn a multiple of the bulk price. Ready-to-use vials had the same premium, and it halved in a year once capacity arrived. So the question for Schott Pharma from 2028 is whether cartridges go the way of vials.
+
+Lesson four. In this Sector the shares react to events at customers and competitors, and thin trading magnifies the move. Schott Pharma's parent owns seventy-seven percent, and the memo puts the free float at eighteen percent. It fell fifteen to eighteen percent on Stevanato's news. Eckert and Ziegler trades only three to four and a half million dollars of stock a day. Either share can move ten to twenty percent in a day on one piece of news. Position size and patience matter more here than in a liquid large company.
+
+Lesson five. Without an upgrade engine, the return comes from a worry clearing on a known date. You prefer managements that guide low and then raise. Neither of these does. Schott Pharma guides carefully inside each year, but it cut its listing targets within twenty-seven months, and consensus earnings for the new financial year fell seventeen percent in the twelve months to November, nearly all of it at the guidance reset of December 2025. Eckert and Ziegler has moved from setting guidance low to setting it at a stretch and defending it. So in both cases the money is made, if it is made, when dated evidence removes a concern and the multiple recovers. That makes the calendar in part six the thing to learn.
+
+Part five. The two stocks, and their peers.
+
+Schott Pharma first, because it is on a List and inside its purchase window.
+
+Schott Pharma is the best house in European drug containers. It is first in vials, ampoules and plastic syringes. It is second in cartridges, with about a third of the market against sixty percent for Stevanato. It is third in glass syringes, with half of Stevanato's capacity. Its parent controls sixty to seventy percent of the world's pharmaceutical glass tubing, which gives it secure supply and a cost advantage. Its operating margin before depreciation is twenty-seven to twenty-eight percent. It has very little debt, and its audit record is clean while both main rivals have had accounting or control problems.
+
+The positive case rests on arithmetic more than on hope. Earnings per share stalled for four years because depreciation, tax and interest rose as fast as operating profit. The memo judges that about three quarters of the recovery in the new financial year comes from those three lines no longer rising so fast. Operating profit before depreciation has to grow by only about twenty million euros, which it did in each of its 2024 and 2025 financial years. After that, management says capital spending peaks in this financial year and then falls. On the memo's forecasts free cash flow more than doubles by the 2029 financial year. Management's annual bonus now carries a thirty percent weight on cash flow. There is a new finance director since August 2025 and a new chief executive since May 2026, and between them they have settled a customer dispute and held back a three hundred and seventy-one million dollar plant in North Carolina.
+
+There is also one option that no forecast carries. A single press report in October said the company's Indian joint venture had begun work on a stock market listing. The memo gives that low confidence. If it happened, the memo's arithmetic puts Schott Pharma's half at between two euros forty and four euros a share.
+
+The real risks are four. The first is that consensus is a little too high. The memo's earnings per share are about five percent below the consensus median for this year and next, and the three brokers with the deepest work are already at the memo's numbers. The second is the syringe division, which is the one margin line that has to recover, together with Eli Lilly, which is eight to ten percent of sales. The third is price from 2028. The memo's central forecast assumes flat prices. One percent a year of price decline would take about five percent off 2028 earnings and about fifteen percent off 2030 earnings. No broker models falling prices. The fourth is the share itself, with its thin float.
+
+Now the return. The model shows about plus forty-six percent to the end of 2027, and about half of that is a higher multiple, at twenty-three times earnings. The memo writer thinks that multiple belongs to a phase the stock has not yet earned. At twenty times, the writer's central view, the return is about plus twenty-five percent. With no change in the multiple it is about plus nineteen percent. At a multiple in the bottom tenth of its history it is about minus fourteen percent. Weighting those outcomes, the memo's expected return is about plus twenty percent, with about one chance in seven of losing a fifth or more. Those figures were worked from a price of twenty-one euros fifteen. The price on the seventh of December was twenty-one euros, so they still stand.
+
+On the Rater's scores, where fifty is typical. Investment Case - Degree of Change Forces is fifty-nine. Foundations' Robustness is seventy. Investment Case Riskiness is fifty-five. And Investment Case - Probability of Upgrades is thirty-five. In one sentence: strong foundations, mild change, and upgrades unlikely for now.
+
+The memo sums up the timing in a way worth repeating. Waiting for the evidence costs some of the recovery in the multiple. Not waiting means carrying the estimate reset, the customer risk and the thin float without that evidence.
+
+Eckert and Ziegler second.
+
+Eckert and Ziegler is a small company, worth about one billion euros, with a dominant position in a product hospitals cannot easily replace. Its strengths are regulatory and physical. It holds nuclear handling licences, certified shielded laboratories and transport permits, and its customers' drug files name it as supplier. It has no net debt. Net cash is about a tenth of its market value. The founder owns thirty-one percent and chairs the Supervisory Board.
+
+The case is that the multiple fell for three reasons and two of them are about to be tested. The first reason was that growth stalled. The memo attributes most of the stall to four temporary items: the weaker dollar, the lapse of licence income, the winding down of a low-margin engineering activity, and a trough in the industrial segment. The second reason was that profit leaned on one-off licence fees. That is now reversing, as I described. The 2026 accounts, due on the twenty-fourth of March 2027, will show profit without licences up about fifteen percent in one place for the first time. The third reason was the new competitor in generators. That one is not clearing. It is deferred, because hospitals buy on tenders of two to three years, so the test of price and share comes mostly in 2028 and 2029.
+
+Underneath that, the earnings are dependable. The model has earnings per share of eighty-three cents for 2026, eighty-nine cents for 2027 and ninety-eight cents for 2028, which is about nine percent a year. The memo judges that about nine tenths of the 2027 profit already exists in this year's run-rate. The bottom of its plausible range for 2027 is a flat year.
+
+The real risks are four. The first is the generator, and it cannot be sized. Outsiders do not know the size of the generator business to within about twenty-five million euros, because the company does not publish it. The second is concentration that does not show in the customer list. Two groups, Telix and the merging Lantheus and Curium, sit behind four of the five drivers of the medical business. Each is at once a customer, a competitor and a licensee, and both complete mergers in the first half of 2027. The third is guidance set at a stretch. The company guides to about three hundred and twenty million euros of sales and about eighty million of adjusted operating profit for 2026, and reconfirmed that on the first of December. The memo puts forty percent on the profit landing below seventy-eight million. The fourth is the evidence itself. Only three brokers cover the stock. The one that writes most of the research is paid by the company. And the German financial regulator has an open review of the 2024 accounts, which the memo expects to close without a cash effect.
+
+Capital is the open question. The company holds cash, rejected buybacks in May, and has deferred a fifty million euro plant for a newer treatment isotope until customers sign. Its first ever Capital Markets Day is on the thirteenth of April 2027. The memo puts the chance of a capital return being announced at about one in five.
+
+Now the return, from the memo's price of fifteen euros sixty-six. To the end of March 2028, the memo gives about plus thirty-eight percent if the multiple recovers to its guideline of about nineteen times, about plus twenty-eight percent at eighteen times, about plus thirteen percent with no change in the multiple, and about minus twenty-five percent if earnings are cut and the multiple falls to a trough. Weighted, that is a little over plus twenty percent. With no re-rating at all, earnings growth and dividends give about ten percent a year. The price on the seventh of December was fifteen euros eighty-six, about one percent higher.
+
+On the Rater's scores. Investment Case - Degree of Change Forces is fifty-six. Foundations' Robustness is sixty-four. Investment Case Riskiness is sixty. And Investment Case - Probability of Upgrades is forty-six.
+
+Remember that the memo analyses the business. The Investment Approach, Signed Off Dec-26 is a separate test, and on the seventh of December the stock passed neither Filter.
+
+A short word on the peers, because they show how selective the market is being. In containers, the market is rewarding pricing power and marking down glass capacity. West of the United States and Ypsomed of Switzerland, which have price or device lock-in, have both raised guidance. Stevanato fell twenty-eight percent in a day. Gerresheimer is selling one and a half billion euros of assets to cut its debt and is under investigation by the German regulator over its accounting. Schott Pharma is the best of the group being marked down. Among radiopharmaceutical companies, Lantheus cut guidance on its main product after a rival discounted, and Telix saw prices fall. That is a reminder that prices in nuclear medicine can break quickly where a few buyers control the volume. Generators, sold hospital by hospital, have not broken so far. The research found no generator discount conceded and no share moved.
+
+Part six. The probability of raises and cuts, and the dates.
+
+I will give the dates in order.
+
+Thursday the tenth of December 2026. Schott Pharma reports. This is a guidance day more than a results day, because the year just ended was effectively pre-announced. The memo expects guidance for the new financial year of five to seven percent growth, a margin of twenty-seven to twenty-eight percent or around twenty-eight percent, and capital spending of one hundred and fifty to one hundred and seventy million euros. Three things to listen for. One, the margin guide. Consensus sits at twenty-eight point one percent. A range that reaches twenty-nine percent would be a positive signal. Around twenty-seven percent would be a miss. Two, the fourth quarter margin without a one-off customer payment of about fifteen million euros. Twenty-seven percent or more supports the memo's central forecast. Twenty-six or less points to its worse case. Three, capital spending. Up to one hundred and sixty-five million supports the case. One hundred and eighty million, or a commitment to the North Carolina plant, damages the cash story. One trap. The growth guide may sit below the company's medium-term range of six to eight percent and still match consensus, because that one-off payment flatters the base. So the headline may read as below target while the numbers read as in line.
+
+After Thursday, to February 2027. The memo puts sixty percent on consensus earnings per share for the new financial year being lower by February, thirty percent on unchanged, and ten percent on higher. The size is two to four percent. It puts seventy-five percent on consensus free cash flow for the year being cut by a quarter or more.
+
+February 2027. Schott Pharma's first quarter. A group margin above twenty-eight percent and a syringe division margin above thirty-one percent would support the memo's central forecast or better.
+
+The first half of 2027. The two mergers around Eckert and Ziegler are due to complete. Watch whether Telix moves supply to the producer it is buying.
+
+The twenty-fourth of March 2027. Eckert and Ziegler reports 2026 and gives its first 2027 guidance. The memo expects a sales guide of about three hundred and thirty-five to three hundred and forty-five million euros and adjusted operating profit of about eighty-two to eighty-six million. Profit without licences up about fifteen percent would be the favourable reading. Cash flow is the likely disappointment. The memo expects about twenty-nine to thirty-three million euros of free cash flow against about forty-two million expected by the brokers.
+
+The thirteenth of April 2027. Eckert and Ziegler's first Capital Markets Day. Product-level disclosure would let investors size the generator risk for the first time. The memo judges that a realistic growth target with capital behind it would be received better than a restated fifteen percent ambition with nothing behind it.
+
+Across 2027 for Eckert and Ziegler, the memo puts about twenty percent on a real upgrade cycle, about twenty-five percent on a real downgrade cycle, and about fifty-five percent on drift. It puts the chance of guidance being raised during 2027 at about fifteen percent.
+
+May to August 2027, back at Schott Pharma. The reported comparisons flatter the first half of its year, so results will look strong with no change in trend. The memo sees one guidance raise at most, on margin, in the summer, at about one chance in three. It puts the chance of a cut at some point in the financial year at fifteen to twenty percent.
+
+December 2027. This is the date the Schott Pharma memo cares about most. It would be the first guidance day since the listing on which growth, margin and capital spending could all point the right way from a clean base. The memo puts about fifty percent on consensus cash flow rising then.
+
+And 2028 to 2029. Generator tenders renew for Eckert and Ziegler, and container contracts renew for Schott Pharma. Both structural tests fall in the same two years.
+
+Now the short section on earnings momentum against share prices. I ran this by script today, on prices to the seventh of December.
+
+The meaning first. In this Sector, over the last year, share prices have not followed earnings estimates. They have followed the valuation multiple.
+
+Take Schott Pharma. Consensus earnings per share for its 2027 financial year are about two and a half percent lower than a year ago, measured from just after last December's guidance reset. Its share price is about forty percent higher. Every bit of that rise, and more, is a higher multiple. It is not alone. The script could measure seven stocks in the Sector. All seven have lower estimates than a year ago, and six of the seven have a higher share price.
+
+The second finding is that these stocks do not move together. Once the general market is removed, the average link between any two stocks in the Sector is weak, a correlation of about nought point one, which is half the level of a typical Sector. Between Schott Pharma and Eckert and Ziegler it is close to zero.
+
+The third finding concerns today. Inside the Sector, the stocks with the better Current SS Earnings Momentum do tend to have the better Current SP Technical Momentum, and that link is stronger here than in most Sectors. Schott Pharma is the exception worth noticing. Its technical reading is among the highest in our universe, and its earnings momentum reading is only moderately above the middle. Eckert and Ziegler is below the middle on both.
+
+What this means for owning one stock against another. There is no Sector bet to make here. Each stock stands on its own evidence, and holding both would give you two unrelated cases.
+
+What it means for timing. When a rise has come from the multiple and not from estimates, a soft guidance day falls on the multiple. That is consistent with Schott Pharma's falls on its last two December guidance days.
+
+The counter-case. These multiples rose from low levels. In October the typical stock in this Sector stood about a quarter of the way up its own ten-year valuation range. A multiple can recover first because a worry clears, and estimates can follow later. That is exactly what both memos argue for your two stocks. So a rise without upgrades is not, on its own, a warning.
+
+The limits. Seven stocks is a small sample, and it is one financial year. A consensus average updates slowly, so it can lag what the informed analysts already think. And seven stocks were left out. Six have no financials file. The seventh is Eckert and Ziegler itself, because with only three brokers its consensus jumped by more than a quarter in a single week, so its history cannot be read this way.
+
+To close.
+
+The merits are real. Both companies hold approved, hard-to-replace positions. Both have strong balance sheets. Both have earnings that should grow at eight to ten percent a year without anything heroic. And in both, the memo's return is positive across most combinations of earnings and multiple.
+
+The risks that are present today are specific. For Schott Pharma they are Thursday's margin and capital spending guides, a consensus that is a few percent too high, one large customer in obesity drugs, and container prices from 2028. For Eckert and Ziegler they are a competitor in its best product, two counterparties that are becoming rivals, guidance set at a stretch, weak conversion of profit into cash, and thin coverage.
+
+Where the evidence leans. For Schott Pharma, the evidence leans towards a small, dated and visible downgrade first, then a helpful calendar through the summer of 2027, with the first real room for upgrades in December 2027. For Eckert and Ziegler, the evidence leans towards favourable news on the quality of earnings in March and April 2027, with the structural test deferred to 2028. In neither case does the evidence lean towards near-term upgrades to guidance or estimates. That is analysis of where the evidence leans. It is not a trade call. Every purchase decision is yours.
+
+Six limits on what I have told you. First, there is no Value-chain A&J Memo for this Sector, so the Sector parts rest on the October drivers note, the Sector Digest and the Industry Digest. Second, this was written before Schott Pharma's results on Thursday, and I will send a short correction note afterwards only if one of these messages changes. Third, in each memo I read the summary, the sections on the operating environment, corporate change, industry structure, guidance, the probability of upgrades, momentum, return and conclusion, and the risk section for Eckert and Ziegler. I did not read the sections on forecasts, lifecycle and the fair multiple. Fourth, I did not read the research reports held for either stock, including the Earnings Review reports. Fifth, I read the Healthcare Industry Memo only through its opening judgement and the Industry Digest. Sixth, how a generator works, and the one-hour figure for Gallium-68, are general knowledge and not from our files.
+
+End of script.

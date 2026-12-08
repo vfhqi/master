@@ -1,0 +1,187 @@
+Audio memo. Medtech capital goods: Tecan and Careium. Written Tuesday the eighth of December 2026 for Richard, by the Investment Analyst. About thirty-five minutes.
+
+This is the second of two audio memos on the five stocks you named. The first covered the Sector called Medtech consumables, with Demant, BioGaia and Alcon. This one covers the Sector called Medtech capital goods, with Tecan and Careium.
+
+The audio memo has six parts, then a short section on earnings momentum against share prices, then a close. First, the six messages that matter most. Second, how this Sector works, told through two machines: a laboratory robot and a home alarm. Third, what has changed compared with the past, and how that change shows up in the companies' financial results. Fourth, how investors make money in this Sector and how they lose it. Fifth, the two stocks, one at a time, and their peers. Sixth, the probability of guidance and estimates being raised or cut over the next twelve to eighteen months, with the dates on which you will find out.
+
+One note on sources. There is no Value-chain A&J Memo for this Sector yet, so this audio memo is written from our other files. They are the Triaging A&J Memo on Tecan dated the fourth of December, the Triaging A&J Memo on Careium dated the fifth of December, the Sector Digest, and the daily calculation on prices of Monday the seventh of December. The lists move every day, so what I say about the lists is true for that date. Where a probability is quoted, it is the memo writer's judgement, not a measured fact. Nothing in this audio memo is a recommendation to trade.
+
+Part one. The six messages that matter most.
+
+Message one. A capital good is something a customer buys with a budget and then uses for years. That makes this Sector different from the consumables Sector in one important way. A consumable is bought again every week whatever the mood. A piece of equipment can be deferred. So in this Sector the timing of the customer's budget matters as much as the quality of the product, and orders are the number to watch.
+
+Message two. Your two stocks sit in the same Sector and have almost nothing else in common. Tecan is a Swiss maker of laboratory robots worth about three billion francs, selling to drug makers and research laboratories worldwide. Careium is a Swedish provider of alarm services for the elderly worth about seven hundred million kronor, selling to local councils. Our Sector Digest calls Careium a single-company story, and it is the only member of its group. Their share prices barely move together. So treat this as two separate cases that happen to share a label.
+
+Message three. Both are the same kind of case, and it is your kind. Each memo writer names the same Target Setup, the 'Big Corporate Change-driven EPSU'. Each company has a new chief executive, a cost programme that is already visible in reported margins, a demand recovery arriving at the same moment, and earnings per share growing well above the typical company. At Tecan the memo expects earnings per share to grow fifteen percent and then seventeen percent. At Careium it expects them to more than double between 2025 and 2028.
+
+Message four. In both cases the easy part of the return has been taken. Tecan's shares have roughly doubled in twelve months, and its valuation multiple has gone from about fifteen times earnings in April to about twenty-seven times. Careium's shares are up about fifty percent from their March low. Both memo writers reach nearly the same number for the probability-weighted return over eighteen months: about plus eleven percent at Tecan and about plus thirteen percent at Careium. Both say the business case is real and the skew at today's price is not unusual.
+
+Message five. The foundations under both are middling, and this is the weak step in each argument. The Rater scores Foundations' Robustness at fifty-two for Tecan and forty-two for Careium, where fifty is the typical listed European company. Both have a record of missed guidance followed by one good year under new management. In the first audio memo, Demant and BioGaia scored seventy and seventy-six on that measure. So these two are improvement stories in ordinary businesses, not compounding franchises.
+
+Message six. This Sector has had the strongest and most mature move in healthcare, and our house view is that cheapness has done most of what it can. Over the six months to mid November the median stock here ran twenty-four points ahead of the index, and the median multiple went from the fifteenth percentile of its own range to the forty-fourth. The Assistant Portfolio Manager's memo of the eighteenth of November says a stock now needs its own earnings delivery. And our weekly environment reading is against small and fragile shares, which matters for Careium in particular.
+
+Why these messages matter for you. The Investment Approach, Signed Off Dec-26 is showing you these stocks now. Both are at the Late-stage Indicator. Tecan is on the Primary List and is inside its purchase window. Careium is on neither List. Its Stock RS of sixty-five is below the seventy that even the Secondary/Backup List requires, and it is not inside a purchase window. You named it, so it has a full part here. The purpose of this audio memo is that you understand what you would own, why it has been working, and what would tell you it has stopped working.
+
+Part two. How the Sector works.
+
+Medtech capital goods holds thirteen companies in six groups. They make hospital scanners, radiotherapy machines, laboratory instruments, sterile filling equipment, medical lasers and home alarms. I will explain the Sector through two machines, because your two stocks are the two ends of it.
+
+The first machine is a laboratory robot.
+
+Picture a laboratory at a drug company that needs to test ten thousand samples. Each test means moving tiny, exact amounts of liquid from one tube to another. A person with a pipette can do a few hundred a day and makes mistakes. A liquid-handling robot does it all day without error. Tecan makes those robots.
+
+Tecan is paid for them in two ways, and the difference between the two is the key to the company. In the first business, called Life Sciences, Tecan sells its own workstation to the laboratory. Once the laboratory has proved to its regulator that a test works on that machine, the method is validated, and changing the machine means proving it all over again. So the workstation stays in use for five to fifteen years, and over that time it uses Tecan's disposable tips and Tecan's service. About two thirds of that business's sales recur. Its gross margin is about forty-seven percent. At the top end of this market Tecan shares the field with one rival, called Hamilton.
+
+In the second business, called Partnering, Tecan designs and builds instruments that other companies sell under their own names. The customers are large diagnostics and medical device companies such as Roche, Siemens, Abbott and Intuitive Surgical. The contracts are fixed-price and run five to ten years. This is contract manufacturing. It is fifty-seven percent of Tecan's sales, and its gross margin is only about twenty-five percent. One customer, Intuitive Surgical, is about seventeen and a half percent of the whole group.
+
+So Tecan is a good niche franchise attached to a larger, lower-return manufacturer. Its position is sticky and its pricing power is thin. And because its costs are largely fixed and it reports in Swiss francs while selling almost nothing in francs, small changes move its earnings a lot. On the company's own figures, ten percent fewer instruments means about eighteen percent less earnings per share.
+
+The laboratory robot also teaches the Sector's most useful rule, which our Sector Digest states this way: consumables recover first and equipment follows. When a drug maker starts spending again, it first buys more of the filters and bags it uses every day. It orders new equipment later, and only three to six months before it wants delivery. So equipment makers sit on the later and less visible part of any recovery, and their order books give little warning in either direction. Tecan is about sixty percent equipment.
+
+The second machine is a home alarm.
+
+Picture a woman of eighty-five living alone. Her local council gives her a button to wear on her wrist and a small box in her hall. If she falls, she presses the button, and the box calls a staffed centre that answers at any hour and sends help. Careium supplies the box and runs the centre.
+
+The box is the capital good, and it is only about a quarter of Careium's sales. Nearly three quarters is the service, sold to councils on contracts of three to six years. The alarm centres and the software are a fixed cost. So the business is a matter of density. One more connection added to a centre that already exists is almost all profit. A centre needs about five thousand connections to break even, and Careium has about three hundred and forty-five thousand. Where it is dense, in Sweden and Norway with about forty percent of the market, its position is strong. Where it is not, in the United Kingdom with fourteen percent, it is ordinary.
+
+Two features make Careium's economics thin. The buyer is a council, and the council sets both the price and the timing through tenders that are won largely on price. And the operating margin is only six to ten percent, so one point of margin is thirteen percent of earnings per share. A staffed alarm centre is the low-margin end of this chain. The software that runs such centres earns a gross margin of about seventy percent, and most of Careium's revenue lies at the staffed end.
+
+So the two machines share one lesson. In both companies a box is placed with a customer who will not want to change it, and the money is made on what follows. And in both, a few large buyers hold the power over price.
+
+Part three. What has changed, and how it shows up in the numbers.
+
+I will take the positive forces first, then the negative forces, then the financial results.
+
+There are four positive forces.
+
+The first is that drug makers and laboratories are buying again. After the pandemic, they spent two years running down stockpiles. Tecan's sales in local currencies fell eleven and a half percent in 2024 and a little under two percent in 2025. In 2026 they grew about three and a half percent in the first half and about seven percent in the third quarter, led by drug companies and by China. Research spending by the American government has recovered. The laboratory divisions of two larger peers, Thermo Fisher and Sartorius, are growing ten to thirteen percent.
+
+The second is a forced replacement cycle for home alarms, driven by dates set in law. The United Kingdom switches off its old analogue telephone network in January 2027. About one point six million alarms there run on that network and must be replaced, because an analogue alarm fails on roughly one call in five over digital lines. Careium's sales in the United Kingdom rose by about a third in the middle of 2026. More such deadlines follow: Sweden closes its last second-generation mobile network in 2027, and France closes its copper network by 2030.
+
+The third is new management cutting costs. Tecan's chief executive arrived in August 2025 after twenty-four years at Thermo Fisher. In March 2026 she launched a programme that exits loss-making lines, moves machining to Vietnam and components to Malaysia, and targets twenty-five to thirty-five million francs of profit gains by 2028. That is about a fifth of this year's operating profit before depreciation. Careium's first permanent chief executive in a year arrived in June 2026, from a business that earned a twenty-seven percent margin. Under the new chief executive, three British alarm centres have become one and acquired businesses are being moved onto one software platform.
+
+The fourth is the valuation recovery I described in message six. Money left technology shares for a cheap Sector with visible earnings.
+
+There are five negative forces.
+
+The first is the Swiss franc. Tecan sells less than five percent of its goods in francs. The strong franc took more than a point off its margin in the first half of 2026.
+
+The second is American tariffs. A new proposal for a fifteen percent tariff on Swiss goods is dated the twenty-fifth of November, and it is recent enough that only one broker has reacted. Morgan Stanley puts Tecan's gross exposure to tariffs at twenty-three percent of this year's operating profit, the highest in its coverage.
+
+The third is that Tecan's orders are growing more slowly than its sales. In the third quarter, sales grew about seven percent and orders about three percent. The memo calls this the one number that most needs to change.
+
+The fourth is that part of Careium's British demand is temporary. Installation work ends in early 2027. When the deadline slipped once before, in 2024, Careium's product sales there fell by a third.
+
+The fifth is price. Chinese rivals undercut laboratory instruments by a quarter to a half. In alarms, rivals bid hard in British tenders, and Sweden's new national purchasing framework has more suppliers than the old one and guarantees no volume.
+
+Now the financial results.
+
+At Tecan the cost programme produced one point eight points of underlying margin gain in the first half of 2026. All of it was absorbed by the franc and by tariffs, so the reported margin barely moved. Management raised its guidance in November. But two items have not yet confirmed the recovery. The gross margin fell from about thirty-six percent to about thirty-four. And the share of profit that turned into cash collapsed in the first half. The savings are visible in adjusted profit and not yet below it.
+
+At Careium the change is plainer. Organic growth ran at twenty to twenty-six percent in the last two quarters, against nine percent in 2025. The operating margin reached ten point three percent in the third quarter, against under six percent for 2025. Gross profit rose twenty-four percent while operating costs rose thirteen.
+
+Part four. How investors make money in this Sector, and how they lose it.
+
+There are five lessons.
+
+Lesson one. Share prices here move before analysts change their estimates. Our Sector Digest says so, and this morning's calculation agrees with it, as I will show later. Over twelve months, estimates fell at ten of the eleven stocks we could measure, and the median share price still rose about a quarter. The market paid in advance for a recovery.
+
+Lesson two. Once a recovery is in the multiple, further gains need rising estimates. This is the Sector note's judgement on the laboratory tool makers, and it is the centre of the Tecan case today.
+
+Lesson three. After a cost-led recovery, the market stops paying for profit and starts pricing orders. Elekta, which makes radiotherapy machines, is the example. Its shares fell on its last two reports, by thirteen percent and by three percent, although profit beat consensus both times, because sales and orders missed and the shares had run up beforehand. Tecan is a cost-led recovery with orders lagging sales, reporting next on the sixteenth of March after a doubling. That pattern is worth holding in mind.
+
+Lesson four. The tool makers have the most violent valuation cycle in medtech. As a group they rose a median one hundred and seven percent in 2020 and 2021, and then fell forty-one percent while expected earnings were flat. Tecan's own multiple went from fifty times in 2020 to about fifteen times in April 2026, and its share price from five hundred and twenty-three francs to one hundred and eighteen.
+
+Lesson five. In the small companies, guidance records and sudden warnings do the damage. Chemometec fell forty-one percent in a day in March when it cut guidance four months after raising it. Careium's two profit disappointments, in September 2024 and December 2025, both arrived as warnings between reports. Its shares fell forty-three percent from February 2025 to March 2026.
+
+Part five. The two stocks, and their peers.
+
+Tecan first.
+
+The merits start with what is in management's own hands. Two thirds of the planned rise in the margin, from sixteen percent to twenty percent by 2028, is cost, so it does not need the market to help. The memo takes the margin to about seventeen and a half percent in 2027 and just under nineteen percent in 2028, on revenue growing about five percent a year. That lifts earnings per share from about six francs ninety in 2026 to about seven francs ninety in 2027 and nine francs twenty-six in 2028.
+
+The new team has so far done what it said. The first half beat consensus earnings by twelve percent, and guidance was raised in November. The chief executive's language is deliberately careful. The balance sheet is roughly net cash. And consensus for the 2028 margin, at a little over nineteen percent, is still below the company's own target of twenty.
+
+There is also a point on sentiment. Only about a fifth of analysts rate the shares a buy, and the average price target is at the share price. The sell-side has been following the shares up. That can be read as fuel, because upgrades to buy are still to come.
+
+The real risks are four. The first is the price paid. About three quarters of the rise since April came from the multiple, not from estimates. The memo judges that a swing in the multiple between twenty-one and thirty-two times is worth about forty-six percent of the share price, against about ten percent from any single operating variable. So what the market will pay matters more than anything the company does.
+
+The second is the number of things outside the company's control. The memo counts six: the franc, tariffs, one large customer, academic budgets, input costs and cheap rivals. The ones that hurt most arrive without warning. And Tecan publishes full accounts only twice a year.
+
+The third is Intuitive Surgical. Its business with Tecan is flat on a lower-value new platform, and it has taken a component in house from another supplier before. A thirty percent step down would cost about nine percent of earnings.
+
+The fourth is the record. Guidance was missed or cut in 2023, 2024 and 2025. A billion dollar acquisition in 2021 ended in a large write-down. Return on capital has halved. One good year does not change that base rate.
+
+On price, the shares trade at twenty-seven and a half times earnings two years ahead, close to their average of 2017 to 2019, when the gross margin was ten points higher. The memo's three cases over eighteen months are about plus thirty-six percent if the multiple reaches thirty-two times, about plus seventeen percent if it stays where it is, and about minus twenty-six percent if the recovery proves uneven. Weighted, that is about plus eleven percent. The memo's summary is that the case becomes strong if gross margin and cash confirm the savings and orders catch up with sales.
+
+Careium second.
+
+The merits are a demand that does not depend on the economy and a clear route from volume to profit. The alarms must be replaced by law, councils rarely switch supplier during a contract, and each added connection drops through to profit. The memo expects earnings per share of about two kronor twenty in 2026, two seventy-three in 2027 and three thirteen in 2028, against one thirty-four in 2025.
+
+The company gives no guidance. That removes the pattern you like, of low guidance raised through the year. But the memo sees something similar in substance. Management warned of margin pressure in the first half and then beat. And a chief executive whose last division earned twenty-seven percent is declining to promise ten. The memo reads that as a deliberately low bar. The two brokers who cover the stock forecast fourth quarter sales below the third quarter, in what is normally the strongest quarter of the year, so the memo expects the February report to beat on sales.
+
+The shares trade at about nine times earnings two years ahead. That is low in absolute terms and is the sixty-eighth percentile of the stock's own short history.
+
+The real risks are five. The first is what happens to British sales after the switch-off in January. The brokers assume British product sales rise twenty percent in 2027. The memo assumes about five percent and calls the brokers' figure the most exposed number in their models. If those sales fall twenty percent, earnings fall about a quarter.
+
+The second is the thin margin. If the margin simply stays where it is in 2026, earnings are thirteen percent lower.
+
+The third is the dollar. Careium buys its hardware in dollars and hedges nothing. The dollar rose seven percent against the krona in three months.
+
+The fourth is the foundation. Return on capital was about six percent in 2025. There were three chief executives in a year. Development spending is capitalised in full, and that capitalised sum is about a fifth of the market value.
+
+The fifth is practical and it matters for a fund. Careium trades about half a million kronor of shares a day. The top ten holders own sixty-eight percent. The memo notes that an exit could take weeks. And the market has stopped rewarding good news: the shares were at the same price at the end of July as on the first of December, with a clear beat and an upgrade in between.
+
+On price, the memo's four cases over eighteen months are about plus thirty-seven percent if the multiple reaches eleven times, about plus fourteen percent if earnings arrive and the multiple stays, about nought if growth slows, and about minus thirty-eight percent if margins relapse. Weighted, that is about plus thirteen percent. The memo puts the chance of a margin relapse at about eighteen percent. It adds one upside that is not in the forecasts: the alarm industry is consolidating, and Careium is small and cheap enough to be bought, although our files show no approach.
+
+A short word on the peers. Two other stocks on the Primary List in this Sector are at the Early-stage Indicator: Philips, which makes scanners, and Chemometec, which makes cell counters. Sartorius, the large bioprocess supplier, is on the Primary List with no Trade Setup step today. Three stocks on neither List are at the Late-stage Indicator alongside your two: Oxford Nanopore Technologies, SKAN and El.En. Among the laboratory tool makers, Tecan has the strongest combination of chart and estimate momentum. Siemens Healthineers and Carl Zeiss Meditec are the cheap names at the bottom of their valuation ranges, with weak estimate momentum.
+
+Part six. The probability of raises and cuts, and the dates.
+
+First, three readings side by side. The Rater's score for Investment Case - Probability of Upgrades is fifty-two for Tecan and forty-six for Careium, so Tecan is just above typical and Careium just below. The Current SS Earnings Momentum reading, which measures what analysts have done recently, is strong for both: Tecan is at about the ninety-third percentile of our universe and Careium at about the seventy-sixth. And the count of analysts raising sales estimates against those cutting is positive for both. As in the first audio memo, the gap between the first reading and the other two is the gap between what has happened and what the memo writers expect next. Both writers say the catch-up upgrades are largely done.
+
+Now the dates, in order.
+
+In early January, Tecan normally publishes preliminary sales for the year. The number to listen for is second half growth near six percent in local currencies.
+
+In January, the British analogue network is switched off.
+
+On the eleventh of February, Careium reports its fourth quarter. The tests are sales of two hundred and sixty million kronor or more, an operating margin of eight and a half percent or more, and whether a first dividend is proposed. The memo puts about forty percent on the brokers' 2027 earnings figure being higher by the middle of 2027, about thirty-five percent on lower, and about twenty-five percent on little change.
+
+On the sixteenth of March, Tecan reports its full year and gives guidance for 2027. This is the most important date in this audio memo. The tests are a second half margin of eighteen percent or more, the gross margin moving back toward thirty-five percent, operating cash flow of about seventy million francs in the half, and a 2027 margin guide of about seventeen and a half percent or better. Brokers already sit at the top of the 2026 range, so there is no cushion in consensus for that print. For the 2027 guidance once given, the memo puts forty-five percent on a raise during the year, forty percent on no change and fifteen percent on a cut. For consensus earnings in 2027, it puts forty percent on a rise of more than two percent and twenty-five percent on a fall of more than two percent.
+
+In late April, Careium reports its first quarter. The tests are British product sales not falling after the switch-off, and the British gross margin back above forty percent.
+
+In May, Tecan gives a sales and orders update. Orders at least matching sales is the test.
+
+In mid July, Careium reports its second quarter against a comparison that grew twenty-four percent. Positive growth with a margin before depreciation of sixteen percent or more would be the first clean proof that the margin is structural.
+
+In August, Tecan reports its first half, with growth in Life Sciences, the largest customer's sales and the savings achieved.
+
+Throughout, watch the dollar against the Swiss franc, the dollar against the krona, and the outcome of the American tariff proposal.
+
+Now the section on earnings momentum against share prices. This comes from a calculation run this morning on prices of the seventh of December.
+
+The meaning first. In this Sector, share prices have run a long way ahead of estimates, and they have done so before estimates moved. Out of eighty-one Sectors, Medtech capital goods ranks third on Current SP Technical Momentum and seventeenth on Current SS Earnings Momentum. Over twelve months, consensus earnings per share for 2027 fell about twelve percent for the median stock, while the median share price rose about twenty-six percent. So the whole of the rise, and more, was the multiple.
+
+Your two stocks fit that picture. Tecan's 2027 estimates are about two percent lower than twelve months ago, although they have risen ten percent in the last six months, and its share price has doubled. Careium's 2027 estimates are about twelve percent lower than twelve months ago and its share price is up about nineteen percent.
+
+What this means for owning one stock against another. Inside this Sector the two momentum readings line up only loosely, a correlation of nought point three six, against nought point seven three in Medtech consumables. Knowing which stock has the best estimate revisions tells you less here about which has the best chart. And the two stocks move almost independently of each other. Careium barely moves with the market at all, which is partly a sign of how thinly it trades.
+
+What this means for timing. In this Sector, share prices led estimate changes by about a quarter, and estimate changes did not lead prices. That differs from Medtech consumables, where there was a small sign of estimates leading. So here, waiting for estimates to rise before acting has meant arriving after the price move. It also means the present share prices already assume estimate rises that have not yet been published, which is what both memo writers say in their own words.
+
+The counter-case. If prices lead estimates, the strong charts at Tecan and Careium may be telling you that upgrades are coming which the memo writers cannot yet name. Deutsche Bank and UBS are ten to twenty percent above the consensus median for Tecan in 2028. The memo writers could be too cautious, as the cautious memos on energy services were through the autumn.
+
+The limits. This is one financial year of estimates over one twelve-month period, on eleven stocks, which is a small sample. El.En. and Oxford Nanopore Technologies were left out of the estimate test. Careium has two brokers, so its consensus is two people. A consensus average updates slowly.
+
+To close.
+
+The merits of these cases are real. Both companies have new leaders, cost programmes already visible in reported margins, demand recovering at the same time, and earnings growing well above the typical company. Tecan's validated installed base and Careium's density in the Nordic countries are genuine advantages. Much of the improvement in each is in management's own hands. And in this Sector, the market has paid for recoveries early.
+
+The risks that are present today are also specific. Both share prices have taken the easy part of the return. Tecan's orders are lagging its sales, its gross margin and cash have not confirmed the savings, and six outside variables can move its earnings without warning. Careium's British sales face a cliff in January that the brokers have not modelled, its margin is thin, and its shares are hard to sell in size. Both have foundations the Rater scores at or below typical.
+
+Where the evidence leans. On momentum in estimates and price, and on a place on the Primary List inside its purchase window, it leans to Tecan. On the simplicity of the demand and the lowness of the bar that brokers have set for February, it leans to Careium, with liquidity as the practical limit. On the return offered at today's prices, both memo writers judge it ordinary until the next reports, the eleventh of February for Careium and the sixteenth of March for Tecan. That is analysis of where the evidence leans. It is not a trade call. Every purchase decision is yours.
+
+Five limits on what I have told you. There is no Value-chain A&J Memo for this Sector, so the Sector parts rest on the Sector Digest and two stock memos. Both memos are Triaging A&J Memos, which are lighter than an Early-Stage Assessment memo, and Tecan's Early-Stage Assessment memo is still being written. Careium's memo uses prices of the first of December. I read nine entries of the Sector Digest and did not read the Industry and Sector Share Price Drivers note itself. And I did not read the research reports held for the two stocks or for their peers.
+
+End of audio memo.

@@ -21923,10 +21923,10 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
   var SELL=[
     {id:"s1",c:"C1",sh:"Industry RS",small:"retired; was met below 30",label:"Industry RS < 30",when:"F"},
     {id:"s2",c:"C2",sh:"Relative 200D Slope",small:"retired; was met at 0% or below",label:"200D MA of relative price, MoM slope ≤ 0",when:"F"},
-    {id:"s3",c:"C3",sh:"Sell Criterion 1: Sector & Stock RS",small:"met below 50 and 70",label:"Sector RS < 50 and Stock RS < 70",when:"M"},
-    {id:"s4",c:"C4",sh:"Sell Criterion 2: Stock RS & SS",small:"met below 50, analysts cutting",label:"Stock RS < 50 and (SS Sales Net Upgrade Breadth < 0 or SS PT Net Upgrade Breadth < 0)",when:"M"},
+    {id:"s3",c:"C3",sh:"Weakening stock, weak sector",small:"met below 50 and 70",label:"Sector RS < 50 and Stock RS < 70",when:"M"},
+    {id:"s4",c:"C4",sh:"Weak stock, Sell-side downgrades",small:"met below 50, analysts cutting",label:"Stock RS < 50 and (SS Sales Net Upgrade Breadth < 0 or SS PT Net Upgrade Breadth < 0)",when:"M"},
     {id:"s5",c:"C5",sh:"Relative P vs. 52W High",small:"retired; was met below (25)%",label:"Relative price > 25% below its 52W high",when:"M"},
-    {id:"s6",c:"C6",sh:"Sell Criterion 3: 30% Fall",small:"holdings; met at (30)%",label:"Price ≥ 30% below highest close since purchase and Stock RS < 70 (per tranche, holdings only)",when:"D"}
+    {id:"s6",c:"C6",sh:"30% from in-peak",small:"holdings; met at (30)%",label:"Price ≥ 30% below highest close since purchase and Stock RS < 70 (per tranche, holdings only)",when:"D"}
   ];
   /* The signed-off Pool tests: market value EUR 500m or more (shown here; the Pool page has no size column yet), then
      Stock RS, Sector RS and SS Sales Net Upgrade Breadth. Stock RS L18M is NOT a Pool test in the sign-off (D-100 uses it

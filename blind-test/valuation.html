@@ -525,6 +525,8 @@ var CHART_REGISTRY = CHART_REGISTRY || {};
         $('err').textContent = nodata ? 'No valuation data yet for ' + t + ': FactSet returned nothing for this identifier, or the stock has no row in the valuation workbook. It is picked up automatically once the identifier resolves (next FactSet refresh is Sunday).' : 'No valuation file for ' + t + '. Check the ticker (Viewforth form, e.g. ART-ES).';
         return; }
       REC = VAL_REGISTRY[t]; addNow(REC);   /* VAL-NOW-2026-11-26 */
+      /* Blind Test, Richard 8-Dec-2026 (Q1 Yes): the price line uses the chart's own index base, the page's BT.pxf, so it matches item 1 */
+      if (REC && !REC._btpx){ var btf = 1; try { btf = parent.BT.pxf(+String(t).slice(3, 7)) || 1; } catch (e) {} REC.px = (REC.px || []).map(function(v){ return v == null ? v : v * btf; }); REC._btpx = btf; }
       if (REC.n.evs === 0 && S.field === 'evs') S.field = 'pe';
       // pre-load the position manager's curated peers for holdings (once per stock)
       if (REC.pms_peers && !S.peersSeeded){ S.peersSeeded = t; S.peerLines = false; var list = (REC.pms_peers.sector || []).concat(REC.pms_peers.cohort || []); S.peers = []; list.forEach(function(p){ if (S.peers.length < MAX_PEERS && p !== t && IDX && IDX.stocks[p] && S.peers.indexOf(p) < 0) S.peers.push(p); }); }

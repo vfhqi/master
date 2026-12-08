@@ -1,2818 +1,3084 @@
 {
  "_meta": {
-  "version": "1.3-2026-12-07",
-  "made": "2026-12-07T15:17:30Z",
-  "what": "Richard's five colours on the summaries of the research reports (scripts/rr_colour.py); a background only"
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-08T19:23:22Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
  },
  "bf": {
-  "exec": [
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   "yellow",
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   null,
-   "yellow",
-   "lightgreen",
-   "lightgreen",
-   "yellow",
-   "lightgreen",
-   null,
-   null,
-   "lightgreen",
-   null,
-   "lightgreen",
-   "lightgreen",
-   null,
-   "yellow",
-   "lightgreen",
-   "orange",
-   null,
-   "yellow",
-   null,
-   null,
-   null,
-   null,
-   "lightgreen"
-  ],
-  "sections": {
-   "sec-1": [
-    "lightgreen",
-    null,
-    "yellow",
-    "yellow",
-    "lightgreen",
-    "lightgreen",
-    null,
-    "yellow"
-   ],
-   "sec-2": [
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    "yellow",
-    null
-   ],
-   "sec-3": [
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    null
-   ],
-   "sec-4": [
-    null,
-    "lightgreen"
-   ],
-   "sec-5": [
-    null,
-    "yellow",
-    "lightgreen",
-    "yellow",
-    "lightgreen",
-    null
-   ],
-   "sec-6": [
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-7": [
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    "yellow",
-    null,
-    "yellow",
-    null
-   ],
-   "sec-9": [
-    null,
-    "lightgreen"
-   ],
-   "sec-10": [
-    "lightgreen",
-    "lightgreen",
-    "lightgreen",
-    null,
-    "lightgreen",
-    "lightgreen"
-   ]
-  },
-  "paras": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    "yellow",
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    "orange"
-   ],
-   "sec-2": [
-    "lightgreen",
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    "orange"
-   ],
-   "sec-3": [
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    "yellow"
-   ],
-   "sec-5": [
-    "lightgreen",
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    "lightgreen",
-    "lightgreen",
-    "yellow",
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-6": [
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    "yellow",
-    null,
-    "lightgreen",
-    "yellow"
-   ],
-   "sec-7": [
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    "yellow"
-   ],
-   "sec-8": [
-    "lightgreen",
-    null,
-    "orange",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "orange"
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    "orange",
-    "lightgreen",
-    "yellow",
-    null
-   ],
-   "sec-10": [
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    "orange"
-   ]
-  },
-  "paras_k": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Brazil alone accounts for 24% of group revenue",
-    "Subsea7 absorbs cost overruns and inflation",
-    null,
-    "Record backlog of USD 13.6 billion provides multi-year revenue coverage",
-    "rising utilisation dramatically expands EBITDA margins",
-    null,
-    "Competitors are adding no new rigid pipelay capacity to the global fleet",
-    null,
-    "Improved project pricing from contracts signed after 2024 is now flowing into the P&L",
-    null,
-    null,
-    null,
-    "pushing the final decision deadline to November 2026",
-    null,
-    "poor execution of a major lump-sum project could result in severe cost overruns"
-   ],
-   "sec-2": [
-    "revenue rose 4% to $7.1 billion in 2025",
-    "Adjusted EBITDA grew 36% to $1,480 million in 2025",
-    "validating deepwater pricing improvements",
-    null,
-    null,
-    null,
-    "ended 2025 with $970 million in cash",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "delivered $1,471 million in operating cash flow",
-    "management expects some seasonal reversal",
-    null,
-    null,
-    null,
-    null,
-    "remains temporarily below its weighted average cost of capital of 9.5%",
-    null,
-    null,
-    null,
-    "distributed $376 million in dividends in 2025",
-    null,
-    "standalone entities fail to cover WACC during macro downturns"
-   ],
-   "sec-3": [
-    "highly concentrated oligopoly where three players dominate the top tier",
-    null,
-    "global SURF leader controlling 60% to 65% market share",
-    null,
-    null,
-    "now costs $750 million to $900 million",
-    null,
-    null,
-    null,
-    "No new J-lay or reel-lay vessels are currently under construction globally",
-    "fully booked through 2027-2028",
-    null,
-    null,
-    "eliminate unfavorable terms like weather risk from new bookings",
-    null,
-    null,
-    null,
-    null,
-    "could provoke customer backlash"
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "adjusted EBITDA margin of 26.5% during the second quarter of 2026",
-    null,
-    null,
-    null,
-    null,
-    "bypass competitive tenders and secure direct project awards",
-    null,
-    "leading to expensive vessel idling and compressing Subsea 7's operational margins"
-   ],
-   "sec-5": [
-    "Petrobras remains the single largest driver of the group's forward backlog",
-    "USD 1.25 billion S\u00e9pia 2 SURF installation contract",
-    "B\u00fazios 11 EPCI contract valued at USD 1.4 billion",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "small cluster of blue-chip national and international operators controls the majority",
-    null,
-    "backlog stands at USD 13.6 billion",
-    "exceptionally high at 97% for 2026, 72% for 2027, and 38% for 2028",
-    "group absorbs supply chain cost overruns",
-    "underlying P&L margins lag lead-edge vessel dayrate pricing improvements",
-    null,
-    null,
-    null,
-    null,
-    "restricting clients from switching to non-fleet competitors",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "could provoke backlash from major clients"
-   ],
-   "sec-6": [
-    "Vessels represent 90% of carrying value",
-    null,
-    null,
-    null,
-    null,
-    "maintain exceptionally high fleet utilization",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "require the group to absorb substantial execution risk",
-    "directly exposed to rising internal labor costs and escalating wage inflation",
-    null,
-    "zero historical project cancellations",
-    "could prevent the group from securing critical flexible pipes"
-   ],
-   "sec-7": [
-    null,
-    null,
-    "only realistic competitor in J-lay pipelaying is McDermott",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Petrobras launched a pilot to charter its own PLVs",
-    "if Saipem7 exercises excessive pricing power"
-   ],
-   "sec-8": [
-    "Equinor intends to sanction 6 to 8 subsea tie-backs annually through 2027",
-    null,
-    "Petrobras has launched vessel direct-chartering pilots",
-    "targeting $9 billion in bookings over 2026 to 2027",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "expects a $200 million working capital outflow in the second half of 2026",
-    null,
-    null,
-    "could lock Subsea 7 into multi-million-dollar idle vessel costs"
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "raised the 2026 adjusted EBITDA margin guidance to approximately 24%, up from 22%",
-    "typically guides with excessive conservatism, beating actuals by 8-12%",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "forecasts ROCE rising to 23.7% in 2026 and reaching 26.1% by 2028",
-    null,
-    null,
-    null,
-    "attractive 10-12% FCFE yield over the 2027-28 horizon",
-    null,
-    "could severely compress operational margins and wipe out leverage",
-    "tight global vessel capacity and record backlog protect pricing power",
-    "poor execution of large projects",
-    null
-   ],
-   "sec-10": [
-    null,
-    "massive 50% deposit compared to only 10% historically",
-    null,
-    "fully booked through 2027-2028",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "offshore renewables revenue remained flat at USD 1.2 billion during 2025",
-    null,
-    null,
-    null,
-    null,
-    "rendering expensive Seaway 7 vessel investments underutilised"
-   ]
-  },
-  "paras_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "paras_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ]
-  },
-  "exec_k": [
-   "adjusted EBITDA expanding 36% to $1,480 million",
-   "validating deepwater pricing improvements flowing through the P&L",
-   "exceptionally strong balance sheet strength",
-   "free cash flow of $1.2 billion",
-   "remains temporarily below WACC",
-   "providing seamless strategic continuity",
-   "raised 2026 adjusted EBITDA margin guidance to approximately 24%",
-   "specialized spoolbase infrastructure restricting client switching",
-   "forming prohibitive entry barriers",
-   "attractive 10-12% FCFE yield over the 2027-28 horizon",
-   null,
-   "Brazil accounts for 24% of group revenue and over 30% of total backlog",
-   "record backlog of $13.6 billion provides multi-year revenue coverage extending past 2027",
-   "High fleet ownership creates substantial operational leverage",
-   "though Phase 2 reviews remain outstanding",
-   "tight Tier 1 triopoly where three players dominate",
-   null,
-   null,
-   "Competitors are adding no new rigid pipelay capacity",
-   null,
-   "delivered a 26.5% EBITDA margin in Q2 2026",
-   "enabling direct project awards like Bacalhau",
-   null,
-   "require the group to absorb substantial execution risk",
-   "Equinor intends to sanction 6-8 subsea tie-backs annually through 2027",
-   "emerging buyer pushback against consolidated contractor pricing power",
-   null,
-   "expects a $200 million working capital outflow in H2 2026",
-   null,
-   null,
-   null,
-   null,
-   "Foundation quality is STRONG"
-  ],
-  "exec_top": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  "exec_i": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  "sections_k": {
-   "sec-1": [
-    "capture high-margin deepwater SURF contracts",
-    null,
-    "major geographical shift toward Brazil",
-    "creates material execution risks but provides multi-year revenue visibility",
-    "substantial operational leverage during periods of elevated vessel utilisation",
-    "protect the group's pricing power and margin expansion",
-    null,
-    "faces prolonged Phase 2 regulatory reviews"
-   ],
-   "sec-2": [
-    null,
-    "adjusted EBITDA margin expanded to 20.9% in 2025",
-    "post-IFRS 16 net cash position of $21 million",
-    null,
-    null,
-    null,
-    "remains temporarily below the group's WACC of 9.5%",
-    null
-   ],
-   "sec-3": [
-    "tight Tier 1 triopoly which captures nearly all major deepwater greenfield awards",
-    null,
-    "severe barrier to new entrants",
-    null,
-    "substantial pricing power and extended backlog coverage",
-    null
-   ],
-   "sec-4": [
-    null,
-    "highly protected, asset-heavy tier that exerts pricing power"
-   ],
-   "sec-5": [
-    null,
-    "Petrobras accounts for over 30% of global subsea backlog",
-    "unprecedented backlog visibility that protects the group's margins through 2028",
-    "transfer execution risk to the group",
-    "structural customer switching costs that lock in long-term deepwater projects",
-    null
-   ],
-   "sec-6": [
-    "shields the group from shipyard bottlenecks and high third- party charter rates",
-    null,
-    null,
-    null,
-    null,
-    "wage inflation and labor shortages remain the primary supply-side risks"
-   ],
-   "sec-7": [
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    "customer resistance to high pricing is beginning to emerge via direct-chartering pilots",
-    null,
-    "seasonal project milestones will trigger cash outflows over the next 18 months",
-    null
-   ],
-   "sec-9": [
-    null,
-    "protect pricing power and sustain high utilization"
-   ],
-   "sec-10": [
-    "prevent any meaningful new capacity additions",
-    "unprecedented pricing power",
-    "quadruple physical tieback ranges",
-    null,
-    "massive structural growth optionality",
-    "cementing their long-term paradigm fit"
-   ]
-  },
-  "sections_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "sections_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Subsea and Conventional represents 82% of total revenues and focuses on deepwater SURF installations.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Complex engineering, procurement, construction, and installation of subsea systems represents the core high-margin technical offering of the group.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Conventional services comprise fabrication and installation of fixed platform infrastructure and lower-margin shallow water pipelines.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Brazil alone accounts for 24% of group revenue and over 30% of the total backlog.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Core revenue is derived from lump-sum EPCI projects where Subsea7 absorbs cost overruns and inflation.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Margin expansion lags vessel pricing improvements because low-margin legacy contracts take years to execute.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "Record backlog of USD 13.6 billion provides multi-year revenue coverage extending past 2027.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "High fleet ownership concentration means rising utilisation dramatically expands EBITDA margins through fixed-cost absorption.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:12": [
+    {
+     "p": "Competitors are adding no new rigid pipelay capacity to the global fleet, protecting utilisation.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:18": [
+    {
+     "p": "Appeals by Petrobras and ABEP have extended CADE's review, pushing the final decision deadline to November 2026.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:19": [
+    {
+     "p": "Merger remains subject to deeper Phase 2 antitrust assessments in the European Union and Australia.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:20": [
+    {
+     "p": "poor execution of a major lump-sum project could result in severe cost overruns, compressing margins and wiping out operational leverage.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Adjusted EBITDA grew 36% to $1,480 million in 2025, representing a 20.9% margin compared to 15.9% in 2024.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Subsea and Conventional division adjusted EBITDA margin reached 22.6% on $5.8 billion revenue, validating deepwater pricing improvements.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Subsea 7 ended 2025 with $970 million in cash, resulting in net cash of $21 million including lease liabilities.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Subsea 7 delivered $1,471 million in operating cash flow, translating into $1.2 billion in free cash flow.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Operating cash flows benefited from a working capital release of $234 million, though management expects some seasonal reversal.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Subsea 7's ROCE reached 9% in 2025, which remains temporarily below its weighted average cost of capital of 9.5%.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:24": [
+    {
+     "p": "Other side of the story: high capital intensity and historical cost overruns could compress returns, meaning standalone entities fail to cover WACC during macro downturns.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "The global deepwater SURF sector operates as a highly concentrated oligopoly where three players dominate the top tier.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Large greenfield and complex deepwater projects are almost exclusively awarded to the top three subsea contractors.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "The global subsea contracting market represents an annual opportunity of approximately $24 billion to $30 billion.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Building a high-specification rigid pipelaying vessel like Seven Vega now costs $750 million to $900 million.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Newbuild vessel orders now require a massive 50% cash deposit compared to 10% historically.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "No new J-lay or reel-lay vessels are currently under construction globally, capping competitive supply.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "The major subsea contractors are fully booked through 2027-2028, driving unprecedented supply-side tight market conditions.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Severe supply constraints allow contractors to eliminate unfavorable terms like weather risk from new bookings.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "extreme supply consolidation could provoke customer backlash, prompting operators to sponsor alternative lower-tier contractors to force rate reductions.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Subsea 7 is a leading seabed-to-surface contractor whose core operational focus is high-specification deepwater SURF engineering and installation.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Subsea 7's core subsea segment delivered a strong adjusted EBITDA margin of 26.5% during the second quarter of 2026",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Standalone deepwater SURF installation is similarly structured as a tight triopoly, with Subsea 7, Saipem, and TechnipFMC capturing the top tier.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "The Subsea Integration Alliance (SIA) between Subsea 7 and SLB OneSubsea provides a fully integrated SPS and SURF commercial offering.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Downstream FPSO execution delays can disrupt the planned subsea installation schedule, leading to expensive vessel idling and compressing Subsea 7's operational margins.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Petrobras remains the single largest driver of the group's forward backlog, anchoring major pre-salt deepwater projects.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Petrobras recently confirmed the USD 1.25 billion Sépia 2 SURF installation contract in Brazil.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "the group secured the Búzios 11 EPCI contract valued at USD 1.4 billion for pre-salt execution.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Equinor CMD increased its Norway subsea outlook, driving accelerated tieback project sanctions for existing hubs.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "a small cluster of blue-chip national and international operators controls the majority of pipeline opportunities.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "the group's high-quality backlog stands at USD 13.6 billion, securing substantial revenue coverage into late decade.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "core SURF projects operate under lump-sum EPCI structures where the group absorbs supply chain cost overruns.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "long project lead times mean underlying P&L margins lag lead-edge vessel dayrate pricing improvements.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Brazil operations incorporate long-term day-rate contracts for PLSVs, contributing USD 1.1 billion to backlog.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:17": [
+    {
+     "p": "clients are bypassing competitive bidding to negotiate directly with trusted contractors for limited vessel capacity.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:19": [
+    {
+     "p": "rigid reel-lay pipe welding requires onshore bases, restricting clients from switching to non-fleet competitors.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:23": [
+    {
+     "p": "the Subsea Integration Alliance with SLB OneSubsea secures direct integrated project awards from supermajors.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:27": [
+    {
+     "p": "extreme supplier consolidation could provoke backlash from major clients, prompting them to sponsor lower-tier contractors to reduce rates.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "The average age of the subsea fleet stands at a competitive 6.1 years.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Building a high-specification vessel demands extremely high capital investments of USD 900 million.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Shipyards are heavily backlogged, preventing new capacity additions through prolonged construction times.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Owning 35 vessels allows the company to bypass expensive spot charters and maintain exceptionally high fleet utilization.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "There are only two to three global suppliers of critical umbilicals and flexible pipes.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Severe equipment shortages prevent contractors from bidding on complex deepwater projects.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "The group mitigates equipment bottlenecks through its highly integrated alliance and ten percent OneSubsea equity stake.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Lump-sum EPCI contracts require the group to absorb substantial execution risk on complex offshore campaigns.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:14": [
+    {
+     "p": "The group remains directly exposed to rising internal labor costs and escalating wage inflation.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:16": [
+    {
+     "p": "The group secures distribution power by maintaining excellent performance with zero historical project cancellations.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "Severe supplier capacity bottlenecks could prevent the group from securing critical flexible pipes, delaying high-margin project executions.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Saipem is primarily a J-lay and S-lay contractor, while Subsea 7 focuses on reel-lay pipelaying.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Saipem7 will control five J-lay vessels globally, representing approximately 8% of the pro forma fleet.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "The combined Saipem7 is projected to control 60% to 65% of the global SURF market.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "Ocean Installer expands subsea installation in Brazil with Equinor's Bacalhau Well Tie-In contract.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Petrobras launched a pilot to charter its own PLVs and bypass tight SURF supplier markets.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "Clients may sponsor smaller contractors or pursue direct vessel chartering models if Saipem7 exercises excessive pricing power.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Equinor's standardized koncept targets 50% cost reductions on its Norwegian Continental Shelf subsea developments.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Petrobras has launched vessel direct-chartering pilots to bypass high pricing from consolidated installation contractors.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "SLB OneSubsea is targeting $9 billion in bookings over 2026 to 2027, highlighting robust offshore equipment demand.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Technip Energies trimmed guidance due to transit delays in the Middle East, signaling short-term execution friction.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "CFO Mark Foley expects a $200 million working capital outflow in the second half of 2026 due to project phasing.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "unexpected project execution delays or ship delays could lock Subsea 7 into multi-million-dollar idle vessel costs before milestone cash payments are unlocked.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Management raised the 2026 adjusted EBITDA margin guidance to approximately 24%, up from 22%.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Earnings growth is supported by high-priced contracts signed since 2024 rolling into execution phases.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Back-to-back procurement contracts with index-linked pricing insulate project margins against raw material price inflation.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Subsea 7 and TechnipFMC control nearly all global enablers in the highly consolidated subsea market.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "DNB Carnegie forecasts ROCE rising to 23.7% in 2026 and reaching 26.1% by 2028.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Standalone Subsea 7 is trading at an attractive 10-12% FCFE yield over the 2027-28 horizon.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Standalone capital expenditure remains disciplined at USD 350-380 million annually, preventing value destruction.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:25": [
+    {
+     "p": "lump-sum execution underpricing or mechanical delays could severely compress operational margins and wipe out leverage.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "Our confidence in business quality is HIGH because tight global vessel capacity and record backlog protect pricing power.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "The single largest risk is poor execution of large projects, which would damage through-cycle operating cash flows.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:28": [
+    {
+     "p": "Deterioration would first appear as falling vessel utilization rates below historic averages before impacting headline margins.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Constructing a new high-specification pipelaying vessel demands up to USD 900 million.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Newbuild vessel orders currently require a massive 50% deposit compared to only 10% historically.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Global Tier 1 SURF contractors are fully booked through 2027-2028, preventing near-term market share shifts.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "All-electric subsea system developments expand the physical tieback range up to four times current limits.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Converting existing vessel fleets to hybrid power depends heavily on global biofuel scale and commercial viability.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Subsea 7's offshore renewables revenue remained flat at USD 1.2 billion during 2025.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "accelerated energy transition or prolonged renewable cost inflation could depress offshore wind final investment decisions, rendering expensive Seaway 7 vessel investments underutilised.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "adjusted EBITDA expanding 36% to $1,480 million, representing a 20.9% margin versus 15.9% prior year",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "validating deepwater pricing improvements flowing through the P&L",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "net cash position of $21 million post-IFRS 16",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "free cash flow of $1.2 billion",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "remains temporarily below WACC",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "ROCE is forecast to reach 23.7% in 2026",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Stuart Fitzgerald succeeded John Evans as CEO on 1 July 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Management raised 2026 adjusted EBITDA margin guidance to approximately 24%",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "specialized spoolbase infrastructure restricting client switching",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "forming prohibitive entry barriers",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "Standalone Subsea 7 trades at an attractive 10-12% FCFE yield over the 2027-28 horizon",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Subsea and Conventional division represents 82% of revenues",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "high-margin deepwater SURF installations",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Brazil accounts for 24% of group revenue and over 30% of total backlog",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "The record backlog of $13.6 billion provides multi-year revenue coverage extending past 2027",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "lowmargin legacy contracts delay margin expansion",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "High fleet ownership creates substantial operational leverage during elevated utilisation",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "received CADE initial clearance without restrictions",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Phase 2 reviews remain outstanding",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "with the Saipem7 merger creating 60-65% market share",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Subsea 7 captured 22% of 2025 offshore awards worth $10.1 billion",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:18": [
+    {
+     "p": "Competitors are adding no new rigid pipelay capacity",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "fully booked through 2027- 2028",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "The core subsea segment delivered a 26.5% EBITDA margin in Q2 2026",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "enabling direct project awards like Bacalhau",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:22": [
+    {
+     "p": "maintain exceptionally high utilization",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:23": [
+    {
+     "p": "require the group to absorb substantial execution risk",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:24": [
+    {
+     "p": "Equinor intends to sanction 6-8 subsea tie-backs annually through 2027",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:25": [
+    {
+     "p": "emerging buyer pushback against consolidated contractor pricing power",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:26": [
+    {
+     "p": "SLB OneSubsea is targeting $9 billion in bookings over 2026-2027",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:27": [
+    {
+     "p": "Subsea 7 expects a $200 million working capital outflow in H2 2026",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "exec:28": [
+    {
+     "p": "effectively capping competitive fleet expansion",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "exec:30": [
+    {
+     "p": "UK's Allocation Round 7 cleared 8.2GW supporting wind demand in 2029-2030",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:31": [
+    {
+     "p": "sanctioned projects rarely deferred",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:32": [
+    {
+     "p": "Foundation quality is STRONG",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "poor execution of large projects remains the critical foundation risk",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "capture high-margin deepwater SURF contracts",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "increases direct awards",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-1:2": [
+    {
+     "p": "major geographical shift toward Brazil",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-1:3": [
+    {
+     "p": "lump-sum contractual structure creates material execution risks",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "multi-year revenue visibility through record backlogs",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-1:4": [
+    {
+     "p": "substantial operational leverage during periods of elevated vessel utilisation",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-1:5": [
+    {
+     "p": "absence of competitor newbuilds protect the group's pricing power and margin expansion",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-1:6": [
+    {
+     "p": "ensures strategic continuity",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-1:7": [
+    {
+     "p": "faces prolonged Phase 2 regulatory reviews",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "adjusted EBITDA margin expanded to 20.9% in 2025",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "post-IFRS 16 net cash position of $21 million",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "excellent cash conversion of 1.1x in 2025",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-2:6": [
+    {
+     "p": "remains temporarily below the group's WACC of 9.5%",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "tight Tier 1 triopoly",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "dominant 60% to 65% global market share",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "forming a severe barrier to new entrants",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "protect the supply-demand balance for incumbents",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "contractors enjoy substantial pricing power and extended backlog coverage with vessel capacity fully booked through 2027-28",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-3:5": [
+    {
+     "p": "drive direct commercial awards",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "highly skewed margin distribution",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "exerts pricing power over adjacent upstream and downstream stages",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "Petrobras accounts for over 30% of global subsea backlog",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "unprecedented backlog visibility",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "transfer execution risk to the group",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-5:4": [
+    {
+     "p": "structural customer switching costs",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-5:5": [
+    {
+     "p": "secures sole-sourced deepwater awards",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "shields the group from shipyard bottlenecks and high third- party charter rates",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "preventing peer capacity additions",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "creates project execution bottlenecks for non- integrated operators",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-6:3": [
+    {
+     "p": "mitigate the risk of input inflation on EPCI awards",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-6:4": [
+    {
+     "p": "superior margin leverage over simple time charter agreements",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-6:5": [
+    {
+     "p": "wage inflation and labor shortages remain the primary supply-side risks to project execution",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "highly complementary deepwater fleet",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "standalone market shares cluster-ing around 20-22% each",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "Subsea 7 defends its position through its alliance with SLB OneSubsea",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "customer resistance to high pricing is beginning to emerge via direct-chartering pilots",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "highly supportive demand signals",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "accelerate direct awards",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "seasonal project milestones will trigger cash outflows over the next 18 months",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-8:3": [
+    {
+     "p": "structurally improving free cash flow conversion",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "provides seamless strategic continuity",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "protect pricing power and sustain high utilization",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "prevent any meaningful new capacity additions",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "fully booked through 2027-2028 with unprecedented pricing power",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "quadruple physical tieback ranges",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-10:4": [
+    {
+     "p": "massive structural growth optionality",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-10:5": [
+    {
+     "p": "superior carbon-intensity profiles",
+     "c": "lightgreen",
+     "s": "u"
+    }
    ]
   }
  },
  "cf": {
-  "exec": [
-   "lightgreen",
-   "yellow",
-   "lightgreen",
-   "lightgreen",
-   "yellow",
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   null,
-   "yellow",
-   null,
-   "lightgreen",
-   "lightgreen",
-   null,
-   null,
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   null,
-   null,
-   "lightgreen",
-   "lightgreen",
-   null,
-   null,
-   null,
-   null,
-   "orange",
-   null,
-   "yellow",
-   "yellow"
-  ],
-  "sections": {
-   "sec-1": [
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    "yellow",
-    "yellow",
-    null,
-    null
-   ],
-   "sec-3": [
-    "lightgreen",
-    "yellow",
-    "lightgreen",
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null
-   ],
-   "sec-5": [
-    "lightgreen",
-    "lightgreen",
-    "yellow"
-   ],
-   "sec-6": [
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen"
-   ],
-   "sec-7": [
-    "lightgreen",
-    null,
-    "yellow",
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    "yellow",
-    "yellow"
-   ],
-   "sec-9": [
-    "lightgreen",
-    "lightgreen",
-    "lightgreen",
-    null
-   ],
-   "sec-10": [
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-11": [
-    "lightgreen",
-    null
-   ]
-  },
-  "paras": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-2": [
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    "yellow"
-   ],
-   "sec-3": [
-    "lightgreen",
-    null,
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    null,
-    "yellow",
-    "yellow",
-    "yellow",
-    "lightgreen",
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    "orange"
-   ],
-   "sec-4": [
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-5": [
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    "yellow"
-   ],
-   "sec-6": [
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-7": [
-    "lightgreen",
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-8": [
-    null,
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    "yellow",
-    "orange",
-    null,
-    "yellow",
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    "yellow",
-    null,
-    "yellow",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-10": [
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null
-   ]
-  },
-  "paras_k": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "may compromise Fitzgerald's autonomy"
-   ],
-   "sec-2": [
-    "holds a 23.6% stake as a strategic long-term reference shareholder",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "nil-premium merger with Saipem",
-    null,
-    "targets annualized synergies of \u20ac300 million by 2029",
-    null,
-    "approved the merger without restrictions on June 23, 2026",
-    null,
-    "initiated a Phase 2 investigation",
-    null,
-    null,
-    null,
-    "secured over $8 billion in contracts since its initial inception in 2015",
-    null,
-    null,
-    null,
-    "targets bookings exceeding $9 billion over the next 24 months",
-    "may delay synergy realization beyond 2029"
-   ],
-   "sec-3": [
-    "projected to remain highly resilient through 2031, peaking around 2028",
-    null,
-    "Seaway 7 generated USD 1.2 billion in flat wind revenues in 2025",
-    null,
-    null,
-    "concentrated exclusively among three Tier 1 contractors",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "potentially delaying the transaction closure until November 2026",
-    "Phase 2 antitrust probe",
-    null,
-    null,
-    "restricted to only 20 vessels across nine operators",
-    null,
-    "regularly exceed 50 weeks",
-    "FPSO delays directly defer subsequent subsea installation campaigns",
-    "rising labor and equipment mobilization costs threaten contractor margins",
-    "secured USD 5.9 billion in backlog for 2027",
-    "prolonging the offshore upcycle beyond historical averages",
-    null,
-    "deepwater projects remain highly profitable",
-    null,
-    "escalated shipping and logistics risks in 2026",
-    null,
-    null,
-    null,
-    null,
-    "completely unwinding backlog margin gains"
-   ],
-   "sec-4": [
-    null,
-    "Adjusted EBITDA margin reached 21% in 2025",
-    "raised 2026 margin guidance to approximately 24% EBITDA margin",
-    null,
-    null,
-    null,
-    "achieved net cash of 21 million in 2025",
-    null,
-    null,
-    "generated 1.2 billion in free cash flow during the full year 2025",
-    "trades at 10-12% free cash flow yields for 2027-2028",
-    null,
-    null,
-    null,
-    null,
-    "proposed a NOK 13 per share dividend in May 2026",
-    null,
-    null,
-    "could if integration stalls severely restrict cash flow conversion"
-   ],
-   "sec-5": [
-    "total backlog grew to USD 13.6 billion in Q2 2026",
-    "over 97% revenue coverage of full-year consensus revenues",
-    null,
-    null,
-    null,
-    null,
-    "raised full-year 2026 EBITDA margin to approximately 24% from 23%",
-    null,
-    null,
-    null,
-    "fleet utilisation climbed to 87% in Q2 2026",
-    "repeatedly suppressed by non-cash foreign exchange losses",
-    null,
-    null,
-    "adjusted free cash flow reached USD 478 million in Q2 2026",
-    "operating cash flows fully covered the NOK 13 dividend payout",
-    null,
-    "could if weather patterns deteriorate reverse recent working capital gains"
-   ],
-   "sec-6": [
-    null,
-    "beating Bloomberg consensus estimates by over 7%",
-    null,
-    "representing a 94% increase compared with the prior year period",
-    "beating the consensus expectation of 0.60 per share",
-    "raised the full-year Adjusted EBITDA margin guidance to approximately 24%",
-    null,
-    null,
-    "achieving a strong margin of 26.5% during the quarter",
-    null,
-    null,
-    "vessel utilization reached 87%",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "second quarter free cash flow reached 478 million",
-    null,
-    null,
-    "upgraded the stock from Hold to BUY",
-    null,
-    null,
-    "the massive Q2 cash release was seasonal"
-   ],
-   "sec-7": [
-    "outpacing TechnipFMC's subsea guidance of 21% to 22%",
-    "EBITDA estimates upgraded by 5% post-Q2",
-    null,
-    "steep 5.4x EV/EBITDA multiple well below other large-cap services averaging 10x",
-    null,
-    "USD 100 million to USD 200 million unfavorable working capital movement in H2 2026",
-    null,
-    null,
-    null,
-    "valued at a 10% to 12% yield, well above its US peers at 5% to 6%",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "could if the merger is delayed stall synergy and margin realization post-2026"
-   ],
-   "sec-8": [
-    null,
-    "street-high target price of NOK 440",
-    null,
-    null,
-    "45% overweight, 40% equal-weight, and 15% underweight",
-    null,
-    null,
-    null,
-    "raised its adjusted EBITDA estimates by 11% for 2026, 17% for 2027, and 9% for 2028",
-    null,
-    null,
-    null,
-    "the Saipem merger dilutes standalone deepwater installation exposure",
-    null,
-    "signals sticky supply chain inflation",
-    "offshore wind outlooks have deteriorated in global markets",
-    null,
-    "faces severe market challenges from integrated competitor TechnipFMC",
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    "regulatory clearances remain outstanding as Phase 2 reviews proceed in Europe and Australia",
-    null,
-    "ongoing Singapore arbitration concerning Thai Oil CFP damage claims of $3.8 billion",
-    "projected to peak around 2027 at $149 billion",
-    null,
-    null,
-    null,
-    null,
-    "restricted to twenty vessels across nine operators",
-    null,
-    null,
-    "four day-rate PLSVs on long-term contracts through 2028",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "could if integration stalls completely collapse planned synergy realization post-2026"
-   ],
-   "sec-10": [
-    "beaten its initial annual EBITDA guidance for two consecutive years",
-    "very low near-term execution risk",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "bear case price target of NKr 135 per share",
-    null,
-    null,
-    null,
-    "EBIT remains highly sensitive to vessel utilization rates",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null,
-    "beat EBITDA consensus for ten consecutive quarterly reporting periods",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "forced expensive third-party vessel charters",
-    null,
-    null
-   ]
-  },
-  "paras_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-11": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "paras_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ]
-  },
-  "exec_k": [
-   "orderly CEO succession on July 1, 2026",
-   "European Commission and Australian ACCC Phase 2 reviews continue",
-   "triggering sell-side EBITDA estimate upgrades of 5%",
-   "providing over 97% revenue coverage of full-year consensus revenues",
-   "Phase 2 antitrust reviews in Europe and Australia remain outstanding",
-   "bookings exceeding $9 billion over the next 24 months",
-   "restricted to twenty vessels across nine operators",
-   "older low-margin subsea contracts being replaced by higher-priced contracts secured since 2024",
-   "Offshore wind revenues increased 14% to 350 million",
-   null,
-   "USD 100 million to USD 200 million unfavorable working capital movement in H2 2026",
-   null,
-   "Adjusted EBITDA grew 31% year-on-year to 471 million",
-   "representing a 94% increase compared with the prior year period",
-   null,
-   null,
-   "very low near-term execution risk",
-   "raised full-year 2026 EBITDA margin guidance twice in 2026, from 22% to 24%",
-   "standalone results beat EBITDA consensus for ten consecutive quarterly reporting periods",
-   "de-risks forward target reliability relative to prior cyclical peaks",
-   "DNB Carnegie upgraded the stock from Hold to BUY",
-   null,
-   null,
-   "steep 5.4x EV/EBITDA multiple well below other large-cap services averaging 10x",
-   "valued at a 10% to 12% yield, well above its US peers at 5% to 6%",
-   null,
-   null,
-   null,
-   null,
-   "potentially delaying the transaction closure until November 2026",
-   null,
-   "FPSO delays directly defer subsequent subsea installation campaigns",
-   "unfavorable working capital movement in H2 2026"
-  ],
-  "exec_top": [
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ],
-  "exec_i": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  "sections_k": {
-   "sec-1": [
-    "seamless strategic continuity under a highly experienced insider CEO",
-    null,
-    null,
-    "merger agreements introduce special cash incentives for current board directors",
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    "potential minority alignment risks",
-    "regulatory clearances are progressing through extended Phase 2 reviews",
-    null,
-    null
-   ],
-   "sec-3": [
-    "strong, multi-year expansion",
-    "offshore wind capital commitments remain flat at USD 1.2 billion",
-    "extreme sector consolidation among three dominant Tier 1 subsea engineering contractors",
-    null,
-    null,
-    null,
-    "heightened regulatory scrutiny from European and Australian antitrust authorities",
-    null,
-    "severely constrained by a total lack of newbuilds",
-    null,
-    "unprecedented backlog visibility",
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    "establishing a net cash position ahead of peers",
-    "tracking at superior levels compared to asset-heavy offshore drilling peers",
-    null
-   ],
-   "sec-5": [
-    "accelerating on robust deepwater backlog execution",
-    "profit margins are expanding as legacy low-price contracts roll off",
-    "heavy seasonal fluctuations"
-   ],
-   "sec-6": [
-    "surpassed sell-side consensus across all major operating lines",
-    "lift full-year profit margins for the second consecutive quarter",
-    null,
-    null,
-    null,
-    "broad rating upgrades and higher price targets"
-   ],
-   "sec-7": [
-    "leads the peer group in fundamental revision momentum",
-    null,
-    "Subsea 7 experiencing seasonal headwinds",
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    "consensus sentiment remains highly constructive",
-    "positive estimate revisions are accelerating",
-    null,
-    "risk dilution from Saipem's non-core segments",
-    "supply chain inflation and deteriorating wind installation returns"
-   ],
-   "sec-9": [
-    "unlocks substantial operational scale and annualized cost synergies",
-    "secures unprecedented backlog coverage",
-    "drives secular contract pricing power and sequential margin expansion",
-    null
-   ],
-   "sec-10": [
-    "consistently beating initial annual targets by double digits",
-    "exceptional revenue visibility",
-    null,
-    null,
-    "earnings remain sensitive to vessel utilization levels and non-cash foreign exchange volatility"
-   ],
-   "sec-11": [
-    "highly credible execution record",
-    null
-   ]
-  },
-  "sections_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-11": [
-    0,
-    0
-   ]
-  },
-  "sections_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "John Evans retired on 30 June 2026 as chief executive officer, joining the board as a director, with Stuart Fitzgerald appointed as successor.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Subsea 7 achieved significant management continuity when Stuart Fitzgerald took over as Chief Executive Officer from John Evans on 1 July 2026.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Subsea 7 maintained its core executive team unchanged during the chief executive transition to reassure clients and investors.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Lloyd Duthie was appointed as Chief Executive Officer of Seaway7 on 1 July 2026 to maintain operational momentum in the renewables segment.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Subsea 7 improved its board composition and gender diversity ahead of regulatory mandates by appointing Lucia de Andrade as an Independent Director.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Subsea 7 experienced a slight increase in employee turnover during 2025, highlighting potential retention challenges.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Subsea 7 faces potential integration hurdles due to its hierarchical organizational structure.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Subsea 7 faces potential governance risks from unresolved agency conflicts between its largest shareholder, Siem Industries, and minority investors.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Subsea 7 signed a binding agreement to merge with Saipem SpA to establish a combined entity named Saipem7.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Subsea 7 brings a strong geographic focus in Europe and the Americas, which generated 85% of its historical revenue.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Geographic diversification will ensure that no single country represents more than 15% of the total order book.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Subsea 7 will combine its marine assets with Saipem SpA to operate a joint fleet of 52 offshore construction vessels.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Stable execution under Stuart Fitzgerald's leadership is critical to securing projected margin improvements.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Subsea 7 and Saipem SpA secured antitrust clearances from 14 of 16 required jurisdictions by early December 2026.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Subsea 7 must divest its premium pipelaying vessel, Seven Borealis, to address competition concerns.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Subsea 7 will enter a sale-and-leaseback arrangement for Seven Borealis to protect its near-term operations.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Subsea 7 agreed to sell its heavy transportation business through its subsidiary Seaway7 to HEA Energy.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Subsea 7 and Saipem SpA confirm annual synergy targets of approximately €300 million by the third year of combined operations.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Fleet optimization will drive the majority of the projected operational synergies.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Administrative synergies will focus on consolidating corporate offices and streamlining support services.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Subsea 7 upgraded its full-year 2026 revenue guidance to approximately $8 billion compared to prior guidance of $7.4 billion to $7.8 billion.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Subsea 7 achieved a group adjusted EBITDA margin of 26.5% during the third quarter of 2026.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Subsea 7 initial guidance for 2027 projects revenue of approximately $8 billion.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Subsea 7 anticipates a major acceleration of contract awards in early 2027.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Subsea 7 continues to expand its market share through the Subsea Integration Alliance with OneSubsea.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Personnel turnover could rise if cultural differences disrupt project execution timelines.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Operational delays or cost overruns on lump-sum projects would immediately depress earnings per share.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "The forced divestment of the flagship vessel Seven Borealis could impair the combined group's long-term competitive positioning.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Growing exploration activity in South America is enhancing the long-term pipeline of opportunities for subsea operators.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Resilient subsea project economics are encouraging international operators to prioritize deepwater developments over short-cycle onshore investments.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Integrated subsea service providers represent the primary competitive challenge to Subsea 7's standalone offshore installation model.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Buoyant market conditions are shifting pricing power in favor of Tier 1 subsea contractors.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Antitrust regulators are imposing structural remedies as a condition for clearing major offshore mergers.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Exploratory energy transition initiatives represent emerging avenues of long-term diversification for Subsea 7 S.A.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Proprietary digital engineering platforms are accelerating project delivery timelines and optimizing field designs for clients.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Antitrust regulators are scrutinizing subsea vessel concentration to prevent substantial lessening of competition in key basins.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Strict national local content regulations shape market access and vessel utilization in major international basins.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "flowline pipelayers has barely grown since 2016, with only 39 to 41 active vessels globally.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Rising charter rates reflect the tight supply-demand balance in the offshore support vessel (OSV) market.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Elevated charter expenses represent a source of operational cost pressure that could impact project margins.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Offshore support vessel fleet retirement represents a long-term supply constraint that supports durable pricing power.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Geopolitical instability and rising global inflation continue to pose risks to Subsea 7 S.A.'s worldwide supply chain.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Capital discipline among oil and gas producers is altering the traditional boom-and-bust business cycle.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Years of global underinvestment in offshore exploration are driving a structural resurgence in subsea activity.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Industry forecasts continue to point to a highly robust offshore investment cycle over the next several years.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Shipping delays and rising transportation costs represent persistent inflationary pressures in international logistics markets.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Subsea 7 S.A. maintains low direct exposure to Middle East regional conflicts, insulating its operations from localized cost inflation.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Foreign exchange rate volatility represents a primary driver of non-cash earnings fluctuations for Subsea 7 S.A.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Subsea 7 S.A.'s optimistic earnings outlook could be severely compromised if a global economic slowdown coincides with a collapse in commodity prices.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Overcapacity in the high-specification vessel market represents a significant structural threat to the group's long-term pricing power.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "November 2026 confirmed this revenue outpaced the Bloomberg consensus estimate of $1.997 bn by 4%.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Subsea 7 delivered an Adjusted EBITDA of $549 mm for the third quarter of 2026, marking a 35% increase compared with $407 mm in the third quarter of 2025.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Subsea 7 grew its net operating income to $388 mm in the third quarter of 2026, representing a 67% increase compared to $232 mm in the third quarter of 2025.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Jefferies Research analyst Mark Wilson on 19 November 2026 highlighted that the total group margin of nearly 27% reached its highest level since 2017.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Subsea 7 continues to benefit from the roll-off of lower-margin historical projects as higher-quality contracts enter execution.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Subsea 7 generated net cash from operating activities of $1.455 bn for the first nine months of 2026, representing a 116% increase compared to $673 mm in the prior year period.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Subsea 7 delivered free cash flow of $1.238 bn for the first nine months of 2026, marking a 170% increase compared with $457 mm in the prior year period.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Subsea 7 maintains capital discipline by focusing spending on maintenance rather than expanding fleet capacity.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Subsea 7 manages its vessel requirements by supplementing its owned fleet with third-party charter vessels to match project needs.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Jefferies Research analyst Mark Wilson on 19 November 2026 highlighted that net cash including lease liabilities rose to $734 mm, up from $190 mm in the second quarter of 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Subsea 7 paid a regular dividend of NOK 13 per share on 28 May 2026, equating to an aggregate distribution of approximately $414 mm.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Returning this capital directly to shareholders ahead of the Saipem merger optimizes the capital structure.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Subsea 7 and Saipem agreed to divest the flagship pipelaying vessel Seven Borealis to secure antitrust clearance from the Brazilian authority CADE.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Accelerating maintenance capital expenditure or fleet replacement programs would quickly consume operating cash flows that are currently guided for shareholder distributions.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Subsea 7 delivered consistent operational improvement over the last three years as legacy contracts rolled off.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "The company's Subsea and Conventional segment increased its adjusted EBITDA margin to 23% in 2025 from 16% in 2024.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Subsea 7 experienced a structural inflection in its earnings pattern starting in late 2024.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Subsea 7 earnings remain highly sensitive to adverse weather conditions during winter periods.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "TechnipFMC and Saipem also displayed strong margin expansion during this offshore upcycle.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Subsea 7 faces significant volatility in cash generation due to the lumpiness of project working capital.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Subsea 7 preserved strong financial flexibility through disciplined capital allocation over the last three years.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Subsea 7 established a consistent track record of beating its initial financial guidance.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "The company beat its initial EBITDA guidance by 12% in 2024 and 11% in 2025.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Subsea 7 continued its beat and raise pattern throughout the 2026 financial year.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Subsea 7 analyst estimates experienced several rounds of upward adjustments as backlog quality improved.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Subsea 7 enjoys an exceptionally robust revision trend that outpaces many sector peers.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Subsea 7 achieved solid underlying margin expansion since 2023 through fleet optimization and excellent execution.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Subsea 7 margins in the subsea segment are projected to approach a cycle peak in 2027.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Subsea 7 faces significant fleet reinvestment requirements that could cap long-term profitability.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Subsea 7 continues to benefit from highly favorable contract terms that support elevated profitability.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "Setting low hurdles allows management to present standard operational delivery as a significant beat, masking the cyclical limits of the underlying business.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:17": [
+    {
+     "p": "Subsea 7 faces the risk that its recent high profitability will plateau rapidly as legacy lowmargin contracts fully roll off.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Subsea 7 achieved robust top-line expansion as third-quarter revenue for 2026 grew 13% to $2.072 billion from $1.840 billion in the prior year period.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Subsea 7 posted Adjusted EBITDA of $549 million in the third quarter of 2026, representing a 35% increase compared with $407 million in the prior year period.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Subsea 7 grew its net operating income to $388 million in the third quarter of 2026, representing a 67% increase compared to $232 million in the prior year period.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "The Subsea and Conventional segment grew revenue 13% to $1.705 billion, while the Renewables segment grew 11% to $336 million.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "However, Renewables Adjusted EBITDA of $55 million fell below the Morgan Stanley forecast of $65 million.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "This quarterly booking represents a book-to-bill ratio of 0.5 times.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Subsea 7 is benefiting from the roll-off of legacy, low-margin contracts as high- quality awards enter execution.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "This expanding global addressable market secures high vessel utilization rates to drive future operating earnings.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Subsea 7 upgraded its full-year 2026 revenue guidance to approximately $8 billion compared to prior guidance of $7.4 billion to $7.8 billion.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Seaway7 agreed to divest its heavy transportation business to HEA Energy, with completion expected in the first half of 2027.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Subsea 7 and Saipem secured antitrust clearance from the Brazilian authority CADE conditional on structural remedies.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Subsea 7 faces significant execution and integration risks that could reverse its recent earnings momentum and undermine the pro forma valuation of the proposed Saipem merger.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Subsea 7 achieved a top-quartile ranking in revenue growth and margin trends compared to its closest offshore engineering competitors.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Subsea 7 ranks in the seventy-fifth percentile of its peer group for adjusted EBITDA delivered during the current financial year.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Reach Subsea and Technip Energies reported divergent third-quarter momentum that reflects different regional exposures.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Subsea 7 is benefiting from structural supply-side constraints that reinforce contractor pricing power across the entire subsea installation value chain.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Subsea 7 grew its standalone backlog to 12.50 billion dollars, while some peers reported more volatile booking activity.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Subsea 7 commands superior pricing power through its Subsea Integration Alliance with OneSubsea.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Subsea 7 delivered an adjusted EBITDA margin of 26.50 percent, which exceeded both consensus and peer averages.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Subsea 7 provided standalone guidance for 2027 that projects revenue of approximately eight billion dollars.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Subsea 7 generated free cash flow of 1.20 billion dollars, outperforming peers through accelerated project milestones.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "This volatile cash conversion profile suggests that near-term cash flows could reverse in upcoming quarters.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Subsea 7 recognized significant foreign exchange losses that created a gap between operating profit and delivered earnings.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Subsea 7 saw its consensus earnings per share forecasts revised upward by eight to seventeen percent over the past month.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "Subsea 7 is returning capital through special dividends, while peers focus primarily on debt reduction and share buybacks.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "Saipem remains the peer best placed to outperform Subsea 7 over the next twelve months.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Subsea 7 faces significant execution risks from its horizontal merger that could compress future earnings per share.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Subsea 7 faces the risk that its exceptional cash generation and margin expansion will plateau as legacy projects roll off.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Morgan Stanley analyst Guilherme Levy reports that Refinitiv consensus on 29 November 2026 shows a highly favorable rating distribution.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "DNB Carnegie analyst Martin Huseby Karlsen notes that the consensus for Subsea 7 has historically underestimated its margin potential.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Bernstein Research analyst Guillaume Delaby argues that Bloomberg consensus estimates for Subsea 7 over 2027 to 2030 appear undemanding.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Jefferies Research analyst Mark Wilson highlights that Subsea 7 standalone has guided to a 2027 Adjusted EBITDA margin of approximately 25%.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Rothschild & Co Redburn analyst Sebastian Erskine raised the standalone Adjusted EPS forecast for 2027 to $3.31, representing a 9.4% upgrade from prior estimates.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Bernstein analyst Guillaume Delaby maintains an Outperform rating with a price target of NOK 381 on 4 December 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Morgan Stanley analyst Guilherme Levy maintains an Overweight rating, recently raising the price target to NOK 420 on 29 November 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Morgan Stanley analyst Martijn Rats maintains an Overweight rating, supporting the upward price target revision to NOK 420 on 29 November 2026.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Morgan Stanley analyst Alice Bergier Winograd maintains an Overweight rating with a revised price target of NOK 420 on 29 November 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Jefferies analyst Mark Wilson maintains a Buy rating, supporting a premium price target of NOK 440 on 2 December 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "Jefferies analyst Jamie Franklin maintains a Buy rating, reiterating a strong price target of NOK 440 on 2 December 2026.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Redburn analyst Sebastian Erskine maintains a Buy rating, keeping the price target flat at NOK 410 on 24 November 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "DNB Carnegie analyst Martin Huseby Karlsen maintains a Buy rating, recently raising the price target to NOK 410 on 20 November 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "DNB Carnegie analyst Lasse Formo Nissen maintains a Buy rating with a price target of NOK 410, reiterated on 20 November 2026.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Jefferies analyst Ambar Kumar Nagpal maintains a Buy rating with a price target of NOK 440, reiterated on 19 November 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "Jefferies analyst Niraj Bhosale maintains a Buy rating with a price target of NOK 440, reiterated on 30 July 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:16": [
+    {
+     "p": "Redburn analyst Tony Jones maintains a Buy rating with a price target of NOK 410, reiterated on 24 November 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:17": [
+    {
+     "p": "Redburn analyst Fergus Neve maintains a Buy rating with a price target of NOK 410, reiterated on 24 November 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:18": [
+    {
+     "p": "Delaby's positive view would be challenged if global exploration capital expenditure declines or if horizontal integration fails to yield synergies.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:19": [
+    {
+     "p": "A persistent drop in oil prices below $40 per barrel would alter their overweight stance.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:20": [
+    {
+     "p": "Delays in project execution on major lump-sum offshore contracts represent the main downside risk that would change their view.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:21": [
+    {
+     "p": "Executional shortfalls on lump-sum projects or macro slowdowns could undermine his bullish thesis.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:22": [
+    {
+     "p": "His constructive view would be reversed if clients delay final investment decisions due to falling commodity prices.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:23": [
+    {
+     "p": "DNB Carnegie analyst Martin Huseby Karlsen notes that the guided 24% Adjusted EBITDA margin for 2026 implies a 3.9 percentage point underlying expansion.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:24": [
+    {
+     "p": "Rothschild & Co Redburn analyst Sebastian Erskine raised his 2027 Adjusted EBITDA margin estimate to 25.7%, which sits above company guidance of 25%.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:25": [
+    {
+     "p": "Continued flawless backlog delivery remains the primary catalyst for further upside surprises.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:26": [
+    {
+     "p": "However, Karlsen warns that a sharp oil price decline remains the key risk that could prompt clients to cut spending.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:27": [
+    {
+     "p": "However, the broker cautions that persistent low oil prices would delay final investment decisions and slow down new offshore projects.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:28": [
+    {
+     "p": "Bernstein Research analyst Guillaume Delaby emphasizes that the company is entering a harvesting season characterized by accelerating free cash flow and high dividend payouts.",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "However, Bernstein warns that the post-2029 growth story remains uncertain as enabler vessels age and require significant capital reinvestment.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:29": [
+    {
+     "p": "Morgan Stanley highlights that the bullish consensus may overlook the significant downside risk of project execution setbacks.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:30": [
+    {
+     "p": "Bernstein Research suggests that the optimistic outlook may ignore the looming capital intensity wave in the early 2030s.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Subsea 7 is benefiting from rising contract values per well as global deepwater vessel capacity becomes severely constrained.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Subsea 7 is rapidly clearing its remaining legacy low-margin projects that were awarded in soft pricing environments.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Subsea 7 maintained a high vessel utilization rate of 87% in the third quarter of 2026, which was comparable with the prior year.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Petrobras' updated five-year business plan for 2027 to 2031 raised its exploration and production capital budget to $86.5 billion, boosting the South American market.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Deepwater oil developments remain highly competitive on the global resource cost curve due to extensive engineering standardization.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Subsea 7 continues to capture incremental market share through its Subsea Integration Alliance with partner OneSubsea to secure complex scopes.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Subsea 7 and Saipem SpA anticipate annual synergy targets of approximately €300 million by the third year following completion of their proposed horizontal merger.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "The horizontal merger will consolidate 52 offshore construction vessels to control a major share of the global subsea market.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Subsea 7 and Saipem secured merger clearance from the Brazilian competition authority conditional on structural divestment remedies.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Group Chief Executive Officer Stuart Fitzgerald on 19 November 2026 stated that merger integration planning is well-advanced to ensure business continuity at completion.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Subsea 7 generated positive revenue growth from its Renewables segment during the third quarter of 2026, marking an 11% year-on-year increase.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Subsea 7's Renewables Adjusted EBITDA margin of 16.4% in the third quarter of 2026 represents a sequential decline compared to the prior quarter.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Seaway7 expects a major contract conversion for the Berwick Bank B offshore wind farm, where the group is the preferred installation supplier.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Subsea 7 is diversifying its long-term project exposure by participating in early- stage carbon capture and storage initiatives.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Subsea 7 significantly strengthened its balance sheet as net cash rose to $734 million at the end of September 2026.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Seaway7 agreed to divest its non-core heavy transportation business to HEA Energy, with completion expected in the first half of 2027.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Subsea 7 shareholders will receive a total of €555 million in special cash distributions ahead of the Saipem merger.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Cost synergies and core subsea margin expansion are highly dependent on maintaining stable fleet scheduling.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "The probability that all major earnings drivers succeed together is estimated at a medium level.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Commercial success in offshore wind installation could exclude traditional deepwater vessel capacity allocation due to overlapping fleet utilization constraints.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Joint failure of multiple drivers could occur if a global commodity price downturn coincides with merger integration friction.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Subsea 7 has established a solid track record of exceeding its initial financial guidance by maintaining conservative assumptions.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "The company beat its initial adjusted EBITDA guidance by 12% in 2024 and by 11% in 2025.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Subsea 7 sequentially raised its full-year 2026 financial guidance over successive quarters on strong execution.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Subsea 7 introduced initial stand-alone guidance for 2027 that projects sustained operational strength.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Subsea 7's forward financial guidance relies on several critical operational assumptions.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "A one-percentage-point change in revenue growth alters 2027 earnings per share by approximately $0.03, assuming constant margins (calculated).",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "A 0.5-percentage-point expansion in EBIT margin boosts earnings per share by approximately $0.09, representing a 2.8% increase (calculated).",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Subsea 7's robust backlog coverage provides a significant buffer before forward earnings drop below consensus.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Subsea 7 manages its fleet requirements defensively by lowering near-term capital expenditure guidance to preserve cash.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Subsea 7 delivers strong cash conversion but faces volatility from working capital movements.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "The ratio is expected to recover above 1.0x in 2027, but a decline below zero point eight times would signal project award delays, reported quarterly.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Active fleet utilization is expected to remain near 87%, whereas a drop below eighty percent would threaten margin targets, reported quarterly.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Net working capital is expected to partially unwind in 4Q 2026, with a reversal exceeding two hundred million dollars signaling execution delays, reported quarterly.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Annual capital expenditure is guided to $350 mm - $380 mm in 2027, but spending exceeding four hundred million dollars would reduce free cash flow, reported quarterly.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Petrobras awards are expected to progress, but a delay in SEAP contract awards beyond H1 2027 would impact future revenue, reported quarterly.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Seaway7 margins are expected to stabilize near 16%, while a fall below twelve percent would drag down group profitability, reported quarterly.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Subsea 7's seemingly conservative guidance could prove unachievable if key hidden assumptions around vessel availability and cost inflation unravel.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "Severe economic stress or a sharp decline in oil prices below $40 per barrel would break the feasibility of management's guidance.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "Subsea 7 exceeded its original adjusted EBITDA targets by significant margins over the last three years.",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "The company delivered actual adjusted EBITDA that was 12% above its initial guidance in 2024 and 11% above its initial guidance in 2025.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Subsea 7 compiled a long sequence of quarterly outperformance against consensus expectations.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "The group recorded its twelfth consecutive quarterly consensus EBITDA beat during the third quarter of 2026.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Subsea 7 managed major corporate and leadership changes without experiencing operational or financial setbacks.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Subsea 7 demonstrated stronger execution reliability than peer group members during the current industry upcycle.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Subsea 7's strong delivery record directly reinforces the high reliability of current management forecasts.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "Subsea 7's historical pattern of consecutive consensus beats may reflect conservative hurdles rather than superior execution.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "No 2026 or 2027 consensus EPS figure was found in the research",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "company-compiled 2027 EBITDA consensus of $1.882 bn",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Redburn and DNB Carnegie model 2027 adjusted EBITDA margins of 25.7% and 25.6%, both above the 25% guidance",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "a partial unwind of the $191 million working-capital inflow is expected in the fourth quarter of 2026",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Consensus EPS forecasts were revised upward by eight to seventeen percent over the past month",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "2026 revenue guidance was raised to about $8 bn, a 5% increase at the midpoint",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Replacing pre-2022 low-margin contracts with higher-margin 2024–2026 awards is structurally raising profitability",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Contract prices are trending up by 3% to 5% annually in 2026 and 2027",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "I rate plausibility medium given a weak third-quarter book-to-bill",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Redburn expects record 2027 order intake of about $12 bn",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "Utilization held at 87% in the third quarter of 2026",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Annual synergies of about €300 million are targeted by year three",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Renewables adjusted EBITDA of $55 million missed Morgan Stanley's $65 million forecast",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Net cash of $734 million and a net finance cost revised to nil give a small but reliable EPS tailwind",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "Revenue grew 13% to $2.072 bn, beating the $1.997 bn Bloomberg consensus by 4%",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "adjusted EBITDA of $549 million lifted the margin to 26.5% from 22.1%",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "Free cash flow reached $556 million",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "order intake of $936 million implied a book-to-bill of just 0.5 times",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "Subsea 7 beat initial EBITDA guidance by 12% in 2024 and 11% in 2025",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "a twelfth consecutive quarterly consensus EBITDA beat in Q3 2026",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "conservative guidance flatters the headline beat record",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "Refinitiv consensus shows 55% Overweight, 30% Equal-weight and 15% Underweight",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:18": [
+    {
+     "p": "Morgan Stanley warns of lump-sum execution setbacks",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Bernstein flags early-2030s maintenance capital needs as vessels reach 33 to 54 years old",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "exec:19": [
+    {
+     "p": "Subsea 7 ranks top-quartile in revenue growth and margin trend",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "26.5% EBITDA margin compares with 15.4% at Saipem and 22% at TechnipFMC",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "Saipem is judged best placed to outperform Subsea 7 over the next twelve months",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Morgan Stanley forecasts global subsea awards averaging $31 bn a year in 2026–2029, versus $28 bn in 2023–2025",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "only 39 to 41 active pipelaying vessels constrain supply",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:22": [
+    {
+     "p": "Merger closing slipped to early 2027",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "non-cash foreign exchange losses of $84 million",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "exec:23": [
+    {
+     "p": "Elliott Management holding 4.5% with no public campaign or demands",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Kristian Siem has voiced dissatisfaction with returns on capital",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "exec:24": [
+    {
+     "p": "Cost overruns on lump-sum projects would quickly drain cash reserves and depress operating income",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:25": [
+    {
+     "p": "losing Seven Borealis could limit the ability to compete for complex deepwater work",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:26": [
+    {
+     "p": "Oil below the $40 per barrel breakeven would force deferrals of final investment decisions",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "early-2030s fleet capital needs could consume cash now earmarked for distributions",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "maintained structural and executive continuity during its chief executive transition",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "Rising employee turnover and cultural friction from top-down management structures represent critical execution risks",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "merging with Saipem to form a global energy services leader",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "clearing the combination conditional on structural remedies",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "substantial annual cost synergies by the third year following completion",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "raising its near-term revenue and margin outlook",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "a minor non-campaigning stake held by Elliott Management",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "Post-merger integration risks and the loss of high-specification vessel capacity represent significant structural threats",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Sturdy deepwater project economics and rising offshore capital budgets support robust long-term subsea demand",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "protect Subsea 7's market position",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "proprietary digital design platforms represent key technological differentiators",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "impose operational constraints",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "reinforcing the pricing power of Tier 1 contractors",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-3:5": [
+    {
+     "p": "support a prolonged subsea upcycle",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-3:6": [
+    {
+     "p": "interest rates and regional logistics risks introduce cost pressures",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "robust near-term earnings growth through raised revenue guidance, expanding EBITDA margins, and high-quality backlog execution",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Rising pricing power and the rolling off of legacy low-margin contracts are structurally upgrading the group's operating profitability",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "converting strong operational performance into robust free cash flow",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "to fund €555 mm in special shareholder distributions before its merger",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "structural earnings inflection over the last three years",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "timing differences create near-term volatility across reporting periods",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "recurring pattern of consensus beats and successive upward revisions",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "fleet aging and investment requirements represent long-term ceilings",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "exceptional top-line growth and operating profitability in the third quarter of 2026",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "the renewables business experienced temporary execution delays",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "Management upgraded full-year revenue targets on strong execution",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "structural margin expansion and robust deepwater contract execution",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "near-term booking volatility",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "rising contract prices are structurally upgrading segment margins",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "secure premium pricing over more diversified offshore peers",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-7:3": [
+    {
+     "p": "substantial consensus upgrades",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "volatile foreign exchange losses and working capital reversals",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-7:4": [
+    {
+     "p": "Saipem remains best placed to outperform Subsea 7",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Broker consensus remains highly bullish on Subsea 7",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Fourteen named analysts from five prominent brokerage houses",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "lifting price targets",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-8:4": [
+    {
+     "p": "forecasting margin expansion that exceeds conservative company guidance",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-8:5": [
+    {
+     "p": "bear arguments highlight execution delays and commodity price cyclicality",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "highly reliable driver of Subsea 7's future earnings",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "multi-year revenue visibility",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "structurally expand long-term operating margins",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "short-term antitrust vessel divestment remedies",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "near-term segment margin constraints",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "fund substantial merger-related special dividend distributions",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "vessel scheduling constraints dictate the combined likelihood",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-9:6": [
+    {
+     "p": "critical structural threats to future earnings",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "highly credible track record of conservative financial guidance",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "highly leveraged to operational margins and volume changes",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "conservative broker estimates support Subsea 7's guidance credibility",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-10:3": [
+    {
+     "p": "Monitoring core operational indicators such as vessel utilization and order intake",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "highly credible record of exceeding its conservative financial and operational targets",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-11:1": [
+    {
+     "p": "strict tendering discipline have protected project execution",
+     "c": "lightgreen",
+     "s": "u"
+    }
    ]
   }
  }

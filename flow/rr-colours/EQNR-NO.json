@@ -1,3466 +1,6077 @@
 {
  "_meta": {
-  "version": "1.3-2026-12-07",
-  "made": "2026-12-07T15:17:30Z",
-  "what": "Richard's five colours on the summaries of the research reports (scripts/rr_colour.py); a background only"
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-08T19:05:19Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
  },
  "bf": {
-  "exec": [
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   "yellow",
-   "yellow",
-   "yellow",
-   "orange",
-   "orange",
-   "yellow",
-   "lightgreen",
-   "orange",
-   "yellow",
-   "yellow",
-   "yellow",
-   "yellow",
-   null,
-   "orange",
-   "yellow",
-   "yellow",
-   "yellow",
-   "lightgreen",
-   "yellow",
-   "lightgreen"
-  ],
-  "sections": {
-   "sec-1": [
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    null,
-    "lightgreen"
-   ],
-   "sec-2": [
-    "yellow",
-    "lightgreen",
-    null,
-    "yellow"
-   ],
-   "sec-3": [
-    "lightgreen",
-    null,
-    null
-   ],
-   "sec-4": [
-    "lightgreen",
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    "orange",
-    "yellow"
-   ],
-   "sec-6": [
-    null,
-    "lightgreen",
-    "lightgreen"
-   ],
-   "sec-7": [
-    "yellow",
-    "orange",
-    null
-   ],
-   "sec-8": [
-    "yellow",
-    null,
-    "orange"
-   ],
-   "sec-9": [
-    "yellow",
-    "yellow",
-    null,
-    "yellow",
-    null
-   ],
-   "sec-10": [
-    "yellow"
-   ]
-  },
-  "paras": {
-   "sec-1": [
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "yellow",
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange"
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "orange",
-    "lightgreen",
-    "lightgreen",
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    "orange",
-    null,
-    null,
-    "lightgreen",
-    "yellow",
-    null,
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    "orange"
-   ],
-   "sec-3": [
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange"
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange"
-   ],
-   "sec-5": [
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    "lightgreen",
-    null,
-    "orange"
-   ],
-   "sec-6": [
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow"
-   ],
-   "sec-7": [
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    "orange",
-    null,
-    null,
-    "orange"
-   ],
-   "sec-8": [
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "orange",
-    "orange",
-    null,
-    null,
-    "orange"
-   ],
-   "sec-9": [
-    null,
-    null,
-    "lightgreen",
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    "orange",
-    null,
-    null
-   ]
-  },
-  "paras_k": {
-   "sec-1": [
-    "maintains a solid 67% direct ownership stake",
-    null,
-    null,
-    null,
-    "industry-leading upstream carbon intensity of 6.3 kg CO2/boe",
-    "provides around two-thirds of equity production",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "exporting roughly 30% of European natural gas demand",
-    null,
-    null,
-    null,
-    null,
-    "operating 47 fields on the Norwegian Continental Shelf",
-    null,
-    "will drive a 30-40% cost reduction per well",
-    null,
-    null,
-    null,
-    null,
-    "slashed planned renewables and low-carbon investment by 50%",
-    null,
-    null,
-    "reduction targets for 2030 were watered down",
-    "share buyback program was cut to $1.5 billion in 2026 from $5 billion in 2025",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "highly vulnerable to global LNG capacity expansions"
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    "highest commodity beta among European majors",
-    null,
-    null,
-    "heavy 78% marginal tax rate",
-    "beating consensus estimates by 10%",
-    "holds approximately $20 billion in cash",
-    null,
-    "net debt-to-capital ratio increased to 22.7% by year-end 2025",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "free cash flow would fail to cover Equinor's $4 billion annual dividend",
-    "share buybacks were cut to $1.50 billion for 2026",
-    null,
-    null,
-    "ranking in the first quartile of European peers",
-    "ROACE declined significantly from 20.6% in 2024",
-    null,
-    null,
-    "offshore wind projects target low real returns of 4% to 8%",
-    null,
-    null,
-    null,
-    null,
-    "highly vulnerable to global LNG oversupply after 2026"
-   ],
-   "sec-3": [
-    null,
-    null,
-    "strong medium-term demand for liquids and conventional gas",
-    null,
-    null,
-    null,
-    null,
-    "reserve-to-production ratio for major global producers fell to 10.4 years",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "risk filling below the 80% target ahead of the winter season",
-    null,
-    null,
-    null,
-    "sustain peer-leading operating margins for domestic producers",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "largest hydrocarbon producer on the Norwegian shelf",
-    null,
-    null,
-    "total equity production to a record 2.31 million boe/day",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "highest cash flow sensitivity among European majors to European gas price moves",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "severe margin collapse once global LNG capacity additions rebalance the market"
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "generates over 90% of total revenue from its high-margin upstream operations",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "makes earnings highly sensitive to gas price drops",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "secured at a low supply cost below $2/MMBtu",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "brittle when global LNG supply expands"
-   ],
-   "sec-5": [
-    "heavily concentrated in Northwest Europe",
-    null,
-    null,
-    "massive 10-year strategic agreement with Equinor in July 2025",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "guarantees massive pipeline throughput volumes, reducing commercial offtake risk",
-    null,
-    null,
-    "committed delivery volumes decline to 28.1 bcm in 2028",
-    null,
-    null,
-    "deliberately avoids hedging its gas production",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Equinor won a significant arbitration case in late 2025",
-    null,
-    null,
-    null,
-    null,
-    "sustained high prices risk driving industrial buyers in Europe toward permanent fuel switching",
-    null,
-    null,
-    null,
-    "powerful, capital-intensive infrastructure lock-in for European gas buyers",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "forcing Equinor to price piped gas competitively",
-    null,
-    "industry-leading low production and transportation emissions",
-    null,
-    "leaves Equinor highly exposed to margin collapse if a global LNG oversupply wave materializes after 2026"
-   ],
-   "sec-6": [
-    null,
-    null,
-    "technical failures or project delays directly impact E&P segment execution timelines",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "average upstream unit production cost of around $6/boe",
-    "average break-even price below $25/boe",
-    null,
-    null,
-    "underlying operating costs actually contracted by 6% quarter-over-quarter",
-    "persistent operational expenditure headwinds",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "could immediately paralyze landing terminal deliveries"
-   ],
-   "sec-7": [
-    "record daily equity hydrocarbon production of 2,313 mboe/d",
-    null,
-    null,
-    "highly competitive unit production lifting cost of approximately $6/boe",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "decline of the Johan Sverdrup field in 2026 adds pressure to EPN production",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "threatens to drive project cost escalation",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "would severely dilute Equinor's earnings per share",
-    "severe regulatory and permitting risks",
-    null,
-    null,
-    "critically exposed to long-term carbon tax liabilities and terminal asset decline"
-   ],
-   "sec-8": [
-    null,
-    "service providers maintain significant pricing power",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "positive historical working capital trends will provide less balance sheet support going forward",
-    null,
-    null,
-    null,
-    "leaves Equinor highly exposed to European gas oversupply",
-    "projected to fall to $8 per MMBtu as global supply expands",
-    null,
-    null,
-    "could trap Equinor in a margin squeeze as global gas benchmarks decline"
-   ],
-   "sec-9": [
-    null,
-    null,
-    "strong operational capabilities and offshore project execution",
-    null,
-    "unattractive and structurally dilutive",
-    null,
-    null,
-    null,
-    null,
-    "board lacks sufficient energy transition expertise",
-    null,
-    null,
-    null,
-    null,
-    "politically impossible",
-    null,
-    null,
-    null,
-    "increased its ordinary base dividend to $0.39 per share in early 2026",
-    null,
-    null,
-    null,
-    "total shareholder yield of 5.6% lags domestic peer V\u00e5r Energi at 9.6%",
-    null,
-    "prolonged oil price decline would force the cancellation of all buybacks",
-    null,
-    null,
-    null,
-    "extraordinary production lifting cost of approximately $6/boe",
-    null,
-    "growth in the international upstream portfolio is only sufficient to offset natural declines in Norway",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "could force excessive capital deployment into low-return offshore wind assets",
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    "wholesale power prices to zero or negative levels",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "started operations in 2025",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "decided not to proceed with plans to produce blue hydrogen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Early developments such as Dogger Bank have suffered significant delays",
-    "could expose it to terminal asset decline as mature NCS hydrocarbons peak",
-    null,
-    null
-   ]
-  },
-  "paras_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "paras_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "under $60/bbl Brent",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ]
-  },
-  "exec_k": [
-   "industry-leading upstream carbon intensity of 6.3 kg CO2/boe",
-   "exceptionally low lifting costs of approximately $6/boe",
-   "supplying roughly 30% of total European natural gas demand",
-   "slashed planned renewables and low-carbon investment by 50%",
-   "down significantly from 20.6% in 2024",
-   "net debt-to-capital ratio expanded to 22.7% by year-end 2025",
-   "cut its 2026 share buyback program to $1.5 billion from $5.0 billion in 2025",
-   "effective reported tax rate of 68.1% in 1Q26",
-   "generates over 90% of total revenue from high-margin upstream operations",
-   "successfully captured major price spikes during the January cold spell",
-   "extreme vulnerability when global LNG capacity expansions depress European spot gas prices",
-   "bilateral volume commitments decline from 44.1 bcm in 2026 to 22.4 bcm by 2029",
-   "gradually erodes this advantage",
-   "threatening project cost escalation through premium pricing",
-   "Reported group operating expenses grew 9% in 1Q26",
-   null,
-   "stop-work orders on Empire Wind highlight severe regulatory and permitting risks",
-   "structurally dilutive",
-   "question board independence",
-   "only sufficient to offset natural declines in Norw",
-   "progressing rapidly driven by low unit-abatement costs",
-   "due to high infrastructure costs and lack of firm long-term offtake commitments",
-   "rewards companies prioritizing capital discipline and shareholder returns"
-  ],
-  "exec_top": [
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  "exec_i": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  "sections_k": {
-   "sec-1": [
-    "actively downgrading its low-return international renewables exposure",
-    null,
-    null,
-    "creates a low-cost, low-carbon barrier to entry against international peers",
-    null,
-    "cash-generative deepwater assets"
-   ],
-   "sec-2": [
-    "faces extreme sensitivity to European gas price fluctuations",
-    "strong balance sheet with $20 billion in cash",
-    null,
-    "projected to normalize rapidly as commodity prices soften"
-   ],
-   "sec-3": [
-    "European gas markets heavily dependent on Norwegian pipeline supply",
-    null,
-    null
-   ],
-   "sec-4": [
-    "securing unrivalled high-margin upstream volumes",
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    "unhedged spot indexing leaves revenues highly exposed to commodity cycles",
-    "gradually lower long-term switching costs"
-   ],
-   "sec-6": [
-    null,
-    "partially insulate upstream capital efficiency from global cost inflation cycles",
-    "guarantee dominant pipeline market power"
-   ],
-   "sec-7": [
-    "rising cost pressures from consolidations in subsea equipment supply chains",
-    "struggling to establish a profitable independent foothold in offshore wind markets",
-    null
-   ],
-   "sec-8": [
-    "squeezes Equinor's cost flexibility",
-    null,
-    "unhedged spot indexing makes revenues highly volatile"
-   ],
-   "sec-9": [
-    "growing investor skepticism over its long-term strategic coherence",
-    "introduces political interference risks and capital allocation constraints",
-    null,
-    "highly inconsistent capital efficiency",
-    null
-   ],
-   "sec-10": [
-    "stall green and blue hydrogen offtake"
-   ]
-  },
-  "sections_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0
-   ]
-  },
-  "sections_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Dominant state ownership",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "67% direct ownership stake in",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Broad asset base",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Unified operational approach",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Resource diversification",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Low upstream intensity",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "6.3 kg CO2/boe versus the 16 kg industry",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Exploration & Production Norway provides around",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "International exploration hubs",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Deepwater US focus",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Midstream processing assets",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "Consolidated power segment",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "project execution, drilling, and technology development costs are allocated back to the primary operating segments.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Ancillary business units",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "Upstream revenue source",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "90% of total revenue is derived",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:12": [
+    {
+     "p": "the company acts as a vital player in Europe, exporting roughly 30% of European natural gas demand.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "Midstream value uplift",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:14": [
+    {
+     "p": "Continuous delivery mechanics",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:15": [
+    {
+     "p": "Danske Commodities trades power and gas across 40 markets, capturing margin from price volatility.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:17": [
+    {
+     "p": "Unrivalled domestic scale",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "1,410 mboe/d",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:18": [
+    {
+     "p": "massive domestic scale allows efficient organizational learning, equipment standardization, and rapid subsea tie-back deployment.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:19": [
+    {
+     "p": "Subsea tie-back acceleration",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "40% cost reduction per well",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:20": [
+    {
+     "p": "Procurement bargaining power",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:21": [
+    {
+     "p": "near-field exploration close to existing infrastructure extends platform longevity and maximizes historical capital efficiency.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Infrastructure lifespan extension",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:22": [
+    {
+     "p": "bundling project scopes and utilizing larger turbines at Dogger Bank secures substantial procurement volume discounts.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Offshore wind scale",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:23": [
+    {
+     "p": "the company maintains a capital allocation",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:24": [
+    {
+     "p": "the company slashed planned renewables and low-carbon investment by 50% for the 2024-2027 period.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "50% for the 2024-2027 period",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:26": [
+    {
+     "p": "Retired allocation target",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "50% of gross capex to transition",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:28": [
+    {
+     "p": "Reduced buyback rate",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "$1.5 billion in 2026 from $5 billion",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:30": [
+    {
+     "p": "International asset high-grading",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:31": [
+    {
+     "p": "Offshore UK consolidation",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "140 kboe/d in 2025",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:32": [
+    {
+     "p": "Strategic power reorganization",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:34": [
+    {
+     "p": "onshore functions on the Norwegian shelf are being reorganized to compress discovery-to-production times from 5-7 to 2-3 years.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Operational transformation",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "3 years",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:35": [
+    {
+     "p": "extreme sensitivity to European spot gas prices makes the upstream-heavy revenue model highly vulnerable to global LNG capacity expansions.",
+     "c": "red",
+     "s": "iu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Volatile revenue profile",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "$107.17 billion in 2023 to $103",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Adjusted EBITDA reached $45.60 billion in 2023 and $39.56 billion in 2024, showing strong underlying earnings power.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Elevated EBITDA generation",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "$45.60 billion in 2023 and $39",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "EBIT margins remained high at 33.37% in 2023, driven by low lifting costs on the Norwegian shelf.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Exceptional EBIT margins",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "33.37% in 2023",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "the company exhibits the highest commodity",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "peer-leading margins are flattered by a pure-play upstream focus, lacking downstream defensive hedges like refining.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Unique upstream exposure",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Norwegian Continental Shelf operations attract a heavy 78% marginal tax rate, creating significant cash drag.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "first-quarter 2026 adjusted operating income after tax was $2.86 billion, beating consensus estimates by 10%",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Resilient recent earnings",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "$2.86 billion",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "the company holds approximately $20 billion",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "$31.86 billion at the end of March 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "the net debt-to-capital ratio increased to",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "net debt adjusted for lease liabilities",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Working capital volatility",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "$1.20 billion working capital outflow",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "commodity price volatility required $800 million to $900 million in trading collateral, creating a temporary cash drag.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Lease liability materiality",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "$4.15 billion to gross interest-bearing",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "the company reduced its 2026-2027 cumulative capex outlook by $4 billion, targeting power and low-carbon segments.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Pragmatic capex reduction",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "$4 billion",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Renewables capital floor",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "$3 billion annually toward low-carbon",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "TotalEnergies plans €8.50 billion in total",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Uncovered dividend risk",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "$4 billion annual dividend",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Deferred buyback expansion",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "$1.50 billion for 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "Empire Wind monetization",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "$2 billion in US investment tax credits",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:24": [
+    {
+     "p": "Peer return comparison",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "14.5% in 2025",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:25": [
+    {
+     "p": "ROACE declined significantly from 20.6% in 2024, reflecting lower average realized liquids prices.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Underlying return normalization",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "20.6% in 2024",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:27": [
+    {
+     "p": "Through-cycle targets",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "15% through 2030",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:28": [
+    {
+     "p": "Sub-threshold wind returns",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "4% to 8%",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:29": [
+    {
+     "p": "Peer cash returns",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "87% to €2",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:30": [
+    {
+     "p": "Shell's massive scale and $52.60 billion net debt support a more resilient 23.2% gearing profile.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:31": [
+    {
+     "p": "BP focuses cash flow on reducing hybrid debt and addressing lingering Gulf settlement liabilities.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:32": [
+    {
+     "p": "Outlier-explanation",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:33": [
+    {
+     "p": "Equinor's peer-leading financial returns are structurally tied to high-priced European gas that is highly vulnerable to global LNG oversupply after 2026.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Upstream investment – disciplined",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "global energy security concerns continue to drive strong medium-term demand for liquids and conventional gas.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Hydrocarbon demand – resilient",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "oil and gas operator reinvestment rates remained stable at 61%, significantly below the 80% long-term average.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Industry reinvestment – subdued",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "61%",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "the reserve-to-production ratio for major global",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Replacement lag",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "the Strait of Hormuz handles a",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Import dependence – high",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "10%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Equinor acts as a vital anchor, supplying roughly 30% of Europe's total natural gas demand.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Storage replenishment – vulnerable",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "80% target ahead of the winter",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Volatility risk",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Pricing benchmark – volatile",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Price trajectory – elevated",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "$12.20 per MMBtu during 2025",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "low lifting costs on the Norwegian Continental Shelf sustain peer-leading operating margins for domestic producers.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Upstream margin – superior",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Liquefaction tolling – rising",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "$2 per MMBtu range",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Trading margin – competitive",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "$0.70 per MMBtu",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "non-integrated European refining and chemical assets face margin compression from cheaper ethane-based imports.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Gas contract – structured",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "25% to 30% premium over the",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "upstream E&P assets continue to capture the vast majority of cash flow within integrated supermajor portfolios.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Value accrual – upstream",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "NCS dominance – clear",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "70% of total output",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:28": [
+    {
+     "p": "domestic NCS regular operations drove Equinor's total equity production to a record 2.31 million boe/day.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Production record – high",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "2.31 million boe/day",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:29": [
+    {
+     "p": "Equinor operated fields Troll and Ormen Lange provide the foundational backbone for European gas security.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Asset concentration – clustered",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:30": [
+    {
+     "p": "near-field exploration close to mature infrastructure aims to sustain Norwegian production out to 2035.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:31": [
+    {
+     "p": "the Norwegian State ownership of 67%",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:32": [
+    {
+     "p": "Supermajor priority – value-focused",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:33": [
+    {
+     "p": "Equinor and BP are leading peer deleveraging efforts by prioritizing balance sheet strength.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Gearing discipline – strong",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:37": [
+    {
+     "p": "the UAE's formal exit from OPEC increases medium-term supply fragmentation risks within the cartel.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "OPEC stability – challenged",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:39": [
+    {
+     "p": "trade flows have structurally reorganized with",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:40": [
+    {
+     "p": "the expansion of the EU Cross Border Adjustment Mechanism structurally penalizes high-emission imports.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Carbon pricing – permanent",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:41": [
+    {
+     "p": "Infrastructure bottleneck – tight",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:43": [
+    {
+     "p": "Alternative gas – expensive",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:44": [
+    {
+     "p": "Scale threshold – vital",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:45": [
+    {
+     "p": "Integration depth – defensive",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:46": [
+    {
+     "p": "accelerating subsea tie-back deployment is essential to compress project lead times and reduce costs.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Subsea technology – critical",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:47": [
+    {
+     "p": "Infrastructure longevity – extended",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:48": [
+    {
+     "p": "maintaining low upstream emissions represents a critical compliance advantage under tightening European regulations.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Carbon intensity – key",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:49": [
+    {
+     "p": "possessing uncontracted spot exposure allows trading desks to capture regional arbitrage during supply shocks.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:50": [
+    {
+     "p": "extreme commodity concentration exposes the industry to severe margin collapse once global LNG capacity additions rebalance the market.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "E&P Norway acts as the core upstream engine, delivering high-margin oil and gas.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Upstream extraction bedrock",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "mature fields are developed with near-field tie-ins to extend infrastructure lifetimes.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Stable production base",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "the company operates mature NCS fields with exceptionally low production lifting costs.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "subsea standardized engineering projects compress development schedules.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Subsea tie-back efficiency",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "close collaboration with suppliers helps simplify project execution.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Standardization cost savings",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "US Gulf scale",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "midstream processing plants and terminals secure steady hydrocarbon transport to high-value markets.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "pipeline networks connect Norway directly to major hubs in Northwest Europe.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Global LNG reach",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Liquefaction value capture",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "third-party LNG volumes are purchased to expand global marketing reach.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Flexible cargo routing",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "refining margins remain highly cyclical and volatile compared to upstream gas extraction.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Refinery margin sensitivity",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:17": [
+    {
+     "p": "storage capacity at European refineries is restricted to a few weeks.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Refining capacity limits",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:18": [
+    {
+     "p": "Power segment unification",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:19": [
+    {
+     "p": "Onshore power expansion",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:20": [
+    {
+     "p": "Multi-tech offering",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:21": [
+    {
+     "p": "Carbon capture leadership",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:22": [
+    {
+     "p": "Industrial decarbonisation support",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:24": [
+    {
+     "p": "Equinor generates over 90% of total revenue from its high-margin upstream operations.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Extreme upstream reliance",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "90% of total revenue from its",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:25": [
+    {
+     "p": "NCS profit core",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:26": [
+    {
+     "p": "upstream cash flows exhibit high sensitivity to European natural gas benchmarks.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Gas price exposure",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:27": [
+    {
+     "p": "peers like TotalEnergies operate highly integrated portfolios across refining, chemicals, and retail.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:29": [
+    {
+     "p": "peers combine chemical production to absorb excess feedstock cost pressures.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Diverse downstream assets",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:30": [
+    {
+     "p": "the lack of substantial downstream petrochemicals makes earnings highly sensitive to gas price drops.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Downstream hedge weakness",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:31": [
+    {
+     "p": "downstream refining provides only limited earnings protection during periods of low oil prices.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Refining exposure comparison",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:32": [
+    {
+     "p": "Equinor lacks chemical cracking plants to hedge upstream gas volumes.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:34": [
+    {
+     "p": "State volume coordination",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:35": [
+    {
+     "p": "State's Direct Financial Interest volumes secure dominant pipeline throughput volumes.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "SDFI flow assurance",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:36": [
+    {
+     "p": "LNG volume contrast",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:37": [
+    {
+     "p": "Spot trading liquidity",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:38": [
+    {
+     "p": "Tolling contract structure",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:39": [
+    {
+     "p": "Capital discipline focus",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:40": [
+    {
+     "p": "supermajors allocate surplus cash to lower hybrid debt burdens.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:41": [
+    {
+     "p": "Share buyback programs",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:42": [
+    {
+     "p": "Asset-backed trading strategy",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:43": [
+    {
+     "p": "Physical flow optimization",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:46": [
+    {
+     "p": "Hub pricing exposure",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:47": [
+    {
+     "p": "NCS gas deliveries are secured at a low supply cost below $2/MMBtu.",
+     "c": "green",
+     "s": "iu"
+    },
+    {
+     "p": "Low supply costs",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:48": [
+    {
+     "p": "gas trading teams successfully captured major price spikes during the January cold spell.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:49": [
+    {
+     "p": "physical trading assets realized substantial gains from localized US temperature spikes.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "US gas trading",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:50": [
+    {
+     "p": "regional transport capacity optimization supported above-guidance midstream earnings.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:51": [
+    {
+     "p": "Algorithmic trading engine",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:52": [
+    {
+     "p": "Broad market access",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:53": [
+    {
+     "p": "Danske Commodities trades across 40 countries to capture volatile spreads.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Cross-border power optimization",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:54": [
+    {
+     "p": "Renewables balancing services",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:55": [
+    {
+     "p": "algorithmic engines balance volatile wind and solar output.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Intermittent supply integration",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:57": [
+    {
+     "p": "Data-driven trading models",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:58": [
+    {
+     "p": "average daily transactions have expanded to over 60,000 trades.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "High trade volumes",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:60": [
+    {
+     "p": "Significant value creation",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:61": [
+    {
+     "p": "Merchant asset balancing",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:62": [
+    {
+     "p": "integration with trading teams delivers a 10% premium over wholesale power prices.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:64": [
+    {
+     "p": "PPA contract cover",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:65": [
+    {
+     "p": "Offtake contract insulation",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:66": [
+    {
+     "p": "high exposure to European gas prices makes Equinor's value chain integration brittle when global LNG supply expands.",
+     "c": "red",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "customer revenue is heavily concentrated in",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Stable European demand",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "30% of total European natural",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "the structural reliance on the European market reflects the physical layout of subsea infrastructure.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Concentrated regional revenue",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Substantial volume commitment",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "23 TWh of natural gas annually",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "major state utilities are targeted for",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Premium green qualities",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "10%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "State-related customer transactions",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "this structural relationship guarantees massive pipeline throughput volumes, reducing commercial offtake risk.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "State-backed flow assurance",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "long-term delivery commitments under bilateral agreements show a declining volume profile over the next four years.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Bilateral volume commitments",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Near-term volume floor",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "44.1 bcm in 2026 and 32",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "committed delivery volumes decline to 28.1 bcm in 2028 and 22.4 bcm in 2029.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Medium-term volume tapering",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "28.1 bcm in 2028 and 22",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "bilateral natural gas contracts are structured with direct links to volatile spot pricing benchmarks.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Unhedged spot indexing",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:17": [
+    {
+     "p": "the company deliberately avoids hedging its gas production, maintaining full exposure to spot price volatility.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "- Earnings Calls High spot indexation",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:18": [
+    {
+     "p": "bilateral contracts allow Equinor to source gas from the open market if domestic production is disrupted.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Flexible sourcing options",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:19": [
+    {
+     "p": "Hub trading optimization",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:20": [
+    {
+     "p": "unhedged spot sales make cash generation highly sensitive to European natural gas benchmarks like the TTF.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:21": [
+    {
+     "p": "a single dollar change in the gas price directly impacts group cash flow from operations.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Volatile earnings swings",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:22": [
+    {
+     "p": "the company maintains higher spot price exposure relative to global peers who favor fixed-price contracts.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:23": [
+    {
+     "p": "standard contract clauses allow price reviews if long-term pricing dislocates from underlying market fundamentals.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:25": [
+    {
+     "p": "Successful legal outcomes",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:26": [
+    {
+     "p": "the won arbitration permanently updated the pricing mechanism for the disputed long-term supply contract.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Contract pricing adjustments",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:27": [
+    {
+     "p": "Customer pushback signals",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:30": [
+    {
+     "p": "sustained high prices risk driving industrial buyers in Europe toward permanent fuel switching or operations curtailment.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:31": [
+    {
+     "p": "Price-sensitive LNG bidding",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:32": [
+    {
+     "p": "Sluggish transition contracts",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:33": [
+    {
+     "p": "Unaffordable green molecules",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:34": [
+    {
+     "p": "physical subsea pipelines create a powerful,",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:35": [
+    {
+     "p": "an extensive 8,800 km pipeline network",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:36": [
+    {
+     "p": "Reliable piped supply",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:38": [
+    {
+     "p": "the rapid deployment of Floating Storage and Regasification Units gradually erodes pipeline lock-in advantages.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "FSRU flexibility threat",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:41": [
+    {
+     "p": "Global cargo competition",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:42": [
+    {
+     "p": "Carbon-driven customer retention",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:43": [
+    {
+     "p": "Norwegian piped gas comes with industry-leading low production and transportation emissions.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:44": [
+    {
+     "p": "low upstream carbon intensity helps European industrial buyers satisfy strict regional carbon reduction mandates.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Regulatory compliance support",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:45": [
+    {
+     "p": "the lack of fixed-price long-term contracts leaves Equinor highly exposed to margin collapse if a global LNG oversupply wave materializes after 2026.",
+     "c": "red",
+     "s": "b"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Drilling equipment needs",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "the concentrated offshore drilling environment means technical failures or project delays directly impact E&P segment execution timelines.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Service provider dependency",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "the company extended key drilling and well service agreements valued at NOK 17 billion in May 2026.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Massive contract renewals",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "17 billion in May 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "the integrated drilling and well service",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Specialist service options",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "4.3 billion annually over two years",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Welltec secured a firm three-year intervention contract extension exceeding NOK 1 billion in April 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Long-term partner commitment",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "1 billion in April 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Welltec provides tractor and robotic cleanout",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Asset lifespan extension",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "the purpose-built REM Inspector vessel executes subsea module handling and remote vehicle operations across NCS platforms.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "Fabric maintenance framework",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "the mandate covers corrosion control, structural access, insulation, and digital maintenance planning across onshore terminals.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Asset integrity scope",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:14": [
+    {
+     "p": "Shared risk awareness",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:16": [
+    {
+     "p": "newly sanctioned development investments are screened to achieve an average break-even price below $25/boe.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "$25/boe",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "international deepwater and Barents Sea expansion projects are stress- tested against stringent $35/bbl economic useful life parameters.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Deepwater return thresholds",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:18": [
+    {
+     "p": "the 78% Norwegian marginal petroleum tax absorbs 78% of any domestic cost inflation or revenue changes.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Fiscal tax protection",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "78% Norwegian marginal petroleum",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:19": [
+    {
+     "p": "Underlying cost reductions",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "6% quarter-over-quarter",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:20": [
+    {
+     "p": "Offshore logistics inflation",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-6:22": [
+    {
+     "p": "E&P Norway and international hydrocarbon development",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:25": [
+    {
+     "p": "Early procurement strategy",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-6:26": [
+    {
+     "p": "Fast subsea execution",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:27": [
+    {
+     "p": "domestic gas transport is owned by the Gassled joint venture and operated independently by Gassco AS.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "State pipeline coordination",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:29": [
+    {
+     "p": "Annual capacity payments",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "$1.0 billion in 2023",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:30": [
+    {
+     "p": "Dominant export corridor",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "45% of total Norwegian gas exports",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:32": [
+    {
+     "p": "the coordinated marketing of state and equity volumes increases physical bargaining clout at European landing terminals.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Maximized hub leverage",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:33": [
+    {
+     "p": "Flow assurance priority",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:34": [
+    {
+     "p": "Broker storage projections",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-6:37": [
+    {
+     "p": "severe bottleneck or sabotage risks across the 8,800 km subsea network could immediately paralyze landing terminal deliveries.",
+     "c": "red",
+     "s": "i"
+    },
+    {
+     "p": "8,800 km subsea network could immediately",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Competitor – upstream scale",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "2,313 mboe/d during first-quarter 2026",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Shell volume benchmark",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "1,828 kboe/d in 2025",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "2.553 mboe/d",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Competitor – lifting costs",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "$6/boe on the Norwegian shelf",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "TotalEnergies cost lead",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "$5.0/boe",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Conversely, BP recorded higher upstream unit production costs of $6.39/boe in first-quarter 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "BP cost profile",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "$6.39/boe in first-quarter 2026",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Peer cost trends",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Bernstein researchers emphasize that Equinor's upstream-heavy portfolio captures peer-leading returns of capital during high commodity cycles.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Morgan Stanley notes that peer asset portfolios offer more compelling forward production growth than Shell or Equinor.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "66% of total equity volumes",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "NCS geopolitical hedge",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Jefferies notes that the projected decline of the Johan Sverdrup field in 2026 adds pressure to EPN production.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Sverdrup decline drag",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "US Gulf positioning",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Sparta deepwater project",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "49% non-operated partner stake",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Onshore US exits",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "The subsea production systems market is highly concentrated, with three players controlling 98% of subsea tree awards.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Supplier consolidation – SPS oligopoly",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "98% of subsea tree awards",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:20": [
+    {
+     "p": "Strategic subsea partnerships",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:21": [
+    {
+     "p": "These directly negotiated partnerships allow Equinor to bypass standard competitive bidding and simplify project engineering.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Sourcing cost controls",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:22": [
+    {
+     "p": "Lifecycle maintenance alliances",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:23": [
+    {
+     "p": "Supplier forward integration",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:25": [
+    {
+     "p": "Utility competitors possess superior balance sheets and operational expertise to run offshore wind projects efficiently.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Operational operator lead",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:26": [
+    {
+     "p": "Scale barrier constraints",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:27": [
+    {
+     "p": "Ørsted strategic stake",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "10% stake in Ørsted represents",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:28": [
+    {
+     "p": "Wind industry dominance",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "25% global offshore wind market",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:30": [
+    {
+     "p": "The US administration's stop-work orders on Empire Wind highlight severe regulatory and permitting risks.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:31": [
+    {
+     "p": "Contract termination threats",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "$2.3 billion project",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:32": [
+    {
+     "p": "In response, Equinor has reduced its",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:33": [
+    {
+     "p": "Equinor's retreat from global renewables leaves it critically exposed to long-term carbon tax liabilities and terminal asset decline.",
+     "c": "red",
+     "s": "bi"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Management tie-back targets",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "40%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Supplier pricing power",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "the top three subsea providers captured 98% of global subsea tree awards in 2025. & Co Redburn Direct award trends: TechnipFMC secured a large iEPCI contract from Equinor for Johan Sverdrup Phase 3 in March 2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Subsea award concentration",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "98% of global subsea tree awards",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Integrated contract focus",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "global service giants SLB and Halliburton are able to charge technology premiums for end-to-end digital offshore offerings.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Baker Hughes commands premium pricing on critical turbomachinery and subsea production systems.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "SPS price inflation",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Receivables volume reduction",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "$10.82 billion in 2025 from $13",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Working capital build",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "$1.20 billion working capital outflow",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "First-quarter outflows",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "$1.20 billion in cash drain",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "high price volatility drove $860 million in collateral cash outflows during first- quarter 2026.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Derivative collateral drag",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "$860 million in collateral cash outflows",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Temporary cash buffers",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "$2.47 billion at year-end 2025 compared",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Reversal risk exposure",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "Standard payment procedures",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:17": [
+    {
+     "p": "the company reduced offshore wind capex to prioritize high-margin hydrocarbon extraction.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:18": [
+    {
+     "p": "the unhedged spot-indexed marketing model leaves Equinor highly exposed to European gas oversupply.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Unhedged revenue risks",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:19": [
+    {
+     "p": "spot natural gas prices are projected to fall to $8 per MMBtu as global supply expands.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Falling spot prices",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "$8 per MMBtu as global supply expands",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:20": [
+    {
+     "p": "long-term bilateral volumes drop from 44.1",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:21": [
+    {
+     "p": "the coming gas oversupply wave will shift value chain power downstream to utilities and distributors.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Oversupply value shift",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:22": [
+    {
+     "p": "unhedged pricing and supplier-led subsea inflation could trap Equinor in a margin squeeze as global gas benchmarks decline.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "CEO Anders Opedal has led the company since November 2020.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Strategic execution track record",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "leadership maintains a high focus on safety, emissions reduction, and strict capital discipline.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Operational excellence focus",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Uncertain transition pivot",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Transition strategy backtracking",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "50% due to cost inflation",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Equinor's ongoing challenges in offshore wind and Ørsted contribute to its volatile strategic rating.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "corporate executive variable pay remains heavily incentivized by upstream hydrocarbon production volumes.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Remuneration alignment",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Board expertise deficits",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "the Norwegian State holds a dominant 67% ownership stake in the company.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "state ownership provides Equinor with a",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "DNB Carnegie analysts note that aggressive renewable ambitions have led the market to question the board's independence.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Conflicting stakeholder goals",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Capital deployment constraints",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "67% state holding makes issuing",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "this payment lag accelerates net debt accumulation as historic buybacks are settled. & Co Redburn SDFI marketing coordination: Equinor's marketing segment coordinates the sale of the State's Direct Financial Interest volumes alongside its own equity.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "this mandate increases the company's physical",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "DPS growth ambition",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Conservative distribution posture",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Sustained distribution yield",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "14.6%",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Morgan Stanley analysts project that a prolonged oil price decline would force the cancellation of all buybacks.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Buyback cancellation threat",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:25": [
+    {
+     "p": "the 2026 share buyback program was reduced to $1.50 billion, down from $5 billion in 2025.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Reduced buyback framework",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "$1.50 billion",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "the Norwegian Continental Shelf serves as the highly profitable foundation of Equinor's asset base. & Co Redburn Unrivalled production scale: domestic operations on the NCS account for approximately 67% of Equinor's total equity production.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Upstream NCS jewel",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "67% of Equinor's total equity",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:28": [
+    {
+     "p": "Low cost advantage",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "$6/boe on the Norwegian shelf",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:29": [
+    {
+     "p": "Standardized tie-back strategy",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:30": [
+    {
+     "p": "growth in the international upstream portfolio is only sufficient to offset natural declines in Norway. & Co Redburn Unsuccessful global diversification: the company has historically struggled to replicate its domestic NCS operational success in international basins.",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "International growth challenges",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:31": [
+    {
+     "p": "Lacking downstream defenses",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:33": [
+    {
+     "p": "the group achieved a low upstream carbon intensity of 6.2 kg CO2/boe in 2024.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "High environmental compliance",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "6.2 kg CO2/boe in 2024",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:34": [
+    {
+     "p": "Electrification initiatives",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:35": [
+    {
+     "p": "Peer leading profitability",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:36": [
+    {
+     "p": "the company recorded an attractive return on average capital employed of 14.5% in 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:37": [
+    {
+     "p": "15% through 2030",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:38": [
+    {
+     "p": "Highly cyclical returns",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "55.0% during the 2022 energy crisis",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:39": [
+    {
+     "p": "Sub-threshold wind returns",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "16%",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:40": [
+    {
+     "p": "power generation from renewables has been negatively affected by turbine performance and poor wind conditions. topic-specific reports Norwegian tax cushion: the 78% marginal petroleum tax system softens the impact of low energy prices on capital.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:41": [
+    {
+     "p": "After tax dilution",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:42": [
+    {
+     "p": "all new oil and gas projects must meet a strict average break-even threshold below $35/boe.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "De-risking project criteria",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "$35/boe",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:44": [
+    {
+     "p": "political pressure on state-owned Equinor could force excessive capital deployment into low-return offshore wind assets",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:45": [
+    {
+     "p": "MEDIUM – verbal verdict only, ≤25 words, NOT a grade.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "30% of EU electricity in 2025",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "This rapid renewable penetration has exposed severe grid connection bottlenecks across Europe.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Electricity demand is re-entering a structural growth phase driven by data centers and industrial electrification.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Demand growth drivers",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Rising midday solar oversupply has driven wholesale power prices to zero or negative levels.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Price cannibalization risk",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Capture rate pressure",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Danske Commodities trades power globally across 40 markets to balance grid intermittency.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Integration with trading teams delivers a 10% premium over wholesale power prices.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "10% premium over wholesale power",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Offshore wind barriers",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Limited yard capacity",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Price certainty mechanisms",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Carbon capture and storage is progressing rapidly because of low unitabatement costs and carbon-dioxide-removal credit sales.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Carbon capture acceleration",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "topic-specific reports Installed capture capacity",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "3.70 million tonnes annually",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:18": [
+    {
+     "p": "Equinor took a final investment decision",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:19": [
+    {
+     "p": "Sustained storage targets",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "5 million tonnes annually",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:22": [
+    {
+     "p": "Net Zero Teesside Power represents the",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:23": [
+    {
+     "p": "Government backed timeline",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:24": [
+    {
+     "p": "432 20F Hydrogen project cancellation",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:25": [
+    {
+     "p": "The decision resulted from high infrastructure costs and a lack of firm long-term offtake commitments.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "High cost deterrents",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:27": [
+    {
+     "p": "Binding Renewable Energy Directive targets for",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:28": [
+    {
+     "p": "Industrial buyers find green hydrogen prices prohibitive and face severe near- term supply shortages.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Prohibitive pricing metrics",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:29": [
+    {
+     "p": "Slow market uptake",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:31": [
+    {
+     "p": "Maritime fleet decarbonization",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:32": [
+    {
+     "p": "Equinor slashed its planned investments in renewables and low-carbon solutions by 50% for the 2025-2027 period.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:33": [
+    {
+     "p": "Cost inflation and delayed project maturity drove this capital allocation adjustment.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Capital priority realignment",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:34": [
+    {
+     "p": "Low carbon annual floor",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "$3 billion for lowcarbon projects",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:35": [
+    {
+     "p": "Strategic hydrocarbon shift",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:37": [
+    {
+     "p": "Retiring volumetric goals",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:38": [
+    {
+     "p": "50% of gross capital expenditures",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:39": [
+    {
+     "p": "$4 billion to protect the balance sheet",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:40": [
+    {
+     "p": "Renewable capacity downgrade",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:41": [
+    {
+     "p": "Net carbon intensity downgrade",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "15% from 15-20%",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:42": [
+    {
+     "p": "Market conditions response",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:43": [
+    {
+     "p": "Through cycle target consistency",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:45": [
+    {
+     "p": "European majors outperformed US peers by",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:46": [
+    {
+     "p": "Discipline over expansion",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:47": [
+    {
+     "p": "Real equity returns for early-stage offshore wind developments deliver low nominal levels.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Offshore wind challenges",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:48": [
+    {
+     "p": "Operational performance drag",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:49": [
+    {
+     "p": "Early developments such as Dogger Bank have suffered significant delays.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:50": [
+    {
+     "p": "Equinor's aggressive scale-back in renewables could expose it to terminal asset decline as mature NCS hydrocarbons peak.",
+     "c": "red",
+     "s": "u"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:51": [
+    {
+     "p": "The company faces long-term risks if it fails to diversify before mature field declines accelerate.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:52": [
+    {
+     "p": "Strategic ambiguity surrounding passive investments in developers like Ørsted introduces new risks.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "maintaining an industry-leading upstream carbon intensity of 6.3 kg CO2/boe versus the 16 kg industry average.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Dominant state-backed upstream operator",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "67% state-owned Norwegian champion",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "The company operates 47 fields on the Norwegian Continental Shelf producing 1,410 mboe/d with exceptionally low lifting costs of approximately $6/boe",
+     "c": "green",
+     "s": "iu"
+    },
+    {
+     "p": "Scale-driven cost advantage",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "1,410 mboe/d with exceptionally low lifting",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "European gas supply linchpin",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "30% of total European natural",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "50% for the 2024-2027 period",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Peer-leading profitability with extreme volatility",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "14.5% in 2025",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Strong balance sheet with rising leverage",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "$20 billion in cash reserves against",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "delivering a total shareholder yield of 5.6% that lags domestic peer Vår Energi at 9.6% but exceeded Eni's raised buyback program of €2.8 billion",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Conservative shareholder distributions",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "$1.5 billion from $5",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "creating significant cash drag despite providing a fiscal cushion that absorbs 78% of any domestic cost inflation or revenue changes",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Heavy Norwegian tax burden",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "68.1% in 1Q26 driven by the 78",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Equinor generates over 90% of total revenue from high-margin upstream operations spanning exploration and production on the NCS",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Extreme upstream concentration",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "90% of total revenue from high",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "with European geographic spreads and US gas trading supporting above-guidance midstream earnings and delivering a 10% premium over wholesale power prices through integrated battery storage balancing.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "The portfolio's upstream-heavy focus lacks substantial downstream petrochemical or refining integration that peers like TotalEnergies utilize to hedge against commodity cycles",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "Lacking downstream defensive hedges",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Major industrial buyers including BASF secured",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Infrastructure lock-in offset by FSRU flexibility",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "8,800 km create powerful capital-intensive",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "98% of global subsea tree awards",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "Rising operating expenses with fiscal protection",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "9% in 1Q26 burdened by high",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "Equinor delivered record equity production of 2,313 mboe/d in first-quarter 2026 exceeding Shell's 1,828 kboe/d but lagging TotalEnergies' 2,553 mboe/d",
+     "c": "green",
+     "s": "i"
+    },
+    {
+     "p": "2,313 mboe/d in first-quarter 2026 exceeding",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "European utility companies including RWE and",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "with the company slashing planned 2025-2027 renewable capital expenditure by 50% due to cost inflation and volatile strategic focus contrasting with buy-rated competitors like TotalEnergies showing superior strategic clarity through profitable integrated power models.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Solid execution with uncertain strategic direction",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "50% due to cost inflation and",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:18": [
+    {
+     "p": "though DNB Carnegie analysts warn aggressive renewable ambitions have led the market to question board independence as communicating for a state-owned firm creates complexity when some stakeholders prioritize non-profitable political objectives over value",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "67% ownership provides highly",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:19": [
+    {
+     "p": "The Norwegian Continental Shelf serves as the highly profitable foundation achieving an extraordinary production lifting cost of approximately $6/boe and accounting for 67% of total equity production through standardized subsea tie-backs",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "Carbon capture emerging as scalable transition",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "3.70 million tonnes annually capacity",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Equinor decided not to proceed with plans to produce blue hydrogen for the German export market due to high infrastructure costs and lack of firm long-term offtake commitments",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Hydrogen economics remain prohibitive",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:22": [
+    {
+     "p": "Capital discipline paradigm alignment",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "the company operates six core segments with a newly consolidated power division to streamline volatile grid assets",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-1:3": [
+    {
+     "p": "massive scale on the Norwegian Continental",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Equinor delivers highly profitable hydrocarbon margins",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "$20 billion in cash",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "returns on capital exceed peers during",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "with European gas markets heavily dependent on Norwegian pipeline supply after Russian import reductions",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "value chain margins remain concentrated in upstream production and LNG liquefaction, while midstream and downstream segments face high volatility",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "competitor strategy has shifted from volume growth to strict capital discipline and return of capital over reinvestment",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Equinor spans the entire energy value chain, securing unrivalled high-margin upstream volumes on the Norwegian Continental Shelf.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "downstream power and refining assets provide flow assurance but dilute overall returns compared to pure-play upstream.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "bilateral contracts establish a multi-year supply foundation, but unhedged spot indexing leaves revenues highly exposed to commodity cycles",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "physical pipeline networks establish a structural customer lock-in, while flexible regasification options gradually lower long-term switching costs",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "78% tax cushion partially insulate",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "statecoordinated midstream logistics and the massive Gassled network guarantee dominant pipeline market power across Northwest European import corridors",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "forward and backward vertical integration threats remain highly elevated as established electric utilities dominate the operations of offshore wind windfarms",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "working capital dynamics show extreme volatility",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "expert and customer commentaries indicate that unhedged spot indexing makes revenues highly volatile relative to diversified peers",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "the 67% state ownership ensures a",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "the group prioritizes competitive shareholder distributions but remains highly conservative on buyback upgrades during volatile commodity price spikes",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "post-tax returns on capital employ are peer-leading during commodity spikes but dilute rapidly due to high Norwegian marginal tax rates",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "structural transformation of European power markets exposes grid inflexibility and power cannibalization, forcing a retrenchment toward capital-disciplined, high-margin hydrocarbon extraction.",
+     "c": "lightgreen",
+     "s": "b"
+    }
    ]
   }
  },
  "cf": {
-  "exec": [
-   "yellow",
-   "yellow",
-   "lightgreen",
-   "yellow",
-   "yellow",
-   "lightgreen",
-   "lightgreen",
-   "lightgreen",
-   "orange",
-   "orange",
-   "yellow",
-   "orange",
-   "yellow"
-  ],
-  "sections": {
-   "sec-1": [
-    "lightgreen",
-    null
-   ],
-   "sec-2": [
-    "yellow",
-    null,
-    "yellow"
-   ],
-   "sec-3": [
-    "yellow",
-    null,
-    "lightgreen",
-    "orange",
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    "orange",
-    null,
-    "orange",
-    "orange",
-    null,
-    null
-   ],
-   "sec-4": [
-    "yellow"
-   ],
-   "sec-5": [
-    "yellow"
-   ],
-   "sec-6": [
-    "lightgreen",
-    null,
-    "yellow",
-    null,
-    "yellow",
-    null
-   ],
-   "sec-7": [
-    "yellow",
-    null
-   ],
-   "sec-8": [
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    "orange",
-    "orange",
-    null
-   ],
-   "sec-9": [
-    null,
-    "lightgreen"
-   ],
-   "sec-10": [
-    null,
-    "orange",
-    "orange"
-   ],
-   "sec-11": [
-    "yellow"
-   ]
-  },
-  "paras": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    "lightgreen",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "orange",
-    null,
-    "orange"
-   ],
-   "sec-3": [
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    null,
-    null,
-    "orange",
-    null,
-    "lightgreen",
-    "orange",
-    "orange",
-    "orange",
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "orange"
-   ],
-   "sec-4": [
-    "orange",
-    "lightgreen",
-    null,
-    "orange",
-    null,
-    null,
-    "orange",
-    null,
-    "lightgreen",
-    null,
-    "yellow",
-    "yellow",
-    "orange",
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange"
-   ],
-   "sec-6": [
-    "lightgreen",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    "orange",
-    "orange"
-   ],
-   "sec-7": [
-    null,
-    null,
-    "yellow",
-    "lightgreen",
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    "orange",
-    null
-   ],
-   "sec-8": [
-    null,
-    "yellow",
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    "yellow",
-    null,
-    "orange",
-    "orange",
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    null,
-    "yellow",
-    null
-   ],
-   "sec-10": [
-    "lightgreen",
-    null,
-    null,
-    null,
-    null,
-    "yellow",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange",
-    null
-   ],
-   "sec-11": [
-    null,
-    "orange",
-    null,
-    "orange",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "orange"
-   ]
-  },
-  "paras_k": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "declining confidence in senior management and strategic ambitions",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "resigned in October 2025, after only sixteen months of service",
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    "dropped its previous target to allocate at least half of investments",
-    null,
-    "completely self-funded and equity-accounted",
-    "received a quarterly dividend of $150 million from Adura",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "awaits a crucial government decision on production consent in the UK",
-    null,
-    null,
-    "carrying an estimated breakeven above its own strategic target",
-    null,
-    "could erode the value of high-graded assets and pressure distributions"
-   ],
-   "sec-3": [
-    "8% to 10% decline in European natural gas demand over 2024-2030",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "signing a 15-year gas contract with German utility giant Uniper",
-    null,
-    null,
-    "will intensify competitive pressures on long-term European spot gas prices",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "pushed total Empire Wind capex to $7.5 billion, up from the initial $7 billion budget",
-    null,
-    null,
-    "capex overrun exceeding 50% and a start-up delay until 2029",
-    null,
-    "support historically elevated gas prices through the winter of 2026-2027",
-    "projected to loosen the global market and depress commodity prices post-2027",
-    "40% decline from average 2025 levels to 2028",
-    "stock dropped approximately 30% in previous normalisation phases within months",
-    null,
-    null,
-    null,
-    "moves 2027 CFFO by approximately 2.3%, vs only 0.8% for peers",
-    null,
-    null,
-    "eradicating Equinor's outsized gas premium"
-   ],
-   "sec-4": [
-    "projected to fall from USD 104,544 million in FY25 to USD 97,362 million in FY26",
-    "fell sharply from 15.3% in 1Q26 to 10.4% in 2Q26",
-    null,
-    "underlying FCF fails to cover capital returns",
-    null,
-    null,
-    "sits at the bottom of the European majors, compared to a peer average of 13%",
-    null,
-    "doubled at the CMD to USD 3 billion",
-    null,
-    "effectively capped at an 8% yield",
-    "represents a premium to the European major average of 8.4x",
-    "2027e FCF yield is projected at 6.8% vs. a European major average of 11.2%",
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    "moving CFFO by 2.3% vs. only 0.8% for peers",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "recent earnings spike was entirely cyclical rather than structural"
-   ],
-   "sec-6": [
-    "beating the company-compiled consensus estimate of $11.37 billion",
-    null,
-    null,
-    "exceeding the Jefferies consensus estimate of 2,047 kboe/d",
-    null,
-    null,
-    null,
-    "well above the quarterly guidance of $400 million",
-    null,
-    null,
-    "18-day turbine outage at the newly commissioned Johan Castberg field",
-    null,
-    null,
-    "International EBIT of $843 million missed consensus by 23%",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "leading to flat production volume growth to 2030",
-    "lags the European major average of 12.6%",
-    "severe structural cash-flow and volume deceleration into late 2026"
-   ],
-   "sec-7": [
-    null,
-    null,
-    "-4.40% consensus EPS revision",
-    "best-performing stock in the sector over the year-to- date",
-    "lowest organic production growth across its peer group",
-    null,
-    null,
-    null,
-    null,
-    "susceptible to rapid leverage increases due to the Norwegian Continental Shelf tax lag",
-    null,
-    "weighed down by heavy capital outlays in lower- return offshore wind projects",
-    null
-   ],
-   "sec-8": [
-    null,
-    "only 21% overweight ratings recorded",
-    null,
-    "persistent structural skepticism",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "expects global LNG oversupply to depress long-term European gas prices post-2027",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    "three times the sector average",
-    null,
-    "threaten long-term gas prices",
-    "normalize to USD 8.3 per MMBtu by 2030",
-    "target a 50% reduction in lead time and costs for subsea tie-backs",
-    null,
-    null,
-    null,
-    null,
-    "drive 30% oil and gas volume growth to 950 kboe/d by 2030",
-    null,
-    null,
-    "international growth merely offsets natural domestic declines",
-    null,
-    null,
-    "moved the UK portfolio from cash-negative capex to cash- positive dividends",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "Gearing is projected to increase to 14.7% by 2028",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "none of the majors cover distributions with organic FCF",
-    null,
-    "earnings growth relies entirely on price",
-    null
-   ],
-   "sec-10": [
-    "heavily sandbagged given 1H26 production expanded 6% year-on-year",
-    null,
-    null,
-    null,
-    null,
-    "exceptionally geared to gas swings",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "projected to drop sequentially in FY27 as tight gas markets loosen",
-    null
-   ],
-   "sec-11": [
-    null,
-    "major transition impairments",
-    null,
-    "fell sharply from $14 billion in 2024 to $9 billion in 2025",
-    null,
-    null,
-    null,
-    null,
-    null,
-    "apparent operational beats are entirely price-driven"
-   ]
-  },
-  "paras_top": {
-   "sec-1": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-5": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-11": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "paras_i": {
-   "sec-1": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null,
-    null,
-    null,
-    "At a lower Brent price deck of USD 60 per barrel",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-5": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ]
-  },
-  "exec_k": [
-   "increased strategic emphasis on returns and predictability over absolute volume growth targets",
-   "dropped its previous target to allocate at least half of investments to renewable energy by 2030",
-   "removing substantial near-term capex commitments from Equinor's balance sheet",
-   "Net debt to capital employed adjusted fell sharply from 15.3% in 1Q26 to 10.4% in 2Q26",
-   "reduced its organic capex outlook by USD 4 billion over 2026-2027",
-   "delivered adjusted operating income of $11.48 billion",
-   "appears heavily sandbagged given 1H26 production expanded 6% year-on-year",
-   "consistently exceeded the conservative $400 million quarterly base target",
-   "progressively dismantled its hard ESG capacity goals",
-   "only 21% overweight ratings recorded",
-   "Target price dispersion spans a wide NOK 154 range",
-   "2027e FCF yield is projected at 6.8% vs. a European major average of 11.2%",
-   "No active activist presence in AS library for Equinor"
-  ],
-  "exec_top": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   1,
-   0
-  ],
-  "exec_i": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  "sections_k": {
-   "sec-1": [
-    "executive leadership remains highly experienced and stable",
-    null
-   ],
-   "sec-2": [
-    "pivoted from volume targets to returns",
-    null,
-    "regulatory approvals and high-cost environments present headwinds"
-   ],
-   "sec-3": [
-    "structural European gas demand is declining by 8% to 10% through 2030",
-    null,
-    "strong competitive positioning in European pipeline gas",
-    "global LNG additions from 2026 will escalate competitive intensity",
-    "early leadership in European industrial decarbonization",
-    null,
-    null,
-    "successfully insulates Equinor from severe near-term UK tax penalties",
-    "inflated Empire Wind capex and delayed key offshore wind milestones",
-    null,
-    "impending post-2027 LNG supply wave threatens structural margins",
-    "severe risk of rapid 30% share price pullbacks",
-    null,
-    null
-   ],
-   "sec-4": [
-    "forward free cash flow yield screens less attractive than peers"
-   ],
-   "sec-5": [
-    "highly cyclical and volatile"
-   ],
-   "sec-6": [
-    "solid second-quarter earnings beat",
-    null,
-    "severe international start-up drags",
-    null,
-    "structural post-2027 free cash flow erosion",
-    null
-   ],
-   "sec-7": [
-    "middle-tier momentum position relative to European peers",
-    null
-   ],
-   "sec-8": [
-    "overwhelmingly cautious on Equinor",
-    null,
-    null,
-    null,
-    null,
-    "capped by rigid capital allocation frameworks",
-    "international projects merely offset domestic Norwegian Continental Shelf declines",
-    "unhedged gas exposure creates high vulnerability to rapid de-escalation in Middle East conflicts",
-    null
-   ],
-   "sec-9": [
-    null,
-    "underpin the 2030 volume target of 2.3 million boe/d"
-   ],
-   "sec-10": [
-    null,
-    "minor market corrections instantly erode guided distribution buffers",
-    "normalising LNG capacity threatens to compress spot realizations"
-   ],
-   "sec-11": [
-    "consistent upstream volume over-delivery is systematically offset by steep capital transition impairments"
-   ]
-  },
-  "sections_top": {
-   "sec-1": [
-    0,
-    0
-   ],
-   "sec-2": [
-    0,
-    0,
-    0
-   ],
-   "sec-3": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-4": [
-    0
-   ],
-   "sec-5": [
-    0
-   ],
-   "sec-6": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-7": [
-    0,
-    0
-   ],
-   "sec-8": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sec-9": [
-    0,
-    0
-   ],
-   "sec-10": [
-    0,
-    0,
-    0
-   ],
-   "sec-11": [
-    0
-   ]
-  },
-  "sections_i": {
-   "sec-1": [
-    null,
-    null
-   ],
-   "sec-2": [
-    null,
-    null,
-    null
-   ],
-   "sec-3": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-4": [
-    null
-   ],
-   "sec-5": [
-    null
-   ],
-   "sec-6": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-7": [
-    null,
-    null
-   ],
-   "sec-8": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "sec-9": [
-    null,
-    null
-   ],
-   "sec-10": [
-    null,
-    null,
-    null
-   ],
-   "sec-11": [
-    null
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Jon Erik Reinhardsen resigned on 1 July 2026, replaced by new Board Chair Jarle Roth, who previously served as an independent advisor.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Chair Transition",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Planned transition",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "SSU Transition",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Strategic replacement",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Board Resignation",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Finn Bjørn Ruyter resigned from the Equinor board of directors on 1 September 2026 to focus on his role as chief executive officer of Hafslund.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Orderly departure",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Communications Declining confidence",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Equinor chief executive officer Anders Opedal announced in October 2025 a planned workforce reduction of three to five percent each year.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Systematic reduction",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "The investor relations team at Equinor remains under the stable leadership of Senior Vice President Bård Glad Pedersen.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Stable communication",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "The state owns 67% of Equinor, which prompts persistent broker concerns regarding potential political pressure on the board's capital allocation choices.",
+     "c": "red",
+     "s": "i"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "67% of Equinor",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Systematic shift",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Accelerated development",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Reduced ambition",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Muted growth",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "DNB Carnegie analyst Evjen observed on 29 October 2026 that Equinor has reduced its planned low-carbon investments by 50% for the 2025 to 2027 period due to inflation.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Pragmatic transition",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "50% for the 2025 to 2027 period",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Muerta Exit Reported interest",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Signed divestment",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Cooperative alignment",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Completed closing",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Geographic streamlining",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Potential divestment",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Accretive contribution",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Standardized consolidation",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "DNB Carnegie analyst Evjen cautioned on 29 October 2026 that offshore wind remains a primary source of execution and capital risk for Equinor.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Execution headwinds",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Strategic commitments",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Corporate Ambition Structural reorganization",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Equinor chief executive officer Anders Opedal explained on 19 March 2026 that strengthening the trading business is critical to capturing market opportunities.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Commercial value",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Torgrim Reitan, executive vice president and chief financial officer, reaffirmed the company's capital allocation priorities during the third quarter 2026 earnings call on 28 October 2026.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Clear priority",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Equinor chief executive officer Anders Opedal emphasized during the Capital Markets Day on 16 June 2026 that the company will deliver more energy while growing cash flow.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Gradual transition",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Equinor chief executive officer Anders Opedal noted in the 2025 Annual Report published on 19 March 2026 that new renewable projects are maturing slower than expected.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Pragmatic adjustments",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Board Responses Persistent activism",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Abrupt departure",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "Equinor's Board of Directors formally recommended that shareholders vote against green transition proposals at the May 2026 Annual General Meeting.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Defensive stance",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "Equinor's aggressive scaling back of its renewable energy targets and its pivot back to fossil fuels may temporarily support earnings per share but exposes the company to long-term carbon liabilities.",
+     "c": "red",
+     "s": "biu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Equinor shares have traded near historical highs due to their extreme sensitivity to European gas price fluctuations.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Squeezed returns",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Secured demand",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "1.4 billion cubic metres of gas annually",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Favorable terms",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Equinor is expected to see its free cash flow generation and shareholder returns fall behind major international competitors beyond next year.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Lagging distributions",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Equinor maintains a distinct competitive advantage over supermajors due to its conservative, low-risk project execution model on the Norwegian Continental Shelf.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Conservative positioning",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Crowded transition",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Digital leverage",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Technology integration",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Operational efficiency",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Process disruption",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Equinor faces escalating transition and compliance risks from tightening European climate regulations and carbon pricing mechanisms.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Compliance costs",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Defensive policy",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Equinor's international power business remains exposed to political and regulatory policy shifts in the United States.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Policy headwinds",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Supply efficiency",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Equinor continues to experience operational spending pressures due to rising transportation rates and high material costs.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Persistent inflation",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Equinor's liquefied petroleum gas trading business faces rising competitive pressure due to an influx of supply in key Asian markets.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Supply concentration",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Equinor shares remain highly vulnerable to severe valuation corrections when commodity prices inevitably enter a cyclical downturn.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Trough risk",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Equinor is highly exposed to a projected multi-year bear cycle in European natural gas markets starting in late 2026.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Inbound downcycle",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Equinor's management acknowledges the highly cyclical nature of commodity markets but focuses on maintaining stable, low-cost operations.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Cycle resilience",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Equinor faces a combination of inflationary pressures and currency drag that continues to impact its bottom-line performance.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Macroeconomic pressure",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Equinor's international crude realisations and transportation costs are exposed to macro supply shocks in global shipping and refining markets.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Freight inflation",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Equinor's global supply corridors and asset portfolio face significant operational and financial risks from escalating international trade disputes and regional wars.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Geopolitical disruptions",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Severe escalation of geopolitical conflicts in the Middle East could permanently close major energy shipping corridors, creating a structural supply deficit that overrides any global liquefied natural gas capacity expansions.",
+     "c": "red",
+     "s": "iu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Equinor reported third-quarter 2026 revenues of 33.2 bn USD, which represents a decrease compared to historical peaks as commodity price volatility continues.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Trajectory Slight decline",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Volatile profitability",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "98.55% increase from 6",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Equinor faces potential margin compression as European spot gas prices begin to normalize after a multi-year windfall period.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Compressed returns",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Equinor experienced mixed segment performance in the third quarter of 2026, with Norwegian operations offsetting weaker international results.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Divergent performance",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Equinor reduced its net debt to capital employed adjusted ratio to 3.8% at the end of September 2026, down from 10.4% in June 2026.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "deleveraging",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "3.8% at the end of September",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Superior leverage",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Equinor's reported gearing figures exclude substantial lease commitments, which economically increase the company's fixed financial burden.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Understated obligations",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Deferred liabilities",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Equinor delivered cash flow from operations after taxes paid of 8.14 bn USD in the third quarter of 2026",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Robust generation",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "52.72% increase from 5",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Targeted payout",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "5.4% increase from 0",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Lagging returns",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Equinor's free cash flow yield is expected to drop significantly, leaving the company trailing its peer group in cash generation efficiency.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Underperforming yield",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Equinor is accelerating its organic capital expenditure, moving against the broader industry trend of tight capital discipline.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Elevated spending",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Strategic allocation",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Equinor faces capital discipline challenges within its renewable and low-carbon portfolio due to supply chain inflation and delays.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Inefficient spending",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Diverging discipline",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "Equinor's strong near-term margins and low debt ratios are highly cyclical and mask severe medium-term financial risks.",
+     "c": "red",
+     "s": "i"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Equinor experienced significant earnings fluctuations over the last three years due to its extreme sensitivity to European natural gas spot prices.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Volatile earnings",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Cyclical windfalls",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Equinor utilized adjusted operating income to isolate its underlying performance from volatile non-cash items over the three-year period.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Noisy adjustments",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Equinor faced substantial asset write-downs over the last three years that severely dragged on reported net income.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Impairment drag",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Delayed taxations",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Equinor had to navigate a complex Norwegian tax schedule that concentrated cash payments in specific halves of the year.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Seasonal outlays",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Equinor experienced severe working capital swings that repeatedly distorted reported cash flow from operations over the last three years.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Working capital volatility",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Equinor reported several oneoff and non-recurring operational charges that pressured earnings outside of commodity price declines.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Unusual operational costs",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Equinor delivered a highly inconsistent track record of meeting consensus expectations over the last four quarters.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Revisions Inconsistent beats",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Downstream guidance downgrades",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Estimate revisions",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Equinor faces structural headwinds that make consensus long-term earnings expectations appear overly optimistic.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Plausibility of expectations",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Performance Declining asset base",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Decline of Sverdrup",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Equinor's reliance on subsea tie-backs introduces continuous execution risks that can disrupt the quarterly earnings pattern.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Operational constraints",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Equinor's attempts to diversify into low-carbon projects have failed to deliver the high returns needed to replace fossil fuel earnings.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Limited diversification",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "Geopolitical tensions in the Middle East could permanently disrupt global energy corridors, keeping European gas prices elevated above historical baselines for several years.",
+     "c": "red",
+     "s": "u"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:17": [
+    {
+     "p": "Equinor's rapid execution of next-generation projects could successfully offset natural declines on the Norwegian Continental Shelf.",
+     "c": "red",
+     "s": "u"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Mixed top-line",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Strong operating",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "99% increase from 6",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "which missed the Bloomberg consensus of 3.35 bn USD by 15% due to non-cash financial losses. q q Equinor third-quarter financial results",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Discrepant bottom-line",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "15% due to non-cash financial",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Flat distributions",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "5.4% increase from 0",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Exploration and Production Norway generated adjusted operating income of 10.57 bn USD, beating consensus of 10.33 bn USD by 2.3% due to high volume regularity.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Operational Surprises Resilient domestic",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "2.3% due to high volume regularity",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Exceptional trading",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "13%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Soft international",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "15%",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "compared to an expected consensus loss of 2 mm USD. Renewable power generation rose 26% year over year to 1.32 terawatt-hours",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Narrowing losses",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "26% year over year to 1",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Equinor initially raised its 2026 production growth guidance to 4% from 3% during the third-quarter results release.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Market Reception Sudden reversal",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "4% from 3% during the third",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Equinor reduced its net debt to capital employed adjusted ratio to 3.8% at the end of September 2026, down from 10.4% in June 2026.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Rapid deleveraging",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "3.8% at the end of September",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Cautious assessment",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Morgan Stanley analyst Rats downgraded Equinor to underweight with a NOK 375 price target after analyzing the third-quarter results.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Underweight rating",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "Operational signal",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "the company's high spot exposure will generate persistent cash windfalls. & Co Redburn & Co Redburn Under a sustained high-price scenario",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Equinor and its closest integrated peers of ExxonMobil, Chevron, Shell, TotalEnergies, and BP are compared using the reported third-quarter period ending September 2026.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Rank Limitations Consistent tracking",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Muted standings",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "7.3%",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Accelerating operations",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Equinor delivered a 2% reported production growth in the third quarter of 2026, which lagged peer growth rates.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Portfolio Mix Dynamic volumes",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "2% reported production growth",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Uneven exposure",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Concentrated product mix contrasts with Shell, which successfully leveraged a diversified integrated gas business to beat consensus.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Cyclical drivers",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Capital Returns Strong margins",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "12.35 billion USD in the third quarter",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Flat payouts",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Delayed buybacks",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "3 billion USD share buyback program",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Equinor delivered a 1% beat on adjusted operating income against company-compiled consensus, which was lower than some peers. & Co Redburn Downstream optimization helped BP beat operating consensus by 10%.",
+     "c": "green",
+     "s": "biu"
+    },
+    {
+     "p": "Working Capital Moderate beats",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "1% beat on adjusted operating",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Equinor's balance sheet is temporarily flattered by a six-month delay in Norwegian Continental Shelf tax payments. & Co Redburn Current tax payable rose to 17.6 billion USD",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Deferred obligations",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "17.6 billion USD",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Equinor faces structural earnings quality headwinds as its lowest-cost production source, Johan Sverdrup, approaches its decline phase.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Deteriorating quality",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "Muted revisions",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "High working capital",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Equinor could significantly outperform conservative consensus expectations if geopolitical conflicts persistently keep European gas prices elevated. & Co Redburn Sustained high-price scenarios would generate massive cash windfalls that easily fund capital distributions.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Equinor is covered by 7 major brokers and 22 named analysts who focus heavily on the company's gas market exposure.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Price Targets Cautious sentiment",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Diverging targets",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Broker expectations for Equinor's medium-term cash flow are significantly lower than the company's own official targets.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Guidance gap",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Equinor's projected free cash flow yield is expected to drop significantly below the sector average, prompting broker downgrades.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Underperforming yield",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Revisions Bearish downgrades",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Equinor's near-term earnings upgrades have failed to trigger positive rating changes due to structural concerns.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Neutral adjustments",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Norne Securities maintains a hold recommendation on Equinor despite raising its near-term earnings estimates and target price.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Hold consensus",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Drastic downgrades",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Brokers primarily rely on discounted cash flow models and EV/DACF multiples to value Equinor's complex international asset base.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "methodologies",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Dividend discounting",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "Rothschild & Co Redburn values Equinor by blending a discounted cash flow model with an EV/DACF target multiple.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Blended approaches",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Norne Securities continues to use relative valuation multiples to set its 12-month price targets for Equinor.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Earnings multiples",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Arguments Gas sensitivity",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "Bearish analysts emphasize that Equinor's robust balance sheet and near-term net cash position are temporary and misleading.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Tax-lag headwinds",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Ongoing execution challenges in the offshore wind segment represent a persistent bearish argument that undermines Equinor's valuation premium.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Renewables drag",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "The bearish thesis is further supported by a flat production outlook that leaves the company dependent on high commodity prices.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Muted production",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:16": [
+    {
+     "p": "GS Bearish Thesis",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:17": [
+    {
+     "p": "Underweight, price target NOK 375, latest note date 5 November 2026, downgraded from Equal-weight on 5 November 2026.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Morgan Stanley, Martijn Rats",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:18": [
+    {
+     "p": "MS Downgrade view",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:19": [
+    {
+     "p": "from NOK 370 on 25 September 2026.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:20": [
+    {
+     "p": "DNB Hold stance",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:21": [
+    {
+     "p": "raised from NOK 410 on 20 October 2026.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:22": [
+    {
+     "p": "Juozapavičius of Norne Securities on 29 October 2026 maintained a Hold rating after Equinor reported solid pre-tax results but missed on adjusted net income.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Norne Hold view",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:23": [
+    {
+     "p": "Jefferies, Mark Wilson",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:24": [
+    {
+     "p": "JEF Neutral view",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:25": [
+    {
+     "p": "Rothschild & Co Redburn, Fergus Neve",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:26": [
+    {
+     "p": "RDBN Neutral stance",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:27": [
+    {
+     "p": "Market-Perform, price target NOK 275, latest note date 17 October 2025, downgraded from Outperform on 17 October 2025.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Bernstein Research, Yoann Charenton",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:28": [
+    {
+     "p": "Charenton of Bernstein Research on 17 October 2025 downgraded Equinor to market-perform, citing strategic uncertainty following the Ørsted transaction.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Bernstein transition focus",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:29": [
+    {
+     "p": "NOK 370 on 24 July 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:30": [
+    {
+     "p": "Sarul of Norne Securities on 24 July 2026 reiterated a Hold rating, noting that the Middle East conflict continues to support near-term commodity prices.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Sarul Hold view",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:31": [
+    {
+     "p": "Goldman Sachs, Anastasia Shalaeva",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:32": [
+    {
+     "p": "Sell, target price NOK 370, latest note 28 October 2026, models high gas exposure of Equinor.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Goldman Sachs, Yulia Bocharnikova",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:33": [
+    {
+     "p": "Sell, target price NOK 370, latest note 28 October 2026, forecasts low free cash flow yield.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Goldman Sachs, Quentin Marbach",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:34": [
+    {
+     "p": "Sell, target price NOK 370, latest note 28 October 2026, highlights short reserve life.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Goldman Sachs, Will Chen",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:35": [
+    {
+     "p": "Hold, target price NOK 420, latest note 29 October 2026, expects strong shareholder returns.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "DNB Carnegie, Christian Klingenberg Theodorsen",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:36": [
+    {
+     "p": "Hold, target price NOK 420, latest note 1 December 2026, highlights peer- leading net cash position.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "DNB Carnegie, Oddvar Bjørgan",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:37": [
+    {
+     "p": "Underweight, target price NOK 375, latest note 28 October 2026, notes weak FCF dividend coverage.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Morgan Stanley, Alice Bergier Winograd",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:38": [
+    {
+     "p": "Underweight, target price NOK 375, latest note 28 October 2026, focuses on capital allocation uncertainties.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Morgan Stanley, Guilherme Levy",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:39": [
+    {
+     "p": "Hold, target price NOK 400, latest note 25 November 2026, monitors operational shutdown risks.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Jefferies, Sasikanth Chilukuru",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:40": [
+    {
+     "p": "Jefferies, Ambar Kumar Nagpal",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:41": [
+    {
+     "p": "Jefferies, Giacomo Romeo",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:42": [
+    {
+     "p": "Jefferies, Kai Ye Loh",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:43": [
+    {
+     "p": "Bernstein Research, Irene Himona",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:44": [
+    {
+     "p": "Rothschild & Co Redburn, Tony Jones",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:45": [
+    {
+     "p": "The cautious broker consensus may represent herd thinking that underestimates Equinor's unique ability to generate massive cash windfalls during geopolitical supply disruptions. & Co Redburn Rats of Morgan Stanley presents the most compelling dissenting view backed by rigid evidence",
+     "c": "red",
+     "s": "biu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "2.7% in 2028 if European gas",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Elevated benchmarks",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Equinor raised its full-year 2026 oil and gas production growth guidance to approximately 4% following exceptional field regularity.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Robust production",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "4% following exceptional field",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Standardized tiebacks",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "Equinor faces structural production ceilings as its highly profitable Johan Sverdrup field approaches its decline phase. & Co Redburn Goldman Sachs analyst Della Vigna expects Sverdrup to decline by 102,000 barrels of oil equivalent per day.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Declining assets",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Equinor is targeting a 30% production growth in its international oil and gas segment by the end of the decade.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "International expansion",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "30% production growth in its",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Equinor faces rising transportation costs and freight rate volatility within its international marketing operations.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Shipping headwinds",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Future framework",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "2.0 billion to 4",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Equinor's future earnings per share development depends heavily on the concurrent success of domestic production growth and elevated European commodity prices.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Combined Scenarios Combined pathways",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Consistent targets",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "4% before subsequently lowering",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Equinor has established a mixed track record of meeting its guidance, with the Marketing, Midstream and Processing segment frequently missing or beating its targets.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Variable performance",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Underlying assumptions",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "the expectation that European natural gas spot prices will normalize down to 8.25 USD per million British thermal units.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Scenario Risks Cautious estimates",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "10% below Equinor's own target",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Sensitized exposure",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "1.4%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Divergent cases",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Delayed redemptions",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "67% of outstanding shares",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Morgan Stanley reports that offshore wind remains an open execution risk with no clear pathway yet to dividend capacity.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Execution drags",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Equinor targets a 3% production growth rate in 2026, where a drop below 2% would signal severe technical field outages reported quarterly.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Production growth",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "3% production growth rate in",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Management guides 2026 organic capital expenditure to 13 bn USD, where spending exceeding 14 bn USD would signal high project cost inflation reported quarterly.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Organic capex",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Gearing ratio",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "15% including lease liabilities",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "European gas prices",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "MMP segment EBIT",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Renewable power capacity",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Equinor's corporate guidance could prove completely unachievable if natural gas prices collapse below the company's reference baseline of 9 USD per million British thermal units.",
+     "c": "red",
+     "s": "u"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "Equinor reported a 2% operating profit beat against consensus in both the first and fourth quarters of 2025, driven by solid upstream performance.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "execution",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "2% operating profit beat against",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Equinor revised its 2026 production growth guidance back to 3% from the raised 4% target following outages at the Bacalhau and Visund fields.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Operational instability",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "3% from the raised 4% target",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Cautious distributions",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "10 billion USD by the end of 2023",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Financial friction",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "12.4 billion USD in the third quarter",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Equinor's historical ability to beat conservative guidance often supports investor confidence during periods of high commodity volatility.",
+     "c": "red",
+     "s": "iu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "Strategic execution on the Norwegian Continental Shelf has structurally improved Equinor's cost positioning and project portfolio relative to peers.",
+     "c": "red",
+     "s": "iu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Executive and board transitions at Equinor maintain governance stability while shifting focus toward industrial execution and energy transition risk management.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "Staff concerns over strategic direction and planned workforce reductions of up to five percent annually present execution risks for Equinor's long-term energy transition.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Equinor is executing a significant strategic pivot by high-grading its international oil and gas portfolio while selectively scaling back its previously aggressive renewable energy targets.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "The strategic shift prioritizes high-return subsea tie-backs on the Norwegian Continental Shelf and disciplined international expansion to support stable long-term earnings per share.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "1.1 billion USD",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "The divestment aligns with Equinor's strategy",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "Strategic joint ventures such as the Adura partnership in the UK North Sea allow Equinor to pool resources and optimize mature basin returns.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "Ongoing execution challenges and delays in offshore wind projects continue to represent capital risks for Equinor's power business.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-2:6": [
+    {
+     "p": "Internal organizational restructuring at Equinor divides marketing, midstream, and processing into two business areas to enhance trading efficiency.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-2:7": [
+    {
+     "p": "Management remains committed to a strict",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-2:8": [
+    {
+     "p": "Climate-focused activist shareholders have escalated pressure on Equinor's board, demanding greater transparency and stricter alignment with Paris Agreement goals.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "External forces like normalizing European gas prices, strict tax regulations, and macroeconomic headwinds are expected to pressure Equinor’s long-term earnings.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "Equinor maintains higher near-term margins than",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Implementation of advanced analytics, artificial intelligence,",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "Tightening European climate policies and Norway’s high-tax petroleum system limit the post-tax translation of commodity windfalls into corporate earnings.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "Cost optimization with supply partners and standardized equipment help insulate Equinor from cost inflation, though high shipping rates present headwinds.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-3:5": [
+    {
+     "p": "Recent top-line outperformance is primarily a cyclical commodity trade that is expected to reverse as global liquefied natural gas supplies expand.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-3:6": [
+    {
+     "p": "Macroeconomic factors like currency volatility and shipping cost inflation continue to represent operational risks that drag on adjusted net income.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Strong oil and gas price realizations",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Accelerated cash flows have temporarily driven",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "Robust cash conversion currently underpins Equinor's payouts, but the company's long-term free cash flow yields are projected to drop below the sector average.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "Equinor's planned organic capital spending growth exceeds the peer group average, locking in elevated cash outflows that constrain distribution upside.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "Geopolitical disruptions and commodity sensitivity drive extreme volatility in Equinor's three-year earnings profile compared to more diversified international peers.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "Deferred Norwegian petroleum tax payments and",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "Equinor maintains a mixed record of",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "Peaking production on the Norwegian Continental Shelf and natural declines present structural ceilings to Equinor's long-term margin and earnings-quality improvement.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Equinor's third quarter 2026 financial results",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "Domestic upstream and midstream segments supported third-quarter earnings while international underlifts and asset retirement charges created segment-level headwinds.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "Management's subsequent reduction in production growth",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-6:3": [
+    {
+     "p": "Major global brokers maintain a cautious",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Equinor sits at the bottom of its peer group for long-term cash conversion and free cash flow yield.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Cyclical geopolitical windfalls support near-term gas revenues but mask flat volume growth compared to international peers.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "Equinor maintains strong operating margins from",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-7:3": [
+    {
+     "p": "Flat consensus revisions and heavy deferred Norwegian tax liabilities represent looming headwinds for Equinor's future earnings.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Broker coverage of Equinor is characterized",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Major brokers have downgraded Equinor or maintained cautious neutral ratings, citing structural concerns over capital allocation and lagged Norwegian tax outlays.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Valuation methods range from cash flow discounting to earnings multiples, with most analysts applying discounts due to low-return renewable investments.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-8:3": [
+    {
+     "p": "Bullish arguments rely on temporary gas",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-8:4": [
+    {
+     "p": "Active broker coverage includes eight key analysts who stand apart on long-term European gas prices, shareholder yields, and capital transition risks.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "European gas price volatility remains the single most critical driver of Equinor's future earnings per share fluctuation over the next three years.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "Near-term domestic production growth supports revenue, but mature field declines and unplanned outages present ongoing volume risks.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Deepwater international expansion and non-core asset",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "Downstream segment optimization and refining regularity at Mongstad help diversify earnings, despite shipping inflation headwinds.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "Structured capital return programs support earnings per share, but flexible buybacks remain highly dependent on commodity cash generation.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "Interlocking dependencies between spot realizations, cash tax timing, and deepwater delivery govern future earnings per share direction.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "Equinor's corporate targets are highly sensitive to commodity assumptions and technical disruptions, exposing forward earnings per share to potential normalization.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "Macroeconomic sensitivities and high spot exposure make Equinor's consensus expectations fragile to declining gas price benchmarks.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "Rigid distribution policies and delayed state",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-10:3": [
+    {
+     "p": "Monitoring key physical benchmarks and operational performance metrics helps flag execution risks before they hit forward earnings.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "Equinor maintains a strong operational track",
+     "c": null,
+     "s": "b"
+    }
    ]
   }
  }

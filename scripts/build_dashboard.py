@@ -5197,7 +5197,7 @@ function drawMasterChart(ticker,_sspo){
     for(var bp=0;bp<maPeriods.length;bp++){var bper=maPeriods[bp];if(!vis['ma'+bper])continue;
       var bf=chartBand==='retest'?((bper===20||bper===50)?0.04:(bper>=100?0.05:0)):parseFloat(chartBand);if(!bf||!isFinite(bf))continue;
       var bk='ma'+bper,bup=[],bdn=[];
-      var _bBoth=(typeof chartBandSide!=='undefined'&&chartBandSide==='both');   // MD-MA-BAND-SIDE-2026-11-24: 'below' fills from the line down only
+      var _bBoth=true;   // AP-2026-12-08 16:33: above and below each MA, as Part A's Retest count reads the band (was MD-MA-BAND-SIDE-2026-11-24)
       for(var bj=0;bj<chart.length;bj++){var bv=chart[bj][bk];if(bv){bup.push([xPos(bj),priceY(_bBoth?bv*(1+bf):bv)]);bdn.push([xPos(bj),priceY(bv*(1-bf))]);}}
       if(bup.length<2)continue;
       ctx.beginPath();ctx.moveTo(bup[0][0],bup[0][1]);for(var bq=1;bq<bup.length;bq++)ctx.lineTo(bup[bq][0],bup[bq][1]);
@@ -5373,8 +5373,7 @@ window.openChart=function(t){
   h+='<span style="display:flex;gap:2px;margin-left:auto;align-items:center" title="A light band around each moving average shown: 4%, 5% or 6% above and below it, or the Retest band (4% around the 20-day and 50-day, 5% around the 100, 150 and 200-day, the band the Retest rule counts in)"><span style="font-size:11px;color:var(--text-dim);margin-right:3px">Band</span>';
   var bands=[['off','Off'],['0.04','4%'],['0.05','5%'],['0.06','6%'],['retest','Retest band']];
   for(var bbi=0;bbi<bands.length;bbi++){h+='<button class="chart-width-btn chart-band-btn'+(bands[bbi][0]===chartBand?' active':'')+'" data-b="'+bands[bbi][0]+'" onclick="setChartBand(\''+bands[bbi][0]+'\')">'+bands[bbi][1]+'</button>';}
-  h+='<span style="width:6px"></span>';var bsides=[['below','Below only'],['both','Above and below']];   // MD-MA-BAND-SIDE-2026-11-24
-  for(bbi=0;bbi<bsides.length;bbi++){h+='<button class="chart-width-btn chart-bside-btn'+(bsides[bbi][0]===chartBandSide?' active':'')+'" data-s="'+bsides[bbi][0]+'" title="Draw the band below each moving average only, or above and below it (drawing only: the Retest rule counts closes on either side)" onclick="setChartBandSide(\''+bsides[bbi][0]+'\')">'+bsides[bbi][1]+'</button>';}
+  // AP-2026-12-08 16:33 (Richard: remove "Below only" and "Above and below"): no band-side buttons; the Retest band is drawn above and below each MA
   h+='</span>';
   h+='</div>';
   // Canvas (fills remaining space)
@@ -23476,7 +23475,7 @@ document.addEventListener('click', function(e){
         '          <button class="ssp-czb" id="ssp-scale-log" onclick="_sspSetScale(\'log\')">LOG</button>\n'
         # MD-MA-BAND-2026-11-23: the band around the moving averages
         '          <span class="ssp-csep"></span><span style="font-size:11px;color:#57606a;margin:0 3px" title="A light band around each moving average shown; the Retest band is 4% around the 20-day and 50-day and 5% around the 100, 150 and 200-day">Band</span>\n'
-        '          <button class="ssp-czb ssp-band-btn" data-b="off" onclick="setChartBand(\'off\')">Off</button><button class="ssp-czb ssp-band-btn" data-b="0.04" onclick="setChartBand(\'0.04\')">4%</button><button class="ssp-czb ssp-band-btn" data-b="0.05" onclick="setChartBand(\'0.05\')">5%</button><button class="ssp-czb ssp-band-btn" data-b="0.06" onclick="setChartBand(\'0.06\')">6%</button><button class="ssp-czb ssp-band-btn" data-b="retest" onclick="setChartBand(\'retest\')">Retest band</button><button class="ssp-czb ssp-bside-btn" data-s="below" style="margin-left:6px" title="Draw the band below each moving average only" onclick="setChartBandSide(\'below\')">Below only</button><button class="ssp-czb ssp-bside-btn" data-s="both" title="Draw the band above and below each moving average" onclick="setChartBandSide(\'both\')">Above and below</button>\n'
+        '          <button class="ssp-czb ssp-band-btn" data-b="off" onclick="setChartBand(\'off\')">Off</button><button class="ssp-czb ssp-band-btn" data-b="0.04" onclick="setChartBand(\'0.04\')">4%</button><button class="ssp-czb ssp-band-btn" data-b="0.05" onclick="setChartBand(\'0.05\')">5%</button><button class="ssp-czb ssp-band-btn" data-b="0.06" onclick="setChartBand(\'0.06\')">6%</button><button class="ssp-czb ssp-band-btn" data-b="retest" onclick="setChartBand(\'retest\')">Retest band</button>\n'
         '        </div>\n'
         '      </div>\n'
         '      <div class="ssp-chart-body" id="ssp-chart-body">\n'

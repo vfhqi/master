@@ -21050,12 +21050,12 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
     {k:"srs", field:"srs", label:"Sector RS (Composite)",                   std:50, flex:[30,40,60,70],   pct:false, dir:"ge",
      tip:"The stock's sector rank, 0 to 99: the median composite relative strength of the stocks in each sector, ranked across all sectors (the backtest's sector rank; not a simple 12-month sector return)"},
     {k:"sb",  field:"sb",  label:"SS Sales Net Upgrade Breadth L3M", std:0,  flex:[-50,-25,25,50], pct:true,  dir:"ge",
-     tip:"The backtest's three-month sales revision breadth: at today, one month ago and two months ago, (sales estimates raised minus cut over the previous 45 days); their sum divided by the average number of estimates, so it can exceed +/-100% (three months are added). Sales for the calendar year + 1. No estimates: no reading"},
+     tip:"The backtest's three-month sales revision breadth: at today, one month ago and two months ago, (sales estimates raised minus cut over the previous 45 days); their sum divided by the average number of estimates, so it can exceed +/-100% (three months are added). Sales for the each company's estimate year (its first financial year ending more than six months ahead; FactSet's year label). No estimates: no reading"},
     {k:"rs18",field:"rs18",label:"Stock RS L18M",                    std:80, flex:[60,70,85,90],   pct:false, dir:"ge",
      tip:"The stock's 18-month price return, ranked across the universe as a percentile (0 to 100)"}
   ];
   /* Readings that are shown but are no longer Filter Tests (Message 3): their column tooltips. */
-  var TIPS={br:"(Number of EPS estimates raised minus number cut in the last 45 days) divided by the number of estimates; EPS for the calendar year + 1. Shown for information; not a Filter Test since 28-Sep-26",
+  var TIPS={br:"(Number of EPS estimates raised minus number cut in the last 45 days) divided by the number of estimates; EPS for the each company's estimate year (its first financial year ending more than six months ahead; FactSet's year label). Shown for information; not a Filter Test since 28-Sep-26",
     sl:"The 200-day moving average against its level 21 trading days earlier (its one-month % change). Shown for information; not a Filter Test since 28-Sep-26"};
   var RMAP={};for(var ri=0;ri<RULES.length;ri++)RMAP[RULES[ri].k]=RULES[ri];
   /* MD-POOL-MI-2026-10-02 (the 100-day count): when the data says the third test is read on the 100-day count (version 2 of
@@ -21063,7 +21063,7 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
   var SB100=false;
   try{SB100=(((((window.MASTER_DATA||{}).pool||{})._meta||{}).ss||{}).sales_definition==="L100D");}catch(e){}
   if(SB100){RMAP.sb.label="SS Sales Net Upgrade Breadth L100D";
-    RMAP.sb.tip="(Sales estimates raised minus cut over the last 100 days) divided by the number of estimates, calendar year + 1; FactSet's 100-day counts, as signed off on 29-Sep-26 (version 2 of the Pool statement). Between (100)% and +100%. No estimates: no reading, which fails";}
+    RMAP.sb.tip="(Sales estimates raised minus cut over the last 100 days) divided by the number of estimates, each company's estimate year (its first financial year ending more than six months ahead; FactSet's year label); FactSet's 100-day counts, as signed off on 29-Sep-26 (version 2 of the Pool statement). Between (100)% and +100%. No estimates: no reading, which fails";}
   var POOL_TARGET=[80,125];
 
   var st=null;
@@ -21446,7 +21446,7 @@ window._dashChartScaleMode = function(){ return chartScaleMode; };
     {id:"sec",g:"I",label:"Sector",sh:"Sector",key:"sec",type:"txt",w:"sec"},
     {id:"ph",g:"P",label:"Starting Phase, by your rule",sh:"Phase",key:"_rk",type:"phase",w:"lpph",gs:true,tip:"The Phase of a Stock Lifecycle that the rule gives. A starting Phase: the Investment Analyst's judged Phase, where a memo records one, sits beside it and may differ"},
     {id:"sl",g:"N",label:"150D Slope (22 trading days)",sh:"150D Slope",key:"sl",type:"pct",dp:1,sign:true,red:-0.03,green:0.03,gs:true,tip:"The 150-day moving average today against its level 22 trading days earlier. Flat = between (1)% and +1%"},
-    {id:"sb",g:"N",label:"SS Sales Net Upgrade Breadth L100D",sh:"Sales Breadth",key:"sb",type:"pct",dp:0,sign:true,red:-0.5,green:0.5,tip:"(Sales estimates raised minus cut over the last 100 days) divided by the number of estimates, calendar year + 1. Decides the Phase. Zero counts as not positive"},
+    {id:"sb",g:"N",label:"SS Sales Net Upgrade Breadth L100D",sh:"Sales Breadth",key:"sb",type:"pct",dp:0,sign:true,red:-0.5,green:0.5,tip:"(Sales estimates raised minus cut over the last 100 days) divided by the number of estimates, each company's estimate year (its first financial year ending more than six months ahead; FactSet's year label). Decides the Phase. Zero counts as not positive"},
     {id:"mp",g:"N",label:"Month-ends positive (sales breadth)",sh:"Months +",key:"mp",type:"int",tip:"Consecutive month-ends, counted back from the latest, at which the sales breadth was above zero. Five or more with the breadth positive today = Reinforcing rather than Broadening"},
     {id:"lo",g:"N",label:"P vs. 52W Low",sh:"P vs. 52W Low",key:"lo",type:"pct",dp:0,sign:true,red:0,green:0.30,tip:"Share price against its 52-week low. Decides a flat slope with positive breadth: within 30% = Bottoming, otherwise Stalling"},
     {id:"pb",g:"N",label:"SS Price-target Net Upgrade Breadth L100D (information)",sh:"Price-target Breadth",key:"pb",type:"pct",dp:0,sign:true,red:-0.5,green:0.5,tip:"The same count on price targets. Shown for information; it does not decide the Phase"},

@@ -1,11 +1,84 @@
 {
  "_meta": {
-  "written_by": "scripts/filter_sets.py 1.0-2026-12-11",
-  "updated": "2026-12-11T14:38:02",
+  "written_by": "scripts/filter_sets.py 1.1-2026-12-11",
+  "updated": "2026-12-11T14:46:03",
   "what": "Saved filter sets of the Master Dashboard's Investment Classification pages (Save filters; listed first in Other lists)"
  },
  "pages": {
   "igat": [
+   {
+    "n": "Reinforcing, Proven Stage 2? [Wider perimeter]",
+    "s": {
+     "tg": {
+      "ts": {
+       "basing": 1,
+       "pb": 1,
+       "vcp": 1
+      },
+      "sp": {
+       "h": 1,
+       "t": 1,
+       "l": 1,
+       "e": 1
+      }
+     },
+     "pop": {},
+     "ind": {},
+     "sec": {},
+     "fv": {},
+     "q": "",
+     "cf": {
+      "0|Sales upgrade breadth L3M": {
+       "0% to 25%": 1,
+       "25% to 50%": 1,
+       "50% or more": 1,
+       "n/a": 1
+      },
+      "0|Target price upgrade breadth L3M": {
+       "0% to 25%": 1,
+       "25% to 50%": 1,
+       "50% or more": 1,
+       "n/a": 1
+      },
+      "0|Sales upgrades L6M": {
+       "0% to 5%": 1,
+       "5% to 10%": 1,
+       "10% or more": 1,
+       "n/a": 1
+      },
+      "0|Bottom-up/​Stock-driven Rating": {
+       "A": 1,
+       "B": 1,
+       "C": 1,
+       "No rating": 1
+      },
+      "0|Stock RS": {
+       "70 to 79": 1,
+       "80 to 89": 1,
+       "90 to 94": 1,
+       "95 to 99": 1
+      },
+      "0|Sector RS": {
+       "40 to 49": 1,
+       "50 to 59": 1,
+       "60 to 69": 1,
+       "70 to 79": 1,
+       "80 to 89": 1,
+       "90 to 99": 1
+      },
+      "0|Industry RS": {
+       "40 to 49": 1,
+       "50 to 59": 1,
+       "60 to 69": 1,
+       "70 to 79": 1,
+       "80 to 89": 1,
+       "90 to 99": 1
+      }
+     }
+    },
+    "d": "2026-12-11",
+    "at": "2026-12-11T15:00:00Z"
+   },
    {
     "n": "Turning / Inflecting, from S1→S2 [Wider perimeter]",
     "s": {

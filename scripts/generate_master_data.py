@@ -4305,6 +4305,10 @@ def compute_master_dashboard_screens(prices, filter_results):
         # close above the band since the Pivot Point).
         _pbs = p.get("pb_state") or {}
         rt_gate = bool(ind["pulling_back_uptrend"]) and bool(_pbs.get("retest_fall_ok"))
+        # RT-CONVERGE-2026-12-11 (Richard, 11-Dec-2026: "HRT (normally) after PB"; "include situations like Greggs where the SP and Rising MA
+        # "converged" from over 10% apart, even if the SP did not fall 10%"): a moving average in the stock's Retest under conditions.py 1.5
+        # (pb_state.retest, which includes the convergence) passes the gate too, so these lists name the same Retests as the Trade Setup
+        _rt_conv = set(x.get("ma") for x in (_pbs.get("retest") or []) if isinstance(x, dict))
         rt_by_ma = p.get("retest_by_ma") or {}
         rt_labels = ["%dD" % _m for _m in RETEST_MAS]
         rt_per_ma = {}
@@ -4313,7 +4317,7 @@ def compute_master_dashboard_screens(prices, filter_results):
             _n = _rt_x.get("count")
             _t = bool(_n)                     # a count of 1 or more = today's close inside this line's band
             _r = "None"
-            if rt_gate and _n and _rt_x.get("rising"):
+            if (rt_gate or _lab in _rt_conv) and _n and _rt_x.get("rising"):   # RT-CONVERGE-2026-12-11
                 _r = _PR.K.retest_length(_n) or "None"
             rt_per_ma[_lab] = {"rating": _r, "days_within_l10d": _n, "near_today": _t, "rising": _rt_x.get("rising"),
                                "band": _rt_x.get("band"), "health": (_rt_x.get("health") or {}).get("level")}

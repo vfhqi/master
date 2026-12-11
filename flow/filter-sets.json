@@ -1,4 +1,32 @@
 {
- "_meta": {"written_by": "scripts/filter_sets.py 1.0-2026-12-11 (empty store, 11-Dec-2026)"},
- "pages": {}
+ "_meta": {
+  "written_by": "scripts/filter_sets.py 1.0-2026-12-11",
+  "updated": "2026-12-11T14:28:05",
+  "what": "Saved filter sets of the Master Dashboard's Investment Classification pages (Save filters; listed first in Other lists)"
+ },
+ "pages": {
+  "igat": [
+   {
+    "n": "QC test set - Watson, delete me",
+    "s": {
+     "tg": {
+      "ts": {
+       "pb": 1
+      },
+      "l": {
+       "P": 1
+      }
+     },
+     "pop": {},
+     "ind": {},
+     "sec": {},
+     "cf": {},
+     "fv": {},
+     "q": ""
+    },
+    "d": "2026-12-11",
+    "at": "2026-12-11T14:26:30.000Z"
+   }
+  ]
+ }
 }

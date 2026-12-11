@@ -4787,6 +4787,7 @@ function loadChartPrefs(){
     if(_p.vis&&typeof _p.vis==='object'){var _vk=Object.keys(_p.vis);for(var _vi=0;_vi<_vk.length;_vi++){if(typeof chartVis[_vk[_vi]]==='boolean')chartVis[_vk[_vi]]=!!_p.vis[_vk[_vi]];}}
   }catch(e){}
 }
+chartVis.sc1=false;chartVis.sc2=false;chartVis.sc3=false;   /* CORE-SC-TOGGLE-2026-12-11: the three Sell Criteria layers, off until ticked (kept with the other layers); the price scale is not widened for them */
 // Load persisted prefs immediately so first chart open uses saved settings.
 loadChartPrefs();
 // PHASE-4A 2026-05-04: nice-number tick algorithm (Heckbert 1990, {1,2,5} step set per Richard).
@@ -5230,6 +5231,7 @@ function drawMasterChart(ticker,_sspo){
     if(lastMaVal!==null){var ly=priceY(lastMaVal);ctx.fillStyle=maColors[per];ctx.font="bold 12px monospace";ctx.textAlign="left";ctx.fillText(lastMaVal.toFixed(lastMaVal<100?2:1),W-pad.r+6,ly+4)}
   }
 
+  if(typeof window.mdScDraw==='function'&&!(_sspo&&_sspo.overlay))window.mdScDraw({t:ticker,ctx:ctx,chart:chart,priceY:priceY,xPos:xPos,pad:pad,plotW:plotW,plotH:plotH,W:W});   /* CORE-SC-TOGGLE-2026-12-11 */
   // Current price label (bold, RHS)
   if(chart.length>0){var lastC=chart[chart.length-1].c;var lcy2=priceY(lastC);ctx.fillStyle=textColBright;ctx.font="bold 13px monospace";ctx.textAlign="left";ctx.fillText(lastC.toFixed(lastC<100?2:1),W-pad.r+6,lcy2+4)}
 
@@ -5276,6 +5278,7 @@ function chartLegendHTML(){
     h+='<span style="display:inline-block;width:12px;height:2px;background:'+it.color+';border-radius:1px"></span>';
     h+='<span style="font-size:10px;font-weight:600;color:'+it.color+';text-decoration:'+(on?"none":"line-through")+'">'+it.label+'</span></span>';
   }
+  if(typeof window.mdScLegendHTML==='function')h+=window.mdScLegendHTML();   /* CORE-SC-TOGGLE-2026-12-11 */
   return h;
 }
 window.chartLegendHTML=chartLegendHTML;  /* MD-SSP-LEGEND-2026-09-16: the Stock View renders its legend row from this. */
@@ -5416,6 +5419,83 @@ window.openChart=function(t){
   setTimeout(function(){
     try{var inv=(D.positions&&D.positions.investments)||[];for(var j=0;j<inv.length;j++){if(inv[j]&&known[inv[j].ticker])_vfcPrefetch(inv[j].ticker);}}catch(e){}
   },4000);
+})();
+/* CORE-SC-TOGGLE-2026-12-11 (Richard, 11-Dec-2026: "In the per stock dashboard and the chart window in the MD, allow me to toggle the 3x Core
+   Investments Sell Criteria on any chart, even if they are not a live holding designated Core Investment"): three Layers buttons, one per Sell
+   Criterion of a Core Investment (the Investment Approach, Signed Off Dec-26), on the chart window and the Stock View. Off until ticked; kept with the
+   other layers. Read from the PMS Per-stock Dashboard's own files (a holding: ratings/pms/data/latest; any other stock: pms-universe), loaded only when
+   a button is on:
+     Weakening stock, weak sector: the share price at which Stock RS would read 70, worked out for each day (scripts/rs_projection.py); solid when
+       the other half (Sector RS under 50) is met today, faint when not
+     Weak stock, Sell-side downgrades: the same at Stock RS 50; solid when Sales or Price Target Sell-side Upgrade Breadth is below zero today
+     30% from in-peak: 30% below the highest close since the New Investment (a holding: its plan's New Investment, else its earliest tranche);
+       a stock not held: 30% below the last close, as if bought today as a Core Investment (drawn over the last 3 months) */
+(function(){
+  var BASE='https://vfhqi.github.io/',SC={},LD={},BOOK=null,IDX=null,C3M={};
+  var NM={1:'Weakening stock, weak sector',2:'Weak stock, Sell-side downgrades',3:'30% from in-peak'},COL={1:'#d4700a',2:'#8250df',3:'#cf222e'};
+  function on(n){return !!chartVis['sc'+n]}
+  function any(){return on(1)||on(2)||on(3)}
+  function getJ(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})}
+  function redraw(t){try{if(window._sspOpen&&window._sspTicker===t)drawMasterChart(t,{canvasId:'ssp-chart-canvas',containerId:'ssp-chart-body'});else if(typeof chartTicker!=='undefined'&&chartTicker===t)drawMasterChart(t)}catch(e){}}
+  function fade(hex){var n=parseInt(hex.slice(1),16),r=n>>16,g=(n>>8)&255,b=n&255,f=function(c){return Math.round(c+(255-c)*0.55)};return 'rgb('+f(r)+','+f(g)+','+f(b)+')'}
+  function build(d){
+    var rx=d.rsx||{},dd=rx.ddays||[],s1={},s2={};
+    for(var i=0;i<dd.length;i++){if(rx.lv70&&rx.lv70[i]!=null)s1[dd[i]]=rx.lv70[i];if(rx.lv50&&rx.lv50[i]!=null)s2[dd[i]]=rx.lv50[i]}
+    var cr=(d.reading&&d.reading.criteria)||[],c=function(id){for(var k=0;k<cr.length;k++)if(cr[k].id===id)return cr[k];return {}};
+    var c3=c('C3'),c4=c('C4'),sec=(c3.today&&c3.today.sector_rs!=null)?c3.today.sector_rs:(c3.value||{}).sector_rs,v4=c4.value||{},br=[];
+    if(typeof v4.ss_sales_nub100==='number')br.push(v4.ss_sales_nub100);if(typeof v4.ss_pt_nub100==='number')br.push(v4.ss_pt_nub100);
+    var ni=null;if(d.__held){var pl=(d.system&&d.system.plan)||{};ni=pl.new_investment_date||null;if(!ni){var tr=(d.reading&&d.reading.tranches)||[];for(var q=0;q<tr.length;q++){if(tr[q].entry_date&&(!ni||tr[q].entry_date<ni))ni=tr[q].entry_date}}}
+    return {s1:s1,s2:s2,oh1:sec!=null&&sec<50,oh2:br.length?Math.min.apply(null,br)<0:false,ni:ni,held:!!d.__held,asof:(d._meta&&d._meta.asof)||null};
+  }
+  function load(t){
+    if(SC[t]||LD[t])return;LD[t]=1;
+    var pb=BOOK?Promise.resolve(BOOK):getJ(BASE+'ratings/pms/data/latest/book.json').then(function(b){BOOK=b;return b},function(){BOOK={holdings:[]};return BOOK});
+    pb.then(function(b){var hs=b.holdings||[],h=null;for(var k=0;k<hs.length;k++)if(hs[k].t===t)h=hs[k];
+      if(h)return getJ(BASE+'ratings/pms/data/latest/'+h.file).then(function(d){d.__held=1;return d});
+      var pi=IDX?Promise.resolve(IDX):getJ(BASE+'pms-universe/index.json').then(function(x){IDX=x;return x});
+      return pi.then(function(x){var st=x.stocks||[],f=null;for(var k=0;k<st.length;k++)if(st[k].t===t)f=st[k].f;if(!f)throw new Error('not in the PMS Per-stock Dashboard universe');return getJ(BASE+'pms-universe/'+f)});
+    }).then(function(d){SC[t]=build(d);delete LD[t];redraw(t)},function(e){SC[t]={err:String((e&&e.message)||e)};delete LD[t];redraw(t)});
+  }
+  function sc3(t,o){
+    if(C3M[t])return C3M[t];
+    var all=(typeof CHART_REGISTRY!=='undefined'&&CHART_REGISTRY[t])?_expandChartRows(CHART_REGISTRY[t]):null;if(!all||!all.length)return null;
+    var m={},hi=null;
+    if(o.ni){for(var i=0;i<all.length;i++){var r=all[i];if(r.d>=o.ni&&r.c!=null){hi=hi==null?r.c:Math.max(hi,r.c);m[r.d]=0.7*hi}}}
+    else if(!o.held){var lc=null;for(var j=all.length-1;j>=0;j--){if(all[j].c!=null){lc=all[j].c;break}}if(lc==null)return null;for(var k=Math.max(0,all.length-63);k<all.length;k++)m[all[k].d]=0.7*lc}
+    C3M[t]=m;return m;
+  }
+  function series(t){var o=SC[t];if(!o||o.err)return [];var out=[];
+    if(on(1))out.push({n:1,by:o.s1,solid:o.oh1});if(on(2))out.push({n:2,by:o.s2,solid:o.oh2});
+    if(on(3)){var m3=sc3(t,o);if(m3)out.push({n:3,by:m3,solid:true})}
+    return out;}
+  window.mdScDraw=function(p){if(!any())return;var t=p.t,ctx=p.ctx,o=SC[t];
+    if(!o){load(t);return}
+    if(o.err){ctx.save();ctx.font='11px sans-serif';ctx.fillStyle='#9a6700';ctx.textAlign='left';ctx.fillText('Sell Criteria levels: no PMS Per-stock Dashboard data for '+t,p.pad.l+6,p.pad.t+14);ctx.restore();return}
+    var labs=[];ctx.save();ctx.beginPath();ctx.rect(p.pad.l,p.pad.t,p.plotW,p.plotH);ctx.clip();
+    series(t).forEach(function(S){var col=S.solid?COL[S.n]:fade(COL[S.n]),started=false,last=null;
+      ctx.strokeStyle=col;ctx.lineWidth=S.solid?1.8:1.3;ctx.setLineDash(S.n===3?[3,3]:(S.solid?[8,3]:[2,4]));ctx.beginPath();
+      for(var i=0;i<p.chart.length;i++){var v=S.by[p.chart[i].d];if(v==null||!isFinite(v)){started=false;continue}var x=p.xPos(i),y=p.priceY(v);if(!started){ctx.moveTo(x,y);started=true}else ctx.lineTo(x,y);last=v}
+      ctx.stroke();ctx.setLineDash([]);if(last!=null)labs.push({v:last,c:COL[S.n]})});
+    ctx.restore();
+    /* each number on the price scale kept clear of the moving averages' and the last close's numbers already written there */
+    var busy=[],per=[5,10,20,50,100,150,200],n=p.chart.length;
+    for(var a=0;a<per.length;a++){if(!chartVis['ma'+per[a]])continue;for(var j=n-1;j>=0;j--){if(p.chart[j]['ma'+per[a]]){busy.push(p.priceY(p.chart[j]['ma'+per[a]]));break}}}
+    if(n&&p.chart[n-1].c!=null)busy.push(p.priceY(p.chart[n-1].c));
+    labs.sort(function(a,b){return b.v-a.v});
+    labs.forEach(function(L){var y0=p.priceY(L.v),off=y0<p.pad.t?'▲':y0>p.pad.t+p.plotH?'▼':'',yc=Math.max(p.pad.t+8,Math.min(p.pad.t+p.plotH-2,y0)),y=yc;
+      for(var k=0;k<40;k++){var cand=yc+(k%2?1:-1)*Math.ceil(k/2)*13*(k?1:0);if(cand<p.pad.t+8||cand>p.pad.t+p.plotH-2)continue;var clash=false;for(var b=0;b<busy.length;b++){if(Math.abs(busy[b]-cand)<13){clash=true;break}}if(!clash){y=cand;break}}
+      busy.push(y);ctx.fillStyle=L.c;ctx.font='bold 12px monospace';ctx.textAlign='left';ctx.fillText(off+L.v.toFixed(L.v<100?2:1),p.W-p.pad.r+6,y+4)})};   /* the price scale stays on the candles; a level off it is named at the edge, as on the PMS Per-stock Dashboard */
+  window.mdScLegendHTML=function(){
+    var t=(window._sspOpen&&window._sspTicker)||(typeof chartTicker!=='undefined'?chartTicker:null),o=t?SC[t]:null;
+    var tip={1:'Stock RS under 70 with Sector RS under 50, read at month-end: the share price at which Stock RS would read 70, worked out for each day. Solid when Sector RS is under 50 today, faint when not.',
+      2:'Stock RS under 50 with negative Sales or Price Target Sell-side Upgrade Breadth, read at month-end: the share price at which Stock RS would read 50, worked out for each day. Solid when either breadth is below zero today, faint when not.',
+      3:'30% below the highest close since the New Investment (a holding: its New Investment, else its earliest tranche); a stock not held: 30% below the last close, as if bought today as a Core Investment. A close below it with Stock RS under 70 triggers it; checked daily.'};
+    var h='<span style="display:inline-flex;align-items:center;gap:2px;white-space:nowrap"><span style="font-size:10px;font-weight:600;color:var(--text-dim);margin-left:6px">Sell Criteria:</span>';
+    for(var n=1;n<=3;n++){var v=on(n);
+      h+='<span id="legend-sc'+n+'" onclick="toggleChartLayer(&#39;sc'+n+'&#39;)" title="'+tip[n]+' Click to show or hide on every chart." style="cursor:pointer;opacity:'+(v?"1":"0.3")+';display:inline-flex;align-items:center;gap:2px;padding:1px 4px;border-radius:3px;border:1px solid var(--border)">';
+      h+='<span style="display:inline-block;width:12px;border-top:2px dashed '+COL[n]+'"></span>';
+      h+='<span style="font-size:10px;font-weight:600;color:'+COL[n]+'">'+NM[n]+'</span></span>';}
+    return h+'</span>';};
 })();
 window.setChartZoom=function(z){
   chartZoom=z;

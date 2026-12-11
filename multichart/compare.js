@@ -27,13 +27,19 @@
   /* ---------- settings kept in this browser ---------- */
   var KEY = 'mcSettings', st = { rel: true, grp: '', sort: 'tma', vol: 'L3M', zoom: '12M', scale: 'lin', band: 'off', bandSide: 'below', mas: null, sel: {}, mode: 'and' };   /* mode: AND or OR across the lists chosen (MC-ANDOR-IPAD-2026-11-26) */
   try { var o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o) for (var k in st) if (o[k] != null) st[k] = o[k]; } catch (e) { /* not kept */ }
-  function save() { try { st.zoom = chartZoom; st.scale = chartScaleMode; if (typeof chartBand !== 'undefined') st.band = chartBand; if (typeof chartBandSide !== 'undefined') st.bandSide = chartBandSide; st.mas = {}; ['ma5','ma10','ma20','ma50','ma100','ma150','ma200'].forEach(function (k) { st.mas[k] = !!chartVis[k]; }); localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { /* not kept */ } }
-  chartZoom = st.zoom; chartScaleMode = st.scale; if (typeof chartBand !== 'undefined') chartBand = st.band || 'off';   /* MD-MA-BAND-2026-11-23 */ if (typeof chartBandSide !== 'undefined') chartBandSide = st.bandSide === 'both' ? 'both' : 'below';   /* MD-MA-BAND-SIDE-2026-11-24 */
+  function save() { try { st.zoom = chartZoom; st.scale = chartScaleMode; if (typeof chartBand !== 'undefined') st.band = chartBand; if (typeof chartBandSide !== 'undefined') st.bandSide = chartBandSide; if (typeof chartBandOn !== 'undefined') st.bandOn = chartBandOn; st.mas = {}; ['ma5','ma10','ma20','ma50','ma100','ma150','ma200'].forEach(function (k) { st.mas[k] = !!chartVis[k]; }); localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { /* not kept */ } }
+  /* MC-BANDS-2026-12-11 (Richard, 11-Dec-2026: "In the multi stock dashboard, change the toggles related to the bands around the MAs and the sell criteria in the same
+     way as the per stock dashboard. Also, remove the relative price option. ALso, the volume L1M and L3M option can be removed"): one Band group, Off, Retest band or
+     Sell Criteria (the band under the three Sell Criteria levels), drawn above and below each moving average; the three Sell Criteria line buttons; no relative price
+     band; the volume window follows the price chart at 1W, 1M and 3M and is the last 3 months for longer zooms */
+  if (typeof chartBandOn !== 'undefined' && (st.bandOn === 'sc' || st.bandOn === 'ma')) chartBandOn = st.bandOn;
+  if (st.band !== 'off' && st.band !== 'retest') st.band = 'retest';
+  chartZoom = st.zoom; chartScaleMode = st.scale; if (typeof chartBand !== 'undefined') chartBand = st.band || 'off';   /* MD-MA-BAND-2026-11-23 */ if (typeof chartBandSide !== 'undefined') chartBandSide = 'both';   /* MC-BANDS-2026-12-11: as the Per-stock Dashboard, the Retest band above and below each MA (was a Below only / Above and below choice) */
   ['obv', 'vol', 'vol20', 'vol50'].forEach(function (k) { chartVis[k] = false; });
   if (st.mas) for (var mk in st.mas) chartVis[mk] = !!st.mas[mk];
   /* the volume window: the price chart's at 1W, 1M and 3M; for longer zooms the volume default (L3M unless changed) */
   var FOLLOW = { '1W': 'L1W', '1M': 'L1M', '3M': 'L3M' };
-  function volWin() { return FOLLOW[chartZoom] || st.vol; }
+  function volWin() { return FOLLOW[chartZoom] || 'L3M'; }   /* MC-BANDS-2026-12-11: the L1M / L3M choice removed; the last 3 months for 6M and longer */
 
   /* ---------- the designations: the Master Dashboard Overview's own list of 18 (build_dashboard.py, the registry with ratingPath and tabId) ---------- */
   /* MC-QC-2026-12-01: labels are the Master Dashboard's own page names (Richard 17 and 18-Nov: no Basing/Uptrend/Topping/Decline words; S2 Pullback, S2 Base) */
@@ -304,7 +310,7 @@
        label names that date, and the volume panel shows its own dates. The later of the two dates is used, so a late populations build never shortens a chart. */
     var upto = META && META.asof && META.asof > m.asof ? META.asof : m.asof;
     drawMasterChart(t, { canvasId: 'cv' + k, containerId: 'cc' + k, height: Math.max(160, Math.floor(hh)), upto: upto, overlay: ov, pad: { t: top, r: 56, b: sh ? 50 : 28, l: 6 }, priceTicks: 10, malOver: true });
-    if (st.rel !== false) whenDrawn('cv' + k, function () { relBand('cv' + k, m); });
+    if (k === 0) scCtl();   /* MC-BANDS-2026-12-11: the relative price band is no longer drawn (Richard: "remove the relative price option") */
     MCVOL.draw(vc, m, volWin());
   }
   function show() {
@@ -355,17 +361,17 @@
     btns($('andor'), [['and', 'AND'], ['or', 'OR']], st.mode === 'or' ? 'or' : 'and', function (k) { st.mode = k; controls(); refresh(); });   /* MC-ANDOR-IPAD-2026-11-26 */
     btns($('zoom'), ['1W', '1M', '3M', '6M', '12M', '2Y', '3Y', '5Y'].map(function (k) { return [k, k]; }), chartZoom, function (k) { chartZoom = k; save(); controls(); redraw(); });
     btns($('scale'), [['lin', 'LIN'], ['log', 'LOG']], chartScaleMode, function (k) { chartScaleMode = k; save(); controls(); redraw(); });
-    if ($('band') && typeof chartBand !== 'undefined') btns($('band'), [['off', 'Off'], ['0.04', '4%'], ['0.05', '5%'], ['0.06', '6%'], ['retest', 'Retest band']], chartBand, function (k) { chartBand = k; save(); controls(); redraw(); });   /* MD-MA-BAND-2026-11-23 */
-    if ($('bside') && typeof chartBandSide !== 'undefined') btns($('bside'), [['below','Below only'],['both','Above and below']], chartBandSide, function (k) { chartBandSide = k; save(); controls(); redraw(); });   /* MD-MA-BAND-SIDE-2026-11-24 */
+    if ($('band') && typeof chartBand !== 'undefined') btns($('band'), [['off', 'Off'], ['retest', 'Retest band'], ['sc', 'Sell Criteria']], (typeof chartBandOn !== 'undefined' && chartBandOn === 'sc') ? 'sc' : chartBand,
+      function (k) { if (k === 'sc') chartBandOn = 'sc'; else { chartBandOn = 'ma'; chartBand = k; } save(); controls(); redraw(); });   /* MC-BANDS-2026-12-11: as the Per-stock Dashboard */
     $('mas').innerHTML = MAS.map(function (a) { var on = chartVis[a[0]]; return '<button class="ma' + (on ? ' on' : '') + '" data-k="' + a[0] + '" style="color:' + a[2] + ';border-color:' + (on ? a[2] : 'transparent') + '">' + a[1] + '</button>'; }).join('');
     $('mas').onclick = function (e) { var b = e.target.closest('button'); if (!b) return; chartVis[b.dataset.k] = !chartVis[b.dataset.k]; save(); controls(); redraw(); };
-    var f = FOLLOW[chartZoom];
-    btns($('volw'), (f === 'L1W' ? [['L1W', 'L1W']] : []).concat([['L1M', 'L1M'], ['L3M', 'L3M']]), volWin(), function (k) { st.vol = k; save(); controls(); redraw(); }, !!f);
-    /* the relative price band on or off (Watson's decision, 11-Nov-2026, on Richard's "You decide on those topics": for 18% of stocks the latest
-       close sits inside the band's area, so the band can be hidden; on by default, kept with the other settings) */
-    btns($('relb'), [['on', 'Relative price']], st.rel === false ? '' : 'on', function () { st.rel = st.rel === false; save(); controls(); redraw(); });
-    $('volw').title = f ? 'Set by the price chart: at 1W, 1M and 3M the volume charts show the same window' : 'The volume window for price zooms of 6M and longer';
+    scCtl();
   }
+  /* MC-BANDS-2026-12-11: the three Sell Criteria line buttons of the Per-stock Dashboard (dashboard.js DASH.scButtons): one choice for every stock, shared with it */
+  function scCtl() { var h = $('scl'), t = POP && POP[at], m = t && MODELS[t]; if (!h) return;
+    if (!m || !window.DASH || !DASH.scButtons) { h.innerHTML = ''; return; }
+    h.innerHTML = DASH.scButtons(m).map(function (q) { return '<button class="ma' + (q.on ? ' on' : '') + '" data-sc="' + q.n + '" title="' + String(q.tip).replace(/"/g, '&quot;') + '" style="color:' + q.col + ';border-color:' + (q.on ? q.col : 'transparent') + '">' + q.name + '</button>'; }).join('');
+    h.onclick = function (e) { var b = e.target.closest('button'); if (!b || !b.dataset.sc) return; DASH.scToggle(m, +b.dataset.sc); scCtl(); redraw(); }; }
 
   /* ---------- start ---------- */
   function start(pop) {

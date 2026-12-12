@@ -1,0 +1,2849 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-12T08:05:07Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:2": [
+    {
+     "p": "Its flexible, modular i-Care Center platform orchestrates secure communication between devices and operators.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Net sales of SEK 854.1m in 2025 consisted of 73% recurring service revenues and 27% product sales.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Services net sales amounted to SEK 619.3m, while hardware product sales reached SEK 234.8m.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Stable services base",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "Total active connections grew to 340,100 in Q1 2026, up 4.8% from Q1 2025.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Growth in connections",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "The Nordics and the UK represent Careium's dominant regions, driving 80% of Q1 2026 sales.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Geographic sales distribution",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "23 Apr First quarter report 2026 Careium geographical sales distribution in Q1 2026 Nordic region footprint: Nordics comprised 45% of Q1 2026 sales, with operations across Sweden, Norway, and Denmark.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "The Netherlands contributed 11% of Q1 2026 sales, dominated by B2B recurring service agreements.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-1:16": [
+    {
+     "p": "Average contract durations range between 4 and 5 years, providing resilient through-cycle visibility.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:19": [
+    {
+     "p": "Over 90% of elderly individuals prefer staying in independent living over residential nursing facilities.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:23": [
+    {
+     "p": "Recent transition trajectory: Careium completed a significant turnaround phase under Interim CEO Peter Heuman since August 2025.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:26": [
+    {
+     "p": "Alexander Golubev was appointed Interim CTO in January 2026 to modernize technology capital.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "CTO organization upgrade",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:28": [
+    {
+     "p": "Shareholder structure shift: Louis So of Kunshan Q Technology joined the nomination committee in early 2026 after accumulating a 4.02% stake.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:29": [
+    {
+     "p": "apparent contract stability remains vulnerable to delayed analog-to-digital telecom switches in the UK, suppressing hardware upgrades.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Careium reported net sales of SEK 854.1 million in 2025, representing a 1.9 percent year-over-year decline.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Careium key financial and operational development metrics from 2022 to 2025 Underlying organic expansion: Adjusted for currency and financial leases, Careium achieved organic sales growth of 9.3 percent in 2025.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Gross margin improved to 43.9 percent in 2025, up from 42.9 percent in 2024.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Operating profit (EBIT) fell to SEK 49.2 million in 2025, down from SEK 84.0 million in 2024.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "The reported EBIT margin was 5.8 percent in 2025, down from 9.7 percent in 2024.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Administrative expenses increased significantly to SEK 93 million in Q4 2025 due to structural improvement initiatives.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Amortisation and depreciation increased following the launch of the flagship i- Care Center software platform.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Free cash flow increased to SEK 41.2 million in 2025, up from SEK 36.9 million in 2024.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Improving cash generation",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Net debt decreased to SEK 154.8 million in 2025, down from SEK 194.3 million in 2023.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Clean asset base: Careium phased out outdated balance sheet assets in Q4 2025 during its organizational integration phase.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "No dividend was proposed for 2024, as cash was reinvested into product development and equipment.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "MedCap's Assistive Tech segment achieved an EBITDA margin of 27.60 percent in 2024, far exceeding Careium's 13.90 percent.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Superior peer profitability",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "MedCap's Assistive Tech segment expanded net sales by 31 percent in Q4 2025, driven by active Cognition demand.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "ABG Sundal Collier argues that alarm centers with fewer than 5,000 connections typically operate below cash break-even.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Private peer Tunstall recorded revenues of SEK 349 million in Sweden but faced exclusion from several public tenders.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Localized peer presence",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Careium's growth capex and lease investments represent roughly 12% of annual net sales, limiting near-term cash accumulation.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Elevated capital intensity",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Careium's organic growth remains heavily reliant on public tender cycles; delayed digital transitions in the UK or Swedish ADDA frameworks can rapidly freeze hardware sales, compressing margins.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "the European telecare market is projected to expand at an estimated CAGR of 11-13 percent.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Rapidly expanding market",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "next-generation telecare users are projected to expand at a 21 percent CAGR.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Divergent growth pathways",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "traditional telecare users grow at a slower 3 percent CAGR.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "Muted traditional expansion",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Demographic volume drivers: over-65 populations in Europe are expected to reach 200 million by 2050.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Tunstall and Legrand hold a 70 percent share of European telecare equipment.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Careium commands a 40 percent market share in Sweden and Norway.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Leading regional footprint",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Modest UK presence: Careium holds a 14 percent share in the UK.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Growth's necessary trade-off Careium regional sales split trend from 2020 to 2028e Accelerating consolidation transactions: Nordic Capital acquired Sensio in 2024 to target digital-first care monitoring.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "acquisition of the Victrix SaaS platform required a higher 7x EV/sales.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Tunstall remains the largest competitor offering both hardware and software platforms.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Component cost exposure: Direct materials comprise the vast majority of manufacturer cost of sales, reaching up to 92 percent.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Device assembly historically yields modest profitability, with typical hardware gross margins tracking around 30 percent.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Hardware assembly economics",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Hardware margins are limited by competitive price erosion as product designs mature over time.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Maintaining in-house assembly facilities can severely compress margins if production volumes drop below target capacity.",
+     "c": "red",
+     "s": "i"
+    },
+    {
+     "p": "Underutilization margin hit",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Software platforms represent the most profitable value-chain stage, generating gross margins of approximately 70 percent.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Software platform supremacy",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Platform deployments convert one-off installations into stable, multi-year software recurring revenue streams.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Compounding software growth",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Software models benefit from near-zero marginal distribution costs, expanding operating margins as they scale.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:18": [
+    {
+     "p": "Operational efficiency requires high subscriber density, as centers under 5,000 connections run below cash break-even.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:21": [
+    {
+     "p": "Migrating end-users to the ICC platform operates as an attractive long-term software margin expansion play.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Platform margin expansion",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:22": [
+    {
+     "p": "Adding new connections to the mature ICC platform yields highly profitable SaaS-like incremental margins.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Minimal incremental cost",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:27": [
+    {
+     "p": "Controlling both hardware and software layers reduces the risk of post- launch product and connectivity defects.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:30": [
+    {
+     "p": "Integration supports a dominant 40 percent market share across mature Swedish and Norwegian regions.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Nordic market dominance",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:31": [
+    {
+     "p": "Vertical integration shifts the corporate mix toward high-visibility recurring services, reaching 73 percent of sales.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:33": [
+    {
+     "p": "Integrated service margins vary regionally, with Nordic operations achieving steady gross margin improvements toward 40 percent.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:34": [
+    {
+     "p": "Single-stage hardware suppliers face margin compression, while Careium retains margin control through downstream service delivery.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:36": [
+    {
+     "p": "Careium's service revenues act as a powerful cushion, expanding 3.4 percent even during weak hardware periods.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:46": [
+    {
+     "p": "Careium's Dutch business achieves impressive gross margins of 61 percent, driven by efficient B2B2C structures.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Premium Dutch margins",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:47": [
+    {
+     "p": "Consistent Dutch service sales expand 14.5 percent, demonstrating the structural stability of B2B recurring frameworks.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:50": [
+    {
+     "p": "ARC margin performance is heavily dependent on connection density, as small centers run below cash break-even.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Public sector contracts typically run between 4 and 5 years providing high defensive visibility.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Contract length – duration",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "The newly signed national welfare technology contract runs for a stable 4-year period.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Framework contract duration",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Nordic revenues declined in 2025 as Swedish buyers delayed hardware upgrades awaiting ADDA.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Careium secured a 12-year contract with Asker and Baerum valued at SEK 24m annually.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Norway contract win",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Netherlands operations executed price hikes in late 2024 to fully compensate for labor inflation.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Inflation offset success",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "Private-pay B2C segments offer superior gross margins compared to public contracts.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "DTC channel – private pay",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:24": [
+    {
+     "p": "Dutch service sales grew 14.5 percent in early 2025 confirming commercial stability.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Dutch service consistency",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:28": [
+    {
+     "p": "Careium maintains exceptional diversification with its largest customer representing under 10% of sales.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Top-1 concentration – %",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:29": [
+    {
+     "p": "Low customer concentration protects Careium's recurring revenues from severe single-account contract shocks.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:31": [
+    {
+     "p": "Selective pruning of low-margin service contracts in the UK reduced total connection counts.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:32": [
+    {
+     "p": "The company lost several large unprofitable UK service contracts in late 2024.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "UK portfolio restructuring",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:37": [
+    {
+     "p": "High product switching costs are driven by multi-year hardware lease integration.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Switching cost – product – level",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:40": [
+    {
+     "p": "Operating on proprietary platforms secures substantial institutional customer lock-in.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:42": [
+    {
+     "p": "Transitioning to the i-Care platform lowers administrative and dispatch complexity for providers.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Manufacturing partners absorb significant development expenses, which reached SEK 27.0 million in 2024.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Joint development opex",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "Heavy component and freight inflation historically placed material downward pressure on Careium's gross margins.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:21": [
+    {
+     "p": "Human rights and modern slavery risks are heavily concentrated further down the supply chain in Asia.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Subcontractor oversight risks",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:26": [
+    {
+     "p": "Careium established a centralized supply chain office in late 2023 to improve working capital management.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:43": [
+    {
+     "p": "Enterprise channels deliver highly predictable, recurring hardware support revenues.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Nordic Capital acquired Sensio in 2024 to accelerate digital-first care monitoring across Europe.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Nordic Capital acquisition",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "MedCap's Assistive Tech achieved an EBITDA margin of 27.60 percent in 2024.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Peer profitability advantage",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Competitor – partner: Doro specializes in senior-oriented feature phones with a SEK 882.3 million revenue footprint in 2024.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Careium commands a leading 40 percent market share across Sweden and Norway within individual living.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Careium holds a 14 percent market share in the UK, competing against dominant incumbent Tunstall.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Geographic share – UK",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Careium pruned low-margin UK service contracts in 2024, prioritising underlying profitability over connection volume.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Portfolio restructuring impact",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Tunstall maintains a SEK 349m revenue presence in Sweden but faced exclusion from municipal procurements.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "Dutch service sales expanded 14.5 percent in early 2025, showing high recurring revenue stability.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Dutch contract resilience",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "Tunstall and Legrand hold a 70 percent share of the legacy European telecare equipment market.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:19": [
+    {
+     "p": "A former CEO noted that Careium's gross margins have historically tracked fairly lower than Tunstall's.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:21": [
+    {
+     "p": "ABG Sundal Collier argues that alarm centers with under 5,000 connections run below cash break-even.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:22": [
+    {
+     "p": "Sensio differentiates through its Sensio 365 software, wireless nurse call, and RoomMate passive fall notification.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Differentiation dimension – software",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:26": [
+    {
+     "p": "Careium launched rSIM in June 2024, providing unparalleled dual SIM connectivity resilience on Eliza.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Resilient SIM release",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:27": [
+    {
+     "p": "Careium increased its R&D spending by 40 percent in Q4 2025, resolving historic under-investment.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:28": [
+    {
+     "p": "Careium's product development and joint external partner design costs reached SEK 38.4 million in 2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Development spending footprint",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:29": [
+    {
+     "p": "Competitors are launching niche software solutions, forcing Careium to accelerate its i-Care Center platform modernization.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:30": [
+    {
+     "p": "Careium's cloud platform migration targets SEK 10 million in annual savings by eliminating third-party licenses.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:31": [
+    {
+     "p": "Careium's mobile social GPS alarm, Abby, became its highest selling product historically in Q1 2024.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Innovative hardware launch",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:35": [
+    {
+     "p": "Careium's hardware manufacturing remains 85 percent concentrated in Asia, creating shipping and component risks.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Sourcing dependencies",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Intense price competition in the UK market is compressing contract margins ahead of the analog-to-digital transition.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Customer signal – competition",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Former Careium CEO Christian Walén observed that Careium's gross margins have tracked lower than dominant competitor Tunstall.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Expert signal – margins",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Receivables collections improved with DSO dropping to 42 days in late 2025, compared to historical highs.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "NWC signal – DSO trend",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Inventories decreased to SEK 49.0 million in Q1 2026, showing stronger planning compared to SEK 52.7 million in Q1 2025.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Trade payables declined to SEK 60.8 million in Q1 2026, down from SEK 65.0 million in Q4 2025.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "NWC signal – payables",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Shifting from upfront financial lease accounting to recurring operational leases improves recurring revenue share without impacting cash flow.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Power shift – customer lease",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "MedCap Assistive Tech trade receivables reached SEK 130.4 million in Q1 2026, reflecting robust regional demand.",
+     "c": "green",
+     "s": ""
+    },
+    {
+     "p": "Power shift – peer receivables",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:17": [
+    {
+     "p": "Interim CEO Peter Heuman successfully stabilized operations over a ten-month tenure ending in mid-2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:19": [
+    {
+     "p": "This integration work created upfront costs that temporarily weighed on operating margins during H1 2026.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Short-term margin pressure",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:32": [
+    {
+     "p": "Organic revenue growth reached 9.3 percent for full-year 2025, adjusted for leasing classifications.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Stable organic delivery",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:33": [
+    {
+     "p": "Active connections expanded by 11 percent in Q1 2026, reversing a three- year declining trend.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Improving connection trend",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:35": [
+    {
+     "p": "Deleveraging reduced net debt to SEK 154.8 million in 2025, lowering overall financial risk.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Financial risk management",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:36": [
+    {
+     "p": "Customer lock-in is secured through deep integration with Careium's proprietary i-Care software ecosystem.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "High customer switching costs",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:38": [
+    {
+     "p": "Multi-year public procurement framework agreements generate highly predictable, non-cyclical recurring revenues.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:40": [
+    {
+     "p": "Contracted services accounted for 73 percent of total sales in 2025, cushioning hardware cycles.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "High revenue visibility",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:41": [
+    {
+     "p": "Industry economics require massive scale, as receiving centers with under 5,000 connections run below cash break-even.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:42": [
+    {
+     "p": "Careium's scale supports a 40 percent market share in Sweden and Norway.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Leading Nordic share",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:44": [
+    {
+     "p": "Capital returns remain low, with reported ROIC at 6.40% in FY2025.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:46": [
+    {
+     "p": "Careium’s margins sit significantly below MedCap’s Assistive Tech segment EBITA margin of 26.5%.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:47": [
+    {
+     "p": "Reported EBIT margin fell to 5.8 percent in 2025 due to integration expenses.",
+     "c": "red",
+     "s": "iu"
+    },
+    {
+     "p": "Structural margin drag",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:48": [
+    {
+     "p": "Free cash flow conversion remained highly resilient, reaching SEK 41.2 million in FY2025.",
+     "c": "green",
+     "s": "biu"
+    },
+    {
+     "p": "Strong cash conversion",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:55": [
+    {
+     "p": "Delays in UK analogue-to-digital switchover, limiting high-margin product sales upgrades.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Critical scale threshold: Operating viability requires at least 5,000 connections to cover fixed personnel costs.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Failure to invest in AI and IoT risks severe competitive obsolescence.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Software infrastructure modernization",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "Migrating Swedish connections onto ICC saves SEK 10 million annually.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Standardization savings",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:23": [
+    {
+     "p": "Commercial wins prove ICC's superiority over older legacy platforms.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:26": [
+    {
+     "p": "France's 2G closure in 2025 catalyzes next-generation digital solutions.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:28": [
+    {
+     "p": "UK's network extension to 2027 deferred municipal contract signing activity.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "UK transition delay",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:34": [
+    {
+     "p": "Senior cohorts are projected to reach 154 million by 2050.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Over-65 population growth",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:35": [
+    {
+     "p": "Over 90% of seniors prefer remaining in independent domiciliary housing.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:40": [
+    {
+     "p": "Spanish telecare penetration reached 11% well ahead of typical European rates.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "High Spanish adoption",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:45": [
+    {
+     "p": "Service revenues account for 73 percent of total sales.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "High recurring resilience",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:46": [
+    {
+     "p": "Long-term public procurement contracts insulate Careium from macro cyclicality.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Defensive revenue profile",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:48": [
+    {
+     "p": "Human-capital intensity in ARCs poses ongoing operational cost risks.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:51": [
+    {
+     "p": "Retaining all cash to fund high-ROI platform investments lowers leverage.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Disciplined capital allocation",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:53": [
+    {
+     "p": "Strong free cash flow reduced net debt to SEK 154.8 million.",
+     "c": "green",
+     "s": "b"
+    },
+    {
+     "p": "Deleveraging profile progress",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "The business demonstrates robust cash conversion dynamics with free cash flow improving to SEK 41.2 million in 2025, supported by working capital normalization and gross margins stabilizing above 43 percent despite temporary headwinds from Swedish lease accounting changes.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "However, operating margins remain significantly below peer benchmarks such as MedCap's Assistive Tech segment EBITA margin of 26.5 percent, reflecting lower operating leverage and ongoing integration costs.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "The company operates as a single unified segment generating SEK 854.1 million in 2025 net sales, with 73 percent derived from stable recurring service revenues and 27 percent from hardware product sales.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Public procurement via municipalities drives the primary sales channel through long-term frame contracts averaging 4 to 5 years duration, with Careium signing Sweden's national ADDA framework agreement in May 2026 to facilitate streamlined regional procurement.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "MedCap's Assistive Tech segment achieved superior EBITDA margin of 27.60 percent in 2024 and expanded net sales by 31 percent in Q4 2025, significantly outpacing Careium's profitability and growth trajectory.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Careium reported net sales of SEK 854.1 million in 2025 representing a 1.9 percent year-over-year decline, though adjusted for currency and financial leases the company achieved organic sales growth of 9.3 percent.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Software platforms represent the most profitable value-chain stage generating gross margins of approximately 70 percent with near-zero marginal distribution costs expanding operating margins as they scale.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Vertical integration shifts the corporate mix toward high-visibility recurring services reaching 73 percent of sales with Nordic operations achieving steady gross margin improvements toward 40 percent.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Alarm receiving center managed services carry significant operational labor burdens with semi- fixed staffing costs requiring high subscriber density as centers under 5,000 connections run below cash break- even.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Multi-year public procurement framework agreements generate highly predictable non-cyclical recurring revenues with typical contract durations of 4 to 5 years, with contracted services accounting for 73 percent of total sales in 2025.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Customer lock-in is secured through deep integration with Careium's proprietary i-Care software ecosystem with 60 percent of Swedish user base migrated to i-Care Center by late 2025.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Low customer concentration protects recurring revenues with the largest single client representing under 10 percent of sales.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "The European telecare market is projected to expand at an estimated CAGR of 11-13 percent with next-generation telecare users expanding at 21 percent CAGR while traditional telecare grows at slower 3 percent CAGR.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Tunstall and Legrand hold a 70 percent share of European telecare equipment in the concentrated traditional base.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Alarm receiving centres require at least 5,000 connections to break even establishing high operational thresholds.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Careium's hardware manufacturing is concentrated in Asia accounting for 85 percent of its product climate footprint with very limited opportunities to alter component choices or shift production partners quickly.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Careium designs innovative hardware in close cooperation with long- term Asian contract manufacturers while mitigating disintermediation risks by owning the custom molding tools used in external production.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Interim CEO Peter Heuman successfully stabilized operations over ten-month tenure focusing on integrating historic acquisitions and harmonizing operational processes though integration work created upfront costs temporarily weighing on operating margins during H1 2026.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Careium prioritizes disciplined capital deployment retaining all cash to fund development with no dividend proposed for FY24 to preserve cash for vital technology upgrades while management selectively evaluates complementary M&A with strict focus on measurable synergies.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Industry economics require massive scale as receiving centers with under 5,000 connections run below cash break-even with Careium's scale supporting 40 percent market share in Sweden and Norway.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Operating viability requires at least 5,000 connections to cover fixed personnel costs as human call operators cannot easily be automated out of empathetic triage with higher volumes maximizing fixed alarm center cost absorption.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "Europe's aging population provides multi-decade structural growth tailwind with senior cohorts projected to reach 154 million by 2050 and over 90 percent of seniors preferring remaining in independent domiciliary housing.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Careium's margins sit significantly below MedCap's Assistive Tech segment EBITA margin of flow conversion remained highly resilient reaching SEK 41.2 million in FY2025 supported by recovering operating receivables and optimized inventory control.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Service revenues account for 73 percent of total sales providing defensive revenue profile with long-term public procurement contracts insulating Careium from macro cyclicality spanning average municipal frame agreements between 4 and 5 years.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "The largest identified risk remains delays in UK analogue-to-digital switchover limiting high-margin product sales upgrades with early warning signals manifesting through negative divergence in active quarterly connection counts or rising inventory days.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "Apparent contract stability remains vulnerable to delayed analog-to-digital telecom switches in UK suppressing hardware upgrades.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Careium provides technology-enabled care across Europe, combining stable recurring service revenues with high-volume hardware sales.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-1:2": [
+    {
+     "p": "Service-heavy contracts are driven by public procurement and offer highly predictable, multi-decade cash flows.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Careium's transition to service revenue is driving stable gross margins above 43% despite temporary headwinds from Swedish lease accounting changes.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Cash conversion remains high with free cash flow improving to SEK 41.2 million in 2025 supported by working capital normalization.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Careium occupies a fully integrated position across hardware, proprietary software, and managed alarm receiving centers, capturing defensive recurring service revenue",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Upstream hardware manufacturing remains a lower-margin activity, while downstream software platforms and B2C services command premium margins above 60%",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "Careium's commercial foundation relies on defensive multi-year public contracts which account for 70 to 75 percent of total sales",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "High customer switching costs are driven by deep software integration and the migration of 60 percent of Swedish users to i-Care Center",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Careium competes in a consolidated traditional market dominated by Tunstall, while next- generation and software platforms face intensifying agile competition",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "working capital trends demonstrate stabilizing cash cycles as Careium transitions from cash-intensive financial leases to recurring service contracts",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-8:3": [
+    {
+     "p": "Structural moats remain anchored in high public-sector switching costs, with 60% of Swedish users migrated to the proprietary i-Care platform.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-8:4": [
+    {
+     "p": "Financial output generation shows sub-peer capital returns with 2025 ROIC at 6.40%, requiring heroic integration efforts to close the peer profitability gap.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-10:4": [
+    {
+     "p": "A resilient model dominated by 73% recurring service revenues ensures an excellent defensive fit with market regime preferences",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "New CEO: Tove Christiansson assumed the permanent CEO role on June 1, 2026.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "CFO appointment: David Granath became CFO on August 22, 2024, succeeding Mathias Carlsson.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "CTO friction: Alexander Jubner stepped down as CTO in January 2026 after a brief 14-month tenure.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "Technology replaced Mark Shay of Accendo Capital on January 19, 2026.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "Operational realignment: Oskar Hägglund was recruited from Attendo as Chief Information Officer in 2024.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "Supply chain focus: Ulrik Nilsson transitioned from COO to Chief Supply Chain Officer in 2024.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Structural integration initiatives negatively affected operating margins in Q4 2025 and H1 2026.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Management has accelerated new care platform software to stay closer to customers.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "The UK analogue network shutdown scheduled for January 2027 forces urgent hardware replacement and accelerates near-term procurement cycles.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Imminent switchover deadline",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Careium's multi-year public service agreements assure stable recurring sales, providing a solid sales foundation.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:27": [
+    {
+     "p": "Britain's annual consumer price inflation climbed to 3.1% in August 2026, intensifying operational overhead pressures.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "As Swedish contracts transition to operational leases, Careium expects the share of recurring revenue to increase structurally from 2026 onward.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Shift to recurring",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Comparative historical impact: In Q2 2025, financial lease revenues plummeted to SEK 1.2 million from SEK 16.3 million in Q2 2024.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "This lease accounting shift created a direct negative sales impact of SEK 15.1 million in Sweden during Q2 2025.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Sales compression effect",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "13% in Q4 2025, outperforming flat reported performance metrics.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "While Sweden remains lumpy, France and Germany drove product growth, increasing other market sales by 80.1% in Q1 2024.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Product sales momentum",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Careium's annual gross margin expanded to 43.9% in 2025 from 42.9% in the prior year.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Rising gross margin",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Operating expenses grew by 23% year on year to SEK -93 million in Q4 2025, ahead of historical run-rates.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Net debt decreased to SEK 166.5 million by mid-2026 from SEK 178.3 million in mid-2025.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Leveraged capital structure",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Capitalized development expenditures stood at SEK 145.7 million in mid- 2026 vs SEK 144.2 million in mid-2025.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Capital expenditure discipline: Tangible capex decreased slightly to SEK 23.3 million in H1 2026 vs SEK 26.1 million in H1 2025.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Free cash flow improved to SEK 4.7 million in Q2 2026, up from SEK 1.0 million in Q2 2025.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Swedish lease reclassifications created a direct sales reduction of SEK 15.1 million in Sweden during Q2 2025.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Massive revenue compression",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Adjusted for lease changes, Careium's Q4 2025 revenue grew by 13.1% YoY instead of the flat reported performance.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Understated growth rates",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Strong product sales in Germany and France gained considerable momentum, advancing by over 180% during Q2 2024.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Divergent market trends",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Annual gross margins expanded to 43.9% in 2025 from 42.9% in the prior year.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Operating profit (EBIT) fell to SEK 8.3 million in Q4 2025 from SEK 26.5 million in Q4 2024.",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Establishing large contract operations in Norway squeezed gross margins throughout H1 2026.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Onboarding margin pressure",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Management executed structural initiatives to integrate historic acquisitions like Innocom, depressing margins in Q4 2025.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Integration cost overhang",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Leadership transition costs: Corporate administrative expenses included SEK 4.6 million in one-offs for management changes in Q3 2025.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Depreciations of the i-Care Center platform dragged on operating margins following its launch in 2024.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Software development capitalization",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Distorted cash conversion: High supplier payments led to a working capital outflow of SEK 39.8 million in Q3 2023.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Free cash flow reached SEK 30.4 million in Q4 2025, up from SEK 16.6 million in Q4 2024.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "ABG Sundal Collier reduced its 2026 EPS estimates by 13.4% following the weak Q4 2025 results.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Downward revision trends",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:17": [
+    {
+     "p": "The fair value range was lowered to SEK 20-34 from SEK 23-38 by ABG Sundal Collier.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Outward target reductions",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:18": [
+    {
+     "p": "Welfare tech peers trade at 8.2x to 7.2x EV/EBITA, reflecting higher sales growth but lower earnings CAGR.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Peer comparison metrics",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:19": [
+    {
+     "p": "Persistent operational integration delays could extend margin pressure indefinitely, eroding benefits from the analogue-to-digital switchover and leaving Careium with structurally depressed EBIT.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Net sales reached SEK 251.3 million, representing a 24.3% reported increase over the prior year period.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Surpassing sales expectations",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Adjusted for currency, Q2 2026 organic growth reached 25.6% as demand accelerated in all markets.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Accelerating organic growth",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Operating profit rose 51.3% to SEK 15.1 million, representing an EBIT margin of 6.0%.",
+     "c": "green",
+     "s": ""
+    },
+    {
+     "p": "Exceptional EBIT outperformance",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Headline gross margin fell to 42.5% as onboarding costs temporarily weighed on profitability.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Margins slightly compressed",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Free cash flow improved to SEK 4.7 million, showing substantial progress from SEK 1.0 million previously.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "First half 2026 net sales rose 15.0% to SEK 470.9 million, establishing stable momentum for the full year.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Cash flow from operating activities reached SEK 26.2 million, supported by stronger underlying business earnings.",
+     "c": "green",
+     "s": "i"
+    },
+    {
+     "p": "Growing operating cash",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Group EBITDA increased 30.6% to SEK 34.4 million, maintaining consistent operational cost discipline during expansion.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Service sales in the Nordics grew 17.2% to SEK 95.6 million, driven by large contract wins.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Nordic gross margin compressed to 39.0% due to initial costs of Norwegian contracts.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Onboarding margin headwinds",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "UK and Ireland sales grew 33.4% to SEK 95.9 million, supported by active customer onboardings.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Escalating UK revenues",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "UK service growth included a SEK 5.5 million installation project connected to the digital switchover.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Low margin dilution",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "UK gross margin fell to 36.9% as installation services carried lower initial profitability.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:14": [
+    {
+     "p": "Surging Dutch products: Netherlands product sales rose to SEK 5.8 million, representing strong commercial momentum in Q2.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-6:15": [
+    {
+     "p": "Connections to alarm receiving centers grew 6.1% to 343,600, strengthening the recurring revenue base.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Increasing active users",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "Total product sales increased 33.5% to SEK 72.4 million, driven by digital upgrade hardware demand.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:22": [
+    {
+     "p": "Broker ABG Sundal Collier raised its 2026-2028 EBIT estimates by 3-4% following the strong quarterly print.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:25": [
+    {
+     "p": "Total net debt decreased to SEK 166.5 million, representing a comfortable leverage profile post-results.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Careium delivers outstanding organic growth of 25.6% in Q2 2026, outperforming its welfare tech peers.",
+     "c": "green",
+     "s": "iu"
+    },
+    {
+     "p": "Top-quartile momentum",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Careium's product sales grew by 33.5% to SEK 72.4 million in Q2 2026, outstripping peer averages.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Nordic services grew by 17.2% to SEK 95.6 million in Q2 2026, driven by Norwegian contract expansions.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Nordic gross margin declined to 39.0% due to upfront costs from onboarding massive Norwegian contracts.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Relative margin compression",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Netherlands service operations achieved an impressive gross margin of 61.0% , beating public welfare peers.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Long-term service margins remain protected by highly stable recurring public contracts spanning four to five years.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Service efficiency gains",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "FCF conversion strength: Careium generated free cash flow of 4.7 million in Q2 2026, up from 1.0 million.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "10 Jul Careium – Q2 2026 interim_report Careium Q2 2026 key financial metrics and interim performance summary Negative peer conversion: Peer Doro reported negative operating cash flow of 9.8 million due to elevated working capital tied in inventory.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "ABG Sundal Collier raised 2026-2028 EBIT estimates by 3% to 4% after the strong Q2 report.",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "Positive revision trend",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Broker analysts lifted EPS estimates by 5% to 11% following reduced interest costs and loan settlements.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Net debt declined to SEK 166.5 million in mid-2026, improving relative solvency versus leveraged peers.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "Careium trades at 11.5x EV/EBITA, representing a discount to peer averages of 12.0x.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Comparative valuation discounts",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:19": [
+    {
+     "p": "Careium protects its leading 40% market share in Sweden and Norway through long-term municipal relationships.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:20": [
+    {
+     "p": "Careium holds a solid 14% market share in the UK, outperforming most fragmented European competitors.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "UK market share",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:23": [
+    {
+     "p": "SaaS alarm platforms and behavior-monitoring software mitigate long- term market share erosion risks.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Technology-led differentiation",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Beer trimmed her near-term profit expectations following weak late 2025 results before upgrading after Q2 2026.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Kalanoski lowered his fair value range to SEK 20-34 from SEK 23-38 amid persistent market delays.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Analysts raised their 2026-2028 sales by 3% to 4% on stronger underlying organic momentum.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Lower-than-expected interest expenses prompted an EPS upgrade of 11% for the 2026 forecast year.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "EPS projection boost",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "Long-term revenue targets: The revised consensus model targets SEK 1,091 million in revenue by the 2028 fiscal period.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Prior revision cycles cut 2026 EBIT by a massive 14.7% following high operating expense inflation.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Historical estimate cuts",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "Despite regional margin fluctuations, analysts reiterated the SEK 20-34 range supporting stable mid-term valuation.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Fair value consistency",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:16": [
+    {
+     "p": "Bulls argue the i-Care Center SaaS platform will unlock scalable recurring revenues, expanding EBITDA margins to 17.9%.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:18": [
+    {
+     "p": "Bears emphasize that low-margin installation service projects dilute overall UK and group gross profitability.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "The UK digital network switchover presents the highest revenue growth potential over the next 18 months.",
+     "c": "green",
+     "s": "biu"
+    },
+    {
+     "p": "Dominant driver",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Transition deadline: UK telecare networks must transition fully to digital solutions by January 2027.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "- Earnings Calls Massive market pool: Over 60% of the UK telecare installed base remains on analog equipment.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "UK product sales rose 32.6% to SEK 41.6 million in Q2 2026.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "The SEK 5.5 million UK installation exerted temporary gross margin pressure in Q2 2026.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Technical integration milestone: Careium completed the core technical integration phase for Norwegian contracts in Q2 2026.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Nordic service revenues grew 17.2% to SEK 95.6 million in Q2 2026.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Nordic regional margins fell to 39.0% in Q2 2026 from 40.7% in Q2 2025.",
+     "c": "red",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Operational margins are expected to normalize in H2 2026 as onboarding friction declines.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Nordic product trend: Product sales in Norway surged by 50.1% during previous transitions.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Nordic public contracts typically span four to five years, securing recurring cash flow.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "- Earnings Calls Contracted revenue durability",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "Careium successfully migrated approximately 60% of Swedish users to i-Care Center by early 2025.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:28": [
+    {
+     "p": "The contract opens new recurring software streams commencing implementation in 2025.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:31": [
+    {
+     "p": "Other market sales skyrocketed by over 180% during previous quarters.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Phenomenal historical growth",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:41": [
+    {
+     "p": "Assisted living represents up to 30% of total European revenue potential.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Assisted living opportunities",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:42": [
+    {
+     "p": "Service gross margins reached an impressive 59.3% in Q2 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:43": [
+    {
+     "p": "Netherlands sales grew 31.6% to SEK 27.9 million on strong product momentum.",
+     "c": "green",
+     "s": "i"
+    },
+    {
+     "p": "Dutch sales growth",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:47": [
+    {
+     "p": "Group opex expanded by 18% in Q2 2026 on sales marketing and R&D costs.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "High opex growth",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:50": [
+    {
+     "p": "Adjusted EBIT margins reached 7.4% in early 2026 forecasts, vs 6.3% in FY25.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Scalability proof point",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:51": [
+    {
+     "p": "Consensuses models predict EBITDA margins will reach 17.9% by 2028.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "Long-term margin target",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Careium previously guided for margin pressure in H1 2026, delivering stronger-than-expected EBIT margins of 6.0% in Q2.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Management reiterated that H1 2026 margins would face temporary compression, which proved highly accurate during Q1.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "The anticipated H2 2026 margin normalisation remains credible as large contract implementation costs begin to decline.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Reducing Swedish financial lease impacts improves reporting visibility, allowing clear underlying growth tracking from early 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Adjusted lease reporting",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "EBIT margin increases group EPS by approximately 7.77% on baseline 2026 forecasts.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "A 1 percentage point increase in revenue yields a 6.80% positive expansion in adjusted EPS metrics.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Top- line leverage",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Expanding active connections by 2 percentage points elevates adjusted EPS by 9.71% on scalable opex.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Lower-than-expected interest rates provide a 10.50% upgrade to forecasted fiscal 2026 EPS.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Large Norwegian public contracts create initial onboarding cost pressure, affecting regional profit margins temporarily.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Nordic margin pressure",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Delaying internal platform migrations maintains high external license costs, delaying structural margin expansion goals.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Analyst Alice Beer raised 2026–2028 EBIT estimates by 3% to 4% post-Q2 results.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "Consistent valuation targets: Sponsors maintain a fair value range of SEK 20–34, reflecting robust mid-term operational progress.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:18": [
+    {
+     "p": "The 2026 base case projects EPS of SEK 2.06, expanding to SEK 2.60 in 2027.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Base case scenario",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:19": [
+    {
+     "p": "A structural bull case projects 2028 EPS of SEK 3.03 on high-margin service scalability.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:20": [
+    {
+     "p": "A persistent bear case implies EPS of SEK 1.46, reverting to historical margin pressure.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Bear case scenario",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:22": [
+    {
+     "p": "Previous analyst models cut 2026 EBIT by a massive 14.7% following weak late 2025 profitability.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:23": [
+    {
+     "p": "Expected 2026 EBITDA margins of 15.4% appear highly achievable under a stable recurring model.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:24": [
+    {
+     "p": "Active connections must sustain 6% annual growth to validate market share defense.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Connection growth metric",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:25": [
+    {
+     "p": "Stabilising group gross margins above 43% represents a critical milestone for structural profitability goals.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Gross margin tracking",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:27": [
+    {
+     "p": "If operating expenses expand beyond 15% year on year, the expected EBIT recovery breaks.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:30": [
+    {
+     "p": "Decreasing Norwegian implementation costs will restore Nordic gross margins toward historical 40% levels.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Norway contract execution",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Careium delivered a 9.6% EBIT margin, meeting its guided range high-end of 10%.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "FY24 margin target",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Operating profit fell to SEK 54 million, missing the guided floor target of SEK 84 million.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Management accurately anticipated H1 margin compression from Norway, delivering a resilient EBIT margin of 6%.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "H126 margin defense",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "Internal integration friction: Ongoing efforts to integrate historic acquisitions like Innocom temporarily depressed operational profitability in 2025.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:7": [
+    {
+     "p": "Restructuring cost overheads: Leadership transitions inflated corporate administrative expenses, requiring SEK 4.6 million in one-offs.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Swedish financial lease accounting changes drive structural shift toward recurring service revenues from 2026 onward.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "UK analogue-to-digital network switchover forces urgent hardware replacement by January 2027, accelerating near-term product sales.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "UK digital switchover presents highest revenue growth potential, driving Q2 2026 product sales up 33.5% YoY.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Driver 1",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Norwegian municipal contract normalization will restore Nordic gross margins above 40% as onboarding costs decline.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "i-Care Center SaaS migration unlocks SEK 10 million annual license savings by eliminating external software dependencies.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Driver 3",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Q2 2026 net sales reached SEK 251.3 million, representing 24.3% reported growth and 25.6% organic expansion.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Operating profit surged 51.3% to SEK 15.1 million despite temporary gross margin compression to 42.5%.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Free cash flow improved to SEK 4.7 million from SEK 1.0 million in the prior year period.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "Capital optimization: Settled SEK 64 million hybrid loan with SEK 29 million write-off, removing dividend payment restrictions.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "FY24 EBIT margin met high-end target of 10% while FY25 missed floor by 35.7% due to integration costs.",
+     "c": "red",
+     "s": "u"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Management credibly anticipates margin normalization as Norwegian contract friction declines post-technical integration completion.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "Active connections require sustained 6% annual growth and group gross margins stabilizing above 43% for credibility.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Tracking metrics",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "ABG Sundal Collier upgraded 2026-2028 EBIT estimates by 3-4% following strong Q2 2026 results.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Bulls emphasize scalable SaaS platform margins while bears highlight low-margin UK installation services and municipal budget cuts.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Narrative tension",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:22": [
+    {
+     "p": "Careium delivers outstanding 25.6% organic growth versus flat-to-negative peer performance and 4% sector median.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "FUNDAMENTAL PEER POSITION Top-quartile momentum",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:23": [
+    {
+     "p": "Nordic gross margin declined to 39.0% due to Norwegian onboarding costs versus peer leader Tunstall's superior profitability.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "exec:24": [
+    {
+     "p": "Careium holds leading 40% Nordic market share and 14% UK share through long- term municipal relationships.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Market share defense",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:25": [
+    {
+     "p": "Trades at 11.5x EV/EBITA versus peer average 12.0x despite superior revenue growth trajectory.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Revenue streams are shifting structurally toward high-margin recurring services as Swedish financial lease accounting impacts diminish",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Careium delivered a strong top-line beat and improved operating profitability in Q2 2026",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "Solid organic growth was complemented by rising operating cash flows despite temporary gross margin pressures",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Consensus expectations have inflected upward post-Q2 2026, reversing consecutive downward estimate revision cycles.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "earnings remain highly sensitive to Nordic gross margins and UK digital migration velocities Net read: small improvements in EBIT margins provide massive operational leverage to bottom-line EPS figures",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-10:3": [
+    {
+     "p": "baseline EPS projections rebound strongly through 2028 under a scalable software-led SaaS model",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ]
+  }
+ }
+}

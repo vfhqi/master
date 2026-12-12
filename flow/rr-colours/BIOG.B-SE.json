@@ -1,0 +1,3565 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-12T08:24:48Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Pediatric segment sales reached SEK 897.17 mm during the first nine months of 2026, representing 74% of total group revenues.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Rapid adult health expansion",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Targeted adult health product lines reduce historical concentration on infant drops.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Diverse therapeutic formats",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "While skincare remains a very small portion of total sales, consumer interest in microbiome-based dermatological products is rising.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Highly concentrated research coverage",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Institutional investor research remains limited, which potentially understates the company's strategic evolution toward direct sales.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Regional sales during the first nine months of 2026 reached SEK 520.46 mm in the Americas and SEK 429.63 mm in EMEA.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "North American growth is driven by a successful dual-marketing model combining direct-to-consumer advertising with professional medical detailing.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Large B2B stocking orders occasionally shift between quarters, as seen when customers requested SEK 35 mm of orders be pulled forward.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Sales momentum accelerated after temporary transitions in France and Germany successfully shifted from partners to direct subsidiaries.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Sales through direct operations grew to represent 50% of total group revenues in early 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "Initial channel changes temporarily depressed sales during distributor destocking but position the company for stronger long-term margins.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "Strategic marketing campaigns on Amazon have propelled the oral health line rapidly forward in both countries.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "Vital partner distributor network",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Collaboration with global partners like Abbott remains essential for maintaining broad international reach.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:12": [
+    {
+     "p": "Leadership has prioritised high-ROI consumer marketing and digital capabilities to accelerate brand awareness and global sales.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "Improving operating leverage",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Future operating leverage should improve as revenue growth outpaces slower operating cost expansion.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:14": [
+    {
+     "p": "The company achieved an operating margin of 33% during the third quarter of 2026, demonstrating progress toward this financial target.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:15": [
+    {
+     "p": "Other side of the story: BioGaia's direct distribution strategy introduces substantial execution risks and increases the structural cost base.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Top-line sales expanded from SEK 768 mm in 2019 to SEK 1.53 bn in 2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "This conservative approach protects the company's financial profile from integration risks.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Rapid Americas acceleration: BioGaia has achieved impressive growth in the Americas, which reached SEK 520.46 mm in sales during the first nine months of 2026.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Volatile distributor timing: BioGaia experiences quarterly variations in distributor orders due to phasing and stocking effects.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Outstanding gross margins: BioGaia maintains exceptional gross margins that consistently exceed 70% of sales.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Declining EBITDA margins: BioGaia has seen its EBITDA margin contract from 33.6% in 2019 to 28.4% in 2025.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Volatile operating margins: BioGaia reported an operating margin of 26.8% in 2025 compared to 34.2% in 2023.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Improving operating leverage",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Operating expenses rose by 29% in 2025 when normalized for one-off impairment charges.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Cash Superior capital returns: BioGaia delivers exceptionally high adjusted return on equity which reached 21.9% in 2025.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Outstanding cash conversion: BioGaia exhibits strong cash generation with cash flow from operating activities of SEK 306.57 mm in 2025.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Low capital expenditure: BioGaia maintains very low capital expenditure requirements because it relies on specialized production partners.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Net working capital as a percentage of sales rose to 13.0% in 2025 from 11.1% in 2024.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Leases Extremely strong balance: BioGaia maintains an exceptionally clean, debt-free balance sheet with no external bank debt.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "These tiny obligations represent a negligible burden on company cash flows.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Significant currency risks: BioGaia experiences notable translation and transaction exposure because most sales are denominated in EUR and USD.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Prudent investment policies safeguard the company's large cash balances.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "This payout represents a decrease from the SEK 698.02 mm paid during 2025.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "High extraordinary payouts",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "The board intends to pay extra dividends of 50% to 100% of profit after tax in the coming years.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "The company had previously raised SEK 1.10 bn in a directed share issue to fund larger transactions.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "This discipline helps avoid high-risk overspending on acquisitions that destroy value.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Buybacks could represent an effective use of cash when the valuation is low.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "However, no active buyback programs have been initiated yet.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "MetaboGen impairment loss: BioGaia experienced a major impairment loss of SEK 51.20 mm in 2024 related to its MetaboGen acquisition.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "This write-down was caused by a clinical study failing to meet its primary endpoints.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "Other side of the story: Elevated selling expenses and marketing investments represent a major headwind to short-term earnings.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Selling expenses increased by 21% in 2025 due to expensive direct market subsidiary expansions.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "Other side of the story: Quarterly distributor destocking and ordering patterns can significantly distort cash flows.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "The global market size is projected to expand from USD 93.13 bn in 2025 to USD 138.63 bn by 2030, representing a compound annual growth rate of 8.28%.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Broadening applications: The global probiotics market is shifting from generic formulations to clinically validated, application- specific strains.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "North America and Europe follow with 25% and 22% respectively of the global probiotic dietary supplements market.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Changing habits: Probiotic consumer demand is experiencing a major transition away from traditional supplement formats.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "North American probiotic supplements declined by approximately 10% in the third quarter of 2026 as consumers experienced weaker purchasing power.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Novonesis dominates the industrial enzyme and cultures market with a market share exceeding 50%.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Active consolidation",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Biome Australia expanded its total national probiotic market share from 12% to 13.8% in late 2026.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Strategic execution",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Top-line delivery remains robust but e-commerce regulatory challenges in China continue to depress the regional outlook.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Margin Dynamics Weakening elasticity: Probiotic ingredient manufacturers face clear limits on pricing power when seeking to pass raw material inflation to customers.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Differentiated value",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "DSM-Firmenich commands a strong position with EUR 660 mm of dairy-related taste and texture sales.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Soft demand: Human health business units are experiencing severe headwinds due to the contraction of the North American probiotic dietary supplement market.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Profitable localized production",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Localized supply structures are expected to improve cost of goods sold and reduce working capital requirements.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Broad diversification across products and geographies protects these high margins from single-market shocks.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Structural ceilings",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Novonesis expects its full-year adjusted EBITDA margin to reach the higher end of the.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "representing a 1% year-on-year improvement.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Other side of the story: Novonesis and other probiotic giants face structural volume declines if the North American supplement market experiences prolonged weakness.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "The North American dietary supplement segment contracted by double digits in late 2026 due to changing consumer format preferences.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Other side of the story: Ingredient suppliers face periodic margin compression when sudden spikes in raw material and utility inflation cannot be passed on immediately.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Operating primarily at the brand and formulation level allows BioGaia to capture premium consumer wellness margins without heavy industrial assets.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "BioGaia operates as a highly specialized player focusing on clinical research, strain development, and brand ownership.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Maintaining a dual-sourced fermentation network ensures BioGaia secures highly resilient upstream product supply for its global markets.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Local production management ensures BioGaia maintains strict control over product safety and delivery reliability.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Pioneering anaerobic clinical production helps BioGaia secure a distinct competitive lead in microbiome therapeutics.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "BioGaia utilizes the MetaboGen plant to ferment extremely oxygen-sensitive strains required for next-generation products.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Strong purchaser leverage: Upstream suppliers exert limited bargaining power over BioGaia because the company controls the proprietary bacterial strains.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Decisive channel control: Downstream distributor partners possess moderate bargaining power, which is heavily constrained by BioGaia's brand strength.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Highly influential recommenders: Healthcare professionals and retail pharmacies hold significant power over the final consumer purchasing decision.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Direct distribution through owned subsidiaries has accelerated to represent 50% of total group sales in early 2026.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Profitable distributor replacement: Bypassing historical distribution middlemen allows BioGaia to capture additional margin from the value chain.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Strong online momentum",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Online sales represented 40% of total group revenues in 2025, driven by strong Amazon performances.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Walmart successfully listed BioGaia Protectis drops in 2025 and expanded listings into more stores in 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Early compliance approvals will grant pioneer companies significant pricing power in highly regulated markets.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Impending patent expirations: Upcoming patent expirations represent a notable structural risk to BioGaia's premium value-chain position.",
+     "c": "red",
+     "s": "biu"
+    },
+    {
+     "p": "Patent protection for the primary probiotic strain DSM17938 expires in 2026 in the United States and 2027 in Europe.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Competitors could launch generic equivalents once the patent protection expires, potentially triggering price competition.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Other side of the story: Transitioning to a direct distribution model increases structural costs and elevates near-term sales volatility.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Other side of the story: Softening consumer demand and shifts in format preferences threaten premium dietary supplement brands.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Probiotic supplements face volume declines if consumers increasingly shift consumption toward dairy applications.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "No single client accounted for more than ten percent of sales during 2025, which limits immediate credit and counterparty risks.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Concentrated geographic markets: BioGaia faces geographical concentration with its five largest national markets comprising approximately 41% of total revenue in 2025.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Significant pediatric dominance: BioGaia relies heavily on pediatric consumers, with infant gut health drops generating 75% or SEK 1,154.0 mm of total revenue in 2025.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Accelerating adult growth: BioGaia is successfully expanding its consumer footprint as adult health product sales increased by 16% during 2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Failing to meet these contractual quotas gives the company the right to terminate underperforming partnerships to preserve local market shares.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Consistent distributor terms",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Products sold under the company's own brand accounted for 95% of total sales in 2025 compared with 92% in 2024.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Taking direct control of retail channels supports more stable long term sales growth and higher operational margin potential.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "After stopping shipments and initiating arbitration, the company won the legal proceedings in early July 2024.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Transitioning to a large pharmaceutical partner with a professional sales force is expected to drive long term volume growth despite initial transitional delays.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Disrupted US partnership: BioGaia experienced a major transition in North America when Nestlé's Gerber discontinued selling their co-branded probiotic products in 2023.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Renewed European agreements",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Maintaining relationships with trusted regional specialists helps reach local healthcare professionals in markets where owned subsidiaries are impractical.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Pricing Steep switching barriers: BioGaia builds high customer switching costs because its products are grounded in 290 clinical studies of specific bacterial strains.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Asymmetric price elasticity: BioGaia benefits from very low consumer price elasticity in its pediatric segment because parents prioritize infant health drops over cost.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Successful price pass-through: BioGaia successfully implemented mid-teens price increases in 2023 to offset rising packaging and oil costs.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Other side of the story: BioGaia faces a severe risk of losing pricing power as patents for its key probiotic strain expire.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "The US patent for strain DSM17938 expired in 2026, and the European patent is set to expire in 2027.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Supplier Concentration High concentration: BioGaia relies on a relatively small group of key suppliers for critical bacterial cultures and formulation ingredients.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Vulnerable packaging",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Quality Standards Strict compliance",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Signing rates reached exactly 100% in 2025 for all contract manufacturers, culture suppliers, and analytical services, matching the 100% achieved in 2024.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Direct markets are growing at strong double-digit rates compared to partner markets.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Products reach consumers in more than 100 countries through this global network.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "The direct share has expanded steadily from 40% in 2025, 30% in 2024, and 25% in 2023.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "This industrial giant commands over 50% market share in enzymes and cultures globally, establishing a scale that dwarfs specialized probiotic consumer brands.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Broad technology",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Combining active cultures with flavor modulation technologies allows large chemical and taste players to capture above-average shares of functional food profits.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Diverse geographic footprints protect multinational clinical brands from localized pharmacy channel downturns or regional regulatory shifts.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Rigorous validation: BioGaia establishes a highly defensible scientific moat by grounding its probiotic formulations in approximately 290 completed clinical studies.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "expansion: Biome Australia has aggressively won market share in the Australian community pharmacy segment, accounting for up to 70% of total category growth.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Capturing localized pharmacy shelf space relies heavily on active healthcare practitioner training and promotional support.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Heavy reinvestment: Novonesis leads the biosolutions industry by reinvesting approximately 10% of its annual sales back into research and innovation.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Conversely, BioGaia implemented mid-teens price hikes in fiscal 2023 to pass on rising primary packaging and oil expenses.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Superior margins: Novonesis projects its full-year adjusted EBITDA margin to reach the upper end of its 37% to 38% guidance range in late 2026.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Rapid capacity: Novonesis expanded its West Allis fermentation plant in September 2026, boosting North American dairy culture production capacity by 66%.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Onshore optimization",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Meanwhile, BioGaia announced the launch of Colus containing its proprietary L. reuteri BG-R59 strain, backed by two independent double-blind clinical trials.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "This dual-strain probiotic formulation demonstrated significant reductions in infant colic distress within seven days compared to placebo.",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "Launching advanced multi-strain formulations helps cushion the pediatric segment against upcoming single-strain patent expirations.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Downstream integration",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Upstream players moving downstream poses a credible long-term threat to specialized probiotic brand equity.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "Proprietary development",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Pharmaceutical customers developing proprietary strains could reduce their longterm reliance on external branded suppliers.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "Other side of the story: Upcoming patent expirations for BioGaia's core Limosilactobacillus reuteri strain DSM17938 present a notable near-term competitive threat.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "Cheaper generic competition could trigger severe price erosion and permanently impair premium brand profitability.",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Other side of the story: Specialized clinical probiotic brands face severe volume declines as consumers increasingly shift from dietary supplements to dairy-based functional formats.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Emerging market manufacturers are optimizing supply chains to offer cost-effective products at lower prices to satisfy price-sensitive buyers.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "This expert adoption confirms that BioGaia's scientific backing creates steep customer switching barriers over the medium term.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Weak consumer demand: Industry reports signal a shift in consumer habits as probiotics are increasingly consumed through dairy applications rather than dietary supplements.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Excellent supplier compliance",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Supplier code of conduct signing rates reached exactly 100% in both 2024 and 2025, representing absolute partner alignment.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Dynamics Volatile partner signals: BioGaia experiences quarterly variations in distributor orders due to inventory phasing and stocking effects.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "In addition, CVS Pharmacies secured a new distribution agreement for the Prodentis oral health range, which continues to place repeat orders.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "management's strategy of expanding its direct retail presence globally.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Sales through direct operations grew to represent 50% of group revenues in early 2026, up from 30% in 2024.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Expanding pharmaceutical alliances: BioGaia signed a new long-term exclusive agreement with Recordati for Spain and Portugal in August 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "This pricing discipline matches BioGaia's strategy of maintaining premium retail prices rather than entering price wars.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Challenger brand Biome Australia maintains a strict nodiscount policy across pharmacy listings to protect brand equity.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "This aggressive expansion signals that commodity ingredient manufacturers will intensify volume competition over the next years.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Novonesis completed a major expansion of its West Allis fermentation plant to boost lactobacillus culture capacity.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Heavy research reinvestment",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "These launches intensify competitive pressure on BioGaia's core pediatric drops and adult lozenges.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "working capital: BioGaia experienced cash flow pressure in the third quarter of 2026 due to negative changes in working capital.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "This stable performance contrasts with BioGaia's higher working capital volatility, which is driven by distributor order phasing.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "Shifting regional power: The balance of power is most likely to shift against BioGaia over the next 18 months in its adult health segment.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:16": [
+    {
+     "p": "Other side of the story: Upcoming patent expirations for BioGaia's core probiotic strain DSM17938 could severely erode its long-term bargaining power and premium pricing.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "The US patent expired in 2026 and the European patent expires in 2027, allowing competitors to launch cheaper generic equivalents.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Consequently, these expirations represent a critical risk to BioGaia's future operating margins.",
+     "c": "red",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Successful strategic transition: BioGaia has prioritized direct sales channel switches under President and Chief Executive Officer Theresa Agnew to capture higher average margins.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Establishing owned operations across twelve countries has increased direct distribution sales to fifty percent of total revenues in early 2026.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Orderly leadership transition",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "The smooth leadership transition preserved corporate culture while accelerating online sales execution.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "High research reinvestment: BioGaia consistently reinvests approximately ten percent of annual sales back into research and development.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Secure cash reserves: BioGaia is well-funded with cash and cash equivalents of SEK 518.31 mm to support direct channel transitions.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Direct sales on platforms like Amazon capture twice the retail value of distributor sales.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Resilient consumer demand: BioGaia experiences non-discretionary purchasing patterns because parents prioritize clinically backed drops for colicky infants.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Impending patent expiration: BioGaia faces structural challenges as core patents for probiotic strain DSM17938 expire.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Deep scientific validation: BioGaia builds a superior scientific moat by grounding its probiotic formulations in over 290 clinical studies.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Extensive patent protection: BioGaia held more than 500 granted patents across multiple bacterial strains and territories at the end of 2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Decisive pricing power: BioGaia successfully executed significant price increases to pass on packaging and inflation costs without losing volume.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Global brand loyalty: BioGaia products are highly trusted, with own-brand sales representing ninety-five percent of total revenues in 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Superior margin profile: BioGaia maintains exceptional gross margins exceeding seventy percent, driven by high-value direct retail channels.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "High asset efficiency: BioGaia operates a highly profitable capital-light business model by outsourcing raw fermentation and freeze-drying.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Cumulative clinical research continuously expands the scientific database, which widens the competitive lead without incremental marketing.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Expanding digital networks: BioGaia leverages direct e-commerce channels to build self-reinforcing consumer awareness loops.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Spending is set to normalize in 2026, supporting a clear operating margin uplift.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Replicating successful pediatric marketing strategies in adult segments should drive positive operating leverage.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "execution risks: The single largest risk to the quality of the business lies in Part A management execution of direct transitions.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Terminating distributor agreements raises commercial costs and introduces prolonged periods of regional destocking.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Critical leading indicators: Quarterly distributor stocking patterns and inventory levels represent the key early warning signs of deterioration.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Other side of the story: Core strain patent expirations in the US and Europe could trigger cheaper generic competition.",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Exit High barriers: BioGaia establishes a highly defensible position in the clinical probiotic market through substantial investments in clinical validation.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Formidable patents: BioGaia protects its proprietary bacterial strains with a vast global portfolio of intellectual property.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Strict registration: Deutsche Bank Research analyst reports that probiotics command superior margins because of high barriers to entry.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Profound complexity: Human microbiome clinical trials face high failure rates due to individual variation and manufacturing difficulties.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Rapid biotech advancements could disrupt traditional supplement models as clinically validated living medicines gain medical community acceptance.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Advanced genetic tools could disrupt the clinical probiotic market by creating highly optimized synthetic strains with superior efficacy.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Shifting consumer demand toward personalized nutrition represents a long-term risk for one-sizefits-all clinical probiotic drops and tablets.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Dietary alternatives: Goldman Sachs analyst reports that alternative food sources of probiotics present a high threat of substitution.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Launching skincare products in the United States and China helps diversify BioGaia's long-term revenues beyond pediatric drops.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Advancing dental: BioGaia is successfully growing its presence in the advanced oral health market with Prodentis.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Targeted gut: BioGaia expanded its adult digestive health portfolio by launching Colus to promote colon health.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Evolving policy changes should benefit clinical probiotic players that possess robust scientific validation dossiers for their strains.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Sustainability Fit Strong alignment: DNB Carnegie analyst reports that BioGaia aligns well with the social dimension of ESG investing.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Industry surveys show that approximately 90% of GLP-1 users incorporate dietary supplements, vitamins, and probiotics into their daily routines.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Exactly 100% of critical manufacturing partners maintained third-party quality certifications during 2025.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Other side of the story: High-barrier clinical probiotics face severe revenue erosion as key intellectual property protections expire.",
+     "c": "red",
+     "s": "biu"
+    },
+    {
+     "p": "The United States patent for BioGaia's core strain DSM17938 expired in 2026, and the European patent expires in 2027.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "Pediatric drops generated 74% of group revenues in the first nine months of 2026",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Direct operations reached 50% of group revenues in early 2026, up from 25% in 2023",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Only one active broker, DNB Carnegie, covers BioGaia regularly",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Sales expanded from SEK 768 mm in 2019 to SEK 1.53 bn in 2025",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Gross margins have consistently exceeded 70% of sales",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "EBITDA margin contracted from 33.6% in 2019 to 28.4% in 2025",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Operating margin fell to 26.8% in 2025 from 34.2% in 2023",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Adjusted return on equity reached 21.9% in 2025",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "A debt-free balance sheet held SEK 801.31.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "BioGaia generates robust revenue primarily through its clinical pediatric gut health drops",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "quarterly distributor order phasing introduces short-term revenue volatility",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-1:2": [
+    {
+     "p": "Establishing direct distribution in key mature markets accelerates growth and enhances brand control",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-1:3": [
+    {
+     "p": "BioGaia pursues direct market expansion and adult health innovations to drive long-term profitable growth",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "CEO Theresa Agnew",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "exceptional long-term financial quality with high margins",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "strong long-term organic growth",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "heavy direct marketing investments have temporarily compressed operational margins",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "Superior returns on capital and excellent cash conversion",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "A debt-free balance sheet with large cash balances",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "generous combination of ordinary and extraordinary dividend distributions",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-2:6": [
+    {
+     "p": "Earnings quality is generally high",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "sharp structural divergence between resilient food applications and soft supplement channels",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "highly consolidated at the ingredient level",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "specialized brands capture rapid growth in local pharmacy channels",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Price increases above historical thresholds compress consumer volumes",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "High research barriers protect exceptional gross margins for clinical strains",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "keeping an above-average share of value chain profits that is rising through direct sales",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Bargaining power favors established brand owners over commodity raw material suppliers",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "captures greater margin but increases commercial execution risks",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "Upcoming key patent expirations and retail consolidation will test the durability of brand premium profits",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "next three to five years",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "low direct customer concentration",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "Exclusive multi-year distribution contracts",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "enforcing minimum sales quotas",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "creates temporary sales volatility",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "High clinical validation barriers limit customer switching",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "high supplier concentration for critical cultures and ingredients",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "100 percent of contract manufacturers being third-party certified",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "twelve countries, representing fifty percent of total sales in early 2026",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "sec-6:3": [
+    {
+     "p": "capture twice the value of distributor sales",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "transitions trigger short-term destocking risks",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "massive biosolutions ingredient giants",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "proprietary strain-specific formulations",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Highly disciplined pricing models and clinical validation support specialized probiotic brands",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "proprietary clinical pipeline developments",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-7:3": [
+    {
+     "p": "Rising downstream integration from ingredient suppliers and pharmaceutical customers threatens",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "shifting consumer format preferences and distributor phasing create visible margin risks",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "inventory phasing and contract transitions introduce quarterly sales volatility",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "margin compression in human health supplement categories",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-8:3": [
+    {
+     "p": "rising short-term cash cycle pressure for BioGaia",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "balance of power shifts toward consolidated retail pharmacy buyers",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "clear strategy of direct market expansion and therapeutic diversification",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "high R&D reinvestment rates underpin BioGaia's clinical pipeline and brand equity",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "strong returns on capital",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "Robust pediatric demand protects BioGaia from economic recessions",
+     "c": "green",
+     "s": "biu"
+    },
+    {
+     "p": "upcoming core patent expirations test its clinical product lifecycle",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "Unrivalled clinical documentation and a vast patent portfolio establish steep switching barriers",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "Strong brand equity enables BioGaia to implement premium retail pricing",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "sec-9:6": [
+    {
+     "p": "superior operating margins and capital efficiency",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-9:7": [
+    {
+     "p": "structurally amplify BioGaia's market lead over time",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-9:8": [
+    {
+     "p": "significant scope for operational margin expansion",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-9:9": [
+    {
+     "p": "Transitioning sales channels introduces commercial execution risks",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "protect established probiotic developers from new market entrants",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "long-term technological and commercial disruption risks to traditional supplements",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "captures substantial long-term growth by expanding into adjacent dermatological, oral, and colon health segments",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-10:3": [
+    {
+     "p": "patent expirations present a serious risk to its premium model",
+     "c": "orange",
+     "s": "bu"
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-2:0": [
+    {
+     "p": "Successful evolution: BioGaia is systematically shifting from a historical business-to-business model toward a comprehensive business-to-business-to-consumer commercial structure.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Profitable channel-shift: BioGaia has increased its share of direct-to-consumer sales to capture twice the margin of traditional distributor channels.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Direct distribution now accounts for forty to fifty percent of sales across twelve major global markets.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Management plans to normalise spending in future periods to support clear operating profit recovery.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Direct-market operations in France delivered record sales in late 2025 following the initial transition period.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Operating directly in Australia has allowed BioGaia Protectis to achieve the number one position in that specific national market.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Temporary disruption: BioGaia suffered short-term regional sales declines in Europe during prior quarters due to distributor transitions in Italy and Turkey.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Progressive expansion",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Management expects to enter the baby skincare market with these dermatological launches to capture adjacent consumer demographics.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Over two hundred and ninety clinical studies involving more than twenty-five thousand individuals validate the efficacy of BioGaia products.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Strategic protection: BioGaia's key probiotic strain patent for DSM17938 is scheduled to expire during 2026 in the United States and 2027 in Europe.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Guidance High ambition: BioGaia consistently targets an operating margin of at least thirty-four percent alongside continued double-digit sales growth.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "The executive leader added that based on revenue, controlling our costs, we will see margin expansion in 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Strategic investment",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Firm commitment",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Expanding the global reach of the BioGaia brand remains a central strategic priority.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Digital excellence represents a crucial component in expanding operating margins toward the thirty-four percent target.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Environmental stewardship",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Absent activism: AlphaSense research documents show no evidence of any active activist investor or public campaign targeting BioGaia's strategy, corporate governance, or board composition.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "story: BioGaia's heavy investments in direct distribution and brand promotion could fail to generate sufficient sales velocity to offset the loss of high-margin distributor volumes.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Other side of the story: BioGaia's skin health developments through the new subsidiary represent an expensive entry into a highly competitive and non-core consumer segment.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "The COVID-19 pandemic permanently embedded these proactive behaviors in consumer lifestyles, supporting long-term demand for vitamins and dietary supplements.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Subdued supplement demand: The North American dietary supplements market experienced a double-digit decline in late 2026 due to pressure on traditional capsule formats and weaker consumer purchasing power.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "While infant colic drops remain highly resilient during economic downturns, discretionary adult supplements are more sensitive to household budget constraints.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Specialty retailers compete on education and discovery, whereas Amazon utilizes convenience and bulk economics to attract repeat wellness purchasers.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Intense competition among these well-capitalized players limits pricing power for undifferentiated strains across retail channels.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "High entry barriers: Establishing a new probiotic brand requires substantial upfront investment in clinical trials and regulatory compliance.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Meiji Holdings experienced declining probiotic yogurt volumes since the category peaked in 2016, though sales finally stabilized in late 2026.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Premium niche competitors will continue to threaten established retail market shares in localized geographies.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Alternative formats threaten traditional single-strain capsules by providing a more engaging consumer experience in daily routines.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Reaching these digital-first shoppers requires probiotic manufacturers to integrate advanced social commerce tools into their distribution.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "BioGaia introduced vegan capsules with delayed-release technology to deliver its proprietary strain farther into the lower gastrointestinal tract.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Successful upstream biotechnological innovations will likely reshape the competitive landscape over the next three years.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "The European Commission interprets the term probiotic as an unauthorized health claim, prohibiting its use on product packaging.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "These regulatory variations force global supplement developers to maintain region-specific packaging and marketing strategies.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Achieving approval for specialized infant formulas involves complex clinical registration processes that take up to three years.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Evolving compliance burdens will likely keep development costs elevated over the next three years.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "sourcing risks: Premium probiotic developers rely on a highly concentrated base of specialized ingredient suppliers.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "However, reliance on external fermenters exposes margins to supply bottlenecks during periods of high global demand.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Strict compliance standards are necessary for maintaining consistent product safety across diverse retail markets.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "To mitigate these risks, competitors like Biome Australia are transitioning to onshore manufacturing setups in their core domestic markets.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Regional manufacturing is becoming a critical defense against supply disruptions and currency movements.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Parents consistently prioritize essential infant care and pediatric health products even when household disposable income is compressed.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Volatile distributor patterns: While end-consumer demand remains non-cyclical, overall sales predictability is hampered by intermediary distribution networks.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "BioGaia's APAC region experienced several quarters of declining sales due to China shipment timing before returning to growth in late 2026.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Rising sales predictability: Shifting from independent distributors to direct-to-consumer subsidiaries significantly improves long-term revenue predictability.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "Commodity inflation has begun to show signs of stabilizing, but key packaging materials and freight rates remain elevated.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "Negative foreign exchange effects reduced reported revenue growth significantly in prior quarters, despite robust underlying organic growth.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "Newly imposed United States tariffs are estimated to reduce BioGaia's margins and lower transfer pricing within North American subsidiaries.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:27": [
+    {
+     "p": "Weakening consumer confidence",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Weakening consumer confidence: The United States consumer sentiment is being weighed down by real-wage pressures and elevated.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:28": [
+    {
+     "p": "Cautious purchasing behaviors have accelerated private-label penetration, prompting consumers to trade down to lower-cost alternatives.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:29": [
+    {
+     "p": "These combined macroeconomic and structural pressures would prevent BioGaia from reaching margins of thirtyfour percent.",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Analyst Liljeberg of DNB Carnegie forecasts sales to reach SEK 2,050 million by 2028, driven by direct distribution.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Recovering operating margins: BioGaia experienced operating margin contraction to 27 percent in 2025, down from 33.30 percent in 2024 due to heavy commercial spending.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Distinct EBITDA expansion: BioGaia reported operating profit of SEK 412.47 million in 2025.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "Analyst Brismar of DNB Carnegie trimmed the 2027 group EBITDA margin forecast by 3 percentage points but kept the 2028 target unchanged.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Rising direct sales capture twice the value of distributor channels, transferring higher gross profits straight to the bottom line.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Calculated free cash flow remained high at SEK 303.05 million, reflecting minimal capital expenditure.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Substantial net cash: BioGaia maintains a debt-free balance sheet with cash and cash equivalents of SEK 801.30 million at the end of 2025.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "This distribution represents a decline from the SEK 6.90 per share dividend paid in the prior year.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Elevated capital expenditure: BioGaia increased capital spending on property, plant, and equipment to SEK 25.36 million during the first nine months of 2026.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Significant research investments: BioGaia invests approximately 10 to 11 percent of sales in research and development to maintain its premium brand position.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Acquiring this full stake eliminates future earn-out liabilities from the balance sheet.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "This data limitation prevents precise sector-wide financial profile benchmarking.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Lucrative direct transitions: BioGaia has transitioned several European and global markets to direct-to-consumer operations to bypass wholesale distributors.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Direct sales setups capture double the value per unit for the same volume compared with wholesale setups.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Disciplined cost control: BioGaia has the opportunity to improve profitability by scaling back variable selling and marketing costs.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Operating expenses normalized in 2026 after elevated digital media investments pressured prior-year margins.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Other side of the story: BioGaia's high profit margins could prove temporary if competitive generic pressure intensifies after key infant colic drop patents expire.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Other side of the story: BioGaia faces hidden capital risks as the rapid rollout of the baby skincare line requires substantial marketing support.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "and Seasonality Stable sales: BioGaia has demonstrated robust underlying sales resilience over the last three years despite short-term regional distributor fluctuations that have occasionally impacted reported figures.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "For instance, fourth-quarter sales in 2025 were impacted by approximately SEK 35 million in order variability, which temporarily distorted reported growth rates.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Specialized biotech peers demonstrate that BioGaia's core pediatric focus has successfully bypassed industrial clinical cycles that hit broader life science tool developers.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "The EMEA region experienced a temporary sales decline of 4 percent in late 2025 due to order variability in Italy and transitions in Turkey.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Cost Dynamics Contracted margins: BioGaia saw operating margin contraction to 27 percent in 2025 from 33.30 percent in 2024 as operational costs increased.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Underlying gains: BioGaia achieved a substantial operating margin improvement in late 2026 as these strategic adjustments took effect and marketing investments normalized.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Peer comparison suggests that BioGaia's margins are significantly more operationally flexible because the company's cost base is largely driven by internal promotional decisions.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Structural ceilings: BioGaia's long-term operating margin is historically constrained by its hybrid production model and outsourced fermentation setups that limit vertical control.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Earnings Quality High quality: BioGaia maintained high-quality recurring earnings over the last three years because its sales are dominated by clinically proven, consumer-branded probiotics.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Operating cash flow in the second quarter of 2025 declined to SEK 77 million from SEK 119 million due to increased receivables.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Operating cash flow reached SEK 84 million compared with SEK 103 million in the prior-year period as sales clustered late in the quarter.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Robust conversion: BioGaia maintained strong overall cash conversion over the last three years despite capital spending increases for internal manufacturing facilities.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "The third quarter of 2026 surprised positively, with sales growing 23 percent organically.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Slow revision patterns indicate that consensus adjusts gradually to real-time changes in consumer demand.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Plausible earnings: BioGaia's historical delivery record and direct-market momentum make expected forward earnings highly plausible.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Other side of the story: BioGaia's historical pattern of beating consensus may not persist if direct-market setups fail to generate sufficient sales velocity to cover elevated fixed costs.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Actual revenues exceeded the 14 percent organic growth forecast by analyst Liljeberg of DNB Carnegie in September 2026.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Operating profit increased 54 percent year-over-year, significantly beating the DNB Carnegie forecast of SEK 116 million.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "BioGaia recorded earnings per share of SEK 1.09 in Q3 2026 compared with SEK 0.65 in Q3 2025.",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "Bottom-line profitability grew 67 percent during the quarter, reflecting the absence of non-recurring items.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Operational cost control suggests that the company is successfully returning toward its 34 percent profitability target.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Segment revenues increased 29 percent organically, driven by oral health momentum for Prodentis.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "BioGaia's EMEA region net sales increased 38 percent organically to SEK 122.5 million compared with SEK 90.5 million in Q3 2025.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Weaker Chinese consumer spending restricted broader regional volume expansion during the quarter.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Investing in owned production and packaging protects long-term gross margins against supply chain bottlenecks.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Establishing direct operations in North America secures greater promotional campaign control and doubles captured value.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "BioGaia launched Colus in the UK market during September 2026 to target adult colon health.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Upcoming patent expirations for the key L. reuteri strain in 2026 and 2027 could expose core pediatric revenues to cheaper generic competition.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "benchmark",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "This period matches the interim management statement of BioGaia published on 20 October 2026.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Superior expansion: BioGaia outperformed all five selected peers in organic top-line growth during the third quarter of 2026.",
+     "c": "green",
+     "s": "biu"
+    },
+    {
+     "p": "The company delivered 23% organic revenue growth, compared to 6% for Novonesis and 6.6% for Croda.",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "Consequently, BioGaia achieves a one hundredth percentile rank for revenue growth in this peer group.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Improving profitability: BioGaia demonstrated strong margin recovery as its adjusted operating margin expanded to 33.1% in Q3 2026 from 26.3% in the prior year.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "This growth rate leads the peer group, placing BioGaia in the ninetieth percentile for EPS delivered.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "This balanced regional footprint helps stabilize total revenues against localized slowdowns.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "This volume-led acceleration proves that BioGaia has superior consumer pull over peers.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Cyclical dynamics: BioGaia's pediatric probiotic drops exhibit non-cyclical demand because parents prioritize infant health.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "BioGaia's earnings per share growth is entirely organic, supported by direct distribution integration",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Sustained growth: BioGaia has maintained double-digit organic growth over the last twelve months, with year-to- date net sales increasing 16% excluding currency effects.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Cash Generation Elevated margins: BioGaia delivered an adjusted EBIT margin of 33.1% in Q3 2026, beating consensus and moving closer to its 34% target.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Volatile cash: BioGaia experienced cash flow pressure in the third quarter of 2026, with operating cash flow declining to SEK 79.8 mm.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "BioGaia's high earnings quality is supported by its direct-to-consumer brand equity, which accounts for 90% of sales",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "This alignment shows that the specialty ingredients sector is stabilizing after a prolonged downgrade cycle.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "If these competitive pressures materialize, BioGaia will struggle to sustain outperformance over its specialty peers.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "Other side of the story: Novonesis appears to be the peer best placed to outperform BioGaia over the next twelve months due to its superior scale and diversified technology platform.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "For BioGaia specifically, all active analysts maintain an optimistic buy rating, reflecting unanimous optimism on the stock within the visible coverage.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Significant premium: The consensus target price of SEK 165 is established by lead analyst Liljeberg in his October 2026 update.",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "This target represents a significant premium of 27.61 percent (calculated) over the share price of SEK 129.30.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "The adjusted earnings per share estimate for the 2026 financial year was increased by 2.63 percent (calculated), from SEK 3.80 to SEK 3.90.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Any delay in scaling back these variable costs would represent a major threat to these optimistic profitability forecasts.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Valuation methodology: The target price of SEK 165 is calculated using an EV/EBITA multiple of 26x applied to the 2027 estimates.",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "A higher share of direct sales and less dependence on the core pediatric drops justify a premium multiple valuation.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Bearish Arguments Strong drivers: The positive investment case rests on the lucrative direct-market strategy and robust pediatric product demand.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Sizable threats: Dissenting arguments emphasize the risks from upcoming patent expirations and distributor stocking volatility.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "For BioGaia, any execution failure in direct setups or prolonged weakness in Chinese consumer spending would force downward estimate revisions.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "DNB Carnegie Kristofer Liljeberg: Analyst Kristofer Liljeberg maintains a Buy rating and SEK 165 target price as of October 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Positive stance: Lead analyst Kristofer Liljeberg has consistently recommended BioGaia as a buy, raising his target price from SEK 140 to SEK 165 on 8 May 2026.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "Liljeberg's investment case would change to neutral if direct-market execution fell short of offsetting rising operational costs.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "DNB Carnegie Elsa Brismar: Analyst Elsa Brismar reiterates a Buy rating and SEK 165 target price following the Q3 2026 review.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Margin focus",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Brismar notes that the 3 percentage point reduction to the 2027 EBITDA margin forecast leaves long-term profitability targets unchanged.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "DNB Carnegie Arvid Necander: Analyst Arvid Necander initiated coverage with a Buy rating and SEK 140 target price in March 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Initial view: Analyst Arvid Necander provided coverage in the spring of 2026, highlighting BioGaia's attractive valuation and recovery potential.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "DNB Carnegie Carl Korsheden: Analyst Carl Korsheden reiterated a Buy rating and SEK 165 target price in July 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:16": [
+    {
+     "p": "This methodology underscores the potential for corporate activity to serve as a long-term valuation catalyst.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:17": [
+    {
+     "p": "DNB Carnegie Robert Redin: Analyst Robert Redin maintains a Buy rating and SEK 165 target price as of July 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:18": [
+    {
+     "p": "This view would be challenged if freight and raw material inflation structurally compressed the gross margin.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:19": [
+    {
+     "p": "entry, BioGaia's premium pricing power and gross margins will face severe structural compression.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Management continues to target double-digit top-line growth and a long-term operating profit margin of 34%.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Recent performance is highly supportive, with EMEA sales surging thirty-eight percent organically in the third quarter of 2026 due to direct transitions.",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "Plausibility is high because BioGaia has already successfully integrated direct subsidiaries in North America.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Execution risks: Direct distribution could fail if rising localized operating expenses override the margin benefits of bypassing distributors.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "The rollout will further strengthen the company's competitive position in adult probiotics.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Encouraging forecasts: Broker DNB Carnegie expects adult health products like Prodentis to reduce dependency on infant colic drops.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Prodentis is growing rapidly in the United States, representing an estimated 20% to 25% of regional sales.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "If consumer purchasing power in North America contracts, adult segment volumes will likely decline sequentially.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "margin expansion over time.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Management confirmed that marketing spend in the United States will decrease relative to prior elevated investments.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "The adjusted EBIT margin improved to 33.1% in the third quarter of 2026 as selling expenses normalized.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Underperforming direct setups would permanently compress margins below the 34% target.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Successful global launch execution is estimated to support 6% earnings per share growth by defending premium pricing.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "The scientific validation supports long-term consumer trust and brand premium.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Plausibility is medium because clinical trial publication is pending, and retail rollout is in early phases.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "The execution delays would negatively impact expected earnings per share.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "The premium strategy preserves high gross margins across major geographic markets.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Moat validation: Broker DNB Carnegie expects the upcoming patent expirations for strain DSM17938 to have limited sales impact.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "The US patent expires in 2026, followed by Europe in 2027, but own-brand strength shields revenues.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "The competitive pressures would result in significant downward revisions to company valuations.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "The combined probability of all drivers succeeding together is estimated at a medium level of 60%.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Severe headwinds: A simultaneous failure of direct distribution growth and adult health expansion would severely hit group profits.",
+     "c": "red",
+     "s": "biu"
+    },
+    {
+     "p": "Under this scenario, earnings per share would likely contract to approximately SEK 3.10 compared with consensus.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Correlated disruption: Correlated failure could occur if severe cost inflation and global supply bottlenecks disrupt contract manufacturing partners.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "High fixed administrative expenses of direct subsidiaries would then trigger a permanent operating margin contraction below 27%.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "The combined factors would lead to significant earnings per share declines.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Other side of the story: A single point of failure lies in the highly concentrated supplier base for upstream probiotic fermentation.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Achieving these goals depends heavily on scaling back the elevated digital marketing investments that compressed the 2025 operating margin to 27 percent.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "However, the first quarter of 2025 recorded a 32 percent operating profit decline to SEK 97 million because of negative foreign exchange effects and distributor order phasing.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "If distributor orders in China fail to recover, forward earnings per share will remain below consensus expectations.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Operating expenses rose only 2 percent to SEK 159 million in the third quarter of 2026 as selling costs normalized.",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Any failure to sustain this spending control would force analysts to lower their 2027 earnings per share forecasts.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Sensitivities Steady outlook: BioGaia AB’s base case adjusted earnings per share (EPS) is forecasted by DNB Carnegie to reach SEK 3.90 for the 2026 financial year.",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "A minor sales shortfall of 5 percent would depress forward earnings per share below current consensus expectations.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Such a bear-case outcome would severely limit dividend-paying capacity and pressure the stock price.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Calculated sensitivity: BioGaia AB’s earnings per share are highly sensitive to marginal shifts in underlying revenue growth and operating profit margins.",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "A 1 percentage point increase or decrease in revenue growth would impact next-financial-year operating profit by approximately SEK 11.23 million (calculated), translating to a 2.50 percent (calculated) change in earnings per share.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "A 5 percent strengthening of the Swedish Krona (SEK) against the United States Dollar would reduce nextyear operating profit by SEK 25.45 million (calculated), causing a five percent decline in earnings per share.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "US oral health sales: Prodentis lozenge sales are expected to maintain double-digit growth to account for 25 percent of United States revenues, but any deceleration below 15 percent would indicate weakening professional recommendations in the region.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "China shipment timing: Chinese distributor order volumes are expected to recover sequentially in Q3 and Q4 2026, while continued flat shipments would confirm prolonged consumer spending weakness in Asia- Pacific markets.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Selling expense ratio: Operating costs are expected to normalize as variable digital marketing investments are cut, but a selling expense rise above 40 percent of revenue would threaten near-term operating margin targets significantly.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Pediatric volume growth: Protectis baby drops are expected to sustain low-double-digit growth globally, whereas a volume decline in key direct markets like the United States would signal intensifying generic competition across channels.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Group gross margin: Consolidated gross margin is expected to remain stable at approximately 73 percent, while a drop below 70 percent would indicate severe product mix erosion or packaging material inflation.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Such a margin drag, combined with upcoming probiotic patent expirations in 2026 and 2027, would trigger severe downward earnings revisions.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Other side of the story: Extreme geopolitical stress or newly implemented trade barriers could dismantle BioGaia AB's global supply chains and distribution networks.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "Executive leadership successfully delivered 14 percent organic sales growth in the 2025 financial year, proving the strength of the core Protectis brand.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Direct commercial channels successfully captured twice the historical wholesale pricing per unit sold.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Operational metrics prove that underlying consumer demand remains highly noncyclical, supporting consistent bottom-line performance.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Consistent peer outperformance: BioGaia delivered superior organic top-line momentum compared to specialty ingredients peers during recent periods of market volatility.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Smooth leadership transition: BioGaia's major governance shifts, including the transition of the chairmanship to Mauricio Graber, occurred without causing operational setbacks or financial misses.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "If generic alternatives gain traction, premium pricing power will face compression, preventing management from delivering on its long-term operating margin target of 34 percent.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "DNB Carnegie's base case sees adjusted EPS of SEK 3.90 for 2026, rising to SEK 4.80 in 2027 and SEK 5.50 in 2028",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Marketing-cost normalization, the primary margin-recovery driver, lifted Q3 2026 operating profit to SEK 132.6 million against a SEK 116 million forecast",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "A five percent sales shortfall, or a failed recovery in Chinese distributor orders, would leave forward EPS below consensus expectations",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "organic growth of 14 percent against 8 percent reported growth",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Operating margin fell to 27 percent from 33.3 percent and EPS to SEK 3.29 from SEK 3.48",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Direct expansion is estimated to add a 15% EPS uplift over eighteen months",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Normalizing commercial investment is estimated to lift EPS 12 percent",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Adult Health is estimated to contribute 8 percent to EPS growth",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Outi Armstrong stepped down from the Board, succeeded by newly elected member Amy Byrick",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "Bénédicte Flambard retired from the Board with no individual successor",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "co-founder Peter Rothschild resigned as Chairman, succeeded by independent director Mauricio Graber",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "This structured transition was planned over several years to preserve BioGaia's culture and independence",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Swiss investor Anatom Holding becoming the anchor shareholder",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "The election of Amy Byrick brings valuable global biosolutions expertise",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "board size reduction from eight to six members",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "Executive leadership remains highly stable",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "CEO Theresa Agnew and CFO Alexander Kotsinas",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "employee net promoter score grew significantly from 26 in 2024 to 39 in 2025",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "Employee turnover at BioGaia AB increased to 9.8 percent in 2025 compared with 5.74 percent in 2024",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Employee Performance Share Program 2026/2029",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Failure to drive meaningful sales growth from these leadership-driven investments could pressure future earnings per share",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "fail to meet its long-term targets",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "accelerates direct-to-consumer expansion and core brand investments",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Direct sales in established European and North American markets generate higher revenue per unit",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "targeted adult health launches",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "advanced microbiome research",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "consistent long-term strategic narrative of double-digit top-line growth",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "clear operational targets for 2026",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "sustainability and business ethics",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "sec-2:6": [
+    {
+     "p": "does not currently have any active activist investors",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "sec-2:7": [
+    {
+     "p": "risk execution delays and prolonged margin pressure from elevated marketing costs",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "support long-term probiotic demand",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "High entry barriers and clinical evidence protect premium probiotic margins",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "requiring significant technical investments to maintain market share",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "formidable entry barriers that favor established companies",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "expose probiotic margins to bottlenecks",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "dual-sourcing and localized manufacturing",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-3:5": [
+    {
+     "p": "highly non-cyclical",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "sec-3:6": [
+    {
+     "p": "Foreign exchange volatility and newly imposed tariffs present near-term headwinds",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "double-digit revenue growth and return operating margins to thirty-four percent",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "High cash conversion and a debt-free balance sheet support substantial shareholder dividends",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "strengthen long-term commercial positioning and protect core revenues",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "Resilient pediatric demand and high-margin direct sales transitions provide robust margin support",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "direct probiotic peer medians remain absent",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "high-quality brand equity and resilient pediatric volumes support robust long-term earnings and cash conversion",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "support significant margin recovery toward historical target levels",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "High-quality recurring brand earnings and robust cash conversion",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "execution risks in direct setups remain",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Strong top-line outperformance and significant margin expansion in Q3 2026",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "Double-digit organic growth across the Americas and Europe",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "High operating cash generation",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "leads specialty ingredients peers in revenue growth and margin expansion",
+     "c": "green",
+     "s": "biu"
+    },
+    {
+     "p": "third quarter of 2026",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Volume-driven organic growth",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "sustain BioGaia's long-term top-line momentum ahead of acquisition-reliant peers",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-7:3": [
+    {
+     "p": "temporary working capital and cash flow pressures",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "highly positive outlook on BioGaia",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Upward revisions to earnings estimates",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "patent expiries and distributor stocking risks form key concerns",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "capture twice the wholesale value per unit sold",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "Expanding the adult health segment through innovative oral and colon health probiotics",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "drive operating margin expansion back toward thirty-four percent",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "defend core pediatric market share and sustain premium pricing",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "upcoming patent expirations",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "Interdependent growth drivers and disciplined operational execution",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "Ambitious long-term profitability targets and direct-market scaling expectations",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "highly sensitive to foreign exchange movements and volume growth variations",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "Key performance indicators",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "direct sales distribution, regional oral health momentum, and gross margins",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "strong track record of executing strategic transitions and exceeding conservative growth targets",
+     "c": "green",
+     "s": "biu"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,3084 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-12T07:49:52Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "ID Logistics manages over 450 sites across retail, e-commerce, and fast-moving consumer goods sectors.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "the operator focuses on single-client warehouses where resources are dedicated to one customer per facility.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "contracts include annual price indexation clauses tied to local inflation indices to protect margins.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "activity peaks in the second half of the year create lower operational productivity and margins during the first half.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Seasonality margin volatility",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "material handling and computer equipment leases match the contract term to limit default risks.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:12": [
+    {
+     "p": "the asset-light strategy is confirmed by a low maintenance capex to sales ratio of 0.5% to 1%.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "initial agreements run for 5 to 6 years followed by typical 3-year renewals.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:20": [
+    {
+     "p": "a high volume of new project launches temporarily dilutes near-term operating margins.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-1:21": [
+    {
+     "p": "H1 2026 like-for-like sales growth reached 20.0%, driven by international contract onboarding.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:22": [
+    {
+     "p": "aggressive startup costs and lease obligations could compress near-term returns if customer volumes collapse below contractually defined thresholds.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "ID Logistics recorded 2025 revenues of EUR 3,737 million, representing a 14% increase compared to 2024.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Robust top-line trajectory",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "like-for-like sales growth reached 16% in FY25, highlighting resilient customer demand across major European operations.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "North American operations surged by 46% like-for-like in H1 2026, outpacing the group average of 20%",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "the group's adjusted operating margin declined slightly by 10 basis points to 4.4% in FY25 due to start-up dilution.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "new sites incur financial losses during the first 12 to 18 months before reaching operational maturity.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "contract profitability follows a predictable curve, achieving operational breakeven and standard margins by month 18.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "the group maintains unconstrained liquidity with renegotiated and completely unused syndicated credit lines of EUR 250 million.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "lease commitments maturing beyond five years stand at EUR 129 million, representing a minor portion of total liabilities.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "management maintains a strict pre-IFRS 16 leverage ceiling of 2.5x to preserve financial agility.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "broad net working capital is negative at c. -2% of sales, providing automated cash inflows as revenues expand.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "4% of sales, driven by rising customer receivables.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "operating cash flow in H1 2026 benefited from an EUR 85 million positive working capital swing from receivables collection.",
+     "c": "green",
+     "s": ""
+    },
+    {
+     "p": "Cash collection catch-up",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "excluding capitalized lease assets, core maintenance capital expenditure is strictly limited to 0.5% to 1.0% of sales.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "total capex rose to 4.4% of sales in FY25 due to upfront e-commerce mechanization investments.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Automated growth capex",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "the industry grows at 2x to 3x GDP as corporate outsourcing remains highly underpenetrated.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Outsourcing growth multiplier",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "current outsourcing stands at just 15% in North America and 25% in Europe.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "rising supply chain complexity increases the value of specialized third-party providers.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Complex service demand",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "contract logistics exhibits lower cyclicality than transport due to long-term contract structures.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "if global retail demand stabilizes, contract visibility is expected to translate into strong organic cash flows.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "the single largest global contract logistics provider controls only an 8% market share.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Europe's contract logistics market is led by DHL with a 6% share.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "GXO holds 3.10% while Ryder and Kuehne & Nagel hold c.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "DSV optimizes profitability by consolidating physical sites and cutting overhead costs.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:27": [
+    {
+     "p": "DHL drives profitability through continuous investments in digitization and warehouse standardization.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:28": [
+    {
+     "p": "GXO operates at a lower 3.5% to 4.0% EBIT margin profile.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Under-earning peer base",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-3:29": [
+    {
+     "p": "GXO targets a 6% EBIT margin by deploying labor management systems and automation.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:31": [
+    {
+     "p": "uncontrolled price competition in commoditized retail contracts could erode the margin floors of smaller operators despite inflation indexing protections.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "CTP delivers exceptional profitability through its development pipeline, reporting an 88% adjusted operating margin.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "ID Logistics achieves a 4.40% EBIT margin, outearning pure-play peer GXO through lean operations.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "DSV Solutions remains the contract logistics outlier, delivering a 9% EBIT margin last year.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Old Dominion Freight Line demonstrates high asset utilization, delivering a 25% EBIT margin.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "ID Logistics coordinates flow design and cold-chain transport through IDEO and Froidcombi rail-road swap bodies.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Modal transport integration",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "land constraints and planning approvals give developers strong bargaining leverage over logistics operators.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "leading real estate players drive scale advantages, highlighted by WDP's friendly merger with Argan.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Developer consolidation power",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:17": [
+    {
+     "p": "logistics operators face high switching costs as WMS platforms orchestrate critical warehouse automation.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:20": [
+    {
+     "p": "independent truckload carriers gain temporary pricing leverage when regulatory crackdowns compress industry capacity.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "SC Johnson expanded its partnership in 2026 with a second 80,000 square meter Chicago logistics facility.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Active US expansion",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Nutrabolt expanded its strategic relationship with a new 37,000 square meter Wisconsin distribution hub.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Michelin onboarded as a new client in 2026, launching a 60,000 square meter facility in Italy.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "approximately 20% to 25% of total sales are submitted for renewal annually via formal tenders.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "most contracts embed annual price indexation clauses tied directly to official local inflation indices.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Robust inflation pass-through",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "pricing structures are renegotiated with corporate clients whenever actual volumes deviate materially from tender estimates.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "continuous improvement plans optimize service levels, sharing the realized cost savings between both partners.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:24": [
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "ID Logistics leases its entire warehouse surface area from developers like Warehouses De Pauw and Prologis to protect its balance sheet.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "the group relies on leading manufacturers including KION Group and Jungheinrich for advanced warehouse automation solutions.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Primary MHE partnerships",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "staff costs represent a significant expense, projected at 33.7% of sales in FY26e compared to 33.5% in FY25.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "staff costs rose faster than revenues during FY24, which temporarily compressed the group's operating margins.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Labor margin pressure",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "ID Logistics employs an average of 41% temporary staff to absorb seasonal volume spikes without inflating permanent costs.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:15": [
+    {
+     "p": "rail-road swap body operations manage 1,700 trains annually, lowering transportation carbon emissions and road congestion.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Modal shift capability",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "Amazon's open logistics network could actually support volumes or increase tenant usage inside existing warehouses.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Potential volume upside",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:18": [
+    {
+     "p": "unhedged labor shortages and delayed indexation pass-throughs during peak seasons could compress contract margins below operational break-even points.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "1.2% European market share, compared to DHL at 8.8% and GXO at 8.2%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "ID Logistics has grown over 30% annually since entering North America in late 2019.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "DHL leads North America with 9.5% share, while GXO holds 3.7% and Ryder holds 6.3%",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Kuehne+Nagel prioritizes margin protection over volume, utilizing multi-level contract approval procedures to avoid low-margin agreements.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "large e-commerce platforms increasingly insource logistics to control delivery speed and reduce third-party dependencies.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Amazon's Supply Chain Services primarily target small-to-medium marketplace vendors to optimize its own internal network utilization.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "40 consolidation buildings compared to over 200 terminals at Old Dominion.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:20": [
+    {
+     "p": "Improbable transport displacement",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:21": [
+    {
+     "p": "aggressive competitor pricing and rapid customer insourcing of standardized warehousing tasks could permanently compress margins for pure-play contract logistics operators.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "European logistics developers report occupier markets stabilizing with vacancy rates flattening near 6%.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "average vacancy rates peaked around 6.4% before starting to decline in prime locations.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "landlords expect to recover strong pricing power as speculative development completions approach nine-year lows.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Prime warehouse rent growth",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "embedded annual price indexation clauses protect contract logistics margins from rising energy and labor inflation.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Operational pricing insulation",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "enterprise clients limit baseline contract margins by verifying competitive labor rates down to fractions of a dollar.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "clients face severe logistics disruption risks, making them highly reluctant to exit mature contracts.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Substantial switching costs",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "leading pure-play contract logistics competitors operate at low adjusted EBIT margins of 3% to 4%.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Outlier divisional profitability",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "rivals accept longer payment terms and higher liabilities to win marquee retail accounts.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:16": [
+    {
+     "p": "major competitors utilize extensive factoring programs to maintain stable cash, including GXO's USD 769 million balance.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Receivables factoring reliance",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:17": [
+    {
+     "p": "integration complexities from major acquisitions create temporary cash conversion pressure for sector consolidators.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "management screens targets directly to avoid competitive bidding wars and minimize the risk of overpaying.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "the acquisition of Kane Logistics in 2022 accelerated US sales growth by 20% annually.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "the US network expanded from 23 facilities in 2022 to 47 operational sites by late 2024.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Scaled US footprint",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "pre-IFRS 16 leverage remains highly comfortable at 0.6x net debt to EBITDA as of H1 2026.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "the group preserves financial agility through completely unused renegotiated credit facilities of EUR 250 million.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "operations are insulated from Middle East geopolitical disruption as self-managed transport represents under 3% of sales.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "the asset-light leasing structure drives a highly competitive pre-IFRS 16 return profile with solid ROICs.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "the business relies on reproducing its asset-light blueprint across new countries to follow existing retail clients.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "HIGH based on strong founder alignment and a proven history of profitable international replication.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:25": [
+    {
+     "p": "the risk of prolonged startup losses during rapid, simultaneous launches of complex e-commerce contracts.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "a multi-quarter extension of days sales outstanding or customer payment delays that signals weakening client health.",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "aggressive international bidding concessions could permanently impair return metrics if startup J-curve losses fail to mature within 18 months.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": "red",
+     "s": ""
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "High technology barriers",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "clients increasingly mandate automation, with 80% of commercial proposals now featuring a robotics solution.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "the AI4ID program structures 48 distinct initiatives covering flow forecasting and automated quality control.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Centralized artificial intelligence",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "the global contract logistics industry is projected to grow at a 4% to 6% CAGR through 2030.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:19": [
+    {
+     "p": "managing return packages requires substantial labor and advanced sorting systems compared to standard outbound shipping.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Complex reverse workflows",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:20": [
+    {
+     "p": "regional transport coordination through the IDEO subsidiary provides end-to- end supply chain visibility and decarbonized solutions.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-10:21": [
+    {
+     "p": "expanding North American footprint captures secular shift toward outsourced, technology-enabled contract logistics networks.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Strong geographic fit",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "aggressive new contract launches and geographic expansion temporarily compress operating margins during the startup J-curve phase.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Near-term margin dilution",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "H1 2026 like-for-like sales growth reached 20.0%, driven by North American expansion and international contract onboarding acceleration.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "new sites incur financial losses during the first 12 to 18 months before achieving operational breakeven and standard margins.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "J-curve startup dynamics",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "the group operates at a 4.4% adjusted EBIT margin, outperforming GXO's 3% to 4% but below DSV's sector-leading 9%.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Conservative leverage profile",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "negative working capital at -2% of sales provides automated funding, while low maintenance capex at 0.5% to 1.0% supports strong conversion.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "high capital turnover and the asset-light base support a solid historic post-tax ROIC averaging 13%, though below DSV's exceptional 20%.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Solid historic returns",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:18": [
+    {
+     "p": "ID Logistics owns no real estate and achieves a 4.40% EBIT margin, outearning pure-play peer GXO through lean operations.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Thin contract logistics margins",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "land constraints give real estate developers strong leverage, while WMS platforms create high switching costs through critical warehouse automation orchestration.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Structural supplier power",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "the top three customers represent 25.9% of total revenues across 66 contracts, balanced across e-commerce, FMCG, and retail sectors.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:22": [
+    {
+     "p": "annually, while SC Johnson and Nutrabolt continue expanding their footprints.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "exec:23": [
+    {
+     "p": "initial contracts run five to six years followed by three-year renewals, supporting contract renewal rates exceeding 90% industry-wide.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:24": [
+    {
+     "p": "most contracts include annual price indexation clauses tied directly to official local inflation indices to preserve margins.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "exec:25": [
+    {
+     "p": "advanced mechanization and proprietary software implementations create steep procedural barriers, corroborated by 4.3 out of 5 customer satisfaction scores.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:27": [
+    {
+     "p": "material handling equipment is leased for contract durations from KION Group and Jungheinrich, supporting the asset-light model.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:34": [
+    {
+     "p": "large e-commerce platforms increasingly insource logistics to control delivery speed, though Amazon's Supply Chain Services primarily target small marketplace vendors.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Selective insourcing risks",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "exec:35": [
+    {
+     "p": "the threat of complete third-party logistics displacement by Amazon remains highly overstated in the mid-term timeframe.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "exec:36": [
+    {
+     "p": "Stabilizing real estate markets",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "exec:37": [
+    {
+     "p": "warehouse equipment demand rose 23%, though counterbalance truck orders remain 30% below peak levels requiring strict pricing discipline.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "exec:38": [
+    {
+     "p": "e-commerce logistics users report solid volumes, while US retail inventory-to-sales ratios at 1.25 suggest imminent restocking demand.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:39": [
+    {
+     "p": "leading pure-play contract logistics competitors operate at 3% to 4% EBIT margins, while specialized consolidator segments achieve 9%.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "exec:40": [
+    {
+     "p": "ID Logistics achieved a positive EUR 85 million net working capital swing in H1 2026, with structural negative NWC at -2% of sales.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Strong working capital dynamics",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:51": [
+    {
+     "p": "clients increasingly mandate automation capabilities, with 80% of commercial proposals now featuring dedicated robotics solutions for customers.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "exec:52": [
+    {
+     "p": "the global contract logistics market grows at 4% to 6% CAGR through 2030, structurally 200 basis points faster than GDP via outsourcing.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:53": [
+    {
+     "p": "e-commerce return rates average 30%, generating continuous high-margin sorting and processing revenues from complex reverse workflows.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "exec:54": [
+    {
+     "p": "Adequate business foundation anchored by a proven asset-light replication model and exceptional customer renewal rates",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "the business operates as a pure-play contract logistics specialist focusing on high-volume, customer-specific dedicated warehouse management",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "the asset-light leasing policy is fully aligned to individual contract tenors, insulating the balance sheet from residual asset risk",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-1:2": [
+    {
+     "p": "rapid geographic expansion is driven by following key accounts, though start-up costs in new markets temporarily compress margins",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "organic growth remains robust at 11% to 13%, while the J-curve startup costs of new contract launches temporarily compress near-term EBIT margins",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "lease capitalization under IFRS 16 inflates reported debt to EUR 1,172 million, though underlying pre-IFRS 16 leverage remains conservative at 0.6x",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "labor cost inflation represents a persistent margin risk, though the group mitigates volatility through high temporary staffing and contractual indexation",
+     "c": "red",
+     "s": ""
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "vertical integration presents selective customer insourcing risks, while Amazon's Supply Chain Services target ecosystem-confined freight optimization",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "supplier and competitor signals point to resilient intralogistics demand and stabilizing capacity pricing, reinforcing the group's pass-through operational model",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "customer demand remains highly resilient across e-commerce and retail channels, though corporate buyers continue to enforce intense price competition during contract bids",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "competitors maintain subdued EBIT margins due to start-up dilution, while cash-generation signals are heavily influenced by receivables collections",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "the group is led by a highly aligned founder-owner team executing a disciplined asset-light strategy that delivers superior return metrics",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "the contract logistics sector presents highly predictable, GDP-plus growth driven by structural e- commerce return flows and rising technology barriers",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "On June 3, 2026, Michel Clair completed his term as Director and Audit Committee Chair, and was succeeded by nominee Carine Pichon.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "On June 3, 2026, Gérard Lavinay completed his term as Director, and was replaced by nominee Josep Vivas.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "The proposed replacement of Michel Clair by Carine Pichon at the June 2026 general meeting represents a structured transition of board leadership.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "The board proposed nominating Josep Vivas to replace Gérard Lavinay at the annual general meeting on June 3, 2026.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "The reappointments of Chairman Éric Hémar and Deputy CEO Christophe Satin in 2025 ensure leadership stability through 2028.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Such stability supports a predictable development of earnings per share over the next 18 months.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Bernstein analyst Lorrain notes in February 2025 that ID Logistics operates in a highly manual people business.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Elevated operational human-resource risks",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "ID Logistics launched a global campaign to recruit 6,000 staff worldwide during 2026, targeting rapid growth markets.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "On March 12, 2025, the board established a formal goal to prepare a documented executive succession plan within the year.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Unstructured succession planning",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "The board of directors historically discussed executive succession but had not formally documented the plan by early 2025.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Deputy Chief Executive Officer Christophe Satin sold 72,606 shares through Libertad for EUR 28.75 mm (calculated) in 2025.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "p g p Share disposal details by Director and Deputy CEO Christophe Satin through Libertad in 2025 Other side of the story: The concentrated voting control",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Non-French revenues increased to nearly 80% of total sales by late 2026 compared to 73% in 2008.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Management plans to enhance 30 distinct business functions with artificial intelligence tools by 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "E-commerce logistics expanded to represent 25% of group revenues by 2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Low capital requirements enhance consolidated return on capital, providing a clear path to higher earnings per share.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Asset-light deployment",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Regional organic sales in North America registered like-for-like growth of 48.1% in the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "The German facility footprint increased from 8 sites in 2021 to 17 operational sites in 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "German expansion",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "ID Logistics is constructing a new 53,000 square meter regional platform in Tiel to streamline Dutch logistics corridors.",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Operations at the Tiel hub are scheduled to commence in October 2027 to support action-oriented retailers and manufacturers.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "The contract logistics operator launched an 86,000 square meter facility in Melbourne employing 550 staff.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "ID Logistics targets organic sales growth of 11% to 13% for the full 2026 financial year.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Analyst Lorrain forecasts a conservative annual adjusted EBIT margin step-up of 10 basis points from 2026 through 2028.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Margin progression",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "ID Logistics aims to deliver modest underlying EBIT margin expansion of 10 to 20 basis points over the",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "ID Logistics reduced its pre-IFRS 16 net debt-to-EBITDA ratio to 0.6x underlying EBITDA as of June 30, 2026.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "ID Logistics maintains a strict policy of distributing no dividends to preserve capital for growth.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Retained capital",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "The company acquired Kane Logistics in the United States in 2022 and Spedimex in Poland in 2023.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Unused credit lines totaled EUR 250 mm at the end of 2024.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Substantial transactional firepower",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "ID Logistics prioritizes external growth opportunities in North America to expand its regional customer portfolio.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "The contract logistics group carried out no acquisitions during 2024 and 2025 due to high seller expectations.",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "CFO Yann Perot notes that M&A market deal activity is gathering pace in 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "The corporate strategy has focused on scaling up and technological acceleration since 2019.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Execution priorities",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Chairman Éric Hémar highlighted the company's financial resilience during the H1 2026 results presentation. Éric Hémar commented: \"This double-digit growth in our key financial indicators demonstrates",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Chairman Éric Hémar reflected on the company's international expansion milestones in the 2025 integrated report. Éric Hémar stated: \"We surpassed €3.7 billion in revenue",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "The company's majority voting rights remain highly concentrated under founder Éric Hémar.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "New project starts typically experience start-up losses during the first 12 to 18 months of operation.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "Executing large-scale acquisitions in North America exposes the company to severe integration and cash flow risks.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Bernstein analyst Lorrain reports in October 2026 that e-commerce penetration and higher outsourcing rates directly support the sales trajectory of this growth compounder.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Strong e-commerce demand",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Bernstein analyst Lorrain highlights that 3Q26 organic growth was driven primarily by strong volumes and, to a lesser extent, price increases from cost inflation.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Shippers frequently struggle to manage highly manual operations internally and prefer to outsource to mitigate labor risks.",
+     "c": "red",
+     "s": "u"
+    },
+    {
+     "p": "Resilient outsourcing momentum",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Conversely, retail warehouse stocks in Poland and Romania have grown by 19% and 9% annually since the pandemic, respectively.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Scale advantages allow top-tier operators to squeeze smaller regional competitors.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "consolidation",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Such aggressive commercial focus increases competitive pressure on peers and limits general industry margin expansion.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Deutsche Bank analyst Harnain highlights that GXO targets an organic revenue CAGR of over 7% and an adjusted EBITA margin of over 6.5% through 2030.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Service quality remains the primary differentiator preventing customer churn in the logistics sector.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Expert logistics manager at The Kersheh Group states that delivering premium service makes clients highly unlikely to go through the pain of switching providers.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "GXO Logistics has conducted more than 45 humanoid pilots to assess hand dexterity and cycle speed.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Deploying advanced algorithms drives significant warehouse productivity gains that expand operating margins.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Proactive AI implementation",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Such targeted deployments accelerate warehouse throughput and lower costs, directly boosting earnings per share.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "A cautious investment climate slows the pace of disruption from AI-native startups.",
+     "c": "yellow",
+     "s": "u"
+    },
+    {
+     "p": "Gradual automation maturity",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Personnel costs represent the largest controllable expense and a key regulatory headwind for logistics firms.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Expert at DHL Supply Chain notes that Italian truck driver compensation is governed by a strict two-level contract system through 2028.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "133 134 providers must reduce greenhouse gas emissions and expand renewable energy usage to remain compliant.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Jefferies research reports that French logistics vacancy reached 7% in Q1 2026 compared to 3.5% in late 2023.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "Occupier takeup in France has slowed materially, falling 62% below the five-year average.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Scarcity of premium space supports rental growth for modern facilities and benefits operators with existing modern networks.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Bernstein research reports that overall United Kingdom vacancy stands at 7.3%, but virtually no units above 400,000 square feet are available.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Speculative developments are tightly controlled, forcing occupiers to upgrade existing brownfield assets instead of expanding their footprints.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Morgan Stanley analyst Shanker notes that contract logistics is a defensive growth business characterized by high visibility and long-term customer contracts.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "revenue",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Organic sales growth remains stable even during broader economic recessions.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Contract logistics businesses maintain strong retention rates around 95% even when global trade volumes soften.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Sticky customer relationships",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Collaborative bidding processes provide high contract visibility before operations commence.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "French property yields have moved outward by 60 basis points in the third quarter of 2026.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "Bernstein research reports that UK 10-year government bond yields stand at 5.06%, while France and Italy record yields of 4.18% and 4.15%, respectively.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "Managing elevated input costs requires disciplined pricing and productivity actions to protect net earnings.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Persistent inflationary pressure",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:27": [
+    {
+     "p": "Expert logistics consultant at CMA CGM highlights that rising trade tensions and tariff threats force shippers to diversify geographic risks.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:28": [
+    {
+     "p": "Subdued economic activity and political gridlock in France could severely degrade occupier demand and trigger elevated vacancy rates.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Other side of the story",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:29": [
+    {
+     "p": "High competitor density and aggressive client pricing negotiations could trigger severe contract losses and margin erosion.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "ID Logistics recorded substantial top-line momentum with total revenues increasing by 14.2% to €3,737.0 mm in the 2025 financial year.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Rapid organic acceleration",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "GXO Logistics reported total revenue of $13.2 bn for the full 2025 financial year, representing a 12.5% raw increase.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Organic revenue growth for GXO Logistics came in at 3.9% during the same period.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "7% in its contract logistics division during the 2024 financial year.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "DHL Supply Chain maintained consistent growth, achieving revenue of €4,412 mm in the third quarter of 2025.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "ID Logistics delivered underlying operating income of €165.2 mm in the 2025 financial year.",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Consolidated underlying operating margin remained nearly stable at 4.42% (calculated) despite upfront startup costs on 27 new site",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Kuehne+Nagel achieved a record contract logistics EBIT result of CHF 227 mm during the 2024 financial year.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "GXO Logistics reported an operating income margin of 1.9% and an adjusted EBITDA margin of 6.7% for the 2025 financial year.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Consolidated division EBIT rose by 15.0% to reach €615 mm in the first half of 2025.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "DHL Supply Chain registered an EBIT margin of 6.3% in the third quarter of 2025.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "ID Logistics reduced its pre-IFRS 16 net debt-to-EBITDA ratio to 0.6x EBITDA as of June 30, 2026, compared with 0.9x EBITDA in the previous year.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Excellent balance sheet health",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "GXO Logistics reported net leverage of 2.5x net debt-to-adjusted EBITDA at the end of the 2025 financial year.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "High dividend payouts reduce cash available for growth compared with ID Logistics' full retention model.",
+     "c": "green",
+     "s": "bu"
+    },
+    {
+     "p": "Generous shareholder distributions",
+     "c": "green",
+     "s": "iu"
+    },
+    {
+     "p": "Kuehne+Nagel maintains a high dividend payout ratio of 80% to return cash directly to shareholders.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "DHL Supply Chain projects average capital expenditures of €300 mm to €400 mm annually on owned assets.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Accelerating contract launches initially dilute consolidated operating margins as sites undergo start-up losses during the first 12 to 18 months.",
+     "c": "red",
+     "s": "u"
+    },
+    {
+     "p": "Other side of the story",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Escalating minimum wages and labor constraints directly erode operating contract margins if automation deployment delays occur.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "ID Logistics achieved notable revenue growth in the 2025 financial year as total sales rose by 14.2% to reach €3,737.0 mm.",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "Sustained top-line acceleration",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Q4 sales reached €1,037.5 mm, representing a raw increase of 12.2% compared to Q4 of the prior year.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "ID Logistics delivered high organic sales momentum in the third quarter of 2025 as revenues climbed 15.1% in headline terms.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "Like-for-like sales growth reached a rate of 16.5% during the quarter despite minor currency headwinds.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Financial leverage remained low with a pre-IFRS 16 net debt-to-EBITDA ratio of 0.6x as of June 30, 2026.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Upfront startup costs typically create near-term margin pressure during the first twelve months of operation at new sites.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Dynamic consensus modeling",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Analysts at DNB Carnegie cut adjusted earnings per share forecasts by 2% to 5% for the 2026 to 2028 period.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Q3 2026 gross profit of DKK 20.3 bn and EBIT of DKK 6.6 bn were in line with",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Morgan Stanley analyst Shanker noted that DSV experienced a 14% post-results equity sell-off in mid-2026.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Kuehne+Nagel delivered a strong third quarter in 2026 with EBIT of CHF 435 mm.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "DHL reported a robust third-quarter performance in 2026 with group revenue rising 12.6% to reach €22,658 mm.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Disciplined cost management",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Group EBIT surpassed consensus expectations by 3.9% to reach €1,716 mm during the quarter.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Organic revenue growth reached 6.4%, beating consensus expectations by 200 basis points.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Underlying operating margins remained stable at 4.42% in 2025 despite the upfront costs of launching 27 new sites.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Resilient operational profitability",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Kuehne+Nagel recorded a CHF 281 mm increase in core working capital during the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "ID Logistics restored its working capital resources in early 2026, demonstrating strong balance sheet control.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "European sovereign yields remain elevated, with France and Italy recording yields of 4.18% and 4.15%, respectively.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Moderate financing headwind",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "DSV incurred substantial terminal and delivery costs to protect service levels while integrating physical networks.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Progressive automation deployments are necessary to offset persistent wage inflation and labor shortages.",
+     "c": "red",
+     "s": "i"
+    },
+    {
+     "p": "Restricted structural margins",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Operational challenges or delays in ramping up new sites could dilute consolidated operating margins.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "Failure to pass on rising labor costs would directly compress operating margins and depress earnings per share.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": "red",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "ID Logistics reported third-quarter 2026 revenues of EUR 1,177.9 mm, representing a raw increase of 25.6% compared with the prior year.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Third-quarter performance exceeded Bloomberg consensus expectations by 7% because of sustained momentum in e-commerce contracts.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "ID Logistics achieved organic revenue growth of 23.4% in European markets outside France, reaching EUR 543.9 mm in the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "ID Logistics delivered exceptional like-for-like revenue growth of 48.1% in North America during the third quarter of 2026, supported by e-commerce contract expansions.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "ID Logistics grew its underlying operating income, or earnings before interest and taxes (EBIT), by 23.3% to EUR 81.1 mm during the first half of 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "The consolidated underlying operating margin improved by 20 basis points to 3.9%",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "ID Logistics recorded strong operational cash flow of EUR 264.8 mm during the first half of 2026, representing a raw increase of 69.9% year-over-year.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Favorable broker sentiment validates the company's growth trajectory and signals higher expected earnings per share.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Rising startup losses from 27 contract launches threaten to dilute operating margins in the final quarters of 2026.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Under International Financial Reporting Standards 16 (IFRS 16) rules, lease commitments and rising financing rates increased interest expenses to EUR 15.1 mm in the first half",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Other side of the story",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "ID Logistics is evaluated against peers using the third quarter of 2026 as the primary baseline period for comparison.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "293 294 295 GXO Logistics reported lower organic growth of 6.4% in the same period to reach 3.59 billion dollars.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Outstanding organic revenue",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "ID Logistics achieved organic revenue growth of 25% in the third quarter of 2026 to reach 1",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "300 GXO Logistics is expected to increase its adjusted earnings per share by 23.11% to 3.09 dollars in 2026 from 2.51 dollars in 2025.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "304 GXO Logistics saw flat earnings per share guidance at 2.95 to 3.15 dollars for the 2026 financial year.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "earnings before interest, taxes, depreciation and amortization margin contracting by 40 basis points to 7% in the third quarter of 2026.",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Kuehne+Nagel recorded a flat conversion margin of 6.8% in its contract logistics division during the third quarter of",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "ID Logistics reduced its pre-IFRS 16 net debt-to-earnings before interest, taxes, depreciation and amortization ratio to 0.6x as of June 30, 2026",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Strong cash conversion",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "ID Logistics generated 25% like-for-like sales growth in the third quarter of 2026, relying primarily on organic contract wins.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "FM Logistic recorded revenues of 1.70 billion euros in the 2022/2023 financial year, representing a raw increase of 13%.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "High e-commerce exposure",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "ID Logistics benefits from strong e-commerce exposure which expanded to represent 25% of group revenues by the 2025",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Kuehne+Nagel represents a formidable threat as its cost reduction program realizes gross savings of more than 150 million Swiss francs in the 2026 financial year.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Synergies from the acquisition are expected to push DSV's earnings per share above 100 Danish kroner by the 2028 financial year.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "This concentrated broker coverage focuses investor attention on Bernstein.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Financial analysts raised their volume assumptions after the company announced resilient quarterly sales and contract starts.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Optimistic broker positioning",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Bernstein analyst Lorrain projects slightly higher figures than Bloomberg consensus for ID Logistics from 2026 through 2028.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "This target increase followed a prior upgrade in August 2026 from 475 euros to 495 euros.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Sequential target upgrades",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Bernstein analyst Lorrain raised the price target for ID Logistics to 525 euros from 495 euros following strong",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Bernstein analyst Lorrain reiterates an outperform rating because ID Logistics operates a highly flexible asset-light business model.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "New logistics contracts typically face startup losses before reaching breakeven after eighteen months.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Persistent margin dilution",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Analyst Philippe Lorrain maintains an Outperform rating and 525 euro target as of October 2026.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "The broker raised the target from 495 euros to 530 euros in November 2025, then cut it to 495 euros in March 2026.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Erratic target adjustments",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Analyst Lorrain stands apart by modeling an annual adjusted operating margin expansion of ten basis points through 2028.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "The research team maintains a Not Rated status on ID Logistics as of October 2024.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "Redburn emphasizes that the wider contract logistics market was estimated at 284 billion euros in 2023.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "ID Logistics achieved exceptional like-for-like revenue growth of 48.1% in North America during the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Rapid sales acceleration",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "This represents a raw increase of 20.28% compared to the 3,737 million euros reported for the 2025 financial year.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Consolidated sales for ID Logistics are projected by brokers to expand to 4",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "ID Logistics management historically guided to organic sales growth of 9% to 11% for the 2026 financial year.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Conservative management projections",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "The probability of sustaining this e-commerce trajectory is high because online retail penetration remains a secular growth trend.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Broker Philippe Lorrain models a stable annual step-up of 10 basis points in the adjusted operating margin through 2028.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Gradual margin progression",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "ID Logistics aims to deliver underlying EBIT margin expansion of 10 to 20 basis points over the medium",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "This represents a computed increase of 23.79% from the 165.20 million euros delivered in the 2025 financial year.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "New facilities experience upfront losses on equipment, staff training, and information systems before reaching breakeven.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Delayed site profitability",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "If new launches exceed 25 projects annually, startup losses will offset mature site gains.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Management plans to integrate artificial intelligence tools into 30 distinct business functions by the end of 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "This represents a raw increase of 19.89% from the 581.10 million euros recorded in the 2025 financial year.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Capital expenditures are projected to increase to 185 million euros in the 2026 financial year.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Elevated mechanisation expenditures",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "However, technical implementation failures or cyber crime could disrupt warehouse operations.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "ID Logistics possesses approximately 500 million euros in transactional firepower to fund strategic international acquisitions.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "This represents a computed growth rate of 27.33% from the 63.30 million euros reported in the 2025 financial year.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Consolidated net income after minorities is projected to expand to 80.60 million euros in the 2026 financial year.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "ID Logistics completed no strategic acquisitions during the 2024 and 2025 financial years.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "The probability of executing value-accretive transactions over the next 18 months is medium.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "ID Logistics generates more than 75% of its total sales outside of the French domestic market.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "This represents a raw increase of 27.80% from the 64.40 million euros achieved in the 2025 financial year.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "ID Logistics faces limited earnings risk from intensifying international trade barriers or tariff escalations.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Insulated trade flows",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "However, persistent foreign exchange headwinds could dilute reported eurodenominated profits.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Reported earnings per share are projected to expand to 11.61 euros in FY26e and 14.10 euros in FY27e.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Compound earnings growth",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Reported EPS forecasts for ID Logistics showing strong growth through FY27 Interlocking growth flywheels: Rapid e-commerce contract scaling provides the absolute volume necessary to fund digital",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "If e-commerce growth decelerates while startup costs on 27 contract launches remain elevated, margins will contract.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Compounded downside risks",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Under a combined failure scenario where organic sales grow at only 9% and EBIT margins remain flat",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Other side of the story: A simultaneous slowdown in consumer spending and rising operational friction could trigger a combined failure of all major growth drivers.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "The corporate executive team instead provides qualitative indications centered on the pace of new contract launches and regional volume expectations during public conferences in Paris.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Prudent forecasting",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Active operational execution is supported by stable contract wins, with 27 new project launches completed in the 2025 period.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "During the 2025 financial year, sales finished slightly above consensus expectations in the final quarter and came in",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Management indicated that the company intends to continue its organic growth strategy throughout the 2026 financial year.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Conservative outlook",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "ID Logistics relies on key operational assumptions including stable e-commerce penetration and steady customer outsourcing rates to drive its growth model.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Operating cash flow in the first half of 2026 rose by 69.9% year-over-year to reach 264.80 million euros.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Consistent outperformance",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "The group reported third-quarter 2026 sales that beat Bloomberg consensus by 7% following a second-quarter sales beat of",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "A 1% positive shift in revenue growth combined with a 2% increase in volume would accelerate EBIT significantly.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Bernstein analyst Lorrain models a modest annual adjusted operating margin step-up of 10 basis points to reach 4.5% in the 2026 financial year.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "The group generates more than 75% of its consolidated sales outside of France, increasing its exposure to foreign currency translation.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "A 5% depreciation of the US dollar or Latin American currencies would create visible translation headwinds on reported",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "The group expects around 26 to 27 launches annually, while falling below 20 starts would signal slowing organic sales momentum reported semi-annually.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Expected project starts",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Management targets net debt at 0.6x to 0.9x EBITDA, whereas exceeding 2.5x would indicate excessive financial risk reported semi-annually.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "The margin path is expected to rise by 10 basis points annually, while dropping below 3.5% signals severe operational cost pressures reported semi-annually.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Minimum operating margins",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Non-French sales should exceed 75% of total revenue, but dropping below 70% signals over-exposure to French market risks reported quarterly.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Net operating investments should scale with growth, but exceeding 120 million euros annually signals elevated capital intensity reported semi-annually.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Capital spending paths",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "E-commerce should represent 25% to 30% of sales, whereas dropping below 20% signals losing market share to rivals reported annually.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "If operational ramp-ups face unexpected execution delays, start-up losses will multiply and severely depress consolidated earnings per share.",
+     "c": "red",
+     "s": "i"
+    },
+    {
+     "p": "Other side of the story",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "If economic stress triggers a decline in e-commerce volumes, forward earnings per share will fall far below broker consensus.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "The contract logistics specialist delivered consecutive revenue beats against consensus, including a 7% sales beat in the third quarter of 2026.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "While peer GXO Logistics faced a 40 basis point margin contraction in late 2026 because startup onboarding outpaced its implementation resources",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Peer DSV experienced severe service quality issues in its Road division during the DB Schenker integration, causing its delivery metrics to fall to the 80% range.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Management successfully achieved its H1 2026 goal of expanding the underlying operating margin by 20 basis points to 3.9%.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Steady operating progress stands in contrast to peer Kuehne+Nagel",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Management's strong delivery record lowers valuation uncertainty and supports stable long-term earnings per share compounding.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "The group celebrated a twenty-year partnership with Coopérative U in 2026, showcasing continuous adaptation and performance optimization.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-11:6": [
+    {
+     "p": "Furthermore, historical free cash flow underperformance in 2025 proves that rapid contract launches can trigger unexpected working capital pressure.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Other side of the story",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Should startup costs on 27 contract launches exceed expectations, near-term operating margins will contract and miss consensus expectations.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "operating margins follow a J-curve profile, so accelerating contract launches initially dilutes profitability.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "rising minimum wages and strict labor laws create ongoing upward pressure on personnel budgets.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Labor costs",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "intense competition for quality logistics assets could force management to overpay.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "the board only set a goal in March 2025 to prepare a documented executive succession plan.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Succession",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Deputy CEO Christophe Satin sold 72,606 shares in 2025.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Planned board transitions and stable executive leadership minimize operational disruption, protecting future strategic execution.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "High-volume global recruitment campaigns and formalized executive succession planning are essential to mitigate key-person and operational risks.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Rapid international scaling and the acceleration of artificial intelligence programs underpin the long- term contract logistics growth model.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Strategic expansions in Germany, Benelux, and North America accelerate regional revenue growth and enhance multinational customer relationships.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "Strong organic growth targets and conservative leverage targets provide substantial financial flexibility to fund new contract startups.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "Ample M&A firepower and a focus on North American integration position ID Logistics to execute strategic acquisitions as deal activity intensifies.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "Consistent executive communication emphasizes operational execution and scaling capabilities to capture market share from global brands.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Strong e-commerce penetration and robust outsourcing trends drive contract logistics volume growth, though pricing power remains limited by client price sensitivity.",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "Large consolidated peers maintain disciplined pricing and high returns on capital, though service disruptions can trigger customer insourcing and volume losses.",
+     "c": "red",
+     "s": "i"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Robotic deployments and warehouse artificial intelligence tools optimize operational productivity, although high upfront hardware costs limit the pace of total network displacement.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "Tight labor regulations in Western Europe and rigid national collective agreements restrict operational flexibility and increase consolidated personnel expenses.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "Industrial vacancy rates have risen in mature European markets, but a scarcity of modern automated facilities sustains premium warehouse rental valuations.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "sec-3:5": [
+    {
+     "p": "Defensive contract structures and high customer switching costs insulate logistics operators from cyclical trade downturns, securing stable recurring earnings.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-3:6": [
+    {
+     "p": "Elevated sovereign yields and persistent input cost inflation increase corporate borrowing costs, while geopolitical tensions drive buffer inventory warehousing demand.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "ID Logistics delivers industry-leading organic revenue growth driven by international expansion, outperforming the organic growth rates of key contract logistics peers.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "ID Logistics maintains resilient operating margins through standardization, while peers utilize advanced warehouse automation to drive conversion rates and margin expansion.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "Conservative debt leverage and asset-light operations provide ID Logistics with high strategic flexibility, contrasting with peers' capital allocation and higher debt levels.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "Emerging startup losses on new contracts and rising regional labor costs pose significant near-term margin risks across European logistics networks.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "ID Logistics delivers strong organic revenue expansion driven by geographic diversification, though seasonal peaks in the fourth quarter remain highly critical.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "Balance sheet metrics and working capital resources have restored financial flexibility, offsetting near-term margin pressure from upfront contract startup costs.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "Consolidated peers experience significant earnings volatility and estimate revisions during complex network integrations, contrasting with steady underlying logistics trends.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "Strong conversion margin",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-5:4": [
+    {
+     "p": "Customer contract renewals and geographic balance support earnings quality, while low leverage protects profit margins from high European interest rates.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-5:5": [
+    {
+     "p": "Manual labor reliance and rigid minimum wage regulations present persistent structural challenges to long-term operating margin expansion in Europe.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Exceptional e-commerce demand and rapid regional scaling in North America drove outstanding third- quarter revenue growth that beat consensus.",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "Strong operational margin expansion and positive working capital swings generated robust free cash flow, prompting analysts to raise targets.",
+     "c": "green",
+     "s": "i"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "ID Logistics leads close contract logistics peers in organic revenue growth and actual earnings per share expansion during the latest reported baseline period.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "High organic growth and favorable e-commerce exposure insulate ID Logistics from integration bottlenecks, though peers leverage automation to protect their margins.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Strong broker conviction and sequential target updates support ID Logistics' long-term earnings progression despite near-term contract startup dilution.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Long-term asset-light advantages underpin positive broker ratings, but high contract density poses temporary margin dilution risks.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Detailed analyst coverage reveals a positive long-term outlook, characterized by sequential target upgrades and differentiated margin assumptions.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "Rapid organic growth in North American e-commerce contracts drives substantial top-line momentum, supporting a strong projected rise in consolidated revenues.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "Delayed profitability from upfront contract startup costs resolves as mature sites breakeven, leading to a steady annual operating margin expansion.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Implementing automated warehouse technologies and proprietary artificial intelligence solutions enhances labor productivity and expands long-term operating cash flows.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "Underleveraged financial capacity allows ID Logistics to pursue accretive acquisitions in North America, boosting international net profit growth.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "Geographic diversification outside France dilutes localized macroeconomic risks and supports net margin expansion over the next three years.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "Interlocking operational drivers compound to support a double-digit compound annual growth rate in reported earnings per share through 2028.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-9:6": [
+    {
+     "p": "Severe macroeconomic shocks and elevated integration failures represent a single point of failure that",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "ID Logistics relies on qualitative operational targets rather than formal quantitative forecasts, demonstrating high reliability through consistent top-line beats against consensus.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "High operational sensitivity to revenue shifts and margin improvements creates substantial upward earnings per share leverage for the contract logistics group.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "Key operating metrics including contract launches, leverage ratios, and e-commerce growth mixes require continuous tracking to monitor ongoing execution and performance.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "ID Logistics demonstrates superior execution credibility compared to peers by delivering consistent qualitative target achievements and avoiding disruptive acquisition integrations.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-11:1": [
+    {
+     "p": "Conservative contractonboarding processes and disciplined financial management underpin strong operational consistency, offsetting temporary cash pressures from rapid growth.",
+     "c": "green",
+     "s": "u"
+    }
+   ]
+  }
+ }
+}

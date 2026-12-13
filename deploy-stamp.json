@@ -4,10 +4,10 @@
   "data_generated_read_from": "index.html",
   "price_source": "yfinance",
   "filters_generated": "2026-12-12 17:19",
-  "universe_updated": "2026-12-12 17:16",
+  "universe_updated": "2026-12-13 05:30",
   "chart_reference_date": "2026-12-11",
   "index_bytes": 45437596,
   "index_mtime_local": "2026-12-12 17:30",
-  "stamped_utc": "2026-12-13 04:30:41Z",
-  "stamped_local": "2026-12-13 04:30:41"
+  "stamped_utc": "2026-12-13 05:30:50Z",
+  "stamped_local": "2026-12-13 05:30:50"
 }

@@ -1,0 +1,7479 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-15T09:09:09Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Integrated retail model",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Extensive store footprint",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Dominant retail segment",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Expanding franchise segment",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Franchise partners operate a growing segment of the estate containing 602 shops.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Diverse location strategy",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "High-footfall transport hubs",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Travel hubs and roadside sites provide access to captive commuter customer segments.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Strategic relocation focus",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Underperforming high street shops are being systematically relocated to larger units with seating.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Delivery channel growth",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Aggregator partnership expansion",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "Premium order value",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "Evening daypart expansion",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Extending opening hours past 5pm represents a key strategic priority to drive asset utilisation.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "Significant revenue potential",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Post-4pm sales accounted for 8.7% of company-managed sales in late 2023.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:12": [
+    {
+     "p": "Structured evening menu",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "Dual-segment revenue",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:14": [
+    {
+     "p": "Massive retail sales",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:15": [
+    {
+     "p": "High-growth B2B sales",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:16": [
+    {
+     "p": "Strategic wholesale partnerships",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:17": [
+    {
+     "p": "Rapid supermarket expansion",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:18": [
+    {
+     "p": "Lucrative licensing income",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:19": [
+    {
+     "p": "Defensive value credentials",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:20": [
+    {
+     "p": "Budget-conscious brand loyalty",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Subdued consumer disposable incomes drive increased frequency of visits to value-led operators.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-1:21": [
+    {
+     "p": "Sharp pricing differential",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:22": [
+    {
+     "p": "Elevated price sensitivity",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Rapid cumulative menu price increases pose potential risks to long-term volume growth.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-1:23": [
+    {
+     "p": "Softening LFL volumes",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:24": [
+    {
+     "p": "Diminished value gap",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:25": [
+    {
+     "p": "Marginal customer lock-in",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:26": [
+    {
+     "p": "Digital loyalty mechanism",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:27": [
+    {
+     "p": "High digital participation",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:28": [
+    {
+     "p": "End-to-end supply control",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:29": [
+    {
+     "p": "Massive processing footprint",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:30": [
+    {
+     "p": "Internal logistics fleet",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:31": [
+    {
+     "p": "Upstream capacity expansion",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Automation is systematically introduced at manufacturing sites to lower unit production costs.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:32": [
+    {
+     "p": "Major savoury upgrade",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:33": [
+    {
+     "p": "Automated sweet production",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:34": [
+    {
+     "p": "New logistics hubs",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:35": [
+    {
+     "p": "State-of-the-art frozen facility",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:36": [
+    {
+     "p": "National distribution centre",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:37": [
+    {
+     "p": "Strong operating leverage",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:38": [
+    {
+     "p": "Dangerous capacity underutilisation",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Lower LFL volumes generate meaningful store-level and manufacturing margin deleverage.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-1:39": [
+    {
+     "p": "Temporary margin headwinds",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:40": [
+    {
+     "p": "Defensive commodity hedging",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Cost protection is achieved through a standard six-month commodity forward- purchasing program.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-1:41": [
+    {
+     "p": "Fixed power costs",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Electricity requirements for 2026 are 100% fixed to mitigate volatile energy inflation.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-1:42": [
+    {
+     "p": "Covered raw inputs",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Forward contracts cover approximately four months of food and packaging requirements.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-1:43": [
+    {
+     "p": "Resilient revenue growth",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Total group sales expanded by 6.80% in 2025 to reach £2,151.20m.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-1:44": [
+    {
+     "p": "Slower LFL sales",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Company-managed LFL sales growth slowed to 2.40% in fiscal year 2025.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:45": [
+    {
+     "p": "Resilient franchise trading",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:46": [
+    {
+     "p": "Softening profit performance",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:47": [
+    {
+     "p": "Diluted trading margins",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Underlying operating margin contracted by 100bps to 8.70% in 2025.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-1:48": [
+    {
+     "p": "Depressed capital returns",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Return on Capital Employed fell from 20.30% to 16%",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-1:49": [
+    {
+     "p": "Ongoing volume headwinds",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Emerging consumer dietary shifts and GLP-1 weight-loss medications are posing structural volume challenges.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-1:50": [
+    {
+     "p": "Adaptive menu strategy",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:51": [
+    {
+     "p": "Stabilising volume trajectory",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "LFL sales accelerated to 3.30% in early 2026 supported by menu innovation.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "P-sec-1:52": [
+    {
+     "p": "Structured leadership transition",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "CEO Roisin Currie succeeded Roger Whiteside in May 2022 to maintain strategy.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:53": [
+    {
+     "p": "Experienced retail background",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:54": [
+    {
+     "p": "High executive tenure",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:55": [
+    {
+     "p": "Deep-seated company culture",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:56": [
+    {
+     "p": "Broad colleague incentives",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:57": [
+    {
+     "p": "Discounted equity ownership",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:58": [
+    {
+     "p": "(UK) Other side of the story",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Apparent customer loyalty remains highly fragile if cumulative menu price inflation erodes the value gap against supermarkets while underutilised manufacturing capacity triggers severe operating deleverage.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Total revenue expansion",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Robust historical trend",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Revenue grew from £2,014.40m in 2024 and £1,810m in 2023, demonstrating strong brand momentum.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Long-term sales scaling",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Macro consumer headwinds",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "High historical comparisons",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "LFL growth was exceptionally high in prior years, registering 13.70% in 2023 and 17.80% in 2022.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Negative volume trends",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Jefferies highlights that cumulative price rises have driven sales, while same-store transactional volumes contracted by approximately 5% over two years.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Easing price hikes",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Deutsche Bank notes price increases slowed to 4% in early 2026, meaning volumes remain slightly negative.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Outperforming travel franchises",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Franchise like-for-like system sales grew by 4.30% in 2025, compared to 7.40% growth in 2024.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Roadside location strength",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Consistent franchise outperformance",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Franchise LFL sales grew by 14.90% in 2023, outperforming company-managed shops by 120bps.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Resilient gross margins",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Gross margins remained stable at 61.50% in 2025, down slightly from 61.70% reported in 2024.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Moderate loyalty dilution",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Deflationary offsets",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Contracted operating margins",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Underlying operating margins contracted by 100bps to 8.70% in 2025, compared to 9.70% in 2024.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Negative operating leverage",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Historic margin ceiling",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Elevated wage costs",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Expense ratio increase",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Distribution and selling costs rose to 48.20% of sales in 2025, up from 47.20% in 2024.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Diluted pre-tax profits",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Underlying profit before tax fell by 9.40% to £171.90m in 2025, down from £189.80m in 2024.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Statutory profit decline",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Statutory profit before tax fell to £167.40m in 2025, including a £4.50m past VAT charge.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Reduced deposit interest",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Finance income dropped as cash balances were deployed to fund the supply chain investment program.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Depressed capital returns",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "Medium-term target",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "Historical return peaks",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Cashed-adjusted ROCE reached 45% in 2019 prior to IFRS 16 lease balance sheet gross-up.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:24": [
+    {
+     "p": "Investment capacity drag",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:25": [
+    {
+     "p": "Multi-year asset growth",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "The rapid build-up of capital employed outstrips near-term operating profits, creating a temporary returns headwind.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-2:26": [
+    {
+     "p": "Rising shop write-downs",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Store impairments reached a restated £7m in 2025, indicating selective retail estate dilution.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-2:27": [
+    {
+     "p": "Young estate pressure",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Deutsche Bank notes that a writedown of 167 shops raises questions about target returns on newer openings.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:28": [
+    {
+     "p": "Capital Employed expansion",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Average capital employed expanded as the 25-year lease for the Derby site was capitalized under IFRS 16.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:29": [
+    {
+     "p": "Peak investment cycle",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:30": [
+    {
+     "p": "Supply chain focus",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:31": [
+    {
+     "p": "Prior capacity upgrades",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:32": [
+    {
+     "p": "State-of-the-art Derby facility",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:33": [
+    {
+     "p": "Total project cost",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:34": [
+    {
+     "p": "Automated Kettering centre",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:35": [
+    {
+     "p": "Land and build costs",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Kettering land purchase cost £30m, with a further £105m capital investment planned.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:36": [
+    {
+     "p": "Near-term margin drag",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:37": [
+    {
+     "p": "High cash generation",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Net cash inflow from operating activities after lease payments rose to £273.70m in 2025, up from £261.90m in 2024.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:38": [
+    {
+     "p": "FCF transformation",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:39": [
+    {
+     "p": "Outflow from investing",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Net cash outflow from investing activities was £282.40m in 2025, driven by peak supply chain spend.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:40": [
+    {
+     "p": "Capital intensity moderation",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Capex is guided to fall to £200m in 2026, and to £150m–£170m from 2027.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:41": [
+    {
+     "p": "Looming cash inflection",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Jefferies expects free cash flow to exceed £150m per annum as the infrastructure cycle completes.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:42": [
+    {
+     "p": "Reappearing cash returns",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Falling capital requirements are expected to support special dividends and share buybacks from 2027.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:43": [
+    {
+     "p": "Depleted net cash",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Net cash and cash equivalents fell to £45.80m in 2025, down from £125.30m in 2024.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-2:44": [
+    {
+     "p": "Capital drawdown",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:45": [
+    {
+     "p": "RCF utilisation",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:46": [
+    {
+     "p": "Disciplined dividend cover",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:47": [
+    {
+     "p": "Competitive growth advantage",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs' revenue CAGR of 12.39% over three years outpaces Tesco's 6.40%, showing market share gains in food-to-go.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:48": [
+    {
+     "p": "Return on capital premium",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:49": [
+    {
+     "p": "Working capital efficiency",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs' negative working capital structure matches M&S and SSP Group, reflecting favorable retail cash collection cycles.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:50": [
+    {
+     "p": "Hidden capital intensity is locked in through capitalized leases of automated facilities like Derby, which flattens statutory ROCE and introduces c.80bps of operational margin drag under negative same-store volume conditions.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Substantial industry scale",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Wider market context",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Historical growth trend",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Favourable demand shift",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Captive customer segments",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Habitual convenience demand",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Daypart consumption patterns",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Core product alignment",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Wider daypart focus",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Foodservice operators are expanding availability across different dayparts to capture incremental volumes.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Persistent macro headwinds",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "UK wage inflation of c.4% and food inflation of 3.5% pressure hospitality profitability.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Labour cost burden",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Sharply rising labour costs represent the most immediate operational challenge for food-to-go retailers.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Consumer spending slowdown",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Leading market position",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Daypart market share",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Extensive estate reach",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Highly fragmented tail",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "The remaining food-to-go market remains fragmented across thousands of independent regional operators.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Gradual supply contraction",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Survivorship share gains",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Evolving travel footprint",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Transport volume recovery",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Increasing travel integration",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Consolidated upstream manufacturing",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Rationalised supply base",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Long-term partnerships",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Chilled food relationships are structured as long-term, open-book partnerships that provide commercial stability.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "Downstream margin pool",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "High manufacturing returns",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "Significant logistics cost",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Daily delivery models are highly capital-intensive and require substantial fixed manufacturing scale.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:27": [
+    {
+     "p": "Synergistic procurement benefit",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:28": [
+    {
+     "p": "Vulnerable margin profile",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:29": [
+    {
+     "p": "Asset-light distribution strategy",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:30": [
+    {
+     "p": "Severe margin pressure",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:31": [
+    {
+     "p": "Soft high-street footfall",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:32": [
+    {
+     "p": "American fast-food pressure",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "McDonald's repeatedly cited the UK as a challenged market with comparable sales declines.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:33": [
+    {
+     "p": "Supermarket meal deals",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Supermarket sandwich suppliers like Greencore outperformed general food-to-go volume growth in 2025.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-3:34": [
+    {
+     "p": "Supermarket efficiency advantage",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Supermarkets leverage superior labour efficiency to absorb rising operating costs across larger sales bases.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-3:35": [
+    {
+     "p": "Personalised loyalty pricing",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:36": [
+    {
+     "p": "Aggressive premium expansion",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:37": [
+    {
+     "p": "Premium revenue scaling",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Gail's generated c.£300m in revenue to February 2025, planning 40 more sites.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:38": [
+    {
+     "p": "Wenzel's geographic push",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Watford-based competitor Wenzel's has expanded past 100 stores to challenge regional high streets.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:39": [
+    {
+     "p": "Traditional bakery distress",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:40": [
+    {
+     "p": "Pret's drive-thru push",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:41": [
+    {
+     "p": "Intense local competition",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "High streets face rapid density increases of specialty coffee and bakery competitors.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-3:42": [
+    {
+     "p": "Dynamic pricing adoption",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:43": [
+    {
+     "p": "The consolidated food-to-go industry structure remains highly vulnerable to a dual-sided market share attack as supermarkets utilize superior labour efficiency to price meal deals aggressively while premium bakeries deflect high-margin daytime footfall.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Uniquely integrated model",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Rare operational design",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Complete network ownership",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "The group controls product manufacturing, logistics fleet, and final retail distribution.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Direct-to-store distribution",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Efficiency-led logistics",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Direct store delivery bypasses traditional broadline wholesalers to reduce transport cost leakages.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "High capital barrier",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Integrated margin capture",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Strong historical returns",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "In-sourcing supports high store-level cash returns of 37% for company-managed locations.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Capital return premium",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "This structure yields a superior 16.0% return on capital compared to traditional pub groups.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Upstream sourcing discipline",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Commodity price shielding",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Sourcing teams utilize a defensive six-month forward purchasing lock to mitigate inflation volatility.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Strategic supply coverage",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Consolidated manufacturing footprint",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Specialized production sites",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Regional bakeries have been converted into Centres of Excellence to optimize manufacturing scale.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "High-volume cost savings",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Specialization drives central support efficiencies and delivers massive annual operating savings.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Downstream channel ownership",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "Capital-light scaling",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Downstream franchise partnerships with roadside operators expand the estate without heavy retail lease commitments.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:17": [
+    {
+     "p": "Strong roadside trading",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Travel and roadside franchises outperformed company shops with a 4.3% LFL sales gain in FY25.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:18": [
+    {
+     "p": "Massive retail margin",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:19": [
+    {
+     "p": "Exceptional historical premium",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs achieved an outstanding 64.7% gross margin in FY19 due to integrated efficiencies.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:20": [
+    {
+     "p": "Modern margin stability",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Gross margins remained highly resilient at 61.5% in FY25 despite severe food inflation pressures.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:21": [
+    {
+     "p": "Thin manufacturing returns",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:22": [
+    {
+     "p": "Peer margin performance",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:23": [
+    {
+     "p": "Chilled food headwinds",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:24": [
+    {
+     "p": "Double-digit retail returns",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Direct retail integration enables Greggs to capture a healthy 8.7% underlying operating margin.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:25": [
+    {
+     "p": "Unintegrated peer laggards",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Multi-brand travel retailer SSP Group delivered a weaker H1 EBIT margin of 2.8%",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:26": [
+    {
+     "p": "Supermarket margin limits",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:27": [
+    {
+     "p": "Strong buyer leverage",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:28": [
+    {
+     "p": "Cost-control advantages",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:29": [
+    {
+     "p": "Strategic supply contracts",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:30": [
+    {
+     "p": "Low supplier power",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:31": [
+    {
+     "p": "Sourcing flexibility",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:32": [
+    {
+     "p": "Vulnerable vendor base",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Unscaled raw processors face intense margin pressure, further shifting power to scaled retail buyers.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:33": [
+    {
+     "p": "Solid downstream pricing",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs successfully implements routine price increases to offset store-level wage and business rate hikes.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:34": [
+    {
+     "p": "Rational competitor action",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:35": [
+    {
+     "p": "Preserved value gap",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Despite a 4.0% turn-of-the-year price rise, Greggs remains 40.0% cheaper than premium competitor Pret.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Loyalty scanning expansion",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Rising participation rate",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Continued upward trajectory",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Record digital engagement",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "App scans reached a peak of 26.70% of transactions by the end of fiscal year 2025.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Frequent purchase behavior",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Digital reward incentives systematically drive higher visit frequency compared to traditional walk-in customers.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Substantial frequency lift",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Customers utilizing the loyalty app purchase 40% more frequently than non-app users.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Valuable insights database",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Loyalty incentive mechanics",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Free item trigger",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Targeted promotional campaigns",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Selective digital campaigns are deployed to accelerate evening footfall growth.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Successful evening trial",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Premium delivery baskets",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Massive transaction premium",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Incremental sales channel",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Strategic ticket initiatives",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Value-driven lunch deal",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "Turn-of-year pricing shift",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "The three-part Big Deal price was adjusted to £5.25 in mid-2026.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:17": [
+    {
+     "p": "Breakfast price adjustment",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "The core breakfast deal was raised by 10p to a £3.25 level.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:18": [
+    {
+     "p": "Favorable price position",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:19": [
+    {
+     "p": "Substantial boutique discount",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Proprietary price surveys indicate Greggs remains 40% cheaper than premium competitor Pret.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-5:20": [
+    {
+     "p": "Significant pharmacy discount",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:21": [
+    {
+     "p": "Supermarket price advantage",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Grocery store operators present a persistent low-cost threat to daytime footfall.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:22": [
+    {
+     "p": "Cheaper supermarket alternatives",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "The average supermarket basket is 12% cheaper than comparable Greggs options.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:23": [
+    {
+     "p": "Aggressive promotional deals",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:24": [
+    {
+     "p": "Relative price shifts",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:25": [
+    {
+     "p": "Flat sandwich pricing",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Tesco and Marks & Spencer held sandwich prices flat over the past twelve months.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:26": [
+    {
+     "p": "Growing price variance",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs' sandwich prices rose 10% over two years compared to 5% at Tesco.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:27": [
+    {
+     "p": "Turn-of-the-year price hikes",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:28": [
+    {
+     "p": "Competitor price mimicking",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Sainsbury's and Boots subsequently increased their prices by 8% and 10% respectively.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:29": [
+    {
+     "p": "Consistent market inflation",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:30": [
+    {
+     "p": "Non-existent switching costs",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:31": [
+    {
+     "p": "Discretionary purchase nature",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:32": [
+    {
+     "p": "Subdued consumer volumes",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Soft consumer confidence and volatile weather conditions act as ongoing transactional volume drags.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-5:33": [
+    {
+     "p": "Wet weather disruption",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:34": [
+    {
+     "p": "Slowing LFL sales",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:35": [
+    {
+     "p": "Negative volume trends",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:36": [
+    {
+     "p": "Two-year volume contraction",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Same-store transactional volumes fell by approximately 5% over a twenty-four month period.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-5:37": [
+    {
+     "p": "Persistent volume pressure",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Higher average pricing means underlying transactional volume growth remains negative.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-5:38": [
+    {
+     "p": "GLP-1 demographic headwinds",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Growing adoption of weight-loss drugs poses an unprecedented structural challenge to bakery volumes.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:39": [
+    {
+     "p": "Mainstream drug adoption",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Users of GLP-1 medications are rapidly expanding across the United Kingdom.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-5:40": [
+    {
+     "p": "Household penetration rise",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:41": [
+    {
+     "p": "Rapid adoption acceleration",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Households with users rose from 2.30% in 2024 to 4.10% in 2025.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-5:42": [
+    {
+     "p": "Suppressed consumer appetite",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "GLP-1 medications directly reduce consumer demand for high-fat and calorie-dense snacks.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-5:43": [
+    {
+     "p": "Lower overall consumption",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:44": [
+    {
+     "p": "Fast food cuts",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:45": [
+    {
+     "p": "Dine out reduction",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:46": [
+    {
+     "p": "Household spend reduction",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Households reduce spending by 10% across grocery and QSR sectors.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:47": [
+    {
+     "p": "Nutritional preference shifts",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-5:48": [
+    {
+     "p": "Demand for healthy options",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:49": [
+    {
+     "p": "Healthier choice expansion",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Structured procurement fleet",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Consolidation of supply",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "- Earnings Calls Meat manufacturer integration",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Cranswick's acquisition of Blakemans in May 2025 further consolidated the sausage roll supply base.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "- Earnings Calls Divergent commodity trends",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Deflationary flour relief",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Falling wheat prices of -7.5% provided vital offset against other inflationary inputs.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Sharp meat inflation",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Unfavourable pork and beef price increases of +30% pressured overall savory manufacturing margins.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Elevating wheat risks",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Deutsche Bank warns that global wheat prices increased by 20% in early 2026.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Short-term hedging protection",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Sourcing teams utilize rolling forward purchase agreements to secure ingredient pricing.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Food contract duration",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Cover level limits",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Rising dairy headwinds",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Impending dairy inflation",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Management expects notable dairy cost increases to impact the business during Q4.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "- Earnings Calls Coffee milk usage",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Extensive utility hedging",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Electricity procurement is heavily forward-hedged to protect against volatile energy markets.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:14": [
+    {
+     "p": "Fixed power rates",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:15": [
+    {
+     "p": "Next-year power cover",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:16": [
+    {
+     "p": "High earnings sensitivity",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "Mitigated single-source dependencies",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:18": [
+    {
+     "p": "Diversified supplier base",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Dual-sourcing and central risk assessments are standard across core ingredient categories.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:19": [
+    {
+     "p": "Vulnerable manufacturing hubs",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-6:20": [
+    {
+     "p": "Dynamic dual-channel model",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:22": [
+    {
+     "p": "B2B growth drivers",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "B2B expansion is driven by new franchise store openings and grocery wholesale extensions.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:23": [
+    {
+     "p": "Highly profitable franchises",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Franchise partnerships expand physical reach into travel and roadside hubs.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-6:24": [
+    {
+     "p": "Expanding partner network",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:25": [
+    {
+     "p": "Key roadside operators",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:26": [
+    {
+     "p": "International airport trial",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:27": [
+    {
+     "p": "Dilutive franchise revenue",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Franchises generate lower absolute sales on the group P&L compared to managed shops.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-6:28": [
+    {
+     "p": "Massive revenue discount",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Franchise shop revenue is 65% lower than company-managed stores on a per-unit basis.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-6:29": [
+    {
+     "p": "Wholesale product markup",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:30": [
+    {
+     "p": "Resilient franchise contribution",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Superior unit economics support franchise store margins.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:31": [
+    {
+     "p": "Higher contribution margin",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:32": [
+    {
+     "p": "Zero store-level costs",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "The master franchiser bears no direct store labour or retail lease obligations.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-6:33": [
+    {
+     "p": "Historical sales comparison",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:34": [
+    {
+     "p": "Supermarket wholesale expansion",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Grocery partnerships significantly increase brand accessibility in the at- home market.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-6:35": [
+    {
+     "p": "Long-standing Iceland ties",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:36": [
+    {
+     "p": "- Earnings Calls Massive Tesco rollout",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:37": [
+    {
+     "p": "Delivery channel growth",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:38": [
+    {
+     "p": "Delivery sales mix",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-6:39": [
+    {
+     "p": "Severe margin dilution",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-6:40": [
+    {
+     "p": "Severe margin squeeze remains a structural threat if retail wage shocks hit company shops and franchisees face deteriorating returns.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Dominant value leader",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "National store scale",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "The brand leverages its massive footprint of 2,739 shops to outscale regional competitors.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Leading breakfast share",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Premium challenger tier",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Pret A Manger leads the high-street premium segment but remains far more expensive.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Severe price premium",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Baskets at Pret are up to 40% more expensive than comparable Greggs options.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Format expansion trial",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Boutique specialist expansion",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Rapid revenue scaling",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "High-density competition",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "The physical proximity of premium bakeries deflects high-margin daytime footfall.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Regional bakery laggards",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Regional financial distress",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Strategic footprint contraction",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Traditional coffee struggles",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Costa and Starbucks face severe headwinds from value-focused food-to-go rivals.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "Swing to losses",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "Competitive pressure",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Coffee chains specifically blamed the rapid growth of value-led operators.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Quick-service restaurant pressure",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Soft comparable sales",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "Direct breakfast rivalry",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:18": [
+    {
+     "p": "Premium price anchoring",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs' value perception is supported by the high price ceilings of competitors.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:19": [
+    {
+     "p": "Pharmacy retail comparison",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:20": [
+    {
+     "p": "High-street pricing surveys",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:21": [
+    {
+     "p": "Specialist competitor profiling",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Regional sandwich and pastry chains present direct localized volume threats.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-7:22": [
+    {
+     "p": "Watford-based Wenzel's",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Competitor Wenzel's has expanded past 100 stores with a traditional bakery format.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:23": [
+    {
+     "p": "Geographic crossover pressure",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:24": [
+    {
+     "p": "Artisan brand scaling",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:25": [
+    {
+     "p": "Rapid Gail's expansion",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Gail's plans to open 40 more sites in 2026 to continue its growth.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-7:26": [
+    {
+     "p": "Premium demographic focus",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:27": [
+    {
+     "p": "Expanding market visits",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:28": [
+    {
+     "p": "Share gain performance",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "The group increased its food-to-go visit share by 0.50 percentage points to 8.60%.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:29": [
+    {
+     "p": "Shrinking sector volumes",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "This outperformance occurred in a UK market where total visits fell 3.10%.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:30": [
+    {
+     "p": "Supermarket sandwich gains",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:31": [
+    {
+     "p": "Outstripping volume growth",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:32": [
+    {
+     "p": "Market volume comparison",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:33": [
+    {
+     "p": "Aggressive grocery capacity",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:34": [
+    {
+     "p": "Rapid estate growth",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:35": [
+    {
+     "p": "Grab-and-go threat",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Low-cost supermarket lunch deals pose a continuous threat to high-street bakeries.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-7:36": [
+    {
+     "p": "Relative pricing shifts",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Supermarkets have sharpened their relative value positioning against high-street bakeries.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-7:37": [
+    {
+     "p": "Flat grocery pricing",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:38": [
+    {
+     "p": "Widening pricing gap",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs' prices rose 6% over the last year while grocery remained flat.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-7:39": [
+    {
+     "p": "Competitor price following",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:40": [
+    {
+     "p": "Late-cycle retail hikes",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Sainsbury's increased meal deals by 8% while Boots raised prices 10%.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:41": [
+    {
+     "p": "Preserved value gap",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:42": [
+    {
+     "p": "Estate density headwinds",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Accelerating store rollout faces risks of cannibalisation and returns dilution.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-7:43": [
+    {
+     "p": "Neighbouring store impact",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "New openings create a c.5% transactional volume drag on existing local shops.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:44": [
+    {
+     "p": "Peak capital drag",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Heavy logistics investment has temporarily depressed underlying return on capital.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-7:45": [
+    {
+     "p": "Negative volume headwinds",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:46": [
+    {
+     "p": "Two-year volume contraction",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:47": [
+    {
+     "p": "Price elasticity pressure",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:48": [
+    {
+     "p": "Regulated wage inflation",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:49": [
+    {
+     "p": "National living wage",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Sharply rising labor costs represent a major industry-wide profitability headwind.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:50": [
+    {
+     "p": "Operating cost recovery",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Rational operators must increase consumer prices to preserve trading margins.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-7:51": [
+    {
+     "p": "Evening daypart competition",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:52": [
+    {
+     "p": "Crowded dinner market",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:53": [
+    {
+     "p": "Culinary category challenge",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:54": [
+    {
+     "p": "Formidable supply barriers",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:55": [
+    {
+     "p": "Unique internal supply",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:56": [
+    {
+     "p": "Unintegrated rival reliance",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:57": [
+    {
+     "p": "Upstream supplier consolidation",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Raw meat and ingredient processing is consolidating under major corporate players.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-7:58": [
+    {
+     "p": "Dedicated facility partnerships",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:59": [
+    {
+     "p": "Security of supply",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:60": [
+    {
+     "p": "Downstream franchise integration",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:61": [
+    {
+     "p": "Captive travel footfall",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:62": [
+    {
+     "p": "Multi-brand forecourt sites",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:63": [
+    {
+     "p": "Vertical disintermediation threat",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Third-party delivery aggregators threaten to dilute direct customer ownership.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:64": [
+    {
+     "p": "High commission costs",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:65": [
+    {
+     "p": "Competitive dinner daypart",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:66": [
+    {
+     "p": "Wholesale channel integration",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Grocery partnerships provide a low-risk channel to capture at-home volumes.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:67": [
+    {
+     "p": "Supermarket shelf scaling",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:68": [
+    {
+     "p": "At-home market capture",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Frozen wholesale agreements bypass physical high-street retail constraints.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:69": [
+    {
+     "p": "Integrated logistics protection",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:70": [
+    {
+     "p": "Mitigated supply disruption",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-7:71": [
+    {
+     "p": "Upstream capacity buffer",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Automated National Distribution Centres consolidate ambient and chilled operations.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:72": [
+    {
+     "p": "Long-term contract barriers",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Suppliers prefer structured, multi-year partnerships over volatile spot markets.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:73": [
+    {
+     "p": "Transparent agri supply",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:74": [
+    {
+     "p": "Strategic supply contracts",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:75": [
+    {
+     "p": "Defensive hedging stability",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Forward purchasing protects manufacturing gross margins from raw input spikes.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:76": [
+    {
+     "p": "Raw input cover",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:77": [
+    {
+     "p": "Utility cost fixed",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Electricity requirements for 2026 are 100% fixed to eliminate volatile price spikes.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:78": [
+    {
+     "p": "The lack of a signature dinner product leaves Greggs highly vulnerable to vertical bypass by specialised aggregators.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Supplier pass-through stability",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Severe labor inflation",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Competitor breakfast loss",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Coffee market pressure",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "The franchisee notes McDonald's is reinvesting in coffee concepts to defend against Costa and Greggs.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Morning daypart outperformance",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Centralized production advantage",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Core product defense",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Supermarket meal threats",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Market share gains",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "External retail spending trackers show Greggs expanded its food-to-go visit share by 0.50 percentage points to 8.60%.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Weakening sector volumes",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "Supplier-funded liquidity",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Greggs' retail business model generates substantial structural negative working capital to fund internal logistics projects.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Standard payment terms",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Net current liabilities",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "Minimal credit exposure",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Cash-on-the-counter retail operations eliminate Day Sales Outstanding (DSO) risks for the company-managed store estate.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Franchise credit risk",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "B2B franchise and wholesale partners are invoiced on standard credit terms, introducing minor receivables inflation.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "Receivables growth",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:16": [
+    {
+     "p": "Relentless cash conversion",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Operating cash generation remained highly resilient, delivering £273.70m in cash inflow after lease payments.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-8:17": [
+    {
+     "p": "Receivables lag",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:18": [
+    {
+     "p": "Stable inventory cycle",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:19": [
+    {
+     "p": "Peer working capital comparison",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:20": [
+    {
+     "p": "Balance sheet cash",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Cash reserves decreased to £70.80m in 2025 from £125.30m as capital was deployed into Kettering.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-8:21": [
+    {
+     "p": "Defensive energy hedging",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:22": [
+    {
+     "p": "Next-year power cover",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:23": [
+    {
+     "p": "High profit sensitivity",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "CEO – Currie verdict",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Long-term internal tenure",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Strategic consistency",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "Strategic ambition – high",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Ambitious estate target",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Consistent rollout momentum",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "The business successfully delivered 121 net new shop openings during fiscal year 2025.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Relocation focus",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Strategy fit – strong",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Opening shops in underpenetrated travel and roadside locations matches consumer convenience demand shifts.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Forecourt channel growth",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Travel hub outperformance",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Franchise travel locations outperformed company-managed shops, yielding 4.30% like-for-like growth in 2025.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "International market trial",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Franchise pilots with Lagardère at Tenerife South Airport test long-term European brand scalability.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Resourcing – high level",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Derby manufacturing hub",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Kettering logistics center",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Ambient and chilled logistics capacity is significantly expanded at the new Kettering facility.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Operator – execution track record",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Greggs boasts a robust multi-decade history of delivering industry-leading retail cash returns.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Strong sales scaling",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Volume recovery",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Like-for-like sales accelerated to 3.30% in early 2026, driven by hot savoury menu developments.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "High absolute distribution",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Longstanding staff incentive programs distributed £20.20m to the 33,000 workforce in 2025.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Structured profit allocation",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "The company allocates exactly 10% of annual profits directly to retail and manufacturing colleagues.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Culture preservation",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Culture – employee SAYE",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "Discounted options",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Share incentive plan",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Hiring priority – retention focus",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:25": [
+    {
+     "p": "High participation",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "Staff retention benefits",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "Leadership team – culture quality",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:28": [
+    {
+     "p": "Pension contribution hikes",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:29": [
+    {
+     "p": "Broad retail discount",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:30": [
+    {
+     "p": "Guidance posture – conservative",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:31": [
+    {
+     "p": "Flat profit expectations",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:32": [
+    {
+     "p": "Consumer headwinds",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Underlying volume recovery remains contingent on a broader turnaround in UK consumer discretionary spending.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-9:33": [
+    {
+     "p": "Front-half weighting",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Profit progression is heavily front-half weighted, with major Derby commissioning costs dragging on the second half.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-9:34": [
+    {
+     "p": "Communication clarity – high level",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:35": [
+    {
+     "p": "Logistics cost disclosure",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:36": [
+    {
+     "p": "Cost inflation visibility",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Management projects total cost inflation of approximately 3% for the 2026 financial year.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-9:37": [
+    {
+     "p": "Capital allocation – disciplined approach",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Capital deployment focuses heavily on maintaining strong balance sheets and safe dividend covers.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:38": [
+    {
+     "p": "Conservative liquidity targets",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:39": [
+    {
+     "p": "Safe dividend coverage",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "A progressive ordinary dividend is protected by a conservative target of two-times earnings cover.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:40": [
+    {
+     "p": "Reinvesting for growth",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:41": [
+    {
+     "p": "Buyback discipline – opportunistic",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:42": [
+    {
+     "p": "Special cash returns",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Excess balance sheet cash is systematically returned to shareholders through periodic special dividend payments.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:43": [
+    {
+     "p": "ROCE – capital returns dilution",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:44": [
+    {
+     "p": "ROCE – historical track record",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Capital returns were historically robust, registering 20.30% in 2024 and 21.10% in 2023.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:45": [
+    {
+     "p": "Prior cash ROCE",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:46": [
+    {
+     "p": "Dilutive capex phases",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:47": [
+    {
+     "p": "ROCE – recovery timeline targets",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:48": [
+    {
+     "p": "Supply asset drag",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:49": [
+    {
+     "p": "Long-term target recovery",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:50": [
+    {
+     "p": "RONIC – performance targets",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:51": [
+    {
+     "p": "Vesting return metrics",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Executive share awards require achieving average annual ROCE targets up to a 22.60% stretch.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:53": [
+    {
+     "p": "Production moat – vertical network",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:54": [
+    {
+     "p": "topic-specific reports Complete downstream ownership",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:55": [
+    {
+     "p": "topic-specific reports Integrated margin capture",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:56": [
+    {
+     "p": "Scale moat – cost leadership",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Centralized frozen manufacturing facilities allow Greggs to achieve unassailable unit-cost procurement advantages.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:57": [
+    {
+     "p": "Sourcing cost protections",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:58": [
+    {
+     "p": "Single-source bakes risk",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Despite robust scale, all savoury bake production remains concentrated at the Balliol Park facility.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:59": [
+    {
+     "p": "Customer moat – brand health",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Exceptional value perceptions and high app scanning drive superior customer visit frequencies.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "P-sec-9:60": [
+    {
+     "p": "Customer consider tracking",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Strong brand metrics and value positioning support long-term volume gains against high-street bakeries.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:61": [
+    {
+     "p": "App scanning acceleration",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-9:62": [
+    {
+     "p": "Relative scale – undisputed leader",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Greggs outscales all high-street food-to-go competitors, capturing a dominant 8.60% visit share.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "P-sec-9:63": [
+    {
+     "p": "Travel concession edge",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Roadside franchises expand retail reach rapidly without requiring high owned- lease commitments.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:64": [
+    {
+     "p": "Shared logistics efficiencies",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:65": [
+    {
+     "p": "Gravitational pull – mechanical advantage",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:66": [
+    {
+     "p": "Sourcing cost mitigations",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Internal cost-saving programs delivered £13m in efficiencies to mitigate persistent retail wage pressures.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:67": [
+    {
+     "p": "Locked-in utility covers",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Risk-averse management fixed 100% of 2026 electricity requirements to eliminate volatile inflation shocks.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:68": [
+    {
+     "p": "Scale economies shared – present",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:69": [
+    {
+     "p": "Maintained price discounts",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Strategic value pricing secures a robust 40% price discount to premium competitor Pret.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:70": [
+    {
+     "p": "Store-level cash ROI",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Low relative prices generate exceptionally high store cash returns exceeding 30% at maturity.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "P-sec-9:71": [
+    {
+     "p": "Outlier standards – present",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:72": [
+    {
+     "p": "Sourcing partner strength",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Dedicated facility partnerships with consolidated meat manufacturers like Cranswick secure ingredient volumes.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:73": [
+    {
+     "p": "Supply risk scaffolding",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:74": [
+    {
+     "p": "Heroic dynamism remains fragile if structural GLP-1 headwinds drive severe volume declines, triggering toxic manufacturing deleverage across costly automated logistics networks.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "High capital barriers",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Self-funded capacity investments",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Greggs is completing a major capital investment programme to support up to 3,500 physical shops.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Automated frozen infrastructure",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "The group is commissioning a massive 23-acre frozen manufacturing and logistics facility in Derby to drive production efficiencies.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Temporary return dilution",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Depressed group ROCE",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Group ROCE fell from 20% to 16% primarily due to these extensive manufacturing and logistics outlays.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Store impairment concerns",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Near-term margin headwinds",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Operating margins face a 40bp drag in 2026 as the automated Derby logistics site goes live.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Incremental commission drag",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "An additional 40bp operating headwind is projected for 2027 as Kettering begins phased ambient picking operations.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Fixed cost pressure",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Unintegrated competitor disadvantage",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Sourced margin capture",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Logistical capacity footprint",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Existing manufacturing assets provide the foundational baseline to scale the UK physical store count efficiently.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "National distribution reach",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Automated logistics centres will consolidate chilled and ambient operations to service the expanding store estate.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Multi-year rollout runway",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Logistics infrastructure provides the platform to comfortably exceed the long- term target of 3,000 shops.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Defensive cost controls",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Targeted operating savings",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Internal efficiency schemes delivered £13m in direct savings, outperforming the group's initial stretch targets.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Scaled delivery partnerships",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Home delivery has been rolled out to over 1,600 shops through non-exclusive Just Eat and Uber Eats integrations.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "Incremental sales channel",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Delivery sales grew to represent 6.8% of company-managed sales in fiscal year 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:18": [
+    {
+     "p": "Premium transaction sizes",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:19": [
+    {
+     "p": "Forfeited exclusivity terms",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Relinquishing Just Eat exclusivity has likely increased average commission rates to a 10% to 20% range.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-10:20": [
+    {
+     "p": "Forfeited discount rates",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Prior exclusive arrangements with Just Eat carried a highly preferential commission rate rumoured close to 5%.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:21": [
+    {
+     "p": "Profitability sensitivity",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "The dual-aggregator model expands reach but delivers marginal incremental gross profit after factoring in higher fee structures.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-10:22": [
+    {
+     "p": "High operational drop-through",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Incremental delivery transactions capture a strong 45% to 50% drop-through margin by utilizing pre-existing shop assets.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-10:23": [
+    {
+     "p": "Aggregator price premiums",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Deliveries carry a c.20% retail price premium on aggregator platforms, helping to offset core commission expenses.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-10:24": [
+    {
+     "p": "Evening daypart expansion",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Extending retail operations past 5pm represents the fastest-growing daypart, reaching 9.4% of company-managed food sales.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:25": [
+    {
+     "p": "Evening product heroes",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:26": [
+    {
+     "p": "Delivery-led dinner bakes",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Over 70% of hot pizza box transactions are fulfilled through third-party delivery partners.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:27": [
+    {
+     "p": "Kitchen technology investments",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:28": [
+    {
+     "p": "Process simplification schemes",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:29": [
+    {
+     "p": "Freshness collection trials",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:30": [
+    {
+     "p": "Digital loyalty gains",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:31": [
+    {
+     "p": "Elevated transaction scans",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:32": [
+    {
+     "p": "Increasing visit frequency",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "App-engaged customers exhibit a strong 40% increase in purchase frequency compared to traditional walk-in users.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "P-sec-10:33": [
+    {
+     "p": "Persistent volume declines",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:34": [
+    {
+     "p": "Subdued transactional footfall",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:35": [
+    {
+     "p": "Slowing like-for-like sales",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Like-for-like sales growth slowed to 1.6% in early 2026, highlighting severe consumer discretionary headwinds.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-10:36": [
+    {
+     "p": "Structural GLP-1 headwinds",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Rapid UK adoption of weight-loss drugs poses a potential long-term threat to high-calorie snacking volumes.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:37": [
+    {
+     "p": "Appetite suppression impacts",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Receptor agonists directly reduce user cravings for salty, sweet, and calorie-dense savoury bakes.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:38": [
+    {
+     "p": "Long-term model derating",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:39": [
+    {
+     "p": "Supermarket meal deals",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:40": [
+    {
+     "p": "Narrowing pricing discounts",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:41": [
+    {
+     "p": "Persistent price premium",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:42": [
+    {
+     "p": "Cash generation inflection",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:43": [
+    {
+     "p": "Returning excess capital",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:44": [
+    {
+     "p": "Rational estate rollout",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:45": [
+    {
+     "p": "Defensive category innovation",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:46": [
+    {
+     "p": "Healthier choice targets",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:47": [
+    {
+     "p": "Regime and paradigm fit",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs' extreme value positioning aligns with market demands for recession-proof consumer staples during inflationary cycles.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:48": [
+    {
+     "p": "Cyclical consumer safety",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Budget-conscious purchasing habits provide defensive cash flows when disposable household incomes face severe macro squeezes.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "The business captures value through dual channels",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "retail company-managed shops delivering £1,897.20m and business-to-business franchise and wholesale partnerships contributing £254m, with franchise locations outperforming owned shops through 4.30% like-for-like system sales growth.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Defensive value positioning provides strong resilience against cyclical consumer downturns, though rapid cumulative menu price increases pose potential risks to long-term volume growth as supermarket meal deals sharpen their relative pricing positions.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Total revenue expanded 6.80% to £2,151.20m in fiscal year 2025",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Return on Capital Employed fell from 20.30% to 16%",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Company-managed like-for-like sales growth decelerated to 2.40% in 2025 from 5.50% in 2024, with cumulative price increases masking an underlying same-store transactional volume contraction of approximately 5% over twenty-four months according to broker analysis.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Greggs holds a dominant c.9% pre-4pm food-to-go market share",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "The company maintains a sharp 40% price discount versus premium competitor Pret A Manger and remains 42% cheaper than Boots",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "Premium boutique bakeries like Gail's rapidly expanded past 200 sites generating c.£300m revenue",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "CEO Roisin Currie demonstrates strong strategic continuity since May 2022",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "Sustainable competitive advantages stem from mechanical scale flywheels rather than heroic execution",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Customer moat strength derives from the Greggs App loyalty program scanned in 26.70% of transactions",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "Management maintains a conservative guidance posture with flat profit expectations for 2026 amid consumer headwinds",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "exec:19": [
+    {
+     "p": "Home delivery partnerships with Just Eat and Uber Eats expanded to 6.80% of company-managed sales generating triple-sized baskets",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "Peak infrastructure capital expenditure of £287.50m supporting automated Derby frozen manufacturing and Kettering ambient logistics creates 80bps of cumulative operational margin drag through 2027",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Negative working capital structure provides structural supplier funding",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Greggs leverages a highly resilient, vertically integrated model to drive predictable food-on-the-go volumes despite severe UK macroeconomic pressures and emerging GLP-1 headwinds",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-1:2": [
+    {
+     "p": "Scale economies are structurally locked in through ownership of 15 manufacturing and logistics hubs that eliminate middleman margin leakage across the distribution network",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Greggs exhibits exceptional top-line momentum and high capital returns, but faces near-term margin pressure from major logistics investments.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "Peak capital expenditure in 2025 has compressed near-term ROCE, but creates the supply capacity to support up to 3,500 shops.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "Balance sheet health remains robust with net cash, while free cash flow is poised to inflect strongly as capex requirements subside.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "the UK food-to-go market of £24bn remains highly fragmented with Greggs holding a leading c.9% pre-4pm market share",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "supermarkets and premium boutique bakeries mount a dual-sided market share attack that threatens unscaled food-to-go operators",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "Complete downstream integration grants Greggs unrivalled retail pricing power while upstream hedging shields the network from severe raw commodity cost spikes",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "rapid UK adoption of GLP-1 weight-loss medications presents a major structural headwind to long- term snack and bakery volumes",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "The group's distribution strategy relies on expanding capital-light corporate franchise and wholesale partnerships to unlock highmargin, closed-catchment retail footfall",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Greggs maintains a dominant value-led position but faces growing daytime threats from supermarket meal deals and premium bakery expansion",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Competitors have responded with aggressive pricing and capacity increases, narrowing the historical price-value discount enjoyed by the brand",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Positive competitive signals from international QSR brands and primary suppliers confirm Greggs is consolidating breakfast market share while maintaining robust input cost pass-throughs.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "Roisin Currie drives ambitious estate expansion and deep retail alignment through profit-sharing, though near-term capital returns face temporary investment-led dilution.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "Structural moats are anchored in unrivalled vertical manufacturing and scale-driven procurement that insulate unit margins from inflation shocks.",
+     "c": "green",
+     "s": "u"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "Greggs faces structural volume deceleration from GLP-1 drugs and delivery commission dilution, but retains long-term estate expansion and self-funded cash inflection potential.",
+     "c": "yellow",
+     "s": ""
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "CFO retirement",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Richard Hutton stepped down as Chief Financial Officer on 31 December 2026, succeeded by Ben Waldron as the new finance chief.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Audit Chair transition",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Workforce Director exit",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Planned transition",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "The retirement of Richard Hutton after a 28-year career with Greggs signals an orderly transition to Ben Waldron.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Handover arrangements ensure continuity during a period of significant capital expenditure, with Hutton supporting Waldron during a handover until his departure.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Orderly replacement",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Such boardroom recruitment strengthens Greggs' boardroom oversight during its systems upgrade, signalling high governance standards and robust risk management.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Workforce transition",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Engagement Excellent leadership",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Her stable leadership helps secure long-term earnings growth despite a challenging UK macroeconomic backdrop.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Chief Executive Officer Roisin Currie continues to receive strong support from the board and major shareholders.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Declining satisfaction",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "The 2025 colleague engagement survey score of 72% fell from the previous year's score by 2% (calculated from 74% in 2024).",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Such survey feedback points to growing operational pressures within front-line retail roles that could drag on productivity if left unaddressed.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Fair compensation",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs maintains positive relations with its workforce by offering competitive benefits and extensive collective bargaining agreements.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "Pressures from reduced availability of hours and overtime pose significant challenges that could lead to higher staff turnover and operational inefficiency.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "If escalating labor pressures intensify, front-line service standards will deteriorate, and earnings per share will fall below consensus expectations.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Ambitious expansion",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Greggs targeted the opening of 100 to 110 net new shops in 2026, which represents a slight reduction from previous years as management prioritizes site selectivity.",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "The ongoing rollout strategy aims to build a modern estate of over 3,000 shops in the medium term to drive long-term earnings per share.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Accelerated loyalty",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Consistent digital optimization is expected to protect customer visit frequency and support core volumes.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Greggs has expanded its digital engagement by upgrading its loyalty application to drive transactional frequency.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Extended trading",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs has expanded its operational scope by targeting dinner and evening dayparts to drive incremental sales.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Successful franchising",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Franchise openings require a lower capital commitment of £200,000 to £300,000 compared to full quick-service restaurants, which supports rapid estate expansion.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Stuber of Deutsche Bank noted that problems at a petrol-forecourt franchisee prompted a restructuring of certain underperforming sites in 2026.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Strong integration",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Internal capability provides Greggs with an estimated 3% to 5% bottom-line margin advantage on core savory products.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Managing the supply chain in-house ensures strict quality control and protects value margins from volatile third-party pricing.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Sizable investments",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Margin headwind",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Wade of Jefferies reported that the under-utilization of new logistics infrastructure will drag on operating margins by 40 basis points in 2026 and an incremental 40 basis points in 2027.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Technology and AI integration",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Automated forecasting has supported a direct reduction in retail food waste costs.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Disciplined restructuring",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Consolidating production sites will reorganize the regional logistics network for future growth.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Greggs has proposed a comprehensive consolidation of its in-house manufacturing footprint to maximize cost efficiency.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Substantial costs",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Greggs expects the consolidation program to incur circa £60 million of total cash costs over the implementation period.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Planned expenditure comprises approximately £40 million of capital investment alongside redundancy payments and operational disruption costs.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Sizable savings",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs expects to achieve circa £20 million of annual pre-tax operating cost savings once the consolidation is complete.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Reductions are anticipated to be fully realized across the 2028 and 2029 financial years.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Altered sourcing",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Streamlining production helps reduce operational complexity and waste across the network.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Capital allocation and investor narrative Disciplined spending",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs reduced its expected capital expenditure for 2026 to around £180 million from the previously guided £200 million.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Declining capital requirements reflect a transition through the peak of the company's major supply chain investment programme.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Targeted returns",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs has established the recovery of its return on capital employed as a major financial priority for the board.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "The company is focusing on restoring its return on capital employed to its historic target of around 20%.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Consistent narrative",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Incremental growth",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Successful launch of Bake-at-Home products with Tesco and an expanded range with Iceland supported first-half sales in 2026.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Greggs has expanded its non-core operations by growing its business-to-business grocery partnerships to capture out-of-home spend.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Optimistic outlook",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Chief Executive Roisin Currie expressed strong confidence in the group's long-term expansion during the Q2 2024 Earnings Call on 30 July 2024.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Resilient progression",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Currie noted that \"we made good progress in 2025, in a challenging year where subdued consumer confidence impacted the food-to-go market\" to explain the slow volume environment.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Chief Executive Roisin Currie addressed market headwinds during the 2025 Q4 Earnings Call on 8 January 2026.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Positive operational results strengthened the credibility of corporate guidance among major city brokers.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Activist investor activity Public criticism",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "David Mercurio of the Singapore-based hedge fund Lauro Asset Management launched an activist campaign in late November 2025 attacking Greggs' management.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Mercurio criticized Currie's leadership as timid and demanded that the group identify efficiencies to cut a minimum of £20 million of annual costs.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Strategic compliance",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Greggs responded to investor cost concerns by launching a comprehensive operational review of its manufacturing network.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "The board subsequently announced proposals in September 2026 to close four factories to streamline logistics.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "High probability",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Operating savings of £20 million are highly likely to support future margins and expand earnings per share.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Successful execution of these logistics changes drives long-term earnings expansion from 2028 onward.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "The bearish view suggests that the aggressive restructuring program carries substantial execution risks that could disrupt near-term supply chain operations.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Potential supply chain disruption during this transition will cause product availability to deteriorate and earnings per share will fall below consensus.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Slowing demand",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Wade of Jefferies in February 2026 reported that company-managed like-forlike sales growth fell to 2.5% in the fourth quarter of 2024, representing a sequential deceleration from 5.0% in the third quarter.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Vulnerable consumers",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "UK takeaway spend has faced significant pressure from reduced disposable cash, particularly among the lower-income cohorts.",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Stuber of Deutsche Bank in September 2025 noted that discretionary income rose only 2.4% in July, representing the lowest growth in over two years.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Negative volumes",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs has experienced negative like-for-like transaction volumes over a two-year period despite showing gains in overall market share.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "Wade of Jefferies in April 2026 stated that company-managed like-for-like volumes were down approximately 5% over a cumulative two-year period.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Improving momentum",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Greggs experienced a notable recovery in trading during the third quarter of 2026, with company-managed like-for-like sales accelerating to 3.4% compared with the same period in 2025.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "highly crowded and competitive UK food-to-go market where multiple rival operators are actively expanding their physical footprints.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Supermarket encroachment",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "This grocery discounting represents a structural threat that erodes Greggs' relative price advantage, directly impacting like-for-like volumes and restraining future earnings. (UK)",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Wade of Jefferies in April 2026 reported that major retailers like Tesco and Marks & Spencer have maintained flat sandwich prices over a two-year period, sharpening their relative price position.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Eroding pricing",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "This widening price gap weakens Greggs' value perception among budget-conscious consumers, which threatens to accelerate volume declines and pressure retail earnings.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Major supermarkets are increasingly willing and financially able to absorb systemic cost increases to drive front-of-store footfall.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Low barriers",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "The quick-service restaurant and coffee segments in the United Kingdom feature low barriers to entry for new store formats.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Dietary shifts",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs has responded by expanding its fruit, salad, and protein-packed menu options to align with these evolving dietary habits, protect customer transaction frequency, and secure its long-term market appeal.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Zappa of Rothschild & Co Redburn in October 2026 reported that legacy meal alternatives are falling out of favor as consumers demand healthier profiles.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Weight-loss headwinds",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "The rapid adoption of GLP-1 weight-loss medications across the United Kingdom represents a structural disruption to high-calorie food consumption.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Wade of Jefferies in February 2026 reported that appetite-suppressing drugs predominantly reduce users' desire for savory, fatty, and high-calorie bakes.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Operational adaptation",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs has acknowledged these emerging shifts in consumer eating habits and is actively modifying its product range to mitigate volume risks.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Digital integration",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Greggs has embraced this digital shift, with its loyalty application transaction share rising to 31.0% in company-managed shops.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "While digital ordering drives incremental transaction values, it introduces higher third-party commission costs that can dilute store-level operating margins if not carefully managed.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Legislative compliance",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Although government implementation of new advertising regulations on less healthy food was delayed, Greggs proactively adhered to the spirit of the legislation.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Regulated labor",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Stuber of Deutsche Bank in December 2026 reported that the National Living Wage increase will moderate to 3.9% effective April 2027.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Government-mandated increases to the National Living Wage represent a persistent structural inflation driver for high-street retailers.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Taxation pressures",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Regulatory changes to employer National Insurance contributions have introduced additional headwind pressures on high-street hospitality operators in the United Kingdom.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Barrett of Deutsche Bank in December 2026 reported that this tax increase disproportionately affects Greggs due to its extensive reliance on part-time and flexible workforce arrangements.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Environmental mandates",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Emerging government regulations concerning packaging waste, plastic reduction, and carbon emissions impose strict operational constraints on food retailers.",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs has responded by transitioning all new packaging to fully recyclable materials and striving for net-zero carbon operations.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Input volatility",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "This volatile commodity backdrop presents a persistent gross margin risk as forward purchase agreements roll off in subsequent quarters.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "Barrett of Deutsche Bank in December 2026 noted that pork experienced deflation of up to 15% in 2026, while utility and fuel expenses rose.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Supply disruption",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Supplier transition",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Logistics escalation",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs' substantial expansion of its national distribution network has increased near-term fixed logistics and overhead costs.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Cyclical demand",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "This high sensitivity implies that revenue improvements remain largely cyclical rather than structural, requiring a broad economic recovery.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Weather sensitivity",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Wade of Jefferies in February 2026 reported that unusually high summer temperatures cause a pronounced drop in sales of hot comfort products.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "This persistent weather vulnerability means that quarterly earnings remain highly unpredictable because extreme summer heatwaves can instantly trigger significant volume declines.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Overage risk",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Greggs' expansion strategy exposes the business to severe operational gearing risks during the low point of the UK economic cycle.",
+     "c": "red",
+     "s": "iu"
+    },
+    {
+     "p": "This strategic mismatch creates a risk of brand-overstretch and asset under-utilization, which can drag heavily on return on capital employed and dilute margins.",
+     "c": "red",
+     "s": ""
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Takeaway contraction",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Market data indicates that total food-to-go visits declined by 1.9% in the 12 months to June 2026 as consumers reduced out-of-home eating.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "Monetary tightening",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Persistent high UK interest rates have constrained consumer discretionary income and elevated corporate borrowing costs over the last 18 months.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "Inflationary hangover",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "Geopolitical exposure",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "However, prolonged global conflicts could trigger severe cost escalation in the outer years when current hedges roll off.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:27": [
+    {
+     "p": "Customer malaise",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "This weak consumer backdrop indicates a highly challenging market where Greggs must aggressively defend its value positioning.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Barrett of Deutsche Bank in June 2026 reported that the UK GfK Consumer Confidence Index remained deeply negative, reflecting persistent household pessimism.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:28": [
+    {
+     "p": "If these systemic forces collide, Greggs will face severe store-level deleverage because its vertical manufacturing model has high fixed operational gearing.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Margin Trends Decelerating expansion",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Greggs delivered a total sales growth of 6.8% in the 2025 financial year, which represented a marked deceleration from the 11.3% total sales growth recorded in the 2024 financial year.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "Management expects revenue growth of 6.8% in the 2026 financial year as inflationary pressures ease.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Squeezed profitability",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Resilient cash profits",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Expanding EBITDA margins will support the group's transition to a selffunding growth phase as capital requirements ease.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Greggs maintained highly resilient underlying cash profits with reported EBITDA of £350.60 million in the 2025 financial year compared with £348.90 million in the 2024 financial year.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Defensible cost advantage",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Investments Declining capital intensity",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Such capital outlay increased from £249 million in the 2024 financial year to fund major supply chain capacity upgrades.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Upgraded digital systems",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Expanded supply chain",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Such logistics facilities are designed to increase the group's total service capacity to at least 3,500 shops across the nation.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Completing these facilities is essential to unlock future store capacity and support long-term volume growth.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Wade of Jefferies reported that the under-utilization of this infrastructure will create temporary overhead drag.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Streamlined plant operations",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Consolidating these manufacturing plants will substantially improve long-term operating efficiency and support margins.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Greggs has proposed consolidating its manufacturing footprint by closing four underperforming production sites over the next two and a half years.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Inflecting cash generation",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Greggs experienced negative free cash flow of £12 million in the 2025 financial year as capital investments exceeded organic cash generation.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Positive funding cycles",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs ended the 2025 financial year with net current liabilities of £151.80 million compared with £67.30 million in the 2024 financial year.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Rising lease obligations",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs faces rising lease-related financing expenses with its interest paid on lease liabilities reaching £16.70 million in the 2025 financial year.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "ROCE Sustained cash distribution",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Sustaining the dividend demonstrates strong corporate confidence in underlying cashflow stability.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Future cash optionality",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Greggs maintained the total ordinary dividend in 2025 but did not distribute any special returns.",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Deutsche Bank analysts expect that lower capital spending will create headroom for additional cash returns.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Diluted capital returns",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "Capital discipline initiatives",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Improving asset utilization across the expanded supply chain is expected to support this return recovery.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:17": [
+    {
+     "p": "Jefferies analysts argue that structural headwinds from appetite-suppressing weight-loss medications will create an enduring drag on savory product volumes.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "If transaction volumes continue to slide, the company will face severe operational deleverage across its highly geared logistics infrastructure.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-4:18": [
+    {
+     "p": "Closing four major production facilities and cutting 740 roles over a short period could disrupt logistics and damage employee relations.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "If these restructuring disruptions intensify, raw ingredient supply will deteriorate and short-term cash flow will fall below current guidance.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Greggs delivered strong sales growth of 11.3% in 2024 but saw momentum slow down to 6.8% in 2025 as macroeconomic pressures weighed on the consumer.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "The sequential decline in sales growth was accompanied by a drop in company-managed like-for-like growth from 5.5% in 2024 to 2.4% in 2025.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Squeezed profitability",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Recovery path",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "This positive turnaround was supported by moderating input cost inflation and improved cost control across the estate.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Greggs began a notable turnaround in the first half of 2026, delivering total sales growth of 7.2% and an operating profit increase of 22.9% year-on-year.",
+     "c": "green",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Persistent weakness",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "This negative volume trend means that top-line growth remained heavily dependent on pricing hikes, which is less margin-accretive and carries higher customer elasticity.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Relative outperformance",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Seasonality Dynamics Declining cashflow",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Greggs experienced a severe decline in free cash flow, which trended down sharply from 2021 and became slightly negative in 2025.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "However, management expects free cash flow to inflect positively in 2026 as peak capital expenditures finally moderate from their recent high levels.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Strong cashflow",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "This cash generation rose from £94.0 million in the first half of 2025, demonstrating strong underlying business health.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Greggs remained highly cash-generative at the operating level, with net cash inflow from operating activities after lease payments increasing to £111.2 million in the first half of 2026.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Efficient operations",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Stuber of Deutsche Bank noted in December 2026 that this capital efficiency supports high cash conversion rates and helps protect liquidity even during periods of profitability pressure.",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "This negative working capital cycle helps the company generate cash to fund its daily operations.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "High sensitivity",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs remains highly sensitive to unseasonable weather patterns that disrupt customer footfall and product mix.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Chief Executive Roisin Currie noted that hot summer temperatures depressed hot comfort sales, though trading bounces back when temperatures cool.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Strong seasonality",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "The third quarter of 2026 saw like-for-like sales accelerate to 3.4% as weather conditions settled in August and September.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Forecast Plausibility Distorted earnings",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs reported pre-tax exceptional charges of £4.5 million in 2025 compared with an exceptional gain of £14.1 million in 2024.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "The 2025 charge was driven by a prior-year value-added tax correction, which distorted the comparison of reported profit before tax.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Negative revisions",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs faced negative consensus estimate momentum following its interim results as analysts adjusted for rising employment taxes.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Substantial savings",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs announced a major consolidation of its manufacturing operations, proposing to close four factories over the next two and a half years.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Severe constraints",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Stuber of Deutsche Bank reported in December 2026 that the company-managed operating margin is unlikely to return to its historic peak of 12.5% quickly due to these sticky labor pressures.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "These rising regulatory costs restrict potential margin expansion on the high street despite the company's strong value credentials.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Challenging outlook",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs expects a modestly improved outcome for 2026 due to strong cost control and recent trading improvements.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Underutilization of the massive new logistics infrastructure in Derby and Kettering will then create severe operating deleverage, meaning earnings per share will fall below current consensus expectations.",
+     "c": "red",
+     "s": "bu"
+    },
+    {
+     "p": "The bearish reading suggests that Greggs' apparent earnings recovery remains fragile and dependent on transient weather benefits rather than structural growth.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "The aggressive factory consolidation program introduces substantial operational and workforce risks that could disrupt supply.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Any prolonged disruption to savory product availability during this transition will instantly damage sales and ensure short-term cash flow declines below management's current guidance.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Strong acceleration",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Greggs delivered a robust first-half performance in the 26 weeks ended 27 June 2026, with total sales increasing to £1,101.5 million compared with £1,027.7 million in the first half of 2025.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Stated sales grew by 7.2% and reflected continued shop openings.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Improved profitability",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "First-half profit before tax rose to £76.0 million from £63.5 million, representing a 19.7% increase (calculated from the stated figures) over the soft 2025 comparator.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Greggs expanded its first-half operating profit to £86.5 million from £70.4 million in the prior-year period.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Expanding earnings",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Diverging channels",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs reported company-managed shop like-for-like sales growth of 2.1% in the first half of 2026, while franchise like-for-like system sales grew by 1.3%.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Slower franchise growth occurred as forecourt and roadside sites faced hightemperature headwinds.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Positive momentum",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Greggs delivered a total sales growth of 7.7% in the third quarter of 2026, accelerating from 7.2% in the first half of the year.",
+     "c": "green",
+     "s": ""
+    },
+    {
+     "p": "Company-managed like-for-like sales growth reached 3.4% in the quarter, up from 2.1% reported in the first half.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Upgraded outlook",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Strong operational cost control underpins this positive profit revision for the financial year.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Greggs upgraded its fullyear 2026 guidance to expect a modestly improved outcome, moving away from previous expectations of flat profits.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Balanced view",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Barrett of Deutsche Bank upgraded Greggs to hold from sell in December 2026, citing moderating cost inflation and improved sales momentum.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "However, Barrett maintained reservations regarding intense high-street competition, structural weight-loss drug headwinds, and subdued returns on capital employed.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Persistent drag",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Negative volume pressure could dilute future margin leverage across the supply chain.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "The broker highlighted that cumulative volumes declined by approximately 5% over a two-year period.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Increasing cash",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Cash generation rose by 18.3% (calculated from the stated figures) due to solid profit growth.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Greggs generated strong operating cash inflows of £111.2 million in the first half of 2026, up from £94.0 million in the first half of 2025.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Disciplined spending",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Management continues to target a further capital expenditure reduction to a range of £150 million to £170 million in 2027.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Structural savings",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Factory consolidation is designed to optimize operational capacity for future estate growth.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Greggs proposed a major consolidation of its in-house manufacturing operations, consulting on the closure of four production sites.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Imminent headwind",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "Underutilization of the massive new distribution facilities in Derby and Kettering will then create substantial operating deleverage.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "momentum rankings Comparable periods",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Aligned timelines ensure robust comparison of operational indicators across the consumer discretionary landscape.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Supportive momentum",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Greggs ranks in the top tier for sales growth and consensus revision momentum among its UK hospitality and retail peer group.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Revenue expansion of 7.4% year-to-date places Greggs in the 80th percentile, behind only JD Wetherspoon's 9.1% growth.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Divergent trends",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "JD Wetherspoon experienced the strongest revenue acceleration among peers, driven by favorable summer weather and pricing actions.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Diluted returns",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs experienced a sharp operating margin contraction to 8.7% in the 2025 financial year due to wage inflation.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Pricing headwinds",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs' cumulative price increases of 27% since 2021 have triggered negative volume elasticity. & Co Redburn Major supermarkets like Tesco and Marks & Spencer maintained flat sandwich prices to capture high-street lunch share.",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Maintaining a significant price discount to premium competitors remains critical for Greggs to protect transaction volumes.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Shared pressures",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Positive funding",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Strong operating cash conversion helps protect balance sheet liquidity without requiring expensive debt.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Greggs maintains a highly efficient negative working capital model by collecting cash immediately from customers.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Cash recovery",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs' intensive capital program temporarily reduced its free cash flow to negative £12 million in 2025.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Easing capital requirements of £180 million in 2026 are expected to support a positive cash inflection.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Earnings variance",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs' reported profit was distorted by a £4.5 million exceptional charge related to historical value-added tax corrections.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Greggs' sales outperformance is primarily price-driven",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Broker coverage list",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Deutsche Bank team",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Jefferies research team",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Andrew Wade and Grace Gilberg cover Greggs for Jefferies, with their latest research published on 30 September 2026.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Redburn research team",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Skeptical consensus",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Greggs faces cautious aggregate views from city analysts due to persistent volume declines despite robust headline profit growth.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Tim Barrett of Deutsche Bank reported on 4 December 2026 that the stock was upgraded to Hold because risk-to-reward has become more balanced after derating.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Softening targets",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Squeezed margins",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Davide Zappa of Rothschild and Co Redburn noted on 26 October 2026 that cumulative menu inflation is expected to encounter severe demand elasticity.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "This means margins are unlikely to recover quickly to the historic 20% return on capital employed target.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Divergent estimates",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Tim Barrett of Deutsche Bank noted on 30 July 2026 that the company-managed operating margin was diluted by underutilized capacity overheads.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Deutsche Bank rating",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Tim Barrett at Deutsche Bank upgraded Greggs to Hold with an 1,850 pence target price on 4 December 2026.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Jefferies analyst rating",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "Redburn analyst rating",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Orderly progression",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Tim Barrett noted that moderating cost inflation and an imminent cash flow inflection justify the upgrade.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Historical changes",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Tim Barrett previously maintained a Sell rating on 30 September 2026 with a 1,420 pence target, up from 1,330 pence on 30 July 2026.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "Persistent caution",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Andrew Wade argued on 30 September 2026 that the company faces a structural volume headwind from weight loss drugs.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Jefferies maintains a cautious Hold rating on Greggs with a target price of 1,740 pence.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Multiple downgrades",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "These changes followed a challenging eighteen month slowdown period that saw transaction volumes turn consistently negative.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "If GLP-1 drug adoption accelerates, the group's medium-term earnings power will shrink further.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "Extended multiples",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Davide Zappa noted on 26 October 2026 that the stock is fully valued at current multiples given a lower return on capital profile.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "This neutral stance reflects concerns over persistent volume weakness despite near-term sales updates.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:16": [
+    {
+     "p": "Target revisions",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Redburn previously upgraded the price target to 2,060 pence on 26 October 2026, up from 1,651 pence on 11 September 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Franchise Rollout Ambitious expansion",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Management expects to deliver around 100 to 110 net new shop openings in the 2026 financial year.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "Greggs has maintained a strategy focused on expanding its physical footprint to drive long-term revenue.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Strategic partnerships",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Analyst Richard Stuber of Deutsche Bank noted on 29 July 2026 that franchise partners allow the brand to unlock high-return locations without significant retail labor exposure.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "High plausibility",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "Potential constraints",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "The expansion strategy faces rising cannibalization risks",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Over-expansion also threatens to dilute group-level returns on capital if new locations underperform.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Greggs initiated a comprehensive consultation process on 30 September 2026 to restructure its manufacturing operations.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "The board proposed the closure of four manufacturing sites in Enfield, North Lakes, Pettigrews, and Seaham over two and a half years.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Sizable savings",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs expects the consolidation to generate circa £20 million in annual pre-tax operating cost savings.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "The restructuring program is designed to deliver major structural cost reductions once implementation concludes.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Projected accretion",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Redburn Atlantic analysts forecast that the full £20 million in cost savings will be realized across the 2028 and 2029 fiscal years.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Medium plausibility",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Operational disruptions during the transition represent a severe headwind to raw ingredient supply.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "The manufacturing reorganization carries a medium plausibility of 50% to 80% because execution risks remain notable.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Digital acceleration",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Greggs has rapidly expanded its digital engagement to drive transactional frequency and capture customer data.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Transactions involving the Greggs App reached 31.0% in company-managed shops in the first half of 2026, rising from 25.7% in the prior-year period.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Delivery expansion",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Upgraded store technology is designed to support delivery growth and increase basket sizes.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Delivery sales grew to represent 6.9% of company-managed transactions in the first half of 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "High plausibility",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "The digital channel represents a high-plausibility driver exceeding 80% probability because consumer app adoption has proven highly structural.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Margin dilution",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Analyst Richard Stuber of Deutsche Bank noted that delivery sales tend to be dilutive to gross margins.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Extended hours",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Over 2,000 shops traded past five in the afternoon by the end of the 2025 financial year.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Extending trading hours represents a significant longterm revenue opportunity.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Product diversification",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Successful menu expansion is necessary to drive evening transactional density.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Greggs has experimented with hot food offerings to attract dinner occasions and evening delivery orders.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Slower traction",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Slower evening growth remains a notable downside risk to medium-term margin forecasts.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "The evening daypart has delivered slower progress than management's initial capital markets day targets.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Low plausibility",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "The evening expansion represents a low-plausibility driver with a probability below 50% because consumer habits are difficult to shift.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Menu diversification",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Recent successful launches include Iced Matcha Lattes, an enhanced salad range, and the Steak & Stilton Bake.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Evolving the product range helps Greggs attract a broader demographic and protect core transaction volumes.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "High margins",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Beverage innovation represents an exceptionally high-margin driver that enhances store-level profitability.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "Evolving the beverage portfolio supports high-margin impulse sales growth.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Customer adoption",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "High plausibility",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Menu innovation represents a high-plausibility driver exceeding 80% because Greggs possesses high brand agility.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Weight-loss drugs predominantly reduce users' appetite for high-calorie, fatty, and savory bakes.",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Synergies Interdependent flywheels",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Delivering physical shop growth directly supports the utilization of automated manufacturing facilities.",
+     "c": "lightgreen",
+     "s": ""
+    },
+    {
+     "p": "The growth strategy at Greggs relies on highly correlated drivers that reinforce the vertically integrated model.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "Shared dependencies",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Digital integration and the evening daypart represent mutually supportive initiatives to drive incremental spend.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Successful expansion past five in the afternoon depends heavily on home delivery orders and loyalty app promotions. - Earnings Calls Analyst Andrew Wade of Jefferies Research noted that evening trade and home delivery have experienced synchronized slower progress.",
+     "c": null,
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Diluted probability",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "The combined probability of all major growth drivers succeeding simultaneously remains low to medium.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Analysts at Redburn Atlantic model a delicate equilibrium where modest price increases must balance consumer volume elasticity.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Adverse consequences",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "The failure of two or three drivers simultaneously would trigger severe financial deleverage.",
+     "c": "red",
+     "s": "bi"
+    },
+    {
+     "p": "If store rollout slows while the evening daypart fails, the underutilization of new distribution centers will create immense overhead drag.",
+     "c": "red",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:25": [
+    {
+     "p": "If rapid adoption of GLP-1 weightloss medications structurally reduces high-street transaction volumes, the massive logistics investments in Derby and Kettering will remain underutilized.",
+     "c": "red",
+     "s": ""
+    },
+    {
+     "p": "Highly geared vertical manufacturing plants will then trigger severe store-level operating deleverage.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "The aggressive consolidation of manufacturing operations could trigger intense labor disputes and union resistance during the transition.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "Any prolonged operational disruptions or strikes at key production centers will instantly damage product availability across the retail network.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Chief Executive Roisin Currie stated in September 2026 that improved trading and cost control lead the board to expect a modestly improved outcome for 2026 compared with previous flat guidance.",
+     "c": "green",
+     "s": ""
+    },
+    {
+     "p": "Greggs updated its full-year 2026 guidance following stronger-than-expected third-quarter sales.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Cyclical targets",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Final underlying profit before tax of £171.9 million met the downgraded guidance but fell 9.4% compared with 2024.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Management initially expected progress but cut expectations in July 2025 after extreme heatwaves reduced hot savory comfort sales by c.£5 million in June alone.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Erratic outturns",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Total sales expanded 11.3% to exceed £2 billion for the first time, while underlying profit before tax grew 13.2% to £189.8 million.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Increasing conservatism",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "The group expects start-up costs at the Derby and Kettering facilities to create 40 basis point margin headwinds in both 2026 and 2027.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Scenario Cases Vulnerable assumptions",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Calculated thresholds",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Moderate sales deceleration triggers severe store- level deleverage because fixed retail rents and manufacturing costs remain rigid during downturns.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Greggs faces high operational gearing that makes its forward earnings vulnerable to minor sales shortfalls.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Optimistic scenarios",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Redburn Atlantic analysts remain highly constructive on Greggs' long-term store rollout and like-for-like growth potential.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Conservative scenarios",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Cautious broker estimates project a bear case EPS of 127.25 pence for 2027 if labor tax pressures restrict potential high street margin expansion.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Deutsche Bank analysts present a more cautious outlook due to persistent transaction volume declines.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Significant sensitivities",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "A 1 percentage point change in revenue growth impacts earnings per share by approximately 7% or 9.0 pence in FY27.",
+     "c": "yellow",
+     "s": ""
+    },
+    {
+     "p": "Greggs' next financial year earnings per share are highly sensitive to marginal changes in like-for-like sales.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Rigid margins",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Deeper downgrades to like-for-like forecasts and lower profit contributions from evening trade continue to pressure broker margin estimates.",
+     "c": "orange",
+     "s": ""
+    },
+    {
+     "p": "Greggs faces notable bottom-line exposure from minor fluctuations in its operating profitability.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Negligible exposure",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "A 5% change in sterling exchange rates affects earnings per share by less than 1% or 1.0 penny in FY27.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Acute leverage",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "A 2 percentage point change in volume growth alters earnings per share by approximately 14% or 18.0 pence in FY27.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Like-for-like volumes",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Expected to stabilize near flat, with a decline below negative 2% signaling problems, reported at every trading update.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "National Living Wage",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Capital expenditure",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "App participation rate",
+     "c": null,
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Derby commissioning costs",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "Pork commodity pricing",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Expected to remain deflationary, with a sudden price spike exceeding 10% signaling immediate gross margin pressure, monitored monthly.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "P-sec-10:18": [
+    {
+     "p": "Underutilization of the massive new logistics infrastructure in Derby and Kettering will then create severe operating deleverage.",
+     "c": "red",
+     "s": ""
+    },
+    {
+     "p": "Greggs' guidance could prove unachievable if a sharp UK economic downturn coincides with rapid weight-loss drug adoption.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "execution Consistent financial execution",
+     "c": null,
+     "s": "b"
+    },
+    {
+     "p": "Greggs delivered robust profit growth in the 2024 financial year with underlying profit before tax expanding 13.2% to reach £189.8 million.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Subsequent weather disruption in the summer of 2025 forced management to lower expectations, leading to a 9.4% decline in annual underlying profit before tax to £171.9 million.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Mixed strategic progress",
+     "c": null,
+     "s": "biu"
+    },
+    {
+     "p": "Greggs successfully expanded its retail footprint by opening 121 net new shops in the 2025 financial year to support its long-term growth plans.",
+     "c": null,
+     "s": "iu"
+    },
+    {
+     "p": "However, the business failed to meet the lower end of its ambitious 2021 capital markets day targets for evening and delivery sales, resulting in zero bonus payouts for executive directors.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Cautious volume execution",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Jefferies financial analysts argue that Greggs' historical sales expansion was heavily driven by pricing actions rather than sustainable volume growth.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Underperforming transaction volume trends over a consecutive two-year period indicate that consumer demand remains weak.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Resilient operational management",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Orderly executive handovers",
+     "c": null,
+     "s": "bu"
+    },
+    {
+     "p": "Greggs has maintained operational stability during senior leadership changes, including the retirement of former finance chief Richard Hutton.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "Underutilization of the massive new logistics infrastructure in Derby could trigger significant near-term margin dilution if transaction volumes continue to slide.",
+     "c": "red",
+     "s": ""
+    },
+    {
+     "p": "Artificially low guidance creates a false impression of outperformance during stable quarters.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Executive transitions at Greggs are orderly and well-planned to ensure corporate stability.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-1:2": [
+    {
+     "p": "Greggs maintains a strong workplace culture but faces rising operational and labor pressures.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Upgrades to the vertically integrated supply chain will increase near-term costs before unlocking capacity.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "A major restructuring of manufacturing plants will eliminate redundant roles to improve efficiency.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "Chief Executive Roisin Currie has consistently re-emphasized the company's long-term growth ambitions during investor calls.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Slowing high-street footfall and persistent consumer price sensitivity represent headwind pressures on Greggs' volume growth.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "Intense competition from supermarkets' meal deals and rival quick-service footprints restricts Greggs' price-led margin growth.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Structural shifts toward healthier eating habits and appetite-suppressing weight-loss medications present long-term volume challenges.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "Government labor regulation and rising employer taxes create sticky overhead cost inflation that pressures operating margins.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "sec-3:6": [
+    {
+     "p": "Elevated UK interest rates and weak household consumer confidence represent major headwinds for high-street transaction volumes.",
+     "c": "orange",
+     "s": ""
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Greggs is experiencing a transition from price-driven revenue growth to volume recovery while processing wage-related margin compression.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "Greggs' progressive dividend policy and capital discipline support stable cash returns to shareholders as the investment cycle concludes.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "High capital expenditure on logistics infrastructure temporarily reduced Greggs' free cash flow before an inflection in 2026.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "Extreme summer weather creates unpredictable quarterly volume fluctuations that disrupt Greggs' hot comfort food sales.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-5:4": [
+    {
+     "p": "Structural cost headwinds from labor regulation and manufacturing restructuring will limit Greggs' near- term margin expansion.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-5:5": [
+    {
+     "p": "Active cost efficiency programs are expected to support a positive earnings inflection by the 2028 financial year.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Greggs delivered strong first-half sales and profit growth, driven by estate expansion and recovering margins.",
+     "c": "green",
+     "s": ""
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "Greggs experienced a cyclical recovery in the third quarter of 2026 as settled weather and menu innovation accelerated sales growth.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "Declining capital expenditure and manufacturing restructuring are set to drive a significant cash-flow inflection at Greggs.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Greggs outperforms its closest peers on short-term sales growth and estimate revision momentum but continues to face margin pressure.",
+     "c": "lightgreen",
+     "s": ""
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "Structural cost headwinds from wages and food ingredients represent shared operational pressures across the sector.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "sec-7:3": [
+    {
+     "p": "Robust working capital dynamics and moderating capital expenditure support positive free cash flow inflections.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Brokers maintain a highly cautious stance on Greggs' outer-year profit recovery despite a stabilization in near-term trading performance.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "Physical store expansion represents the primary structural driver of Greggs' long-term revenue growth.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Rapid adoption of the digital loyalty app drives transaction frequency despite third-party commission dilution.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "Extended trading hours offer incremental revenue potential but face persistent format and labor constraints.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "The combined success of Greggs' growth drivers depends on achieving structural balance between price and volume.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "sec-9:6": [
+    {
+     "p": "A correlated failure of key initiatives would trigger severe operational deleverage across the supply chain.",
+     "c": "red",
+     "s": ""
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "Management guidance at Greggs remains highly cyclical and susceptible to unseasonal UK weather patterns despite robust underlying brand health.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "Corporate assumptions rely heavily on stabilizing labor costs and volume recovery across the expanded retail estate.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "Greggs has a strong record of operational delivery but remains highly vulnerable to unseasonable weather patterns.",
+     "c": "yellow",
+     "s": ""
+    }
+   ],
+   "sec-11:1": [
+    {
+     "p": "Management has historically executed orderly leadership handovers and restructuring plans without causing major strategic or financial disruptions.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ]
+  }
+ }
+}

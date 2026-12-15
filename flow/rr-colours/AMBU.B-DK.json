@@ -1,0 +1,2409 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-15T09:17:23Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Pioneering medical technology: Ambu is a Danish medical equipment manufacturer leading the global transition from reusable to single-use endoscopy solutions.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Core growth driver: Endoscopy Solutions constitutes 63% of total revenue, acting as the primary engine for organic growth.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Accelerating urology division: Urology is a highly attractive DKK 35bn market opportunity, growing rapidly via cystoscopy and ureteroscopy adoption.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:17": [
+    {
+     "p": "Malaysian manufacturing core: Penang remains the highest-volume facility, producing approximately 55% of total company output.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:18": [
+    {
+     "p": "Mexico ramp-up strategy: Ambu is rapidly accelerating its Juarez facility to insulate US sales from import tariffs.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:21": [
+    {
+     "p": "Highly recurring consumables: Revenue is highly predictable, as 90% of endoscopy sales are recurring consumables, minimizing macro cyclicality",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:22": [
+    {
+     "p": "GPO contracting leverage: In the US, Ambu secures sole-source or multi-year contracts with major GPOs to expand clinical access.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:24": [
+    {
+     "p": "Rapid single-use transition: Global single-use endoscopy penetration is only 3-4%, but the market grows at over 20% annually.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:25": [
+    {
+     "p": "Infection control tailwinds: Hospital adoption is heavily driven by stringent cross-contamination prevention guidelines and clinical safety.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:27": [
+    {
+     "p": "Turnaround plan execution: The successful three-year ZOOM IN strategy concluded in 2024/25, increasing EBIT margins fourfold.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:28": [
+    {
+     "p": "Elevated organic targets: The new ZOOM AHEAD strategy targets 11-13% organic revenue CAGR through 2029/30.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:30": [
+    {
+     "p": "Near-term guidance adjustments: FY 2025/26 organic growth guidance was narrowed to 10-12% due to A&PM softness.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:37": [
+    {
+     "p": "Financial leadership stability: Henrik Skak Bender assumed the CFO role in January 2024, focusing heavily on cash conversion metrics.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-1:38": [
+    {
+     "p": "Other side of the story: Ambu's highly recurring consumables model remains vulnerable to severe price erosion if low-cost Chinese rivals commoditize the high-volume cystoscopy and ureteroscopy segments.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Rising gross margin: gross margins advanced to 60.2% in FY25 from 59.4% in FY24 and 56.8% in FY23, showing structural scale benefits.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "EBIT margin expansion: EBIT margin b.s.i. reached 13.0% in FY25 compared to 12.0% in FY24 and 6.3% in FY23, demonstrating operating leverage.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Special items volatility: Ambu recorded a major special items charge of DKK -334m in FY24, driven by a strategic review of Gastroenterology.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Unaffected underlying profit: net profit before special items grew robustly, reaching DKK 609m in FY25 from DKK 235m in FY24.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Complete net debt elimination: Ambu shifted to a net cash position of DKK -319m in FY25, down from DKK -57m in FY24.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Deleveraging achievement: this represents a complete reversal from peak leverage of 4.0x NIBD/EBITDA during the capital-heavy investment phase of FY22.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Net working capital expansion: net working capital (NWC) grew to DKK 1,238m in FY25 compared to DKK 1,050m in FY24.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:32": [
+    {
+     "p": "Cash conversion volatility: cash conversion before acquisitions registered at 35% in FY25, down from 52% in FY24.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:36": [
+    {
+     "p": "Efficiency turnaround proof: current returns are substantially improved from peak lows of 2.7% in FY22, validating the strategic shift.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:41": [
+    {
+     "p": "Formal cash return distribution: Ambu proposed its first combined cash return of DKK 260m in FY25, representing a 43% payout ratio.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:44": [
+    {
+     "p": "Capital allocation extension: an additional DKK 300m share buyback was introduced in Q2 FY26, bringing the cumulative fiscal buyback to DKK 450m.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:45": [
+    {
+     "p": "Low financial leverage compared to peers: Ambu's net leverage of -0.3x NIBD/EBITDA stands significantly below the medical technology peer group average.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-2:47": [
+    {
+     "p": "Flexibility for acquisitions: Ambu's debt-free balance sheet provides underutilized debt capital and strategic flexibility for tuck-in technologies.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:50": [
+    {
+     "p": "Other side of the story: Ambu's target of a +20% operating margin by FY30 is highly dependent on legacy cash-cow stability, leaving the business structurally exposed to severe profit compression if customer losses accelerate in Patient Monitoring.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Industry size – endoscopy: the global endoscopy market reached DKK 190bn in 2025, growing steadily above historical GDP.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Single-use growth – secular: single-use platforms are expanding at over 20% annually, capturing market share.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Penetration variance – gastro: GI represents under 1% single-use penetration due to historically lower cost-per-procedure justification.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Penetration trend – growth comparison: single-use endoscopes project a 27% global CAGR through 2030 compared to 6% for reusables.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Competitor attitude – low-cost: Chinese manufacturers deploy extremely cheap disposable flexible ureteroscopes, undercutting western prices.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:30": [
+    {
+     "p": "Raw input economics – copper: copper represents 50% of raw material costs, introducing margin volatility.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:31": [
+    {
+     "p": "Raw input economics – resins: PVC and resin prices have surged, prompting manufacturers to plan selling price revisions.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:33": [
+    {
+     "p": "Margin floors – inflation drag: projected input cost inflation represents a 2-4% operating profit headwind for major medtech platforms.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:34": [
+    {
+     "p": "Regulatory barrier – compliance: stringent FDA approvals and traceability standards support highly sticky single-supplier models in clinics.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:36": [
+    {
+     "p": "Geopolitical tariff – US policy: impending US tariffs materially increase input costs, contracting margins for non-exempt importers.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:39": [
+    {
+     "p": "Regulatory change – pricing control: volume-based procurement in China requires significant price concessions, depressing foreign player revenues.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:40": [
+    {
+     "p": "140 10K",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Mexico cost parity: the Juarez plant has achieved manufacturing cost parity with the high-volume Malaysian facility [#g]",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:17": [
+    {
+     "p": "Reprocessing cost comparison: reusable endoscopes require expensive manual cleaning and automated reprocessing protocols.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:19": [
+    {
+     "p": "Cost avoidance value: single-use alternatives eliminate capital outlays for reprocessing equipment and chemical disinfectants.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:22": [
+    {
+     "p": "GPO purchasing power: US hospital procurement is heavily consolidated under large group purchasing organizations.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:24": [
+    {
+     "p": "Category bidding barrier: securing national GPO contracts is highly competitive and presents a high entry barrier for newer players.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:28": [
+    {
+     "p": "Other side of the story: Ambu's single-stage focus on single-use devices leaves its final assembly margin pool structurally exposed to aggressive pricing from lower-cost Chinese competitors.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Category creation wins: Three of the four major GPOs in the United States have created dedicated single- use endoscope categories.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Contracting lifecycle barriers: Secured GPO contracts typically span multi-year periods, creating a highly stable revenue runway.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "High recurring mix: Recurring consumable sales constitute 90% of Ambu's total endoscopy revenue, ensuring predictable multi-year growth.",
+     "c": "green",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "Monitor placement leverage: Low-cost monitor supply lowers the upfront capital equipment barrier for budget-constrained hospitals.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:18": [
+    {
+     "p": "Hardware-linked adoption: The Suresight platform drives conversion by supporting a broad range of bronchoscopes.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:20": [
+    {
+     "p": "Pull-through demand: The placement of Suresight monitors directly accelerates sales of compatible single-use bronchoscopes.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:23": [
+    {
+     "p": "High replicability: Common software code enables Ambu to rapidly deploy future scope generations into existing accounts.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:24": [
+    {
+     "p": "Legacy contract adjustments: Repricing initiatives in the legacy Anesthesia segment forced renegotiations of major customer contracts.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:26": [
+    {
+     "p": "Subsequent volume contraction: Non-exclusive accounts generated lower volumes, contributing to a 4.4% decline in Anesthesia revenue.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:29": [
+    {
+     "p": "Decelerating organic growth: Total Patient Monitoring and Anesthesia organic growth was revised downward due to customer attrition.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:30": [
+    {
+     "p": "Legacy volume drag: Repricing-related customer churn continues to drag down organic growth into late fiscal 2026.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:35": [
+    {
+     "p": "Procedural muscle memory: High switching costs protect established endoscopy brands due to clinician familiarity and training.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:50": [
+    {
+     "p": "Case-by-case concessions: Ambu selectively discounts specific contracts to remain competitive against aggressive low-cost suppliers.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:51": [
+    {
+     "p": "Commodity segment pushback: Hospital buyers actively demand price concessions in high-volume, standard medical consumable lines.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:53": [
+    {
+     "p": "Delayed inflation pass-through: Long-term hospital contracts prevent Ambu from rapidly passing raw material inflation to clinical buyers.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:54": [
+    {
+     "p": "Severe margin headwinds: Escalating raw material prices threaten margins, requiring further pricing adjustments down the line.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:56": [
+    {
+     "p": "Clinical price resistance: Reusable endoscopes remain standard for general GI because single-use options are considered prohibitively expensive.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Mexico rapid acceleration: The Ciudad Juarez facility has achieved manufacturing cost parity with Malaysia and tripled output in a single year. [#g]",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Supplier concentration strategy: The procurement strategy historically relied on concentrated Asian partners, but is shifting to mitigate supply-chain disruption risks.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Logistical transit exposure: Products are primarily packaged and transported via sea freight, creating vulnerability to prolonged lead times and port congestion.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:16": [
+    {
+     "p": "Working capital expansion: Inventory build-up to secure product launches and pre-empt tariff changes has temporarily expanded net working capital.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "Geopolitical tariff exposure: High reliance on Malaysian factories exposes Ambu's North American endoscopy sales to material US import tariff penalties.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:19": [
+    {
+     "p": "Geographical sales mismatch: With 45% of revenues generated in the US, shipping mostly from Malaysia creates acute geopolitical friction.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-6:20": [
+    {
+     "p": "Competitor relative disadvantage: Major rivals manufacture endoscopes in China, facing tariffs of up to 54% compared to Malaysia's 24%.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:22": [
+    {
+     "p": "Rapid volume shift: Americas-destined production from Mexico has tripled, targeting 100% regional supply for the Americas by 2030.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:26": [
+    {
+     "p": "US distribution exit: Terminating the exclusive US distributor in 2019 allowed Ambu's direct force to outgrow previous channels by 10-20%. [#g]",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:27": [
+    {
+     "p": "Contribution margin capture: Shifting to a direct model in the US boosted profitability by capturing the full clinical price.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:34": [
+    {
+     "p": "Other side of the story: Ambu's aggressive direct sales transition may escalate commercial SG&A overhead, leaving margins vulnerable if Chinese competitors trigger price wars.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Lagging disposable transition: Olympus relies on Chinese partners like Hunan Vathin for single-use bronchoscopes, highlighting its weak internal R&D capabilities.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Urology giant challenger: Boston Scientific dominates single-use ureteroscopy, utilizing comprehensive GPO contracts to cross-sell its portfolio.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Low-cost",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Pioneering leadership scale: Ambu is the largest pure-play single-use manufacturer, commanding aScope volume across four major specialties.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Airway market leadership: Verathon holds the top US market share in single-use bronchoscopy, competing directly with Ambu.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Software connectivity moats: Ambu invests in EndoIntelligence to integrate clinical visualization directly into hospital electronic health records.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "Chinese quality improvement: Chinese players like Micro-Tech are incorporating AI, meaning they could soon threaten advanced procedural categories in Western hospitals.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Elevated working capital: Net working capital stands at 22% of revenue YTD in Q2 2025/26, exceeding the 20% long-term target due to safety stocking.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Clinical user signal: Urologists report Boston Scientific's LithoVue dominates 90% of cases due to highly favorable bundled contracts.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Alternative",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Downstream",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Pricing concession pressure: Aggressive Chinese pricing in urology forces substantial single-use contract discounts to maintain hospital volumes.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Successful turnaround completion: Ambu completed its ZOOM IN strategy from 2022 to 2025, re- establishing a robust financial foundation.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Leadership turnaround driver: CEO Britt Meelby Jensen joined in May 2022, immediately revising strategy after prior margin collapse.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Execution leadership design: Ambu built a smaller, focused executive team with clear clinical accountability to drive growth.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Financial discipline focus: Henrik Skak Bender assumed the CFO role in early 2024 to prioritize operating leverage and cash conversion.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Prudent forecasting approach: Management maintains conservative guidance, preferring a \"beat-and-raise\" operational communication policy.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Solid underlying performance: First-half reports show an adjusted EBIT margin of 14.8% excluding currency and tariff impacts.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Active mitigation actions: Mexico manufacturing is running seven days a week to achieve tariff-exempt US supply by 2030.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Reinvigorated capital return: Board proposed its first cash distribution in years, combining a DKK 110m dividend with buybacks.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "M&A strategy focus: Management intends to use capital for disciplined, technology-accretive tuck-in acquisitions rather than transformational deals.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "High contract stickiness: Multi-year GPO sole-source contracts insulate Ambu's market share from newer entrants.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "Deep clinical training: Clinician familiarity with aScope handles creates significant user muscle memory barriers for competitors.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:30": [
+    {
+     "p": "Unrivaled portfolio breadth: Ambu remains the only single-use provider covering four medical specialties under one common platform [#g]",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:32": [
+    {
+     "p": "Massive target runway: The addressable flexible endoscopy market is valued at DKK 190bn with single-use under-penetrated.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:33": [
+    {
+     "p": "Single-use conversion tailwinds: The single-use category is projected to grow over 20% annually through 2030.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:35": [
+    {
+     "p": "Superior workflow benefits: Eliminating cleaning and sterilization processes reduces patient transition time by 34%",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:36": [
+    {
+     "p": "Clear economic utility: High-volume clinics achieve 13% cost savings in bronchoscopy and 10% in cystoscopy.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:38": [
+    {
+     "p": "Direct pricing power: Direct commercial sales forces in 20 major markets capture full average selling prices.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:41": [
+    {
+     "p": "Software-driven lock-in: Expanding EndoIntelligence software mechanically increases clinical platform dependency with every new scope generation.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:42": [
+    {
+     "p": "Clear margin expansion path: Organic scale leverage is targeted to drive EBIT margins above 20% by FY29/30.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:47": [
+    {
+     "p": "Financial performance outlier: Free cash flow turnaround from deficit to DKK 407m in FY25 supports self-funded scaling.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-9:48": [
+    {
+     "p": "Other side of the story: Ambu's foundation quality remains structurally vulnerable to aggressive price erosion from Chinese players in standard urology and ENT segments, which could severely depress consumable margins if hospitals refuse to absorb premium pricing.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Regulatory barrier – costly: Obtaining FDA 510k clearances or premarket approvals is highly expensive, uncertain, and time-consuming for newer participants.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "344 10K Capital requirement – intense: Establishing sterile manufacturing facilities demands substantial upfront investment, which limits the viability of smaller medtech startups.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Distribution barrier – exclusive: Securing national contracts with group purchasing organizations creates multi-year revenue runways that lock out newer competitors.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Switching cost barrier – rigid: Clinician loyalty to familiar tools trained on in medical school creates high resistance to changing device brands.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Exit barrier – lock-in: Reusable manufacturers face high exit costs due to long-term service contracts and capital equipment amortization cycles.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Disruption force – capsule imaging: Capsule endoscopy combined with AI algorithms presents a non-invasive diagnostic alternative to traditional flexible endoscopes.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Substitute – diagnostic biomarkers: Non-invasive biomarker screening tools represent a substitute that could reduce the overall clinical demand for diagnostic endoscopies.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:20": [
+    {
+     "p": "Volume secular – high: Aging demographics and early cancer screening guidelines drive a 5% baseline annual expansion in endoscopy procedure volumes.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:23": [
+    {
+     "p": "Strategic objective – GI delay: The company previously deprioritized high-resource gastrointestinal colonoscopes after initial commercial efforts were not successful.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:24": [
+    {
+     "p": "Customer behaviour – resistant: Gastroenterologists display high resistance to disposable scopes, citing established sterilization infrastructures as a primary adoption barrier.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:27": [
+    {
+     "p": "Paradigm fit – premium valuation: Ambu trades at an adjusted P/E of 28.3x, representing a premium to the European medtech sector.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:29": [
+    {
+     "p": "Operating leverage – expansion: The ZOOM AHEAD strategy targets expanding EBIT margins above 20% by utilizing high manufacturing capacity.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:31": [
+    {
+     "p": "Strategic objective – M&A scope: Debt-free capital structures provide Ambu with strategic flexibility to acquire complementary, technology-accretive startups.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:35": [
+    {
+     "p": "Other side of the story: reusable endoscope reprocessing advances and robotic integration could preserve the dominant position of incumbent players, rendering Ambu's single-use expansion into gastroenterology economically non-viable.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "Pioneering single-use leadership: Ambu is the largest pure-play single-use endoscopy manufacturer, holding 60% share in respiratory and commanding a DKK 6.0bn revenue base.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Structural razor-blade economics: Ambu deploys discounted hardware monitors to lock in high-margin recurring consumable sales, with 90% of endoscopy revenue from single-use scopes.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Operating leverage trajectory: EBIT margin expanded to 13.0% in FY25 from 2.7% in FY22, validating turnaround execution under CEO Britt Meelby Jensen.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Massive secular tailwind: Global single-use endoscopy penetration stands at only 3-4% but grows over 20% annually, compared to 6% for reusables and 5.6% medtech base rate.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "Direct commercial model dominance: Ambu operates direct sales forces in 20 key markets, capturing full pricing power versus distributor-led models that leak 10-18% margins.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "GPO contracting leverage: Three of four major US group purchasing organizations created dedicated single-use categories, locking Ambu into multi-year sole-source contracts.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Debt-free balance sheet transformation: Ambu eliminated net debt entirely, achieving a net cash position of DKK -319m versus peak leverage of 4.0x NIBD/EBITDA in FY22.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "Aggressive capital return: Management initiated its first shareholder distributions, combining a DKK 110m dividend with DKK 450m cumulative buybacks through Q2 FY26.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "Margin expansion pathway: EBITDA margin of 19.1% lags Boston Scientific (27.8%) and Olympus (25.2%), but targets 20%+ EBIT margin by FY30 through operating leverage.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Highly profitable assembly stage: Ambu concentrates at device manufacturing, capturing 60-70% gross margins versus 30-40% upstream and 8-15% downstream, operating four facilities globally.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:25": [
+    {
+     "p": "Chinese low-cost threat: Emerging manufacturers like Pusen and Innovex deploy extremely cheap disposable ureteroscopes, undercutting western prices and forcing contract discounts.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:27": [
+    {
+     "p": "Sticky customer switching costs: High clinical training inertia, embedded EndoIntelligence software integration (1-6 month IT setup), and long-term reusable tower leases (8-10 years) protect incumbents.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "exec:28": [
+    {
+     "p": "GPO compliance barriers: Major purchasing organizations enforce strict portfolio compliance, locking out non-contracted single-use entrants and limiting market access.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:30": [
+    {
+     "p": "Flawless turnaround execution: ZOOM IN strategy (2022-2025) increased EBIT margin fourfold while eliminating debt, with CEO Meelby Jensen credited for operational precision.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:32": [
+    {
+     "p": "Leadership talent upgrades: Scott Heinzelman (President of North America), Graziela Malucelli (COO supply chain), and Henrik Skak Bender (CFO cash conversion) strengthen commercial and operational execution.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:34": [
+    {
+     "p": "Scale economies proof: Volume expansion automatically improves manufacturing yields, widening cost advantage versus smaller entrants as production scales.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:40": [
+    {
+     "p": "Delayed customer churn: Management warned that volume losses from pricing actions materialize after several quarters, indicating potential H2 FY26 accelerated attrition.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:41": [
+    {
+     "p": "Raw material margin squeeze: Rising silver prices (single-use electrodes) and copper costs place severe pressure on Patient Monitoring margins, with limited near-term pass-through.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "exec:44": [
+    {
+     "p": "GI expansion uncertainty: Gastroenterology remains prohibitively expensive for standard procedures, with clinicians rejecting single-use unless pricing dramatically declines.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:46": [
+    {
+     "p": "Malaysian facility concentration: Penang produces 55% of output, creating acute vulnerability to reciprocal tariff escalation if US-Malaysia trade tensions intensify.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "exec:47": [
+    {
+     "p": "Supplier concentration legacy: Despite doubling key suppliers, achieving 100% dual-sourcing by 2030 remains a multi-year execution risk.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:49": [
+    {
+     "p": "Self-funded scaling model: Debt-free structure and 40%+ targeted cash conversion enable technology- accretive tuck-in M&A without dilutive capital raises.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:50": [
+    {
+     "p": "Operating leverage proof: G&A scaled down 3.4 percentage points since FY23, while gross margin mix shift added 4.2 percentage points of benefit.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:52": [
+    {
+     "p": "Robotic endoscopy substitution: Intuitive Surgical's da Vinci platform expansion and capsule endoscopy with AI diagnostics represent emerging non-invasive alternatives.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Ambu has successfully executed a financial turnaround under its ZOOM IN strategy, converting from a highly leveraged, unprofitable business to a debt-free cash-generating leader",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "the global endoscopy and anesthesia sectors reflect highly profitable, GDP-plus growth profiles driven by demographic shifts, clinical demands, and an accelerating transition to single-use platforms",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Ambu leverages a resilient global manufacturing footprint to mitigate tariff risks, while transitioning to high-margin direct-to-customer channels in major markets",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Ambu's working capital remains temporarily elevated at 22% of revenue due to strategic inventory stocking, while cross-value-chain signals reveal intense GPO contracting barriers and aggressive competitor bundling",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "Ambu displays strong operator execution and widening structural advantages as it transitions from a turnaround phase to global endoscopy platform leadership",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Sanne",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Lisa",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Stable execution: Ambu appointed Dorthe Rønnau as interim Chief People Officer on 23 October 2026 following the sudden departure of Sanne Hjordrup.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Smooth transition: Former President of EMEA and APAC Bassel Rifai resigned from Ambu in May 2026 to pursue other career paths.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Improved communication: Ambu recruited Lisa Clive as head of Investor Relations in late 2026 to address capital market communication challenges.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Reliable continuity: Executive Management has maintained high stability since Britt Meelby Jensen took over as Chief Executive Officer.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Robust governance: Ambu's Board of Directors proposed the re-election of several key members at the December 2026 Annual General Meeting.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "High engagement: Ambu sustained a strong global employee engagement score of 4.1 out of 5 in its annual workforce survey.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "Stable retention: Ambu reported a stable voluntary employee turnover rate of 12% in the 2025/26 financial year.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "Other side of the story: The abrupt departure of the Chief People Officer and the exit of regional head Bassel Rifai could signal unresolved executive friction under current management.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Strategic acceleration: Ambu transitioned from its previous ZOOM IN turnaround strategy to its new ZOOM AHEAD expansion framework during the October 2025 Capital Markets Day.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Compelling framework: Bernstein analyst Delphine Le Louet commented on 9 October 2026 that the ZOOM AHEAD strategic framework remains highly compelling despite near-term execution challenges.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Strategic flexibility: DNB Carnegie analyst reported on 2 October 2025 that the ZOOM AHEAD strategy positions Ambu well in the fast-growing single-use endoscope market.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Focused expansion: Ambu targets organic revenue growth of 15% in its Endoscopy Solutions division as the main engine of future profitability.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Target recalibration: Ambu withdrew its previously established medium-term target of achieving a 20% EBIT margin by the 2027/28 financial year.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "term commercial and research investments over immediate margin maximization.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Reassured markets: DNB Carnegie analyst indicated on 13 November 2026 that the withdrawal of the fiscal 2027/28 target was expected by the market.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Customer focus: Ambu adjusted its commercial organization over the last 12 months to better address the needs of large hospital chains.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "acquisition: Ambu acquired Foresight Imaging, operating under the brand name TIMS Medical, on 14 September 2026 for up to 65 million USD. The transaction included an upfront payment of 45 million USD with additional milestone payments of 20 million USD. TIMS Medical brings",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Enhanced connectivity: Ambu integrated TIMS Medical to expand its digital capabilities and accelerate its broader EndoIntelligence technology roadmap.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "System integration: Ambu must address complex hospital IT and cloud integration requirements as it expands its software-led solutions.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Innovative partnerships: Ambu is forming strategic alliances with leading healthcare institutions to integrate artificial intelligence into its diagnostic systems.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Footprint optimization: Ambu is transitioning its manufacturing operations from Malaysia to Mexico to mitigate geopolitical risks and shipping costs.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Production ramp: Bernstein analyst Delphine Le Louet reported on 21 May 2025 that Ambu is running its Mexico manufacturing plant on intensive seven-day shifts.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Operational prudence: Ambu is managing its international manufacturing footprint carefully to navigate evolving import tariffs.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "topic-specific reports topic-specific reports",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Accelerating transition: Healthcare providers are shifting endoscopy procedures to ambulatory surgery centers and outpatient clinics to reduce hospital waiting lists and optimize operational costs.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Strong demand: Ambu is seeing rapid adoption of its Respiratory endoscopy division following the successful rollout of the SureSight video laryngoscope solution.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Understated weakness: Ambu face volume declines in selected North American Anesthesia accounts after implementing one-off price increases in previous years.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Intense rivalry: Ambu is experiencing slower-than-expected sales expansion in the single-use ureteroscopy segment due to formidable competition.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Guarded entry: Olympus is progressively expanding into the single-use endoscope segment to prevent product cannibalization and defend its visualization dominance.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Potential commoditization: Ambu faces long-term risks of price erosion as standard single-use endoscopes become commoditized by low-cost manufacturers.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Strategic acceleration: Ambu acquired Foresight Imaging and its TIMS Medical platform to expand post- procedure connectivity and documentation capabilities.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Potential substitutes: Ambu must navigate the emergence of alternative technologies such as endoluminal surgical robotics and capsule endoscopy.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Evolving model: Ambu is shifting its business model from a pure hardware supplier to an integrated software and hardware solutions partner.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Critical clearances: Ambu relies on continuous regulatory approvals to expand its addressable procedure volume and sustain double-digit growth.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Unresolved reimbursement: Ambu faces long-term risks from evolving reimbursement practices that influence hospital purchasing budgets.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Rising compliance: Ambu faces increasing data-protection and cybersecurity requirements as its endoscopes become more connected with hospital networks.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Enhanced security: Ambu is strengthening its supply chain security by implementing dual-sourcing strategies for critical device components.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Sustainable sourcing: Ambu is incorporating circular design principles and bioplastics into its endoscope handles to address the environmental impact of single-use devices.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "growth: Ambu achieved revenue of DKK 6,471 mm in the 2025/26 financial year, representing a ten point one percent organic growth rate.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Steady profitability: Ambu generated a gross margin of sixty point one percent in 2025/26, showing relative stability compared to sixty point two percent in 2024/25.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Improving leverage: Ambu delivered an EBIT margin before special items of thirteen point two percent in 2025/26, up slightly from thirteen point zero percent in the prior year.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Scope expansion: Ambu exhibits a lower EBIT margin than the historical average of its medical device peer group.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Active innovation: Ambu allocated seven percent of its total revenue to research and development, representing a total cash spend of DKK 449 mm in 2025/26.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Strained conversion: Ambu expects its cash conversion ratio to drop to approximately thirty percent in 2026/27 from thirty-nine percent in 2025/26.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Strategic spending: Ambu aims to complete its intensive manufacturing migration to Mexico by the end of 2027.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Negligible leverage: Ambu reported net interestbearing debt of DKK 57 mm as of 30 September 2026, compared to a net cash position of DKK 319 mm in 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Elevated inventory: Ambu managed its net working capital at twenty-three percent of revenue as of 30 September 2026, up from twenty-one percent in June.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Robust liquidity: Ambu maintains committed undrawn credit facilities of DKK 1.0 bn with an additional accordion option of DKK 1.0 bn.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Historical resilience: Ambu successfully deleveraged its balance sheet from a high gearing of four point zero times NIBD to EBITDA in 2021/22.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Strong generation: Ambu generated free cash flow before acquisitions of DKK 487 mm in the 2025/26 financial year, up from DKK 407 mm in 2024/25.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Capital return: Ambu returned DKK 560 mm to shareholders in 2025/26, consisting of DKK 110 mm in dividends and DKK 450 mm in share buybacks.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Strategic flexibility: Ambu retains significant flexibility to pursue accretive acquisitions with its strong cash position.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Other side of the story: Margin improvements and elevated shareholder distributions may be temporary if intense pricing pressure and import tariffs worsen.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Significant recovery: Ambu's financial trajectory shifted from deep operational weakness to robust profitability during the 2023/24 financial year.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Slower momentum: Ambu faces temporary growth headwinds as the legacy Anesthesia & Patient Monitoring division dilutes core medical segment performance.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Strong performance: Ambu’s core single-use endoscopy segment continues to outperform traditional reusable platforms across major hospital networks.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Single-use conversion and innovative product features underpin double-digit revenue growth for single-use medical devices over the next decade.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Positive inflection: Ambu established a clear turning point during the fourth quarter of 2025/26 by delivering above-consensus financial performance.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Estimation-sensitive revenue: Ambu faces high earnings volatility from complex U.S. dealer chargebacks that require management to estimate adjustments before final pricing is known.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "One- off distortions: Ambu’s reported earnings quality has been affected by significant non-recurring items over the past three years.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Temporary tariff relief: Ambu received DKK 125 million in tariff refunds during the 2025/26 financial year, which materially supported reported EBIT. A significant DKK 85 million chunk of these refunds was recognized in the fourth quarter alone.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Excluding tariff-refund windfalls uncovers a lower underlying profitability that remains exposed to future trade policy changes.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Expanding working capital: Ambu’s net working capital expanded to twenty-three percent of revenue in 2025/26 from twenty-one percent in 2024/25.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Volatile cash conversion: Ambu’s annual cash conversion ratio remains highly volatile and sensitive to intensive growth investment cycles.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Elevated capital demand: Ambu is sustaining high capital expenditure to prepare manufacturing lines for four upcoming next-generation product launches.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Reinvestment priorities: Ambu completed the sixty-five million USD acquisition of TIMS Medical to expand its EndoIntelligence software roadmap.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Persistent cost structures prevent near-term margin acceleration above the guided thirteen to fifteen percent range.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Estimate revision cycle: Ambu experienced a prolonged period of negative consensus estimate revisions since mid-2025 due to tariff and FX headwinds.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:17": [
+    {
+     "p": "Plausible future earnings: Ambu’s medium-term earnings outlook appears highly plausible as operating leverage from selling and administrative costs begins to materialize.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:18": [
+    {
+     "p": "Other side of the story: Ambu’s apparent earnings recovery could easily be derailed if intense pricing pressure and import tariffs worsen.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:19": [
+    {
+     "p": "Other side of the story: Core earnings growth may be exaggerated by low guidance thresholds that make ordinary operational improvements look like significant achievements.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "acceleration: Ambu delivered robust top-line growth in the fourth quarter of the 2025/26 financial year by generating revenue of DKK 1,700 million.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "High variance: Ambu exceeded market expectations during the fourth quarter of the 2025/26 financial year.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Disappointing margins: Ambu delivered a reported EBIT margin of 17.2% in the fourth quarter.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Unadjusted results: Ambu benefited from a massive DKK 85 million tariff refund during the fourth quarter.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Rapid growth: Ambu's Endoscopy Solutions division acted as the primary growth engine in Q4 by delivering 21.2% organic growth.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Confirmed demand: Respiratory endoscopy solutions generated strong Q4 organic sales growth of 21.0%.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Strong expansion: Urology, ENT, and GI segment recorded organic revenue growth of 21.3% in Q4.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Regional variance: North American operations led geographic growth in the fourth quarter with a 17.9% organic growth rate.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Stable gross profitability: Ambu maintained a flat gross margin of 60.0% in the fourth quarter.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Dilutive integration: TIMS Medical contributed DKK 19 million to consolidated group revenue during the short post-acquisition period.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Elevated spending: Ambu increased its cash capital expenditure to DKK 578 million during the full 2025/26 financial year.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "Strong liquidity: Ambu generated robust free cash flow before acquisitions of DKK 216 million in Q4.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Target adjustments: Ambu officially withdrew its previous mid-term target of achieving a 20% EBIT margin by.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:14": [
+    {
+     "p": "Rothschild and Co Redburn analyst Philips reported that this target reset pushes out expected operating leverage.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:15": [
+    {
+     "p": "Conservative outlook: Ambu guided for organic revenue growth of 9.5% to 11.5% for the 2026/27 financial year.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "Other side of the story: Ambu's apparent organic acceleration to 13.9% in the fourth quarter could mask sustained margin dilution and execution risks.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:18": [
+    {
+     "p": "Other side of the story: Legacy divisions continue to drag down group performance as Anesthesia Care organic sales declined by 0.6% in the fourth quarter.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Transparent comparison: Ambu selection of peers includes Stryker, Olympus, Teleflex, Steris, and Getinge as they represent the closest medtech players.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Robust growth: Ambu achieved a top-tier rank in organic revenue growth by delivering a 10.1% growth rate for the full year.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Moderate profitability: Ambu delivered an EBIT margin before special items of 13.2% which lags the broader peer median.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Negative revisions: Ambu experienced downward consensus estimate revisions since mid-2025 due to persistent tariff and currency headwinds.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Structural tailwinds: Ambu is capitalizing on a long-term conversion from reusable to single-use endoscopes across global hospital networks.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Strong pricing: Ambu achieved double-digit top-line momentum primarily through volume gains rather than inflationary price increases.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Improving margins: Ambu expects its reported EBIT margin to expand to a range of 13% to 15% for the upcoming period.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Elevated working capital: Ambu reported net working capital at 23% of revenue, slightly exceeding its long-term target of 20%.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Volatile quality: Ambu faces high earnings estimation risks from U.S. dealer chargebacks that require quarterly adjustments.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Other side of the story: Ambu's relative revenue outperformance could easily be overshadowed by peer margin superiority if pricing pressure intensifies.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Other side of the story: Legacy segment underperformance remains a persistent drag that could dilute Ambu's endoscopy growth.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Highly concentrated: Strong analyst interest in Ambu B is represented by leading European medtech brokers who actively track the single-use endoscopy transition.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Optimistic targets: Positive target price ranges for Ambu B indicate significant expected upside from current trading levels.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Confident adjustments: Reassuring target adjustments by DNB Carnegie highlight long-term confidence in the single-use endoscopy market.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Fine-tuned updates: Stable target adjustments by Delphine Le Louet at Bernstein reflect a series of fine-tuning updates over the past year.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Responsive positioning: Proactive target revisions by Jesper Ingildsen and Niels Granholm-Leth at DNB Carnegie show a responsive stance to market shifts.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Highly visible: Secure consumable revenues from single-use endoscopes form the core of Delphine Le Louet's bullish thesis at Bernstein.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Promising gains: Robust market share gains in the urology and pulmonary segments underpin DNB Carnegie's positive investment case.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:10": [
+    {
+     "p": "Severe risks: Significant downside risks highlight the cautious stance of dissenting brokers who worry about competitive intensity.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Restrained valuation: Historical rating downgrades in early 2025 reflected widespread broker anxiety over valuation and near-term margin targets.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Pragmatic targets: Close alignment exists between broker forecasts and Ambu's conservative financial guidance for the upcoming year.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Other side of the story: Broker consensus may represent dangerous herd thinking that overlooks the structural risks of pricing erosion and tariff impacts.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Conservative targets: Ambu projected organic revenue growth of 9.5 to 11.5 percent and a reported EBIT margin of 13 to 15 percent for the 2026/27 financial year.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Prudent philosophy: Ambu's executive management has consistently emphasized a conservative approach to setting financial expectations since the corporate turnaround began.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Tempered expectations: Analyst Jackson Philips of Rothschild and Co Redburn reported that the withdrawal of the 2027/28 margin target represents a realistic postponement of operating leverage.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Volatile revisions: Ambu has historically demonstrated a pattern of narrowing or adjusting its guidance ranges mid-year.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Currency exposure: Ambu remains highly sensitive to fluctuations in the U.S. dollar due to high sales concentration in North America.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Sensitivity gaps: Precise next-year earnings per share sensitivity data for one percentage point of revenue growth or half a percentage point of operating margin are not explicitly published by the company.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Input pressures: Morgan Stanley research indicates that global medtech margins remain highly exposed to persistent inflation in raw materials and logistics.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Clear advantages: Goldman Sachs analyst reported that the commercial transition to single-use endoscopy is driven by robust clinical and operational benefits.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Endoscopy solutions growth: Expected quarterly organic sales expansion is 15%, while a slowdown below twelve percent would signal market share loss.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Cash conversion rate: Expected annual cash conversion is 30%, while declining below twenty-five percent would indicate capital expenditure overruns.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "U.S. dollar rate: Expected daily exchange rate is USD/DKK 6.66, while depreciating below six point zero would severely compress reported earnings.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Other side of the story: Management's conservative baseline targets could prove unachievable if a severe global economic slowdown and persistent trade fragmentation hit hospital purchasing budgets simultaneously.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Excellent surprise: Ambu delivered positive surprise results in the first quarter of the 2024/25 period that exceeded company-compiled consensus forecasts.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Reliable progression: Ambu achieved strong top-line momentum in the 2023/24 financial year by upgrading its financial guidance in July.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Structural turnaround: Ambu successfully stabilized its financial position under the leadership of Chief Executive Officer Britt Meelby Jensen.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Deliberate integration: Ambu expanded its digital capabilities in September 2026 by acquiring Foresight Imaging for up to sixty-five million USD. The transaction added approximately fifteen million USD in high-margin software revenues to the group.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "Robust relative performance: Ambu delivered superior organic growth momentum compared to traditional medical device peers that remain vulnerable to capital expenditure cycles.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-11:6": [
+    {
+     "p": "Other side of the story: Management's record of meeting financial targets may reflect the systematic setting of low guidance thresholds rather than outstanding operational outperformance.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:7": [
+    {
+     "p": "Other side of the story: Execution risks remain elevated as Ambu manages a complex transition of high- volume manufacturing lines from Malaysia to Mexico.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Above consensus: Q4 organic growth of 13.9% beat the 12.5% consensus, and EBIT of DKK 293 million beat by 4%, so top-line and EBIT beat expectations.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Below consensus: The underlying Q4 EBIT margin of 12.2% missed the 12.9% consensus by 70 basis points once tariff refunds are excluded, making underlying margin the weak spot.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Revision magnitude: Analysts cut 2026 adjusted EPS forecasts by four percent in early 2026 on FX, and later operational gains are stabilizing projections, suggesting downward revisions are nearing exhaustion.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Urology (rank 1): Urological expansion is rated high plausibility, more than 80% likely, because the portfolio is already commercialized, making it the most plausible large EPS driver.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Respiratory (rank 2): Respiratory organic sales grew 21% in Q4 on SureSight and aScope 5 Broncho, and the driver is rated high plausibility, more than 80% likely, so respiratory momentum looks durable near term.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Mexico footprint (rank 3): Mexico scaling is rated more than 80% likely because the plant runs at about 50% capacity, yet it is the single point of failure, so margin benefit depends on flawless execution.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Legacy stabilization (rank 4): Legacy pricing and volume recovery is only medium plausibility, 50% to 80% likely, and Anesthesia sales fell 0.6% in Q4 after price increases, leaving volume erosion still partly unresolved.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Opex leverage (rank 5): Management expects about two-thirds of long-term margin expansion from operating expense leverage, and the driver is rated more than 80% likely, making SG&A scaling the most credible lever.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Joint probability: The combined probability that five key drivers all succeed is about 28% (calculated), while a combined failure would cut 2027/28 EPS from DKK 4.11 to about DKK 2.20 (calculated), so flawless multifront execution is unlikely.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Q4 growth: Ambu generated Q4 2025/26 revenue of DKK 1,700 million, with 13.9% organic and 16.0% reported growth, showing strong commercial momentum in core segments.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Tariff distortion: A DKK 85 million tariff refund inflated the reported Q4 EBIT margin to 17.2%, so one-off items distorted headline margins relative to underlying operating leverage.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "Segment split: Endoscopy Solutions delivered 21.2% organic growth in Q4, while Anesthesia Care organic sales declined 0.6%, producing a widening gap between core and legacy.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "Delivery record: 2025/26 organic growth of 10.1% and a 13.2% EBIT margin landed within guidance, and Q1 2024/25 beat company-compiled consensus on revenue by 7.6% and EBIT by 46%, showing guidance was met or beaten.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Reliability caveats: Organic guidance was narrowed twice in 2025/26, the 20% EBIT margin target for 2027/28 was withdrawn, and EPS sensitivities are not published, so trust is improving but still conditional.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "Outperform and Buy ratings updated in November 2026, reflecting concentrated, uniformly positive sellside positioning.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:19": [
+    {
+     "p": "Dissent: Carnegie's warning about commoditization of single-use scopes is the most credible dissent, and Redburn stays neutral because valuation reflects the opportunity, so consensus may understate structural pricing risk.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "Growth rank: Ambu's 10.1% organic growth outpaced Getinge's 2.1% and Teleflex's 3.0%, placing it in the eightieth percentile, making revenue momentum the clear peer strength.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Profitability rank: Ambu's 13.2% EBIT margin trails Stryker at 26.2% and Teleflex at 20.9%, placing it in the twentieth percentile for delivered EPS, leaving profitability well below the peer median.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:22": [
+    {
+     "p": "Demand and regulation: Single-use conversion is expected to grow about 20% annually from 2025 to 2030, and regulatory focus on reprocessing is a structural conversion driver, creating a structural tailwind with cyclical exposures.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:23": [
+    {
+     "p": "Competition: Chinese single-use endoscope makers are entering the US urology market, where aggressive discounting threatens margin expansion, and Olympus is expanding in single-use, so rising rivalry threatens pricing power.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "exec:24": [
+    {
+     "p": "Tariffs and currency: Ambu absorbed about DKK 160 million of tariff expenses in 2025/26, and half of revenue comes from North America, leaving tariff and dollar exposure as macro headwinds.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:26": [
+    {
+     "p": "Mexico execution (Section 9, Section 2): Prolonged technical bottlenecks or wage inflation in Mexico would leave Ambu dependent on Malaysia and exposed to tariffs, and sales force and transition failures would raise costs, creating the single point of failure risk.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:28": [
+    {
+     "p": "Earnings quality (Section 5, Section 6): Tariff refunds of DKK 125 million are temporary timing benefits, and excluding them reveals lower underlying profitability, so reported earnings overstate underlying profitability.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Executive leadership transitions at Ambu are stabilizing under CEO Britt Meelby Jensen despite recent key departures in HR and commercial roles.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "Ambu maintains robust board oversight and high employee engagement that help keep voluntary staff turnover stable at twelve percent.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Ambu has replaced its rigid mid-term EBIT target to prioritize high-growth commercial and product investments that secure future scale.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "Ambu’s acquisition of TIMS Medical accelerates its EndoIntelligence software roadmap, improving hospital IT integration and clinical workflow value.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Growing procedure volumes and hospital workflow pressures are accelerating the commercial shift from reusable to single-use endoscopes across major clinical markets.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "Ambu faces intensifying competition from low-cost Chinese entrants and established MedTech giants across major single-use endoscopy clinical segments.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Digital connectivity and artificial intelligence integration are disrupting the single-use endoscopy market and raising the technology barriers to hospital adoption.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "Rising regulatory focus on reusable endoscope cross-contamination is driving hospitals to adopt sterile single-use solutions across major healthcare markets.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "Ambu is optimizing its manufacturing footprint by shifting production to Mexico to enhance supply chain resilience and mitigate North American tariff exposures.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-3:5": [
+    {
+     "p": "Ambu’s Endoscopy Solutions division exhibits resilient volume-driven growth while its legacy segments remain exposed to cyclical hospital procurement and seasonality.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-3:6": [
+    {
+     "p": "Unfavorable tariff developments and foreign exchange volatility present persistent macroeconomic headwinds that threaten Ambu’s gross margins and earnings growth.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Ambu targets double-digit revenue growth and significant EBIT margin expansion through its ZOOM AHEAD strategy to close the profitability gap with peers.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Higher capital expenditures and sustained research investments support upcoming product launches but temporarily reduce Ambu's near-term cash conversion.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "Ambu maintains a highly conservative capital structure with negligible net debt and significant liquidity to mitigate operational risks.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "Consistent cash generation allows Ambu to return substantial capital to shareholders while maintaining flexibility for strategic acquisitions.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "Ambu successfully transitioned from operational weakness to robust profitability through aggressive cost-cutting and disciplined restructuring.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "Pronounced seasonal flu demand and complex U.S. dealer price adjustments create volatility in reported revenues.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "High working capital needs and intensive R&D spending temporarily limit Ambu's near-term cash conversion.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Ambu exceeded fourth-quarter organic revenue consensus with a thirteen point nine percent growth rate but underlying margins missed expectations due to tariff adjustments.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "Ambu Endoscopy Solutions division achieved twenty-one percent organic growth in the fourth quarter led by North American sales.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "Ambu maintained gross margins at sixty percent in the fourth quarter while closing the dilutive acquisition of TIMS Medical.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-6:3": [
+    {
+     "p": "Ambu adjusted its mid-term margin targets and introduced conservative guidance for the upcoming financial year to rebuild investor trust.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Ambu ranks in the upper quartile of its peer group for revenue growth but lags on delivered earnings per share.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "Single-use endoscopy remains a structural growth driver across peers, offsetting cyclical weakness in capital equipment and legacy lines.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-7:3": [
+    {
+     "p": "High safety stocks and complex dealer chargebacks elevate Ambu's working capital compared to leaner medical device peers.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Main active analysts recently updated their price targets upward following robust fourth-quarter organic revenue performance.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Optimistic analysts project high double-digit earnings growth from Ambu's consumable-led endoscopy sales.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-8:3": [
+    {
+     "p": "Dynamic margin debates center on the company's ability to offset competitive and tariff pressures without previous targets.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "Ambu’s EPS development over the next three years is driven primarily by single-use endoscopy scaling, operating leverage, and manufacturing footprint optimization.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "The launch of the SureSight video laryngoscope is driving a commercial resurgence in Ambu's core respiratory visualization franchise.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "Post-pandemic price hikes in Ambu's legacy division have boosted short-term margins but are leading to volume erosion.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "Significant operating leverage in administrative and selling costs is the primary driver for reaching Ambu’s 20% operating margin target.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "The strategic acquisition of TIMS Medical accelerates Ambu's digital software roadmap but introduces near-term margin dilution.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "Ambu provides conservative financial guidance for the upcoming financial year with expectations of steady margins and organic sales growth.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "Evolving tariff impacts and severe foreign exchange movements represent the primary risks to Ambu meeting its operational targets.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "Persistent input cost inflation and hospital budget constraints limit the potential for near-term operating margin expansion.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-10:3": [
+    {
+     "p": "Monitoring key commercial, operational, and macroeconomic metrics helps identify potential execution and margin risks before they impact earnings.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "Ambu management has established a strong record of delivering on its financial and strategic targets, validating the reliability of current conservative guidance.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ]
+  }
+ }
+}

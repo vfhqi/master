@@ -1,0 +1,2694 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-15T09:15:03Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:5": [
+    {
+     "p": "Strategic focus shift: CEO John Elkann announced portfolio simplification to concentrate capital on larger companies with superior value-creation potential.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Core asset divestments: Agreements signed to sell Iveco, GEDI, Lifenet, and NUO for total expected proceeds of €2 billion.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Favourable divestment multiples: The four major divestments are priced to achieve an aggregate multiple of over 1.4x invested capital.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "Concentration reduction move: EXOR raised €3 billion by selling a 4% stake in Ferrari to fund new large-scale acquisitions.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:12": [
+    {
+     "p": "Unpredictable capital returns: Revenue is highly transactional, relying on investee dividends and lumpy capital gains rather than contractual recurring fees.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "Underperforming historic return: Net Asset Value per share fell 8.1% in 2025, underperforming the MSCI World Index by 13.5 percentage points.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:17": [
+    {
+     "p": "Capital allocation priority: EXOR launched a €1 billion buyback in 2025 to return capital and exploit its persistent share price discount.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:19": [
+    {
+     "p": "Other side of the story: Extreme automotive exposure via Stellantis and Ferrari leaves EXOR vulnerable to sector-specific cyclical downturns and severe valuation discounts.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "NAV downturn: EXOR's Net Asset Value per share fell 8.1% in 2025, underperforming the MSCI World Index by 13.5 percentage points.",
+     "c": "red",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Stellantis valuation impact: a turnaround plan of €22.2 billion at Stellantis contributed to the portfolio value decline.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Outperformed long-term peers: Investor AB achieved a 14% 20-year NAV CAGR, outperforming the SIXRX return index of 10%",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Valuation discount gap: EXOR's discount to Net Asset Value reached 55.9% at the end of 2025, up from 50.5% in 2024.",
+     "c": "red",
+     "s": "iub"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Robust dividend coverage: EXOR's free cash flow covered paid dividends by 5.9x in 2025 and 9.1x in 2024, surpassing its target of 1.0x.",
+     "c": "green",
+     "s": "uib"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Steady dividend income: Dividends received from EXOR's holdings totaled €663 million in 2025, down from €1,009 million in 2024.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Low management overhead: EXOR kept management costs at 7.8 basis points of GAV, well below the 10.0 basis points management ceiling.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Liquidity",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Conservative loan leverage: EXOR's loan-tovalue ratio declined to 6.9% in 2025 from 9.6% in 2024, well below its 15% target.",
+     "c": "green",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Broad credit facilities: EXOR doubled its committed credit lines to €1.1 billion in 2025, providing substantial financial flexibility.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "Aggressive share repurchases: EXOR executed €1,000 million of buybacks in 2025, compared to €249 million in 2024.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "Significant portfolio monetization: EXOR generated €3,747 million from divestments in 2025, primarily driven by a €3,000 million Ferrari share placement.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:26": [
+    {
+     "p": "Simplifying portfolio focus: John Elkann targeted €2,000 million in proceeds from selling Iveco, GEDI, Lifenet, and NUO in 2026.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:27": [
+    {
+     "p": "Strong divestment returns: if proposed transactions close successfully, EXOR will realize an aggregate multiple of over 1.4x on invested cost.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:28": [
+    {
+     "p": "Capital deployment outlook: EXOR's dry powder exceeding €3.5 billion positions the group to target large-scale medical technology acquisitions.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Dry powder optionality: Maintaining deep liquidity enables opportunistic M&A and portfolio diversification during macro volatility.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Exclusivity margin premium: Super-luxury sports car manufacturers protect margins by limiting production allocations to maintain extreme brand desirability.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Scarcity-driven pricing power: Top-end luxury automotive brands maintain pricing power through highly structured personalization programs.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Medical technology headwinds: Centralized procurement systems and high supply inflation drag on diagnostic imaging margins.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "China market disruption: Philips faces a 1% decline in comparable order intake due to expanded centralized procurement in China.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Challenged division margins: Diagnosis and Treatment segment margins fell to 9.3% ex-refund, far below historical mid-teens expectations",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Reference governance posture: EXOR acts as a long-term reference shareholder rather than an operational manager, securing influential board seats across its major listed assets.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Scarcity-led",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Drastic margin compression: Stellantis's adjusted operating margin collapsed to 1.8% in the second quarter of 2026 from double-digit levels in previous years",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Downstream dealer dependency: CNH and Stellantis rely heavily on independent, third-party dealer networks that control the critical local customer interface.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Margin-eroding retail promotions: if dealer inventory clearing drags on, excess supply will continue to require dilutive consumer incentives",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Personalization revenue upside: Ferrari's customization options expand transaction pricing, pushing its EBITDA margin to a record 38.2%",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Leapmotor channel sharing: Stellantis's 20% stake in Leapmotor allows it to circumvent European tariffs through localized assembly partnerships",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Ultra-wealthy target demographic: Ferrari primarily targets ultra-high-net-worth individuals possessing a net worth exceeding $30 million.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Rejuvenated buyer age: The average age of 12Cilindri buyers is 45 years, indicating successful brand rejuvenation.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Unmatched client loyalty: Existing owners accounted for 84% of new car sales in 2025 compared to 59% in 2021.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "High personalization demand: Absolute personalization revenues represent more than 20% of Cars and Spare Parts revenues.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Extended order visibility: Robust global demand has left the order book fully covered until the end of 2027.",
+     "c": "green",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Targeted waitlist buffer: Management actively maintains a targeted waiting list of 20 to 24 months to sustain scarcity.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Predictable contract structures: Hospital equipment contracts typically span three to five years, featuring inflation-linked price escalators.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "High service retention: Medical service providers achieve logo retention rates of 70% to 75%, with top-tier players reaching 90%.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Substantial clinical friction: Switching imaging vendors triggers a learning curve of two to three months, inducing workflow frustration.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Deep hospital penetration: Philips is deployed in 90% of top global hospitals, facilitating default platform standardization during network consolidations.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:19": [
+    {
+     "p": "Resilient subscription retention: Subscription services retain 92% to 93% of consumer subscribers, showing highly predictable consumer-side engagement.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:20": [
+    {
+     "p": "Severe pricing pressure: High US dealer inventories reaching 86 days supply force Stellantis to deploy elevated incentives of $5,500.",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "P-sec-5:22": [
+    {
+     "p": "Channel trust erosion: Dealer relationships remain pressured, as 64% of surveyed Stellantis dealers reported zero trust in the franchise.",
+     "c": "red",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:25": [
+    {
+     "p": "Technical adoption barriers: CNH has lost ag customers to John Deere due to inferior precision technology software integration.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:26": [
+    {
+     "p": "Unified platform transition: CNH only consolidated its separate brand portals into the FieldOps platform in August 2024.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:27": [
+    {
+     "p": "Other side of the story: Severe price discounting and high dealership inventories across volume holdings could overwhelm luxury margin benefits if mass-market consumer demand collapses.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Unmanaged battery cells: Stellantis buys battery modules from third-party cell suppliers, leaving it exposed to indirect raw material price volatility.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Strategic sourcing programs: CNH Industrial targets a 100-150 bps agricultural margin expansion by 2030 through multi-wave strategic sourcing initiatives.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Single-sourced critical components: CNH Industrial relies on single suppliers for certain irreplaceable parts, presenting material risks of sudden manufacturing delays.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Comprehensive component de-risking: Philips has taken proactive measures to de-risk all identified high-risk parts and critical components.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Renewables hedging framework: Rising electricity costs are mitigated through 80% renewable electricity coverage and forward energy contracts.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-6:20": [
+    {
+     "p": "Capital-intensive dealer networks: Dealers face severe cash flow drain carrying used equipment because high trade-in differentials block new retail transactions.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:24": [
+    {
+     "p": "Retailer pilot metrics: The European distribution model yielded a 26% year-over-year increase in total orders within initial pilot countries.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:25": [
+    {
+     "p": "Other side of the story: prolonged high floorplan financing rates if unmitigated by retail incentives could trigger widespread independent dealership insolvencies, blocking downstream delivery channels.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Unrivaled brand exclusivity: Ferrari intentionally limits production to promote brand scarcity rather than pursuing volume-driven market share.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Robust valuation defense: classic models demonstrated strong resale values, with LaFerrari appreciating 66% year-over-year to $8.69 million at auction.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Drastic volume divergence: Stellantis suffered North American operating margin erosion to 1.6% in 1H2026 compared to General Motors at 8.6%",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Elevated dealer inventory: Stellantis carried a heavy 86 days' supply in August 2026, while peer Toyota maintained a lean 23 days.",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Rapid tech internalization: CNH Industrial increased its in-house precision ag software to 80% of offerings in 2024 from 25% in 2019.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Usability adoption barriers: experts note that CNH Industrial's precision ag adoption has flatlined due to poor software usability and dealer support.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Competitive imaging pressure: Siemens Healthineers captured market share through Photon-Counting CT, which represents 30% of its CT order volume.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:18": [
+    {
+     "p": "Localized battery ventures: Stellantis established Contemporary Star Energy, a €4.1 billion 50/50 joint venture with CATL in Zaragoza, Spain, showing highly credible supplier-side integration.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:21": [
+    {
+     "p": "Other side of the story: severe price competition in mass-market segments and delayed precision ag adoption could collapse margins before localized battery partnerships materialize.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Severe dealer friction: A recent dealer survey revealed that 64% of Stellantis dealers have no trust in their partner franchise.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Subdued agricultural sentiment: Surveyed ag dealers highlight a dismal sales environment with zero farmer interest in new equipment purchases.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "High ag inventory: Dealer feedback indicates ag inventory remains bloated because of high mandatory annual purchase requirements set by manufacturers.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Unmatched brand insulation: Former purchasing head Antonio Trotta confirmed that Ferrari's exclusivity and pricing power remain untouched by macro cycles.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Medical share compression: Expert clinical feedback suggests ResMed will capture a 75% share of new PAP starts vs Philips at just 15%",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Massive absolute carrying: Absolute Stellantis dealer inventories stood at 357,462 units at the end of August 2026.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Slow inventory normalization: Stellantis US inventory declined slowly to 89 days in July 2026 and 86 days' supply in August 2026.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Escalating finance delinquencies: CNH's Financial Services past-due receivables greater than 30 days rose from 3.1% in 4Q25 to 3.5% in 1Q26.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-8:16": [
+    {
+     "p": "Other side of the story: excessive channel stuffing and rising dealer floorplan costs may trigger severe retail inventory write-downs, forcing deep price discounting across mass-market holdings.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Active governance refocus: CEO John Elkann simplifies the portfolio to concentrate capital on large-scale global leaders.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Aggressive share repurchases: EXOR completed a €1 billion buyback in 2025 to exploit its widening NAV discount.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Stellantis business reset: Severe US inventory build-up forced Stellantis into a €22 billion strategic realignment in 2025.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Medical recall remediation: Philips remediated 99% of registered CPAP devices affected by the voluntary recall.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Luxury scarcity moat: Ferrari maintains unrivaled pricing power with order books fully covering production through 2027.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Healthcare innovation differentiation: Philips launched AI-enabled systems and low-helium BlueSeal MRI to lock in hospital networks.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Lingotto performance scaling: The internal manager Lingotto grew assets under management to over $10 billion in 2025.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Robust dividend coverage: EXOR achieved a 5.9x free cash flow coverage of dividends paid in 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "World-class overhead cost: G&A management costs were held to 7.8 basis points of Gross Asset Value.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Healthcare investment capacity: EXOR preserved over €3.5 billion in cash to fund major new healthcare acquisitions.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Strict compensation hurdles: EXOR mandates that short-term variable incentives only pay out when GAV costs, FCF, and LTV meet targets.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Largest operational risk: resolving the ongoing consent decree at Philips and restoring the US sleep apnea franchise to prevent permanent competitor share capture.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Favourable asset-light entry: Stellantis's vehicle assembly partnership with Leapmotor International aims to circumvent rising European tariffs on Chinese imports.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Rapid shipment scale: Leapmotor's European shipments exceeded 40,000 units in 2025, utilizing Stellantis's established manufacturing networks.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Streamlined cardiac imaging: The SmartHeart cardiac solution received FDA clearance, simplifying clinical workflows under 30 seconds.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Automated clinical workflows: Philips launched the Alturion ultrasound system with AI-powered workflows to address severe hospital staffing pressures.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Strong capital centralization: EXOR centralizes financial investments within Lingotto, tripling assets under management since 2023 to over $10 billion.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Stringent emissions standards: Tightening downstream Scope 3 greenhouse gas standards expose vehicle manufacturers to severe regulatory penalty risks.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Capital-intensive",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:18": [
+    {
+     "p": "Other side of the story: rapid Chinese EV expansion and delayed technology monetization could erode EXOR's core automotive and capital goods profits, depressing overall NAV compounding.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": ".",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": ".",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Historical",
+     "c": "red",
+     "s": "ub"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": ".",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Robust dividend coverage: EXOR's free cash flow covered paid dividends by 5.9x in 2025 and 9.1x in 2024, surpassing its target of 1.0x, demonstrating superior liquidity resilience despite portfolio headwinds.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Conservative loan leverage: EXOR's loan-to-value ratio declined to 6.9% in 2025 from 9.6% in 2024, well below its 15% target, maintaining world-class balance sheet discipline relative to peers.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": ".",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": ".",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Disproportionate value accrual: Ferrari captures the highest profit pool in EXOR's portfolio by prioritizing value over volume and maintaining strict customer waitlists, achieving an industry-leading adjusted EBIT margin of 27.1% that reflects absolute pricing control over ultra-luxury supply.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": ".",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Customer Dynamics and",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": ".",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:19": [
+    {
+     "p": ".",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": ". Supply Chain Vulnerabilities and",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:23": [
+    {
+     "p": ".",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:25": [
+    {
+     "p": ".",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:26": [
+    {
+     "p": "Competitive Dynamics and",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "exec:27": [
+    {
+     "p": ".",
+     "c": "red",
+     "s": "iub"
+    }
+   ],
+   "exec:30": [
+    {
+     "p": "Cross-Chain Signals and",
+     "c": "red",
+     "s": "ub"
+    }
+   ],
+   "exec:31": [
+    {
+     "p": ".",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:32": [
+    {
+     "p": ".",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:33": [
+    {
+     "p": "Bloated",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "exec:35": [
+    {
+     "p": "Active governance refocus: CEO John Elkann simplifies the portfolio to concentrate capital on large-scale global leaders, with Benoît Ribadeau-Dumas appointed Deputy CEO to focus intensely on operating performance and Suzanne Heywood stepping down as COO while remaining Chair of CNH and Iveco boards.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "exec:37": [
+    {
+     "p": ".",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:40": [
+    {
+     "p": "Luxury scarcity moat: Ferrari maintains unrivaled pricing power with order books fully covering production through 2027, while Philips launched AI-enabled systems and low-helium BlueSeal MRI and CNH internalized key technologies to raise in-house precision ag software to 80% of offerings, demonstrating portfolio-wide structural",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:41": [
+    {
+     "p": ".",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:46": [
+    {
+     "p": ".",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "exec:48": [
+    {
+     "p": ".",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:49": [
+    {
+     "p": ".",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "EXOR maintains superior liquidity and conservative leverage below peers, though near-term Net Asset Value growth remains volatile and cyclical Peer Revenue scale Revenue CAGR L3Y EBITD A margin RO IC Capex intensit y Net working capital (NWC) days Sou rce s EXOR €663",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "downstream dealer dependency and intensifying vertical integration headwinds threaten portfolio margins and EXOR's long-term Net Asset Value stability",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "Ferrari sustains unparalleled customer loyalty and waiting times among global ultra-high-net-worth buyers, insulated from broader consumer discretionary cycles",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "EXOR's core assets face critical upstream supply chain dependencies, particularly in semiconductor supply, specialized steel, and battery cell modules",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "direct-to-consumer transitions have created acute channel friction in mass market segments while luxury assets successfully strengthen retail control",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "the luxury automotive segment preserves extraordinary pricing power and brand resilience, while mass-market operations absorb severe margin dilution from excess inventory",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "expert and channel surveys reveal a deepening trust deficit among Stellantis dealers and severe ag retail depression, while Ferrari remains completely insulated",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "EXOR's holdings face accelerating Chinese EV competition and technological disruption, though defensive joint ventures, AI medical software, and in-sourced precision tech provide long-term mitigation",
+     "c": "orange",
+     "s": "biu"
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Executive departure: Suzanne Heywood will step down as Chief Operating Officer of Exor in January 2027 to pursue outside opportunities, with her executive responsibilities transitioning to Deputy CEO Benoît Ribadeau-Dumas.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Planned transition: EXOR announced that Suzanne Heywood would step down in January 2027 after ten years of service to seek external opportunities, signaling a consolidation of management duties.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Executive promotion: Benoît Ribadeau-Dumas was promoted to Deputy Chief Executive Officer effective 1 July 2026, advancing from his prior role as Managing Director.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Strategic empowerment: EXOR promoted Benoît Ribadeau-Dumas to Deputy Chief Executive Officer to reinforce focus on investee company performance and capture new healthcare opportunities.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Executive reappointment: John Elkann was reappointed as Executive Director and CEO of Exor on 20 May 2026 for a three-year term.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Extended leadership: EXOR secured continuity by reappointing CEO John Elkann at the May 2026 Annual General Meeting for a term ending in 2029, reinforcing his long-term mandate.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Stable finance: EXOR maintains strong financial discipline under Chief Financial Officer Guido de Boer, who has steadily strengthened the corporate team since his late 2022 appointment.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Board evolution: EXOR refreshed its governance at the May 2026 Annual General Meeting by appointing Temasek Chief Financial Officer Png Chin Yee and Benedetto Della Chiesa as independent directors.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Other side of the story: Bearish observers highlight that EXOR's centralized governance concentration under the Agnelli family's private holding company, which controls 85.3% of voting rights, risks marginalizing minority shareholder interests.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Completed asset disposals: EXOR successfully finalized several divestments during the first half of fiscal year 2026.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Profitable",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Disciplined capital accumulation: EXOR's strategic disposals have successfully amassed an unprecedented amount of liquid resources.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Welltec",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Successful",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Lucrative investment return: EXOR's divestment of Welltec will deliver an impressive cash return that validates its long-term ownership model.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Strategic asset rotation: EXOR's divestment strategy has successfully rotated a significant portion of its total asset base over the past two years.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Collaborative strategic partnership: EXOR views the updated agreement with Royal Philips as a strong vote of confidence from the medical technology leader.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Profitable healthcare performance: EXOR's initial investment in Royal Philips has delivered highly attractive financial returns since its inception.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Philips outlook: EXOR remains highly confident in Royal Philips' ambitious three-year strategic plan running through fiscal year 2028.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Large target focus: EXOR intends to focus its future capital deployment on large listed companies rather than smaller private ventures.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Patient investment approach: EXOR emphasizes patience and extreme prudence when evaluating potential new acquisitions in turbulent times.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Aggressive share buybacks: EXOR launched a new 500 million euro share buyback program to be executed on the open market.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Persistently high discount: EXOR's public shares continue to trade at a substantial discount to their net asset value.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Focused corporate core: EXOR CEO John Elkann has consistently prioritized concentrating on the company's largest and most valuable holdings.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Ongoing portfolio simplification: EXOR continues to actively simplify its corporate structure to optimize management focus and efficiency.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Conservative balance sheet: EXOR remains dedicated to maintaining an exceptionally strong financial position during periods of economic volatility.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Open investment mandate: EXOR keeps its investment mandate broad enough to capture exceptional opportunities outside its primary sectors.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Secure family control: EXOR operates with complete freedom from activist investor campaigns because of its tightly controlled ownership structure.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Absent activist campaigns: EXOR has faced zero public campaigns or strategic demands from activist investors over the past three years.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Other side of the story: EXOR's heavy strategic focus on its largest investments expose it to extreme concentration risks, particularly within the highly cyclical and troubled global automotive industry.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Other side of the story: EXOR's rapid portfolio simplification and the departure of experienced leaders could lead to significant operational execution gaps.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Resilient luxury: Ferrari enjoys robust pricing power as demand remains insulated from broader luxury sector headwinds.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Solid orders: Royal Philips experiences a robust recovery in healthcare capital equipment demand across key regions.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Severe downturn: CNH Industrial suffers from a prolonged cyclical contraction in agricultural equipment purchasing across North America.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Inflection growth: BioMérieux experiences accelerating demand for molecular diagnostics due to a surge in specialized syndromic panel testing.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Intense rivalry: Stellantis faces severe market-share defense pressures from rapid Chinese exports and aggressive peer pricing.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Sustainable exclusivity: Ferrari maintains high profit margins by defending brand scarcity rather than expanding into mass markets.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Productive lag: CNH Industrial lags behind major machinery peers in manufacturing efficiency and capacity utilization.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Lagging share: Royal Philips trails behind its primary medical imaging competitors in product innovation and market share.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Defensive duopoly: BioMérieux defends its clinical microbiology leadership within a highly consolidated industry structure.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Electric transition: Ferrari embraces battery electric technology to expand its performance capabilities beyond internal combustion engines.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Digital medicine: Royal Philips integrates artificial intelligence with medical hardware to drive productivity gains across hospitals.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Operational friction: Royal Philips struggles with cloud migration and software integration across its digital pathology business.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Specialized diagnostics: BioMérieux faces potential industry disruption from digital-first and artificial intelligence-enabled diagnostic entrants.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Regulatory resolution: Royal Philips resolves long-standing criminal and civil investigations regarding its sleep therapy devices through an agreement in principle.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Restrictive decree: Royal Philips operates under a strict consent decree that halts the distribution of new sleep therapy devices in the United States.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Tariff headwinds: Stellantis faces severe profit pressure from escalating geopolitical trade disputes and tariff policies.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Carbon penalties: Exor assesses significant climate transition risks as governments introduce more stringent regulations on carbon emissions.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Compliance costs: Stellantis manages high capital reinvestment requirements to meet carbon dioxide compliance standards within Europe.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Footprint rationalization: CNH Industrial executes an aggressive supply chain restructuring program to optimize its vast manufacturing network.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Competitive sourcing: Ferrari manages a highly specialized and competitive supplier ecosystem to support its luxury road car production.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Sourcing integration: Stellantis struggles to harmonize its fragmented component supply chains across disparate heritage brands.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Inflationary headwinds: Stellantis faces significant supply chain cost inflation from critical electronic components and semiconductors.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Resilient sourcing: Royal Philips strengthens its component supply chains to mitigate potential shortages of critical electronics.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Trough cycle: CNH Industrial enters the late stages of a severe, geographically synchronized agricultural equipment downcycle.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "Uneven recovery: CNH Industrial faces risk that the agricultural equipment recovery stalls if farmer sentiment fails to turn.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "Cyclical pressure: Stellantis operates within a highly cyclical global light vehicle production market that experiences slowing growth.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "Structural shift: Stellantis navigates a structural reversal in vehicle demand as globalization and emissions regulations change.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:27": [
+    {
+     "p": "Insulated cycle: Ferrari decouples from standard automotive business cycles due to its ultra-luxury brand status and stable customer wealth.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:28": [
+    {
+     "p": "headwinds: BioMérieux struggles with significant foreign exchange fluctuations that dilute strong underlying organic growth.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:29": [
+    {
+     "p": "Macro strains: CNH Industrial dealers report that high interest rates and input cost inflation severely damp farmer profits.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:30": [
+    {
+     "p": "Global risks: Ferrari monitors macroeconomic volatility across its key high-end global consumer markets.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:31": [
+    {
+     "p": "Budget cycles: Royal Philips navigates tight hospital capital spending environments driven by high interest rates and inflation.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:32": [
+    {
+     "p": "Economic pressure: Stellantis faces severe profitability pressure as high interest rates and consumer price inflation damp European automotive markets.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:33": [
+    {
+     "p": "Other side of the story: External economic conditions could shift rapidly to trigger a synchronized recovery across EXOR's core holdings, rendering the bearish consensus overly cautious.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:34": [
+    {
+     "p": "Other side of the story: Ferrari's pricing power and brand exclusivity could completely insulate the luxury manufacturer from any severe global economic contraction.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "reporting shift: EXOR adopted IFRS 10 Investment Entity reporting starting 1 January 2024 to better reflect fair value-based capital allocation decisions.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Substantial net asset value decline: EXOR reported that net asset value per share decreased by 3.9% during the first half of fiscal year 2026.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Elevated investment performance: EXOR private investments delivered a robust valuation gain of 286 million euros in the first half of fiscal year 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Strong alternative asset returns: EXOR holdings in third-party managed funds generated a positive net asset value contribution of 223 million euros during the first half of fiscal year 2026.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Rapid first tranche completion: EXOR successfully completed the first 125 million euro tranche of its buyback program on 23 October 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Progressive second tranche launch: EXOR launched the second 125 million euro tranche of its share buyback program on 26 October 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Rising treasury share inventory: EXOR increased its total treasury share holdings to 7,559,542 ordinary shares as of 16 November 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Massive liquid resources: EXOR accumulated approximately 4 billion euros of deployable cash following extensive portfolio simplification moves.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Profitable asset divestments: EXOR signed a definitive agreement in September 2026 to sell its entire stake in Welltec.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Substantial cash proceeds: EXOR expects to receive roughly 1.5 billion euros in cash proceeds during late 2026 from Iveco Group transactions.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "High portfolio research spending: EXOR holdings maintain high research and development spending to defend their premium market positioning.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Stable debt levels: EXOR preserves a highly conservative holding-level balance sheet to minimize financing risks during volatile market cycles.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Unfavorable peer discount comparison: EXOR traded at a deep 51% discount to net asset value in May 2025, according to Morgan Stanley analyst estimates.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Resilient holding peer returns: Investor AB outperformed broader markets by delivering an impressive twenty- year net asset value compound annual growth rate of 14%.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Heavy asset level leverage: Stellantis faced severe operating margins and free cash flow erosion during fiscal year 2026.",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "Other side of the story: EXOR's portfolio simplification risks diluting returns if management fails to quickly redeploy its 4 billion euros in cash.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Negative fair value: EXOR suffered a severe net income drag in the first half of fiscal year 2026 due to declining valuations of its public holdings.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "loss: EXOR faced substantial headwinds from its investment in Stellantis during the first half of fiscal year 2026.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Positive valuation offset: EXOR benefited from strong valuation gains in its private equity and third-party managed fund portfolios during recent periods.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Historic net profit: EXOR reported an exceptionally high net profit of 14,695 million euros in the first half of fiscal year 2024.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "inflows: EXOR experiences significant cash flow seasonality because dividend distributions from its core holdings are concentrated in the first half of the year.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Stable cash generation: EXOR maintains solid recurring cash generation through its net ordinary free cash flow performance across different years.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Strong cash coverage: EXOR consistently generates holding-level free cash flow well in excess of its ordinary dividend distributions to shareholders.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Minimal working capital: EXOR maintains a highly simplified working capital cycle at the corporate level due to its investment holding company structure.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Non-cash dividend choice: EXOR occasionally chooses to receive dividend payments in shares rather than cash to optimize capital allocation.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "EXOR secured a substantial non-recurring cash injection in recent months from the disposal of subsidiary divisions.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Unpredictable consensus estimates: EXOR's historical earnings record makes standard sell-side consensus estimates highly unreliable.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Subsidiary margin strain: EXOR's consolidated results remain exposed to operating margin contraction at its largest industrial subsidiaries.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Impairment headwinds: EXOR's healthcare sector holdings have introduced non-recurring impairment charges that depress consolidated asset valuations.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Other side of the story: EXOR's cash flow stability could be severely compromised if its core automotive holdings face prolonged industrial crises.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "Other side of the story: EXOR's accounting transition to fair value reporting risks masking structural operating deteriorations under short-term market momentum.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Ferrari",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Stable cash: EXOR achieved holding-level free cash flow of 413 million euros during the first half of fiscal year 2026, maintaining its strong liquidity profile.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Exemplary execution: Ferrari delivered net revenues of 1,896 million euros in the third quarter of fiscal year 2026, representing a 7% increase year-over-year.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Unmatched cash: Ferrari generated strong industrial free cash flow of 567 million euros in the third quarter of fiscal year 2026, representing a 43% rise year-over-year.",
+     "c": "green",
+     "s": "iub"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Impressive momentum: Koninklijke Philips reported comparable sales growth of 3% in the third quarter of fiscal year 2026, reaching 4.4 billion euros.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Accelerating growth: BioMérieux achieved robust organic sales growth of 8% in the third quarter of fiscal year 2026, with total sales reaching 1,042 million euros.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Mixed execution: Stellantis recorded net revenues of 37.6 billion euros in the third quarter of fiscal year 2026, beating consensus estimates by 3%.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Severe cash: Stellantis suffered a deep industrial free cash flow burn of negative 4 billion euros in the third quarter of fiscal year 2026.",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Analysis",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Portfolio reshaping: CNH Industrial announced the creation of a joint venture with Kobelco, which will acquire a 70% stake in the Construction segment for 700 million dollars in cash.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Inflection analysis: EXOR's mixed portfolio results represent short-term noise rather than a structural inflection point due to persistent cyclicality in volume automotive and agricultural machinery.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Other side of the story: Bearish observers caution that the positive earnings surprises at EXOR's core industrial holdings are overshadowed by severe cash flow strains and structural headwinds.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Diverse reporting: EXOR utilizes the half-year period ending 30 June 2026 to report its financial results under investment entity accounting standards.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Lagging revenue: EXOR ranks in the bottom twentieth percentile for revenue growth because its major industrial assets suffer from severe cyclical declines.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Compress operating: EXOR experiences operating margin compression as Stellantis registers an adjusted operating margin of just 5.5% in 2024.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Weak earnings: EXOR's delivered earnings per share remain highly volatile due to a negative fair value investment change of 1,979 million euros.",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Operational",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Exceptional pricing: Ferrari protects EXOR's portfolio by delivering a 7% revenue increase in the third quarter of 2026 despite flat shipment volumes.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Stable working: EXOR maintains highly efficient capital management with operating working capital outflows of only 37 million euros in the first half of 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Solid healthcare: BioMérieux demonstrates strong volume growth with molecular biology sales expanding 8.7% organically in the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Buyback",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Dynamic acquisitions: EXOR aims to deploy its 4 billion euros of cash into large listed companies where it can acquire influential stakes.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Organic momentum: EXOR relies on organic operational improvements at Ferrari and bioMérieux to drive underlying net asset value growth.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Unfavorable valuations: EXOR trades at a persistently high discount to net asset value of approximately 51% in 2025.",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Other side of the story: EXOR's earnings momentum could fall significantly behind peers if a prolonged global automotive crisis severely impacts dividends from Stellantis.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Positive earnings revisions: Morgan Stanley research in November 2026 placed EXOR on its top near-term earnings revisions screen with a 16.0% earnings revision magnitude estimate.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "448 451 g y p q Morgan Stanley earnings revisions screen showing EXOR N.V. with a 16.0% upward revision",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Standardized valuation models: Investment holding analysts rely heavily on forward net asset value models to set target prices for diversified holding entities.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Debate",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Severe automotive exposure: Bearish analysts argue that EXOR remains dangerously exposed to the highly cyclical and troubled global automotive industry.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Unresolved valuation discount: Jefferies analyst Houchois in September 2022 highlighted that Stellantis' valuation discount to peers remains somewhat of a mystery given execution quality and cash generation.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Strategic portfolio rebalancing: Deutsche Bank analyst Kempf focuses on EXOR's efforts to reduce its concentration in automotive assets.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Luxury asset insulation: Morgan Stanley analyst Aubin highlights Ferrari as the most resilient and valuable holding in EXOR's portfolio.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "Automotive execution risks: Jefferies analyst Houchois maintains a highly cautious stance on EXOR's massive automotive exposure through Stellantis.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Valuation discount dynamics: DNB Carnegie analyst Sigurdson evaluates EXOR through the lens of European investment holding company discounts.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "Other side of the story: Bearish analysts caution that the sell-side's widespread lack of active coverage on EXOR risks creating significant market mispricing and herd thinking around its net asset value.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Strong volume: Ferrari anticipates that its sports car segment will continue to expand profitability based on extensive model personalization.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Robust pricing: Morgan Stanley analyst Edouard Aubin reported in November 2026 that Ferrari personalization has exceeded 21% of revenue.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Significant upside: Jefferies analyst James Grzinic raised the price target for Ferrari to 430 euros in November 2026 based on healthy price-mix progress.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "Highly plausible: EXOR management views the luxury segment as a highly reliable driver with a high plausibility of exceeding 80% probability.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Improving momentum: Morgan Stanley analyst Aisyah Noor reported in November 2026 that Philips comparable order intake rose 8% organically in the third quarter.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Solid execution: Jefferies research reported in February 2026 that the 2026 to 2028 plan remains highly credible due to early operational turnaround indicators.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Moderately plausible: EXOR believes that Philips represents a medium plausibility driver with an estimated 50% to 80% likelihood of success.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Robust growth: Deutsche Bank analyst Jan Koch upgraded bioMérieux to Buy in October 2026, citing strong molecular diagnostics momentum.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Resilient margins: Morgan Stanley analyst Aisyah Noor reported in November 2026 that bioMérieux GO-28 growth drivers remain on track to expand margins.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Highly probable: EXOR considers the clinical diagnostics segment to have high plausibility due to strong structural public health demands.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Strategic realignment: CNH Industrial announced in November 2026 the creation of a joint venture with Kobelco to sell a 70% stake in its Construction segment.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Gradual bottoming: Bernstein analyst Chad Dillard reported in November 2026 that CNH dealer inventories are normalizing sequentially.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Cyclical pressure: Morgan Stanley analyst Stefan Diaz reported in August 2026 that high interest rates severely damp agricultural equipment spending.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Medium plausibility: EXOR evaluates the agricultural machinery recovery as a medium plausibility driver due to prolonged cyclical troughs.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Deep discount: Jefferies analyst Philippe Houchois maintained a Buy rating with an 8 euro price target in October 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Severe cash: Morgan Stanley research reported in October 2026 that Stellantis suffered a massive industrial free cash flow burn of negative 4 billion euros in the third quarter.",
+     "c": "red",
+     "s": "iub"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Low plausibility: EXOR monitors the volume automotive turnaround as a low plausibility driver due to severe structural headwinds.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Highly correlated: EXOR's future earnings are defined by strong correlations between its core automotive and industrial assets.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Balanced exposure: The estimated combined chance that all five drivers succeed together is low because industrial downcycles occur independently from healthcare growth.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Severe downside: Simultaneous failure of Stellantis' turnaround and CNH's cyclical recovery would severely depress EXOR's seasonal dividend inflows.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Effective hedges: EXOR's strategic pivot toward healthcare and luxury assets serves as an effective structural hedge against volume automotive volatility.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "Steady expansion at bioMérieux and Royal Philips captures high-margin clinical diagnostics demand that is completely insulated from global trade tariffs.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Other side of the story: EXOR's future Net Asset Value remains highly vulnerable to a synchronized and prolonged global industrial contraction.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Other side of the story: Ferrari's exclusive brand power and high personalization rates could eventually trigger customer brand dilution with the fully electric Luce launch.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Consistent alignment: EXOR NV systematically meets its core financial targets across volatile market cycles.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Controlled expenses: EXOR NV maintains exceptional cost discipline relative to its overall asset base.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Severe underperformance: EXOR NV struggles to deliver on its primary strategic objective of outperforming the MSCI World Index during downturns.",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "High sensitivity: EXOR NV exhibits significant vulnerability to stock market price fluctuations across its listed holdings.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Revisions",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Significant misses: Stellantis NV failed to deliver on its cash flow expectations, highlighting severe operational and inventory challenges.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Cyclical revisions: CNH Industrial NV frequently adjusts its full-year guidance to reflect agricultural market contractions and volatile tariff impacts.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Moderate currency risks: EXOR NV manages foreign exchange exposures primarily related to its US dollar assets and borrowings.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Gaps",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Significant margin leverage: Minor shifts in operating efficiency at core holdings heavily influence EXOR's equity- accounted earnings.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Tight consensus buffer: EXOR NV trades with a very narrow buffer before actual portfolio outcomes drag forward earnings per share below consensus estimates.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Other side of the story: EXOR's guidance and portfolio targets could prove highly conservative if a synchronized macroeconomic recovery occurs across its industrial holdings.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Ferrari personalization rate: Track whether Ferrari's personalization rate remains above the 20% expected level or falls below 15%, reported quarterly.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Stellantis industrial free cash flow: Monitor if Stellantis' industrial free cash flow achieves positive figures or exceeds the negative 4 billion euros danger threshold, reported quarterly.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "CNH Industrial dealer inventory: Track whether CNH Industrial's agricultural dealer inventory normalizes sequentially in North America or triggers further production cuts, reported quarterly.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Royal",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "EXOR loan-to-value ratio: Track whether EXOR's loan-to-value ratio remains well below the 15% target or rises above 20%, reported semi-annually.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-10:18": [
+    {
+     "p": "bioMérieux organic sales growth: Monitor if bioMérieux maintains organic sales growth of 8% or faces a severe diagnostics slowdown, reported quarterly.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "Exceptional long-term outperformance: EXOR achieved a net asset value per share compound annual growth rate of 15.5% since inception in March 2009 compared to a 12.0% return for the MSCI World Index as of 30 June 2026.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Mixed operational execution: EXOR faces a combination of internal operational errors and external macroeconomic pressures that heavily weigh on the performance of its largest portfolio assets.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Costly portfolio restructuring: EXOR's investee companies frequently execute expensive restructuring programs and asset spin-offs that create significant near-term margin volatility.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Aligned long-term incentives: EXOR avoids the habit of setting low shortterm financial targets because the company does not publish earnings guidance or business forecasts.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Favorable peer comparison: EXOR's long-term value creation compares highly favorably with closest diversified European investment holding peers who also experience significant discounts to net asset value.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "Other side of the story: Bearish investors caution that EXOR's long-term outperformance could completely stall if its highly concentrated automotive holdings fail to quickly execute their business turnarounds.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "Portfolio change is fast: EXOR has moved at a rapid pace to streamline investments, closing the sales of GEDI, Lifenet and Nuo and accumulating approximately 4 billion euros of deployable cash.",
+     "c": "lightgreen",
+     "s": "ui"
+    },
+    {
+     "p": "Leadership change is gradual and planned: COO Suzanne Heywood leaves in January 2027, Benoît Ribadeau-Dumas became Deputy CEO on 1 July 2026, and John Elkann was reappointed through 2029.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Third-quarter results diverged: Ferrari revenue rose 7% to 1,896 million euros at a 29.7% margin, while Stellantis burned 4 billion euros of industrial free cash flow, missing Bloomberg consensus by 51%.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Holding-level targets are comfortably met: loan-to-value of 6.9% against a 15% maximum, and free cash flow covering the dividend 5.9 times against a 1.0 times target.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Portfolio guidance diverges: Ferrari raised fiscal 2026 revenue guidance to about 7.65 billion euros from 7.50 billion, while Stellantis missed the consensus outflow estimate of negative 2.65 billion euros.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Sell-side coverage is sparse: Deutsche Bank, Morgan Stanley, Jefferies and DNB Carnegie all list EXOR as Not Covered with no price target.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "The constructive view holds that the sale of a 4% Ferrari stake for about 3 billion euros reduced concentration, and that Ferrari personalization above 21% of revenue insulates the business.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Dissenting analysts warn that Stellantis lost significant market share and automotive weakness threatens to compress future dividend inflows.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "EXOR ranks weakly on momentum: the bottom twentieth percentile for revenue growth, the lower quartile for margin momentum and the lowest percentile for earnings momentum.",
+     "c": "red",
+     "s": "ub"
+    },
+    {
+     "p": "EXOR traded at a 51% discount to NAV, worse than the European conglomerate peer average of 40%, while Investor AB traded at a 1% premium.",
+     "c": "red",
+     "s": "bi"
+    },
+    {
+     "p": "Long-term delivery is the offset: NAV per share compounded at 15.5% since March 2009 against 12.0% for the MSCI World Index.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Cyclical demand is the dominant force: Stellantis faces severe volume contraction and large agricultural equipment demand fell 30% below mid-cycle levels, partly offset by Ferrari's pricing power.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Regulation and trade add pressure: Stellantis is highly exposed to potential USMCA auto tariffs, and Philips booked a 288 million euro provision to settle with the US Department of Justice.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Automotive concentration is the first risk: a persistent downturn at Stellantis would depress dividend inflows and derail NAV and EPS projections [Cross-ref: Section 3, Section 6, Section 9].",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Dividend dependence is the second risk: severe dividend cuts across volume automotive holdings would quickly limit cash available to fund buybacks [Cross-ref: Section 4, Section 9].",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Fair value volatility is the third risk: a hypothetical 10% variation in fair value investments would produce a 3,512 million euro profit impact [Cross-ref: Section 5, Section 10].",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "The consensus and driver-probability figures above therefore rest on limited and partly indirect evidence.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "EXOR's leadership reshuffle reinforces oversight of healthcare and investments, but centralized family control and external executive roles pose persistent corporate governance risks.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "Recent promotions and board appointments of top global asset managers help stabilize portfolio management ahead of planned executive departures.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "EXOR accelerates its portfolio simplification to accumulate cash and concentrate resources on its largest, high-conviction holdings.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "EXOR maintains its focus on healthcare, technology, and luxury, while executing the profitable divestment of Welltec.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "EXOR strengthens its strategic partnership with Royal Philips, securing the flexibility to increase its equity stake to twenty-two percent.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "EXOR deploys capital with strict discipline, focusing on large listed companies while executing extensive share buybacks.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "Chief Executive Officer John Elkann maintains a consistent strategic focus on concentration, portfolio simplification, and balance sheet strength.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "EXOR maintains complete immunity to activist investor pressure due to its highly centralized and secure family control structure.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-2:6": [
+    {
+     "p": "EXOR faces potential execution and valuation risks due to its massive automotive exposure and the departure of key operational leadership.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "EXOR's core holdings face severe cyclical pressures and intense technological disruption that threaten long-term net asset value growth despite Ferrari's resilient luxury performance.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "Slowing global automotive volumes, medical supply litigation settlements, and agricultural equipment downturns represent significant demand headwinds across the portfolio.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Intense competitive pressure from low-cost Chinese manufacturers and specialized diagnostics rivals forces EXOR's holdings to defend their market share aggressively.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "Fragmented manufacturing footprints and lagging product innovation weaken pricing power across volume automotive and medical technology segments.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "Rapid adoption of medical artificial intelligence and molecular diagnostics transforms clinical workflows while legacy automakers struggle with software development gaps.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-3:6": [
+    {
+     "p": "Stricter environmental regulations and costly product safety settlements impose heavy operational and financial compliance burdens on key portfolio companies.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-3:7": [
+    {
+     "p": "Federal court consent decrees and rising carbon pricing transition risks require significant capital reinvestment to avoid severe operational penalties.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-3:8": [
+    {
+     "p": "Multi-billion-euro component cost inflation and excessive plant capacity force aggressive manufacturing footprint rationalization and localized sourcing strategies.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-3:9": [
+    {
+     "p": "Supply chain fragmentation and a lack of global supplier collaboration prevent legacy automakers from fully capturing planned operational merger synergies.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-3:10": [
+    {
+     "p": "EXOR's industrial activities navigate late-stage cyclical contractions and structural demand reversals across global agricultural and volume automotive end markets.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-3:11": [
+    {
+     "p": "Ultra-luxury brand exclusivity and stable multi-year order backlogs insulate Ferrari's operating margins from standard macroeconomic downturns.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-3:12": [
+    {
+     "p": "Persistent foreign currency translation headwinds and high global interest rates restrict hospital capital budgets and delay machinery purchasing recovery.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-3:13": [
+    {
+     "p": "Western European vehicle registration growth remains flat and murky as raw material inflation dampens industrial profit margins.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "EXOR's transition to investment entity reporting simplifies its balance sheet but does not shield net asset value from public market declines.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "EXOR's aggressive five hundred million euro share buyback program rapidly retires capital to drive substantial earnings per share accretion.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "EXOR amasses four billion euros in deployable cash through divestments, preparing dry powder for major non-cyclical acquisitions.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "EXOR's persistent fifty-one percent discount to net asset value highlights severe structural undervaluation relative to high-performing European holding peers.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "EXOR's transition to investment entity accounting introduces extreme volatility to consolidated net income due to direct public equity market price fluctuations.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "Unpredictable changes in the fair value of listed core holdings make reported net income a poor reflection of underlying operating performance.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "Highly seasonal dividend inflows concentrate EXOR's holding-level cash generation in the first half of the fiscal year.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "Strong cash conversion metrics support consistent share buybacks despite volatile paper earnings driven by public equity swings.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-5:4": [
+    {
+     "p": "Extraordinary cash inflows from strategic divestments provide EXOR with substantial dry powder, skewing cash-based results positively relative to broker models.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-5:5": [
+    {
+     "p": "Volatile reported earnings per share metrics remain highly unpredictable, rendering traditional consensus net income models secondary to net asset value calculations.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "EXOR's H1 2026 asset value decline is cushioned by private market gains and Ferrari's stellar Q3 luxury pricing power.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "Healthcare holdings deliver robust organic growth while Stellantis faces strong operating beats alongside massive industrial cash burn.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "CNH Industrial navigates agricultural cycle troughs through Construction segment divestments, while overall portfolio results signal persistent cyclicality.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "EXOR ranks in the lowest percentile for earnings momentum among European holdings due to structural weakness in its core automotive investments.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Healthcare and luxury assets provide strong organic growth and pricing power, offsetting cyclical volume declines in industrial segments across the peer group.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "Massive share buyback programs and highly selective private M&A transactions drive per-share earnings accretion across the major European holding peer group.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Sell-side analysts exhibit limited direct coverage on EXOR, utilizing standardized net asset value models that show positive near-term earnings revisions.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Bullish analysts highlight portfolio concentration reduction via Ferrari stake sales, while bearish dissenters focus on severe cyclical automotive risks and capital misallocation.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Individual analyst coverage remains sparse, with prominent regional and global research houses maintaining non-rated status while focusing on key industrial assets.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "Ferrari's ultra-luxury pricing power and multi-year order backlog represent EXOR's most resilient and valuable future earnings driver.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "Royal Philips' strategic restructuring and new three-year plan provide moderate growth potential to enhance EXOR's healthcare asset value.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "bioMérieux's molecular diagnostics momentum and increased equity stake offer high-margin recurring revenues that are insulated from industrial downcycles.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "CNH Industrial's agricultural pure-play shift via Construction segment divestments clears the path for gradual profit margin recovery.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "Stellantis' ambitious Fastlane turnaround plan faces low near-term plausibility due to severe industrial cash burn and competitive pressures.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "EXOR's diversified asset mix and robust cash reserves protect its net asset value even if multiple industrial holdings fail to recover.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "EXOR consistently achieves its loan-to-value and cash coverage targets, but net asset value growth remains highly vulnerable to public equity market declines.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "Portfolio holdings show divergent guidance reliability, with Ferrari consistently upgraded while Stellantis suffers severe cash flow misses and high operational stress.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "High sensitivity to volume and margin fluctuations across industrial assets exposes EXOR's forward earnings to rapid consensus downgrades if turnarounds falter.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "EXOR achieves exceptional long-term net asset value outperformance compared to global indices despite severe cyclical and operational challenges at core automotive holdings.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-11:1": [
+    {
+     "p": "Executive incentives are closely aligned with structural net asset value growth relative to the MSCI World Index rather than short-term earnings beats.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ]
+  }
+ }
+}

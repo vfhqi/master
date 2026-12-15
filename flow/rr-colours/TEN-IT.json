@@ -1,0 +1,2332 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-15T09:16:40Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Leading global scale: Tenaris operates as the undisputed global leader in tubular products, commanding 7.8 million tons of total production capacity.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Seamless-heavy product mix: Its capacity is highly concentrated in seamless steel tubes of 4.7 million tons, alongside 3.1 million tons of welded pipes.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Dominant segment concentration: The core Tubes segment represents 95% of total company net sales, generating USD 5,734 million in H1 2026.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Diversified secondary services: The remaining 5% is driven by oilfield services in Argentina's Vaca Muerta and other industrial applications.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Favourable geographic mix: North American operations continue to represent the largest regional sales contribution at 46% of total company revenues.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Robust manufacturing footprint: The company operates 12 seamless and 25 welded mills across approximately 20 countries globally.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Innovative direct channel: The flagship Rig Direct service program bypasses traditional wholesalers, serving 531 drilling rigs globally by end-2024.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "Suppressed inventory velocity: Operating this localized model requires holding significant buffer inventory, which initially restricts working capital efficiency.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:12": [
+    {
+     "p": "High direct penetration: The model is deeply established in the United States, accounting for 90% of regional sales.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "Smooth executive succession: Board members appointed Gabriel Podskubka as new Chief Executive Officer effective May 6, 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:14": [
+    {
+     "p": "Extensive industrial pedigree: Podskubka provides deep institutional continuity, having originally joined Siderca in 1995.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:15": [
+    {
+     "p": "Massive",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:17": [
+    {
+     "p": "Ramping Argentinian fracking: The firm launched its third hydraulic fracturing set in Vaca Muerta, following an investment of $110 million USD.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:18": [
+    {
+     "p": "Dynamic gas blending: This new fleet utilizes compressed natural gas power sources to reduce diesel consumption by up to 80%.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:20": [
+    {
+     "p": "Record domestic utilization: To offset rising trade protectionism, the Bay City mill is producing at all- time high operating rates.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Large revenue scale: Tenaris generated USD 11,981 million in 2025 revenue, dwarfing Vallourec's EUR 3,809 million scale.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Subscale peer comparison: Third-tier peer Hunting PLC recorded revenues of USD 1,018.8 million during the same annual period.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Superior operating profitability: Tenaris achieved a 24.2% EBITDA margin in 2025, outperforming Vallourec's 21.5% margin.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Depressed margins downstream: Hunting PLC lagged significantly with a 13.3% EBITDA margin in 2025 due to lower pricing power.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Moderate growth trajectory: Tenaris recorded a revenue CAGR of 1% over the last three years compared to Hunting's 12% rate.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Prudent capex intensity: Tenaris maintained capex at 5.2% of sales in 2025, aligned with Vallourec's 4.6% intensity.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "High pricing power: Tenaris sustained average tube selling prices of USD 2,930 per ton in late 2025 despite regional headwinds.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Massive variable impact: the fifty percent Section 232 duties imposed a USD 140 million quarterly headwind on domestic COGS.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Massive cash cushion: Tenaris maintained an unlevered net cash position of USD 3,322 million at the end of fiscal year 2025.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Robust cash generation: operating cash flow in first half 2026 reached USD 1.1 billion despite working capital builds.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Extended holding period: inventory days increased from 128 days to 143 days as local supply chains buffered Middle East shipping delays.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Zero leverage structure: Tenaris operates with zero long-term net financial debt, keeping lease liabilities at USD 143 million.",
+     "c": "green",
+     "s": "uib"
+    }
+   ],
+   "P-sec-2:25": [
+    {
+     "p": "Superior through-cycle returns: Tenaris achieved an average return on equity of 22% during the historical upcycle of 2004 to 2013.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:27": [
+    {
+     "p": "Disciplined organic investment: Tenaris limited its annual capex to USD 617 million in 2025, focusing on maintenance and domestic wind farms.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Long-term lateral expansion: US OCTG intensity has expanded 5% annually since 2015 due to horizontal drilling.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Growing deepwater segment: Advanced deepwater offshore projects account for 20% of revenues , improving the overall product mix.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Restrained capacity growth: Industry experts believe new OCTG capacity is overestimated by broad sell-side consensus models.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Cyclical pricing correlation: Domestic seamless and welded OCTG pricing remains highly correlated with the US horizontal rig count.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Stable contract margins: Premium international contracts feature price formulas protecting variable margins from sudden steel scrap inflation.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "& Co",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Severe tariff headwinds: Sourcing external raw steel imposes a USD 140 million quarterly tariff.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Premium connection lock-in: The Hydril acquisition secured market leadership in premium connections.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Extensive competitive",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "Extended working capital: Operating localized hubs forces holding significant buffer inventory.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:18": [
+    {
+     "p": "& Co",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Low segment concentration: Its largest customer represented approximately 10% of third-party revenues during the six-month period ended June 30, 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Flexible supply terms: International customer contracts feature protective price adjustment formulas to mitigate steel scrap and raw material cost inflation.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Advanced offshore partnerships: Petrobras awarded a multi-year contract to supply conductor and surface casing for Brazil's offshore Pre-Salt fields.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:19": [
+    {
+     "p": "174 6K Sovereign payment disruptions: Historical South American demand suffered from nationalization measures and chronic payment issues in Venezuela.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Shared procurement affiliate: Sourcing of raw inputs is managed centrally through Exiros, a specialized procurement joint venture shared 50/50 with Ternium.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Local scrap security: The acquisition of a Pennsylvania scrap processing yard secures low-cost local metallics for Koppel.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:15": [
+    {
+     "p": "Strait of",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "US tariff headwinds: Sourcing external steel bars for Bay City imposes a 140 million dollar quarterly tariff cost.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:19": [
+    {
+     "p": "Other side of the story: Severe logistics disruptions in the Middle East or sustained high tariffs on billets could permanently erode Rig Direct’s pricing premium.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "High premium concentration: Tenaris maintains a 37% global share of premium connections, leading the highly consolidated segment triopoly.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Competitor technology counter: Peer Vallourec promotes its CLEANWELL thread coating, competing directly with Tenaris's dope-free solutions.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Imposing capital barriers: Upstream steel mills rarely integrate downstream into premium threading due to the prohibitive specialized manufacturing expertise.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:18": [
+    {
+     "p": "Emerging regional competitors: Local players like Tubacex expand their local manufacturing footprint, securing long-term premium supply contracts.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Bloated inventory reserves: Tenaris carried inventories of USD 3,716 million in mid-2026, driven by Middle East transport delays.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Depleted customer stocks: Morgan Stanley highlights tight market dynamics with inventories sitting below historical levels, driving a 10% year-to-date pricing inflection.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Converging competitor margins: Jefferies reports that restructured peer Vallourec closed the margin gap with Tenaris by hitting similar EBITDA per tonne.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Extensive industrial pedigree: Podskubka has served Tenaris for over thirty years since originally joining Siderca's marketing department in 1995.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Disciplined capacity management: The leadership team actively prioritizes margin preservation over chasing unprofitable, low-end commodity market share.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Disciplined asset investment: Total capital expenditure remained low at 617 million dollars in 2025 to focus on strategic efficiencies.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Iron-clad cash buffer: Tenaris ended fiscal 2025 retaining 3.3 billion dollars in net cash to navigate short-cycle market volatility.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Premium connection leadership: Proprietary Hydril and IPSCO control 37% of premium connections globally, leading the consolidated triopoly.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Severe capital barriers: Imposing capital requirements prevent new greenfield premium entrants from easily replicating Tenaris's global manufacturing footprint.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Outstanding cash conversion: Tenaris converted 100% of fiscal 2025 net income directly into free cash flow.",
+     "c": "green",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Superior through-cycle returns: Tenaris achieved an average return on equity of 22% during the historical upcycle from 2004 to 2013.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Robust return metrics: Premium products support a sustainable return on invested capital well above the broader energy services sector.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "Primary structural risk: A permanent loss of pricing power in North America under TC2 would severely degrade Tenaris's sustainable high-return profile.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Structural capacity rationalization: Competitor Vallourec completed German mill closures removing 685kt of rolling capacity from the market.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Strategic geothermal alliances: Tenaris partnered with Green Therma to deploy vacuum-insulated DualVac pipe technology in European closed-loop projects.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Dynamic offshore expansion: Deepwater offshore production is projected to grow 31% to the early 2030s as conventional onshore assets decline.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "Lower emissions leadership: Tenaris maintains the lowest carbon intensity at 1.17 tons of CO₂ equivalent per ton of steel.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "Global manufacturing dominance: Tenaris operates 7.8 million tons of steel pipe capacity, establishing undisputed global leadership in tubular products.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Iron-clad balance sheet: Tenaris maintained an unlevered net cash position of USD 3,322 million at year-end 2025, providing unparalleled financial cushion for cyclical downturns.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Disciplined capital returns: Management returned a cumulative 2.0 billion dollars through dividends and buybacks in 2025, with analysts expecting USD 11 billion through 2028.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Backward steel integration: Tenaris operates five electric steel shops feeding seamless mills, protecting variable margins from external steel inflation.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "Low customer concentration: The largest customer represented approximately 10% of third-party revenues in H1 2026, indicating a well-diversified revenue base across geographies.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "Centralized procurement power: Raw material sourcing is managed through Exiros, a specialized procurement joint venture shared 50/50 with Ternium, handling over 13 billion dollars in annual purchases.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:19": [
+    {
+     "p": "Geopolitical logistics headwinds: Armed conflicts in the Middle East deferred 130 million dollars in high- margin shipments during Q2 2026, while US tariffs impose USD 140 million quarterly costs.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:22": [
+    {
+     "p": "Limited vertical integration threats: Upstream steel mills rarely integrate downstream due to prohibitive specialized manufacturing expertise, while ArcelorMittal reduced its Vallourec stake to 17%",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:28": [
+    {
+     "p": "Structural moat dominance: Proprietary premium connections control 37% of premium connections globally, while the Rig Direct model served 512 active rigs by late 2025.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "exec:29": [
+    {
+     "p": "Superior through-cycle returns: Tenaris achieved an average return on equity of 22% during the 2004-2013 upcycle, maintaining sustainable EBITDA margins well above 20% through volatile drilling cycles.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "exec:32": [
+    {
+     "p": "Dynamic offshore expansion: Deepwater offshore production is projected to grow 31% to the early 2030s, while Vaca Muerta oil production should exceed 1.6 million boe/d by 2035.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-1:2": [
+    {
+     "p": "Leadership transition to new CEO Gabriel Podskubka ensures strategic continuity while navigating cyclical macro headwinds and geopolitical bottlenecks",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "sequential margin compression in regional Middle East operations stems from temporary geopolitical transport delays",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "an iron-clad net cash balance provides Tenaris with unparalleled financial cushion to navigate highly cyclical downturns",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "sec-2:7": [
+    {
+     "p": "long-term through-cycle capital returns are supported by disciplined organic capex and high-return asset selection",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "backward steel integration protects seamless variable margins while mitigation tactics offset rising protective tariff burdens",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "The flagship Rig Direct model bypasses wholesalers to control the channel, though geopolitical blockades defer high-margin Middle East volumes",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Tenaris maintains undisputed scale leadership in Oil & Gas tubes, controlling 35% of the global market and 37% of premium connections",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-7:3": [
+    {
+     "p": "The addition of TenarisShawcor secures advanced deepwater line pipe coating to compete against Vallourec's CLEANWELL dope-free thread solution",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Tenaris continues to manage inflated inventory cycles driven by regional shipping delays, whereas competitors report leaner working capital profiles",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Channel signals confirm a robust pricing recovery for premium seamless tubes as domestic inventories fall below historical averages",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "Management maintains a highly conservative operational posture, prioritizing return-focused capacity execution over speculative volume expansion",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-9:7": [
+    {
+     "p": "Superior cash conversion and low maintenance capital requirements enable Tenaris to deliver outstanding through-cycle return on capital",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "secular deepwater and Vaca Muerta shale expansion drives high-spec volume growth far outpacing stagnant global steel consumption GDP trends",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Gabriel",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Carlos Gómez Álzaga: Appointed as Chief Financial Officer in February 2025, succeeding Alicia Móndolo after serving over twenty years in administration.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Planned transition: Tenaris completed its structured succession on May 6, 2026, by appointing Gabriel Podskubka as Chief Executive Officer while Paolo Rocca retained his role as Board Chairman.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Structured downsizing: Tenaris reduced its board size to ten members at the annual general meeting on May 12, 2026, after director Carlos Condorelli decided not to stand for re-election.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Strategic reshuffling: Tenaris realigned its board oversight on August 5, 2026, following the resignation of independent director Jaime Serra Puche and the vice-chair resignation of Germán Curá. To maintain robust oversight, the board appointed former CFO Alicia Móndolo as a director and Vice",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Stable retention: Tenaris achieved historically low employee resignation rates in 2025, which decreased from 4.4% in 2024 to 3.8% for the total workforce.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "38 20F Positive culture: Tenaris launched a new Employee Opinion Survey cycle in March 2026 to track workforce satisfaction following favorable results from the prior 2024 survey.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "39 40 41 20F",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Ambitious expansion: Tenaris announced a USD 580 million investment on November 30, 2026, to expand its seamless pipe facility in Bay City, Texas.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Growing footprint: Tenaris plans to hire 150 employees for the Texas expansion as part of a long-term strategy to support American energy development.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "High integration: Tenaris continues to leverage its proprietary Rig Direct supply chain system, which accounts for 90% of company sales in the United States.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Steady volumes: Rothschild & Co Redburn expects North American volumes for Tenaris to decline by 7% in 2026 due to lower shale activity before recovering by 4% in 2027.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Rising pricing: Jefferies analyst Jamie Franklin highlighted that US seamless pipe prices increased 9% in October 2026, representing the largest monthly dollar gain since July 2008.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Strategic shift: Tenaris announced a strategic shift away from share repurchases during its second-quarter 2026 results.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Increased dividends: Tenaris doubled its interim dividend to USD 0.59 per share in late 2026 compared to USD 0.29 per share in 2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Stable distributions: Goldman Sachs estimates that the mix of shareholder returns will skew more toward dividends and less toward buybacks.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Capital execution: Tenaris maintains a highly conservative approach to liquidity management, holding cash and cash equivalents representing 18% of total assets in 2025 compared to 20% in 2024.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Future opportunities: Tenaris prioritizes maintaining a strong cash position to fund potential acquisitions that can enhance its market strategy.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "European positioning: Tenaris acquired Artrom Steel Tubes to strengthen its industrial and commercial presence across the European market.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Middle",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Offshore momentum: Tenaris is targeting growing deepwater offshore projects to diversify its revenue away from onshore shale basins.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Regional recovery: Tenaris expects a significant activity step-up in international markets like Argentina, Venezuela, and Canada during 2027.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Service differentiation: Tenaris has expanded its hydraulic fracturing services business in Vaca Muerta through investments totaling over USD 240 million between 2020 and 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Turnkey solutions: Tenaris is introducing automated technical innovations, including real-time data integration via its Remote Monitoring Centers, to support customer drilling operations.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Acquisition strategy: Tenaris continues to pursue strategic acquisitions to expand its international industrial profile.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Carbon reduction: Tenaris is actively committing to a 30% reduction in carbon emissions intensity by 2030 compared to its reset baseline.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Climate oversight: The Tenaris board of directors reviews decarbonization strategy and climate-related risks on a quarterly basis.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Ethical compliance: Tenaris has implemented a comprehensive compliance communication strategy to build a corporate culture of integrity.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Other side of the story: Tenaris remains highly vulnerable to cyclical downturns in North American drilling activity, meaning that its USD 580 million expansion at Bay City could result in excess capacity and asset underutilization if drilling activity drops significantly.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Demand",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Lagged transmissions: Latin American energy contracts at Tenaris are structured to capture North American pricing trends with a slight delay.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Sustained distribution: Tenaris utilizes its proprietary Rig Direct service model to manage just-in-time pipe shipments directly to customer drilling rigs.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Delayed purchases: Middle Eastern drilling operators have deferred premium tube purchases because of the ongoing geopolitical conflict.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Cyclical demand: Industry demand for Tenaris tubular products ultimately remains tied to highly volatile global oil and gas prices.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Consolidated landscape: The global premium seamless pipe market is highly consolidated among a limited group of Tier 1 producers.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Structural tightening: Consolidation and trade barriers have materially reduced the number of independent global competitors.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Technological barriers: Customer reliance on proprietary premium connection technology prevents bypass risk in complex drilling plays.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Rival profitability: Vallourec represents a formidable competitor that recently surpassed Tenaris's unit profitability for the first time in recent history.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Import threats: Low-tier steel pipe imports from Asian manufacturers continue to challenge standard product margins in unprotected markets.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Geothermal disruption: Next-generation geothermal energy technology is expanding the addressable market for specialized seamless steel pipes.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Strategic partnerships: Tenaris is securing its position in the geothermal market through targeted technological collaborations.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Premium innovation: Tenaris continues to launch advanced thread technologies to address increasingly complex downhole operating conditions.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Dopeless technology: Environmental regulations are accelerating the adoption of dry, greasefree connection technologies in offshore drilling.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Digital integration: Automated rig operations are disrupting traditional tubular supply chains and reshaping customer procurement behaviors.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Tariff pressures: Tenaris faces significant financial headwinds in the United States from strict steel import duties.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Import protections: Robust trade remedy investigations are restricting the availability of cheap imported pipes in the United States.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Canadian quotas: Canadian trade policy volatility has created a complex operational environment for Tenaris's domestic manufacturing facilities.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "European safeguards: Strict European Union trade restrictions are limiting foreign steel pipe availability and supporting regional producers.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Decarbonization costs: Environmental regulations and carbon pricing mechanisms represent growing compliance risks for global steel pipe manufacturers.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Procurement synergy: Tenaris manages its upstream supply chain through Exiros, a specialized procurement joint venture shared with sister company Ternium.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Scrap dependence: Tenaris relies heavily on ferrous steel scrap as the primary metallic feedstock for its electric arc furnaces.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Domestic supply: Tenaris secured a framework supply agreement with Nucor Steel Memphis in January 2026 to stabilize its US steel supply.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Strategic contracts: Long-term supplier agreements with global steel producers help Tenaris manage the availability of specialized tubular alloys.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "Energy input: Industrial energy supplies and gas transportation represent significant cost factors and potential operational risks for Tenaris.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "High cyclicality: Tenaris operates in a deeply cyclical industry where revenues remain highly sensitive to global oil and gas capital expenditures.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "Cycle turning: Strong market indicators suggest that a robust upward drilling cycle is unfolding across key regional basins.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:27": [
+    {
+     "p": "Operating leverage: Low capacity utilization and high fixed costs represent major margin risks during industry downcycles.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:28": [
+    {
+     "p": "Prudent baseline: Conservative corporate guidance tends to play down the amplitude of positive cyclical inflections.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:29": [
+    {
+     "p": "Offshore resilience: Global offshore deepwater capital commitments provide a longer-term, less cyclical demand profile than onshore shale basins.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:30": [
+    {
+     "p": "Currency volatility: Tenaris faces meaningful foreign exchange risks from its significant industrial operations in South America.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:31": [
+    {
+     "p": "Geopolitical friction: Armed conflict in the Middle East has disrupted global shipping routes and increased operational transport costs.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:32": [
+    {
+     "p": "Cost inflation: Global macroeconomic inflation continues to elevate Tenaris's baseline manufacturing and distribution cost structures.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:33": [
+    {
+     "p": "Customer health: Strong capital structures among major international oil companies support resilient investment pipelines despite interest rate fluctuations.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:34": [
+    {
+     "p": "Economic cycle: Global interest rate environments and economic slowdowns pose indirect risks to international energy demand.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:35": [
+    {
+     "p": "Other side of the story: A simultaneous reversal of today's favorable external forces could trigger an abrupt and severe earnings contraction for Tenaris.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:36": [
+    {
+     "p": "Other side of the story: Escalating geopolitical tensions in Latin America or sudden trade policy shifts could also dismantle Tenaris's margin protections.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "sales: Tenaris recorded net sales of $9,169 mm in the first nine months of 2026, representing a 2% increase compared to $8,986 mm in the same period of 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Expanding operating margins: Tenaris achieved an EBITDA of $756 mm in the third quarter of 2026, which represents a 16% sequential.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Positive pricing momentum: Jefferies analyst Jamie Franklin raised future operating projections after Tenaris exceeded third-quarter expectations by a wide margin.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Growing volume estimates: Rothschild and Co Redburn analyst Sebastian Erskine raised the target price for Tenaris based on improving visibility in North American pricing.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Intense competitive pressure: Goldman Sachs analyst Michele Della Vigna noted that peer competitor Vallourec achieved a tubes EBITDA per metric ton of $721 in the second quarter of 2026.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Exceptional balance sheet: Tenaris expanded its industry leading net cash position to $3.8 billion at the end of September 2026 compared to $3.3 billion at the end of December 2025.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Robust operating cash: Tenaris generated net cash from operating activities of $1.5 billion during the first nine months of 2026, compared to $1.8 billion in the corresponding period of 2025.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Strong cash conversion: Goldman Sachs reported that Tenaris generated free cash flow of $538 mm before working capital adjustments in the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Increased dividend distributions: Tenaris doubled its interim dividend to $0.59 per share in late 2026, representing an aggregate cash distribution of approximately $600 million.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Favorable yield profile: Rothschild and Co Redburn noted that the strategic transition to an all dividend policy initially disappointed some liquidity focused investors.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Strategic capacity expansion: Tenaris announced a major $580 million investment to expand its seamless pipe facility in Bay City, Texas.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Digital architecture integration: Tenaris allocated $49 mm to information systems and other intangible assets in fiscal year 2025 compared to $58 mm in 2024.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Sound capital execution: Jefferies noted that Tenaris maintains broadly stable leverage metrics despite pursuing record structural expansions across its global manufacturing network.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Definite investment horizons: Tenaris expects construction on the major Bay City finishing line expansion to begin in early 2027.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Other side of the story: Goldman Sachs analyst Michele Della Vigna warned that Tenaris's recent high operating margins could prove highly temporary as raw material cost inflation and high tariffs fully flow into the profit and loss account.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "Other side of the story: Rothschild and Co Redburn highlighted that Tenaris's high exposure to volatile North American land drilling could trigger rapid earnings downgrades if shale activity slows down.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Peer",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Stronger positioning: Goldman Sachs analyst Della Vigna in December 2025 noted that Tenaris maintained a fundamentally stronger competitive profile than its main peer Vallourec over the multi-year cycle.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Accelerating demand: Bernstein analyst Delaby in November 2026 argued that Tenaris benefited from a very strong cyclical expansion unfolding across global energy markets.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Rising realizations: Rothschild and Co Redburn analyst Erskine in November 2026 wrote that Tenaris average selling prices responded strongly to accelerating North American pipe pricing.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Robust generation: Goldman Sachs analyst Della Vigna in December 2025 reported that Tenaris achieved outstanding cash conversion over the last ten years, delivering an average annual free cash flow of 1.3 billion dollars.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Substantial outflows: Tenaris experienced significant working capital fluctuations over the last three years, including a 354 million dollar build in 2026.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Positive collections: Tenaris cash flow was highly supported in late 2025 by a significant reduction in accounts receivable.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Stronger recovery: Jefferies analyst Franklin in November 2026 stated that Tenaris margins and revenues recovered sequentially in the third quarter of 2026, driven by a favorable product mix and higher pricing.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "swings: Tenaris operations remained subject to predictable seasonal patterns, particularly during the second quarter when Canadian drilling activity normally slows.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Favorable adjustments: Jefferies analyst Franklin in February 2025 reported that Tenaris reported earnings occasionally included material one-off items that did not represent underlying operating trends.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Consistent outperformance: Bernstein analyst Delaby in November 2026 argued that Tenaris maintained a consistent habit of beating consensus forecasts due to its deeply conservative communication style.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Prompt upgrades: Morgan Stanley analyst McDermott in November 2026 reported that Tenaris analysts typically upgraded their forward earnings estimates immediately following these positive quarterly results.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Structural limits: Tenaris margins operate within a practical twenty to twenty-five percent range during normalized periods.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "339",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Other side of the story: Rothschild and Co Redburn analyst Erskine in November 2026 noted that Tenaris's high exposure to volatile North American land drilling represents a major risk that could trigger rapid earnings downgrades.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "recovery: Tenaris generated net sales of $3,102 million in the third quarter of 2026, representing a sequential increase of 5% compared to the $2,967 million reported in the second quarter of 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Outstanding profitability: Tenaris delivered operating income of $598 million in the third quarter of 2026, marking a 21.05% sequential increase (calculated) from $494 million in the second quarter of 2026.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Unexpected shipments: Tenaris benefited from a quicker-than-expected completion of delayed shipments in the Gulf region during the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Broker analysis: Goldman Sachs analyst Michele Della Vigna reported that Tenaris achieved an EBITDA of $756 million in the third quarter of 2026, representing a 17% beat against consensus estimates of $647 million.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Regional",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Diverse regional: Tenaris experienced contrasting regional sales patterns during the third quarter of 2026, with North American sales jumping 12.30% (calculated) sequentially to $1,652 million compared to $1,471 million.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Volume expansion: Tenaris achieved tubes sales volumes of 976 thousand metric tons in the third quarter of 2026, representing a sequential increase of 3.17% (calculated) compared to 946 thousand metric tons in the second quarter of 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Broker perspective: Bernstein analyst Guillaume Delaby reported that Tenaris average selling prices grew 2% sequentially in the third quarter of 2026 to reach $2,999 per metric ton compared to $2,928 per metric ton.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "approximately 25% for the upcoming quarter compared to 24.4% delivered in the third quarter of 2026.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Capital execution: Tenaris generated free cash flow of $268 million in the third quarter of 2026, which included a working capital build of $270 million to support expanding international shipments.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Strategic expansion: Tenaris received unconditional regulatory clearance from the European Commission on October 13, 2026, to acquire sole control of Romanian producer Artrom Steel Tubes.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Broker updates: Jefferies analyst Jamie Franklin raised the 12-month price target for Tenaris to €34 ($76) from €32 on November 5, 2026, following the third-quarter earnings beat.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "363",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "& Co",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Reporting",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Stronger growth: Tenaris recorded net sales of 3,102 million dollars in the third quarter of 2026, marking 5% sequential organic growth compared to 2,967 million dollars in the second quarter.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Cyclical upcycle: Tenaris operates within a highly cyclical sector where recent demand gains are driven primarily by a robust global drilling recovery.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Reversals",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Pricing tailwinds: Tenaris benefits from a favorable geographic mix, deriving 53% of its nine-month sales from the tight North American market.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Operational reversals: Tenaris experienced a major sequential acceleration in its third-quarter earnings as delayed Middle East shipments resumed quicker.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "revisions: Tenaris saw its consensus earnings projections revised higher after beating third-quarter expectations by a wide margin.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Working capital: Tenaris completed the third quarter of 2026 with 143 operating working-capital days, representing a tiny increase from 142 days a year prior.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Earnings quality: Tenaris reported a basic earnings per share of 0.50 dollars in the third quarter, representing an 8% year-on-year increase for the nine-month period.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Growth trajectories: Tenaris registered a 1% year-on-year tube volume expansion and 2% price increase over the first half of 2026.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Other side of the story: Tenaris's relative earnings outperformance stems heavily from premium price realizations and product mix rather than robust volume expansion.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Tenaris pricing consensus shows a highest price target of €34.50 and a lowest target of €20, reflecting a significant spread of analyst valuations.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Jefferies analyst Jamie Franklin raised the target price to €34 on 30 November 2026, while Redburn upgraded its target to €29 on 20 November 2026.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Tenaris broker margin forecasts are increasingly moving above the conservative long-term guidelines provided by corporate management.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Tenaris dissenting neutral analysts from Goldman Sachs and Redburn argue that the recent pricing recovery is already fully discounted in the current share price.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Bernstein analyst Guillaume Delaby upgraded the 12-month target price for Tenaris to €29 on 19 March 2026 from €21, citing structural operating leverage and undemanding consensus estimates.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Jefferies analyst Jamie Franklin progressively raised the 12-month target price for Tenaris from €30 on 21 April 2026, to €32 on 6 August 2026, and finally to €34 on 30 November 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:28": [
+    {
+     "p": "Other side of the story: Consensus estimates may represent herd thinking that overlooks structural tariff costs and raw material inflation.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Demand",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Strong guidance: Tenaris chief executive Gabriel Podskubka on November 5, 2026, stated that \"PipeLogix increased in Q3 around 8% to 9%, and in October an additional 6%.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Accelerating benchmarks: Major brokerages expect tight domestic supply and falling imports to drive substantial upward revisions in Tenaris earnings.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "s Commentary 471 472",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Potential downside: Failure of the pricing driver could materialize if domestic shale drilling activity declines rapidly.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Resilient sales: Tenaris relies on growing international deepwater offshore projects to expand its Tubes segment revenues and support long-term earnings.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Expanding backlogs: Tenaris management consistently highlights deepwater offshore as a resilient multi-year cycle that provides strong visibility.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Growing volumes: Sell-side analysts expect expanding international projects to offset any near-term declines in domestic land drilling.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Highly likely: Tenaris has a high probability of more than 80% likelihood to succeed because offshore capital budgets are highly resilient.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Operational risks: Failure of the offshore expansion driver could occur if operators delay final investment decisions.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Vaca",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Optimistic forecasts: Tenaris management identifies Argentina as a primary regional growth engine because of accelerating drilling campaigns.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "501",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Medium plausibility: Tenaris has a medium probability between 50% and 80% likelihood to realize this driver because regional activity remains vulnerable to domestic infrastructure constraints.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "508 bne",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Shipment",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Alternative routing: Sell-side analysts expect that alternative transport arrangements will help Tenaris bypass regional shipping blockades.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Balanced outlook: Tenaris has a medium probability of 50% to 80% likelihood to achieve full normalization because regional conflict remains unresolved.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Persistent blockades: Failure of the Middle East recovery driver would occur if geopolitical hostilities escalate further and close shipping routes.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Tariff",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Industrial efficiency: Tenaris management is actively pursuing domestic sourcing and capacity expansions to minimize tariff exposures.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "Underpinned upgrades: Sell-side analysts expect that domestic steel sourcing from Nucor and local expansions will support long-term margins.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Medium plausibility: Tenaris has a medium probability of 50% to 80% likelihood to succeed because the Bay City expansion will not become operational until 2029.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Evolving risks: Failure of the tariff mitigation driver would occur if raw material cost inflation outpaces production efficiencies.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:25": [
+    {
+     "p": "dependencies: Tenaris's primary earnings drivers are highly interconnected because domestic pricing power and offshore deepwater projects both rely on stable global oil prices.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "Exclusion dynamics: Tenaris faces potential operational exclusions between domestic shale drilling activity and international offshore project cycles.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "Combined probability: Tenaris's combined probability that all major earnings drivers succeed together is estimated to be low due to geopolitical and regulatory uncertainties.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:28": [
+    {
+     "p": "Joint failure: Tenaris would experience severe earnings per share declines if multiple drivers fail together under a bearish macroeconomic scenario.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:29": [
+    {
+     "p": "552 554",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Prudent projections: Tenaris management anticipates a sequential revenue step-up of close to 10% in the fourth quarter of 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Sizeable outperformance: Tenaris delivered a massive earnings beat in the third quarter of 2026, driven by unexpectedly rapid shipments.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Conservative forecasting: Tenaris maintains highly reliable guidance because management traditionally sets conservative operational baselines.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Varying scenarios: Tenaris's financial path is modeled under multiple energy price outcomes.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Calculated sensitivities: Tenaris remains exposed to foreign exchange fluctuations, particularly across its South American operations.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "PipeLogix index: This monthly domestic index is expected to trend higher, while any drop below USD 2,000 per ton signals pricing weakness.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Baker",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Middle",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Section 232 tariffs: This quarterly cost of USD 140 mm is expected to decline, but lack of tariff concessions would compress margins.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Tubes sales volumes: This quarterly shipping volume is guided at 1 million tons, but falling below 900 thousand tons indicates underutilization.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Other side of the story: Tenaris's optimistic fourth-quarter guidance could easily prove unachievable if global raw material inflation outpaces domestic pricing power.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "consistently meet its long-term financial targets even during industry downcycles.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Frequent beats: Tenaris has established an exceptional track record of outperforming consensus estimates over the multi-year cycle.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Mixed causes: The primary drivers behind Tenaris's earnings beats represent a combination of internal efficiency and external market forces.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Strategic execution: Tenaris has successfully executed its major strategic and operational promises over the past three years.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Superior delivery: Tenaris has demonstrated more stable and predictable guidance delivery than its closest peers over the last three years.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "Smooth transitions: Tenaris's historical performance shows no negative clustering of earnings misses around its recent leadership transitions or strategic acquisitions.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-11:6": [
+    {
+     "p": "Other side of the story: Tenaris's consistent pattern of beating consensus estimates may stem from a corporate habit of setting unreasonably low initial guidance barriers.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:7": [
+    {
+     "p": "Other side of the story: Tenaris remains highly vulnerable to sudden, event-related misses that cluster around geopolitical disruptions and tariff changes.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Gabriel Podskubka succeeded Paolo Rocca as CEO in May 2026, completing a planned transition that preserves strategic continuity under Rocca's ongoing chairmanship.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "Recent board restructuring reduced total seats to ten and shifted key oversight roles, while historically low resignation rates reinforce labor stability.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Tenaris is investing USD 580 million to expand its Bay City seamless mill and optimize North American finishing capacity.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Proprietary supply chain integration through the Rig Direct platform helps Tenaris capture market share and sustain pricing.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "Shareholder return policy is pivoting to high-yield dividends to simplify distributions and protect market share liquidity.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "Conservative cash management and deep balance sheet reserves allow the board to finance strategic capital expansions.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "Tenaris is expanding its European and Middle Eastern manufacturing footprint while driving premium deepwater offshore sales.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "Unconventional fracturing services in Latin America and automated turnkey solutions support high-margin international volumes.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-2:6": [
+    {
+     "p": "Tenaris is integrating decarbonization targets and strict compliance training into its core corporate culture.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-2:7": [
+    {
+     "p": "Chief executive Paolo Rocca and Gabriel Podskubka consistently emphasize industrial efficiency and long-term market leadership.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-2:8": [
+    {
+     "p": "Rigorous database checks show no active activist campaigns targeting the strategy or governance of Tenaris.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Outside forces including tight US supply and offshore expansion are lifting Tenaris earnings, though geopolitical delays in the Middle East persist.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "Accelerating Pipe Logix pricing and high Rig Direct adoption support near-term North American revenue growth and protect domestic market share.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Tight Tier 1 global consolidation and high technological barriers shield Tenaris from lower-tier entrants, though premium competitive intensity remains high.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "Sanctions on TMK and consolidation by Nippon Steel have reduced the competitive field, though Vallourec's rising margins challenge Tenaris's unit profitability leadership.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "Clean energy technologies like next-generation geothermal and premium thread innovations are opening high-margin, long-term growth opportunities for Tenaris.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-3:5": [
+    {
+     "p": "Proprietary innovations such as Dopeless connections and digital supply chain integration protect Tenaris's premium market share and reduce customer operating costs.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-3:6": [
+    {
+     "p": "Tariffs and trade protections restrict low-cost imports in the US, Europe, and Canada, shielding domestic pricing but inflating raw material costs.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-3:7": [
+    {
+     "p": "Exemptions in Canada and strict EU import safeguards support regional demand, while rising global decarbonization regulations pose long-term cost compliance risks.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-3:8": [
+    {
+     "p": "Procurement joint ventures like Exiros and long-term contracts with Nucor and JFE Steel secure key inputs, though domestic scrap limits persist.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-3:9": [
+    {
+     "p": "High dependence on European energy and Argentine gas transportation commitments exposes Tenaris to utility price volatility and inflates overall manufacturing costs.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-3:10": [
+    {
+     "p": "Highly cyclical oil and gas capital expenditures drive Tenaris's revenues, though a strong upward drilling cycle is currently unfolding globally.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-3:11": [
+    {
+     "p": "High operational leverage amplifies earnings during cyclical upturns, while long-cycle offshore deepwater projects provide a crucial buffer against shale drilling volatility.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-3:12": [
+    {
+     "p": "Peso devaluations, Strait of Hormuz shipping blockades, and rising steel scrap costs expose Tenaris to severe macroeconomic and geopolitical operational risks.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-3:13": [
+    {
+     "p": "Robust cash flows of international oil companies sustain premium offshore contracts, though broader macroeconomic stagnation could eventually depress global energy demand.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Rising tubular pricing and strong volume recoveries are driving a significant expansion in Tenaris global sales and operating profit.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Profitability margins are poised to exceed historical floors as domestic trade protections restrict low cost steel pipe imports.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "Leading balance sheet strength is underpinned by a massive net cash position that shields Tenaris from cyclical market volatility.",
+     "c": "green",
+     "s": "ub"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "Cash conversion remains highly resilient despite massive working capital builds required to support expanding international shipment volumes.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-4:4": [
+    {
+     "p": "Ambitious structural capital programs focus on high return localized expansion while modernizing industrial infrastructure across North America.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-4:5": [
+    {
+     "p": "Growing internal cash reserves comfortably cover strategic investments in production capacity and enterprise digital systems without rising debt.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "Tenaris demonstrated high margin resilience and overtook cyclical downturns over the last three years, driven by robust international contract pricing and peer-leading balance sheet strength.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "High capital conversion rates and steady customer collections supported solid cash generation, although temporary inventory builds caused short-term working capital outflows.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "Seasonal maintenance shutdowns and regional winter weather patterns created quarterly volume swings, while underlying earnings remained shielded from temporary litigation costs.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "Upward revisions of broker estimates followed conservative guidance beats, while premium service differentiation continues to support an elevated margin floor.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Tenaris delivered strong third-quarter 2026 results that comfortably beat consensus estimates, supported by rising shipments in key regional markets.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "High-margin Tubes sales and growing North American drilling activity offset sequential declines in South American and European markets.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "Bullish fourth-quarter guidance and strategic European capacity expansions prompted analysts to upgrade their financial models and price targets.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Tenaris is compared against five peer companies for the third quarter of 2026, which marks a major divergence in global earnings momentum.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Tenaris achieved superior third-quarter unit profitability and EBITDA margins compared to Vallourec due to faster shipments and lower maintenance costs.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "Upward consensus revisions and stable net working capital days underscore Tenaris's superior short- term earnings momentum relative to peers.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Broad analyst coverage and constructive revision cycles support Tenaris near-term earnings, though target price spreads reflect varying long-term views.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Rising domestic steel pipe pricing prompted several major brokerages to upgrade their forward estimates above conservative management margin floors.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Bullish analysts at Jefferies and Bernstein project robust structural cycles, whereas neutral analysts at Goldman Sachs and Redburn remain valuation-cautious.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-8:3": [
+    {
+     "p": "Active analysts progressively upgraded their target prices over the past year to reflect tight supply conditions and offshore cycle recoveries.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-8:4": [
+    {
+     "p": "Additional analyst coverage reflects a polarized outlook with buy-rated specialists highlighting market tightness and neutral-rated analysts monitoring raw material inflation.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "Accelerating North American seamless pricing represents a highly plausible driver that will expand Tenaris earnings per share through fiscal year 2027.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "Rising benchmark indices and declining import volumes are expected to sustain premium tubular profit margins and support upward consensus estimate revisions.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Deepwater offshore project expansion acts as a highly plausible multi-year driver to support Tenaris volume backlogs and improve product mix.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "Long-cycle premium offshore deliveries help insulate corporate revenues from short-cycle domestic land drilling volatility and secure stable future earnings.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "Unconventional drilling expansion in Argentina's Vaca Muerta basin acts as a medium plausibility driver for Tubes and Others segment revenues.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "Upward service volumes and pipeline construction support regional operating income, though economic volatility and infrastructure constraints present persistent risks.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-9:6": [
+    {
+     "p": "Middle East shipment resumption represents a medium plausibility driver that will release deferred premium revenues once logistical safety is restored.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-9:7": [
+    {
+     "p": "Resolving Strait of Hormuz blockades will directly increase corporate cash flows and support substantial near-term earnings upgrades.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-9:8": [
+    {
+     "p": "Tariff cost mitigation represents a medium plausibility driver that will reduce unit manufacturing costs and expand corporate EBITDA margins.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-9:9": [
+    {
+     "p": "Domestic facility expansions and local steel sourcing help shield operating profit from international trade barriers and support long-term earnings.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-9:10": [
+    {
+     "p": "Combined success of future earnings drivers depends on stable commodity prices, while simultaneous failures would trigger severe margin contractions.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "Tenaris management has established a highly reliable guidance record by consistently setting conservative baselines that easily absorb cyclical drilling volatility.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "Investors can monitor five key metrics across pricing, rig counts, shipping channels, tariff costs, and shipping volumes to gauge guidance execution.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "Tenaris has delivered a highly reliable record of meeting financial and strategic goals, supported by a historical pattern of conservative guidance.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ]
+  }
+ }
+}

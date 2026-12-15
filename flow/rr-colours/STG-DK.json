@@ -1,0 +1,2881 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-15T09:13:17Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:4": [
+    {
+     "p": "Next generation products, consisting of nicotine pouches, grew to represent 5% of group net sales by the end of that same fiscal year.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Predictable revenues: Scandinavian Tobacco Group generates highly predictable revenues from traditional pipe tobacco and machine-rolled cigars because of strong brand loyalty among mature consumers.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Premium handmade cigars remain more sensitive to general economic trends and consumer sentiment than other product categories.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Structural decline: Scandinavian Tobacco Group operates against a backdrop of structural volume declines in mature core tobacco categories.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "High fixed manufacturing costs mean that the group faces negative operating leverage when volumes fall unless offset by price increases.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Management expects long-term volume decline rates of 2% to 3% for machine-rolled cigars in Europe and a low single-digit decline rate for handmade cigars in the United States.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "The company leverage four premium power brands to implement tactical pricing and protect gross profit margins in handmade cigars.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "Revised expectations: Scandinavian Tobacco Group faced internal operational errors and weak consumer sentiment that forced guidance revisions in fiscal year 2025.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Adjusted earnings per share fell to DKK 10.80, sitting within the final guided range of DKK 10 to DKK 12 for the year.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "Raised guidance: Scandinavian Tobacco Group raised its full year financial expectations in November 2026 owing to strong commercial execution.",
+     "c": "green",
+     "s": "ib"
+    },
+    {
+     "p": "High tariff and duty refunds of DKK 116 million supported the upwards adjustment of profit guidance by offsetting ongoing volume declines.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:12": [
+    {
+     "p": "Strategic simplification: Scandinavian Tobacco Group launched its Focus2030 strategy in late 2025 to address negative earnings trends and optimize operational efficiency.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Normalised operations after a complex enterprise resource planning system implementation are expected to support market-share recovery in Europe by 2027.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "Management expects to deliver DKK 150 million in cost synergies by fiscal year 2027 by consolidating manufacturing sites.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:14": [
+    {
+     "p": "The post-tax transaction value was approximately DKK 1.0 billion, which will be used to reduce corporate debt.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "The divestment is projected to restore strategic and financial flexibility by lowering the leverage ratio to around 2.0 times EBITDA by year-end.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:15": [
+    {
+     "p": "also intensify, which would erode core operating margins over the next 18 months.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Total net sales declined by 1.8% from DKK 9,202 million in the 2024 fiscal year.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Negative growth: Scandinavian Tobacco Group suffered a negative organic net sales decline of 3.1% in fiscal year 2025.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "93 94 96 Demanding macroeconomic pressures in both Europe and North America depressed volume demand for premium handmade cigars compared to previous periods.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Peer comparisons: Scandinavian Tobacco Group faces greater structural volume declines than cigarette-focused international tobacco peers.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Pricing challenges and downtrading argue for a clear peer discount relative to peers such as British American Tobacco and Altria.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Gross margin before special items fell from 46.5% in fiscal year 2024 to 44.3% in fiscal year 2025.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Higher tobacco leaf input prices and operational inefficiencies contributed to this severe margin squeeze over the twelve-month period.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Contracting",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Depressed",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Scandinavian Tobacco Group operates with higher margin volatility due to the highly cyclical nature of premium handmade cigars in the United States.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Declining returns: Scandinavian Tobacco Group registered a return on invested capital of 7.9% in fiscal year 2025.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Stable return rates: Scandinavian Tobacco Group achieved a return on invested capital of 8.2% in the first nine months of fiscal year 2026.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Capital expenditures decreased by 31.06% calculated from DKK 264 million in fiscal year 2024.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Strong conversion: Scandinavian Tobacco Group achieved a high cash conversion rate of 99.3% in fiscal year 2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Gearing ratios widened to 3.0 times EBITDA before special items due to strategic brand acquisition outlays during the year.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Reducing debt: Scandinavian Tobacco Group reduced net interest-bearing debt to DKK 5,065 million by 30 September 2026.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Capitalized retail property leases represent a substantial fixed payment obligation that limits overall cost-cutting flexibility.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Non-recurring reorganization charges under the Focus2030 program widened the gap between adjusted and reported earnings during the year.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "Dividend reduction: Scandinavian Tobacco Group declared a dividend per share of DKK 4.50 on fiscal year 2025 earnings.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Dividend payments decreased by 47.06% from DKK 8.50 in fiscal year 2024.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "Other side of the story: Scandinavian Tobacco Group faces accelerated earnings pressure if downtrading continues across key European and American retail markets.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "High raw tobacco inventory requirements and rigid manufacturing costs mean that the group faces severe profit contraction from volume declines unless price hikes succeed.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Share buybacks could remain suspended indefinitely if operating cash flows fail to stabilize.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Persistent decline: Volumes of cigars and smoking tobacco are in structural decline, at a rate of at least 3% to 5% per year.",
+     "c": "orange",
+     "s": "bui"
+    },
+    {
+     "p": "Mature combustibles categories continue to face significant pressures from high excise taxes, bans, and strict packaging regulations.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Rapid expansion: Alternative categories such as modern oral nicotine pouches are growing much faster than anticipated.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "China-based manufacturers and other non-traditional competitors pose a disruptive risk to established Western operators.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Highly fragmented: Global cigar markets tend to be highly fragmented, which contrasts sharply with the oligopolistic structure of cigarette markets.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Smaller manufacturers lack the capital required to navigate increasingly complex global regulatory frameworks.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Private label and independent players accounted for 13.5% of German cigarette volumes in 2025.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Defensive pricing: Scandinavian Tobacco Group has historically lost market share to cheaper alternatives.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Volume declines in mature European core markets are no longer fully offset by price hikes.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Consumers are downtrading to value offerings in response to weak personal economic conditions.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Competition in the US oral nicotine pouch market has intensified with brands like Zone and Velo Plus contesting market share.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Contracting floors: Fragmented cigar markets establish much lower margin floors for operators compared to consolidated cigarette portfolios.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Distinct execution: Industry winners are separated from laggards by transition execution from combustibles to next-generation products.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Other side of the story: Intense price competition in premium handmade cigars could prevent operators from successfully passing on rising leaf costs to consumer bases.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Sustained down-trading to value alternatives would depress margins and erode the cash conversion cycles of major producers.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Strategic investments in nicotine pouches could fail to offset accelerated combustible declines if regulations tighten globally.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Scandinavian Tobacco Group leverages its scale in machine-rolled cigars to maintain gross margins before special items of 53.8% in the first nine months of fiscal year 2026, which is higher than the 50.9% reported in the same period of fiscal year 2025.",
+     "c": "lightgreen",
+     "s": "bui"
+    },
+    {
+     "p": "High manufacturing profitability remains protected by robust brand equity and strong pricing power.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Physical retail constraints make the direct-to-consumer digital channel a vital alternative for non-cigarette tobacco companies.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Scandinavian Tobacco Group adopts an online-first launch strategy through digital platforms like Haypp to test new nicotine pouch flavours before expanding to physical retail.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Manufacturers maintain supreme bargaining power because they blended multiple raw tobacco origins to mitigate individual crop failures.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Powerful buyers: Downstream wholesale customers and large retail chains hold significant bargaining power over tobacco manufacturers.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Scandinavian Tobacco Group counters physical buyer pressure by expanding its proprietary online channels to sell directly to consumers.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Online-led transformation shifts value chain power away from traditional distributors and towards brand owners who control proprietary customer databases.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Global pouch categories achieved a 77.0% compound annual growth rate over the last five years, and are expected to deliver an 18.0% compound annual growth rate over the next five years.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "246 - Analyst/Investor 248",
+     "c": "red",
+     "s": "ib"
+    },
+    {
+     "p": "Normalization of US-Cuba trade relations would undermine the group's dominant position in the US premium handmade segment.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Scandinavian Tobacco Group faces severe regulatory headwinds from the potential Tobacco Products Directive 3, which is anticipated to impact online sales and marketing by fiscal year 2028.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Flavor bans and packaging restrictions would erode premium brand equity advantages, forcing manufacturers to compete on price.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Drastic regulatory changes would severely compress operating margins across European branded divisions and disrupt predictable wholesale earnings.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Material write-downs and raw leaf quality issues highlight the vulnerability of nonintegrated supply chains to sudden agricultural anomalies.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Omnichannel retail platforms allow the group to bypass traditional wholesale distributors in the United States.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Steady demand: Traditional pipe tobacco and machine-rolled cigars attract highly loyal and ritual-oriented consumers.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Significant recovery: North American wholesale partners and external distributors restarted inventory restocking during the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Branded business-to-business operations gained valuable market share across the United States premium handmade cigar segment.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Weakened momentum: European machinerolled cigar shipments faced significant headwinds from inventory shortages in fiscal year 2025.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Implementation of a complex enterprise resource planning system disrupted order fulfillment for wholesale accounts.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Phasing benefits boosted third-quarter sales in 2026 but are expected to reverse during the final quarter.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Limited leverage: Cigar consumers exhibit higher price sensitivity than traditional cigarette smokers.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Price increases implemented by management have barely mitigated structural volume declines of three to five percent.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Persistent downtrading: Weak consumer sentiment in North America and Europe has encouraged customers to seek cheaper tobacco alternatives.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Migration to lower-priced competitors continues to threaten the group's long-term market share in core European nations.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Tactical adjustments: Focus2030 commercial strategies emphasize core power brands to counter consumer downtrading trends.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Concentrated marketing on premium labels such as Macanudo and Cohiba defended the group's customer base in a competitive environment.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Encouraging traction: Next-generation nicotine pouches under the XQS brand achieved rapid adoption among adult consumers in Scandinavia and the United Kingdom.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Strong consumer demand drove a twenty-five percent volume increase for XQS during the first nine months of 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Upgraded product strengths and novel mint profiles helped reach a record market share in Sweden.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Other side of the story: Strict regulatory changes such as proposed flavor bans and plain packaging directives could severely disrupt customer retention.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "European Union Tobacco Products Directive 3 rules anticipated after 2028 may limit online direct-to-consumer marketing.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Other side of the story: Potential termination of the United States trade embargo on Cuba represents a structural threat to the handmade cigar customer base.",
+     "c": "red",
+     "s": "ib"
+    },
+    {
+     "p": "Intense competition from imported Cuban brands would permanently compress manufacturing margins and undermine the group's market-leading position.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Fragile supply: Sourcing activities in high-risk countries like Nicaragua, Honduras, Dominican Republic, Sri Lanka, and Indonesia expose the company to significant labor and environmental issues.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Severe disruption: Scandinavian Tobacco Group suffered an exceptionally rare quality issue with raw tobacco supplies during the second quarter of 2026.",
+     "c": "orange",
+     "s": "ui"
+    },
+    {
+     "p": "305 306 308 309 A raw tobacco leaf defect caused the French brand Signature to burn improperly, dragging down European machine-rolled cigar volume market share by 50 basis points to 26.7%.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Supply constraints triggered a write-down of obsolete products costing DKK 35 million in France.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Moderate exposure: Import tariffs present a moderate direct financial risk to Scandinavian Tobacco Group because handmade cigars sold in the United States are imported from manufacturing facilities in Central America.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Rising input costs are passed on to consumers to protect consolidated gross margins over time.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "Sourcing structures reduce overall tariff impact because the group operates with low direct retaliatory risk.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Regional restructuring: Scandinavian Tobacco Group established its own sales organization in Norway to optimize European distribution networks.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Direct integration: Scandinavian Tobacco Group will reintegrate the SAIL cigar trademark in Canada under its own proprietary distribution network in the second quarter of 2027.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Intense competition: North American e-commerce platforms face rising pricing competition from smaller online discounters.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:14": [
+    {
+     "p": "Other side of the story: Broad e-commerce direct sales platforms are highly vulnerable to potential regulatory crackdowns on online tobacco distribution and marketing.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Upcoming European Union Tobacco Products Directive revisions could impose strict age-verification standards or restrict online direct-to-consumer cigar sales entirely.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:15": [
+    {
+     "p": "Other side of the story: Sourcing disruptions from agricultural climate risks and raw material defects could trigger severe supply-chain bottlenecks and margin compression.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Stark scale: Altria, British American Tobacco, and Imperial Brands operate on a much larger scale than Scandinavian Tobacco Group.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Cigars and pipe tobacco suffer slightly greater structural volume declines than cigarettes, which argues for a clear scale discount compared with peers who focus on cigarettes.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "The company owns four premium power brands in the handmade segment named Macanudo, CAO, Cohiba, and Alec Bradley.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "The strategic focus supports net sales growth even as overall market volumes contract.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Geographic diversity: Scandinavian Tobacco Group operates with a highly concentrated geographic footprint where the United States represents the largest premium cigar market.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "dynamics",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "The group maintains an estimated 13% volume share of the highly fragmented US handmade cigar market through its proprietary brands.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Management aims to increase US market share to more than 15% by 2030 through focused marketing on its power brands.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Focused commercial execution continues to drive organic growth above the contracting market average.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Intense competition: US machine-made cigars represent a smaller category for Scandinavian Tobacco Group where it faces fierce volume pressure.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Disrupted share: European machine-made cigar market shares suffered a temporary decline in 2026 due to operational supply bottlenecks.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "The group's European volume market share fell from 27% in 2025 to 25.8% in the first nine months of 2026.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Production normalization is expected to restore European market share momentum by the beginning of 2027.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-7:7": [
+    {
+     "p": "Rare defects: A raw tobacco leaf defect caused the premium European brand Signature to burn improperly during the summer of 2026.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "French and Dutch distribution channels suffered the largest impact, but the issue was resolved by the third quarter of 2026.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Disciplined pricing: Major cigarette competitors maintain high pricing discipline to offset structural volume declines and protect their operating profits.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Severe pressure: Value-oriented independent players and private labels pose a growing threat to premium brand pricing power.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Consumers responding to economic pressure frequently migrate from premium brands to cheaper alternatives, which puts pressure on overall price mix for handmade cigars.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Squeezed consumer budgets limit the company's ability to raise prices without triggering volume losses.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "The specialized focus preserves free cash flow but limits organic category creation.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "Other side of the story: A potential termination of the United States trade embargo on Cuba represents a structural threat that could devastate Scandinavian Tobacco Group's market position.",
+     "c": "red",
+     "s": "ub"
+    },
+    {
+     "p": "Normalization of trade relations would allow authentic Cuban cigars to enter the United States, which would undermine the group's handmade leadership in its most profitable region.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Other side of the story: Strict regulatory crackdowns and upcoming European tobacco directives could disrupt downstream retail profit pools and accelerate volume declines.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Analyst Ekman in November 2026 noted that the upcoming Tobacco Products Directive 3 poses a significant risk to online marketing and nicotine pouch distribution in Europe.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Intense price competition would depress cash conversion cycles and restrict capital allocation flexibility over the next 18 months.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Fragile sourcing: Sourcing operations in high-risk countries like Nicaragua, Honduras, Dominican Republic, Sri Lanka, and Indonesia create structural exposure to child labour and adverse environmental conditions.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Disruptive defects: Scandinavian Tobacco Group suffered an exceptionally rare quality issue with raw tobacco supplies during the second quarter of 2026.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "A severe raw leaf defect caused the premium French brand Signature to burn improperly, which dragged down European machine-rolled cigar volume market share by 50 basis points to 26.7% in fiscal year 2026.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Elevated costs: Sourcing departments must navigate raw tobacco supply normalization costs that contracted third-quarter adjusted EBIT margins by 370 basis points to 13.8% in fiscal year 2026.",
+     "c": "orange",
+     "s": "ui"
+    },
+    {
+     "p": "Sourcing managers at Scandinavian Tobacco Group face a challenging US consumer backdrop that limits the immediate pass-through of raw material cost increases.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "wholesale demand",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Shipment phasing benefits boosted third-quarter sales in fiscal year 2026, though management stressed that these phasing benefits will reverse during the fourth quarter.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Branded business-to-business operations gained valuable market share across the United States premium handmade cigar segment as customer buying patterns stabilized.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Consumer downtrading: Weak consumer sentiment in North America has encouraged customers to migrate to lower-priced alternatives of peers.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Squeezed consumer budgets limit the company's ability to raise prices without triggering volume losses.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Next-generation adoption: Next-generation nicotine pouches under the XQS brand achieved rapid adoption among adult consumers, with volumes growing plus twenty-five percent in nine months of fiscal year 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Consumers in Scandinavia and the United Kingdom are moving away from combustibles, with XQS recently reaching an all-time high 13.8% Swedish market share.",
+     "c": "lightgreen",
+     "s": "ui"
+    },
+    {
+     "p": "Management's strategy of prioritizing independent and online distribution rather than paying high listing costs supports long-term key-account distribution.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:9": [
+    {
+     "p": "Competitor promotions: Competitor promotional activity in the nicotine pouch category remained highly elevated as brands distributed free cans during the fourth quarter.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Average retail prices for category competitors in the US declined 3% sequentially and 12% year-over-year.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Heavy competitor discounting continues to put pressure on overall price mix for next-generation products.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Wholesale demand signals suggest that Scandinavian Tobacco Group must intensify retail promotional investments to defend its market share against low-priced alternatives.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "capital: Scandinavian Tobacco Group operates with a substantial cash conversion cycle of 280 days based on fiscal year 2025 balances.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Elevated inventory days of 233 days represent the largest component of working capital because of long tobacco leaf curing and processing cycles.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Extended working-capital cycles restrict near-term operating cash flows compared to cigarette peers.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Bargaining shift: Bargaining power is most likely to shift against Scandinavian Tobacco Group over the next 18 months in the downstream retail channel.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "Other side of the story: Sourcing disruptions from agricultural climate risks and raw material defects could trigger severe upstream supply-chain bottlenecks.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Positive restructuring: Chief Executive Officer Niels Frederiksen initiated the comprehensive Focus2030 program to simplify operations across all business segments.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Demanding headwinds: Structural combustibles volume declines of 3% to 5% per year challenge Scandinavian Tobacco Group's revenue targets.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Successful funding: Scandinavian Tobacco Group secured solid liquidity by issuing EUR 300 million in senior notes at a 4.875% interest rate.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Strong integration: Scandinavian Tobacco Group has completed multiple value- accretive transactions including Thompson Cigar, Royal Agio, and Mac Baren.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Prudent capital: Chief Executive Officer Niels Frederiksen prioritized balance sheet health over progressive payouts by reducing the dividend.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Vulnerable cyclicality: Premium handmade cigars represent high-priced and infrequent luxury purchases that are highly cyclical.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Regulatory pressure: Scandinavian Tobacco Group faces persistent risks from potential regulatory restrictions on packaging and online sales.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Adverse disputes: Belgian customs and excise authorities are auditing Scandinavian Tobacco Group for wrongful disposal of tobacco waste.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "branding: Scandinavian Tobacco Group controls high-equity handmade brands named Macanudo, CAO, Cohiba, and Alec Bradley.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Temporary disruptions: An exceptionally rare quality issue with raw wrapper leaves recently affected the premium French brand Signature.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Strong conversion: Scandinavian Tobacco Group recorded a robust operating cash conversion of 99.3% during the 2025 fiscal year.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Lagging returns: Scandinavian Tobacco Group reported a low return on invested capital of 7.9% in fiscal year 2025.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Extended capital: Scandinavian Tobacco Group operates with a prolonged cash conversion cycle of 280 days due to curing requirements.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Constant decline: Core cigar and pipe tobacco volumes contract by 3% to 5% annually because of consumer health trends.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "Fierce competition: Mass-market machine-rolled cigar categories suffer from aggressive price competition and ongoing customer downtrading.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Rapid expansion: Alternative modern oral nicotine pouches represent the fastest-growing tobacco category with double-digit volume expansion.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Technological transformation: Scandinavian Tobacco Group is executing its OneProcess enterprise resource planning migration to unify its IT systems.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:25": [
+    {
+     "p": "Profitable integration: Sourcing departments expect the Mac Baren acquisition to deliver DKK 150 million in annual savings by fiscal year 2027.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "Strategic simplification: Commercial teams are actively executing a Brand Simplification roadmap to reduce stock-keeping units by 50%.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "Severe risk: Normalization of trade relations between the United States and Cuba represents a significant structural threat to the business.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:28": [
+    {
+     "p": "Early warning: Decaying digital active customer metrics in the North American Online division would show structural deterioration before headline numbers.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:29": [
+    {
+     "p": "Other side of the story: Rapid integration synergies from the Mac Baren acquisition could exceed expectations and accelerate EBITDA margin recovery.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "High barriers: Scandinavian Tobacco Group operates in a global cigar and smoking tobacco industry characterized by significant structural barriers to entry and strong underlying cash generation.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Favourable deregulation: Scandinavian Tobacco Group has benefited from recent legal victories that lowered regulatory hurdles for premium cigars in the United States.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Strong digital barriers: Scandinavian Tobacco Group leverages its market-leading online retail network to create a powerful distribution barrier in the United States.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Protracted exit dynamics: Scandinavian Tobacco Group operates against a backdrop of prolonged exit dynamics as traditional tobacco categories face structural volume declines.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Rapid pouch expansion: Scandinavian Tobacco Group has successfully expanded into the rapidly growing modern oral nicotine pouch segment to capture shifting consumer preferences.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Favourable demographics shift: Morgan Stanley estimates show that modern oral and e-vapour categories attract a significantly younger and more affluent demographic.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "High cannabis disruption: An industry expert with over 23 years of experience in cigars noted that expanding cannabis legalization is shifting mass-market cigar consumption.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Intense pouch competition: Scandinavian Tobacco Group faces highly competitive and low-margin conditions in the rapidly growing oral nicotine pouch segment.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "policies",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Impending",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Threatening flavor prohibitions: Deutsche Bank analyst Damian McNeela in October 2026 reported that eight European Union member states have demanded severe restrictions on next-generation products.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Favorable regulatory shifts: Scandinavian Tobacco Group enjoys a comparatively benign regulatory outlook in the United States under the current political administration.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Value-accretive consolidation: Scandinavian Tobacco Group targets bolt-on acquisitions and manufacturing rationalization to drive mid-term earnings per share growth.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Other side of the story: Scandinavian Tobacco Group faces a critical structural tail risk if the United States trade embargo on Cuba is lifted.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Other side of the story: Scandinavian Tobacco Group's next-generation growth strategy remains highly vulnerable to aggressive European regulatory interventions.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "Financial profile: growth and profitability (heaviest-weighted section) Reported growth is acquired, not organic.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "Organic net sales declined 3.1%.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Cigars and pipe tobacco have weaker pricing power than cigarettes, so volume erosion is harder to offset than at cigarette-focused peers.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "Margins compressed at every level in fiscal 2025.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "EBITDA margin before special items fell to 19.8% from 22.6%.",
+     "c": "orange",
+     "s": "bui"
+    },
+    {
+     "p": "Returns on capital are low and falling.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Return on invested capital was 7.9% in fiscal 2025, down from 9.4%.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Earnings quality is weaker than adjusted figures suggest, and payouts have been cut.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "The dividend was cut by 47.06%.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Management quality: strategy, capital allocation and stress test (heaviest-weighted section) Management's strategy and resource decisions are coherent, but results are not yet visible.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "The capital allocation record is mixed: integration is strong, shareholder returns are weaker than peers'. Management has completed Thompson Cigar, Royal Agio and Mac Baren.",
+     "c": "yellow",
+     "s": "biu"
+    },
+    {
+     "p": "The dividend was cut 47% to DKK 4.50, and buybacks are suspended until leverage falls below the 2.5 times target.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Premium handmade cigars are high-priced, infrequent and highly cyclical purchases.",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "EU directive revisions could restrict online direct marketing by 2028.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "A potential Belgian excise penalty of EUR 7–9 million is not currently provisioned.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Management quality: moat and the three findings The moat rests on brands, a proprietary online database and pipe tobacco scale, but it does not widen on its own.",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Structural market shrinkage prevents the competitive lead from widening without self-help cost programmes.",
+     "c": "orange",
+     "s": "u"
+    },
+    {
+     "p": "The 280-day cash conversion cycle and the ROIC gap to Altria show that long-term financial results trail those of cigarette peers. - Analyst/Investor Three findings frame the management assessment.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "The largest structural risk is that lifting the US embargo on Cuba would permanently damage handmade leadership in the highly profitable American region.",
+     "c": "red",
+     "s": "biu"
+    },
+    {
+     "p": "The early warning sign of decay is that falling e-commerce customer retention would signal eroding brand equity and near-term market share losses.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "The counter-view is that Mac Baren synergies could exceed expectations and accelerate EBITDA margin recovery, with factory consolidations ahead of schedule raising returns on invested capital.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Price increases have barely mitigated structural volume declines of three to five percent.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "The fixed-cost base creates negative operating leverage.",
+     "c": "orange",
+     "s": "b"
+    },
+    {
+     "p": "This weakness explains the margin compression, low ROIC and dividend cut seen in Section 2.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "It is also the reason the Cuba and TPD3 tail risks matter so much.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "sec-1:1": [
+    {
+     "p": "Revenue predictability remains moderate as stable machine-rolled cigars and pipe tobacco offset the cyclical nature of premium handmade cigars.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Scandinavian Tobacco Group has historical organic revenue declines that contrast with the inorganic growth driven by strategic acquisitions.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Compression of operating margins reflects negative product mix shift and rising production costs that pricing has failed to fully offset.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "Diminished returns on invested capital over the last decade reflect a rising goodwill balance and lower operating earnings.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "High cash conversion rates remain a key financial strength, although working capital delays create near- term volatility.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "Significant gaps between reported and adjusted earnings reflect reorganisation costs, while dividend reductions preserve balance sheet strength.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "Potential changes in regulations and the US-Cuba embargo pose severe long-term structural risks to Scandinavian Tobacco Group's profit pools.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "High digital customer satisfaction drives e-commerce loyalty, while flavor bans and regulations threaten customer retention.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-7:3": [
+    {
+     "p": "Proprietary online direct-to-consumer networks insulate Scandinavian Tobacco Group from wholesale intermediaries, though regulatory changes and a lifted Cuban embargo pose structural threats.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Upstream supply signals point to persistent climate risks and raw material anomalies that challenge Scandinavian Tobacco Group's manufacturing volumes and margins.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Competitor promotions in the oral nicotine segment remain elevated, while industry experts signal intense pricing pressures in mass-market cigar channels.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-8:3": [
+    {
+     "p": "Working-capital analysis confirms that Scandinavian Tobacco Group operates with a prolonged cash conversion cycle relative to cigarette-focused peers.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Historic brand integrations and disciplined capital reallocation define Niels Frederiksen's mixed financial track record.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "Regulatory crackdowns and macroeconomic downturns represent severe operational stress points for Scandinavian Tobacco Group.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-9:6": [
+    {
+     "p": "Elevated cash conversion rates are offset by lower return profiles and extended working capital days compared to cigarette-focused peers.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-9:7": [
+    {
+     "p": "Structural market declines prevent Scandinavian Tobacco Group's competitive advantages from widening organically without intense self-help initiatives.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-9:8": [
+    {
+     "p": "Future margin improvement depends on completing the OneProcess ERP transition and capturing Mac Baren operational synergies.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-9:9": [
+    {
+     "p": "A potential lifting of the Cuban trade embargo represents the largest structural threat to Scandinavian Tobacco Group's long-term business quality.",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "Severe European tax hikes and upcoming TPD3 directives threaten combustibles and next-generation growth, while US federal regulatory risks remain comparatively low.",
+     "c": "orange",
+     "s": "i"
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Board change: Henrik Amsinck left the Board of Directors in April 2025, with Ricardo Oberlander appointed as successor during the general meeting.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Stable oversight: The transition of board seats at Scandinavian Tobacco Group in April 2025 maintained a strong mix of global tobacco and consumer goods expertise.",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "This governance rotation ensures that board-level supervision remains robustly aligned with the execution of the Focus2030 strategy.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Persistent leadership: Scandinavian Tobacco Group has maintained high stability in its executive ranks, with chief executive Niels Frederiksen and finance chief Marianne Rørslev Bock continuing to lead the company through 2026.",
+     "c": "lightgreen",
+     "s": "bui"
+    },
+    {
+     "p": "This continuity provides consistent management during the initial roll-out of the multi-year Focus2030 corporate program.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Aligned compensation: The long-term incentive plan for 2025 aligned executive compensation with shareholder returns by granting performance share units to top executives.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Chief executive Niels Frederiksen was granted 41,216 units, and chief financial officer Marianne Rørslev Bock received 20,440 units.",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "The fair value of the performance share units expected to vest was DKK 12.5 million at the grant date.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Organizational",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Diverse leadership: Scandinavian Tobacco Group achieved a solid diversity profile with women representing 33% of the board and senior executives.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Financial",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Positive direction: Scandinavian Tobacco Group has outlined clear financial metrics to evaluate its long-term strategy.",
+     "c": "lightgreen",
+     "s": "u"
+    },
+    {
+     "p": "Corporate goals for 2030 include achieving a return on invested capital above 11%.",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "Generating strong cash flows remains a priority to enhance attractive shareholder returns through 2030.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Ambitious goals: Deutsche Bank analyst McNeela reported in August 2026 that progress on the Focus2030 program should drive a stock re-rating.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Incremental progress: Scandinavian Tobacco Group reported that its combined tobacco categories achieved organic net sales stabilization in early 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Performance metrics show that gross margins before special items improved by more than 50 basis points during the first half of 2026.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Critical milestones: Scandinavian Tobacco Group has achieved stable net sales and margins in its core categories during the first nine months of 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Executive management intends to deliver sustainable free cash flow before acquisitions of more than DKK 1.2 billion by 2030.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Handmade",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Market opportunities: Scandinavian Tobacco Group currently holds a 13% market share in the fragmented United States handmade cigar segment.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Chief Executive Officer Niels Frederiksen stated during the capital markets day that power brands account for 45% of own net sales.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Strategic initiatives target expanding United States market share to more than 15% by 2030.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Solid execution: Deutsche Bank analyst McNeela reported in August 2026 that handmade cigars achieved solid organic growth of 5% in the second quarter.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Swedish success: Scandinavian Tobacco Group reported that XQS delivered 9% organic net sales growth during the first nine months of 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Volume market share for XQS in Sweden increased to 13.5% from 11.4% in the same period.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Launching stronger 10mg nicotine formats and nicotine-free peppermint variants enhances the brand's competitive positioning.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Rising competition: DNB Carnegie analyst Ekman reported that the European nicotine pouch category remains highly competitive and barely profitable.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Consolidation",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Management targets a substantial 50% reduction in the total number of brands and active stock-keeping units by 2030.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Core divestments: Scandinavian Tobacco Group completed the divestment of its fine-cut tobacco brands BREAK and Moro on 1 October 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "The asset sale to Japan Tobacco achieved a transaction value of DKK 1.3 billion, yielding DKK 1.0 billion post-tax.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Dilutive impact: Scandinavian Tobacco Group reported that BREAK and Moro accounted for approximately 4% of net sales and 6% of adjusted EBITDA in 2025.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Strategic acquisition: Scandinavian Tobacco Group acquired Mac Baren Tobacco Company in 2024 to consolidate its global leadership in pipe tobacco.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Operational streamlining: Deutsche Bank analyst McNeela reported that the company is consolidating fine-cut tobacco production at its Holstebro site.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Other side of the story: Scandinavian Tobacco Group's Focus2030 targets may mask structural industry declines that a simple portfolio simplification cannot halt.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Accelerated downtrading: Consumer buying behavior has shifted significantly as tobacco users increasingly migrate from Scandinavian Tobacco Group's premium offerings to lower-priced alternatives.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Resilient premium: Scandinavian Tobacco Group achieved a solid 4% organic sales growth in its handmade cigar segment during the first nine months of 2026.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Regional divergence: Scandinavian Tobacco Group experienced stabilizing consumer trends in North America while the European machine-rolled cigar market remains depressed.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Fierce price: Scandinavian Tobacco Group face aggressive promotional activity in both online and retail channels within the United States premium cigar segment.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Declining share: Scandinavian Tobacco Group has experienced ongoing market share erosion in Europe due to competitors offering cheaper alternatives.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Mass competition: Scandinavian Tobacco Group faces intense competition in the mass market cigar segment from established global tobacco manufacturers.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Unregulated competition: Scandinavian Tobacco Group face indirect commercial disruption from thousands of illicit disposable e-vapor products that bypass official regulatory channels in the United States.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Product substitution: Scandinavian Tobacco Group faces persistent long-term risks as consumers migrate from premium cigars to alternative oral nicotine products.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Digital commerce: Scandinavian Tobacco Group leverages online direct-to-consumer platforms to convert offline consumers to next-generation oral products.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Tightening controls: Scandinavian Tobacco Group faces potential regulatory headwinds from the upcoming European Tobacco Products Directive expected between 2028 and 2030.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Restrictive rules: Scandinavian Tobacco Group is preparing for broader plain packaging mandates that have already been enacted in Canada and Denmark.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Excise pressure: Scandinavian Tobacco Group faces persistent profitability threats from escalating excise taxes across its key European jurisdictions.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Flavour restrictions: Scandinavian Tobacco Group closely monitors potential United States Food and Drug Administration regulation concerning premium cigar flavorings.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Concentrated sourcing: Scandinavian Tobacco Group relies on agricultural supply networks concentrated in the Dominican Republic, Honduras, Nicaragua, and Indonesia.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Synergy integration: Scandinavian Tobacco Group is actively consolidating its manufacturing footprint following the recent strategic acquisition of Mac Baren.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Cyclical exposure: Scandinavian Tobacco Group faces notable cyclical exposure within its premium handmade cigar segment in the United States.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Defensive buffer: Scandinavian Tobacco Group leverages its market-leading pipe tobacco business to act as a counter-cyclical buffer during periods of macroeconomic stress.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "E-commerce predictability: Scandinavian Tobacco Group's extensive direct-to-consumer e-commerce platforms provide visible and predictable revenue streams across the economic cycle.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Consumer headwinds: Scandinavian Tobacco Group's global performance remains highly sensitive to inflation and elevated borrowing costs that squeeze household budgets.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Tariff impacts: Scandinavian Tobacco Group experienced profitability headwinds from trade tariffs and promotional actions within its North American online business.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Interest rates: Scandinavian Tobacco Group's elevated debt levels make its financial results sensitive to interest rate fluctuations.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Profitability",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Improving gross margins: Scandinavian Tobacco Group has achieved notable success in expanding its core profitability through SKU simplification and manufacturing efficiencies.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Stabilizing",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Elevated special items: Scandinavian Tobacco Group continues to incur substantial nonrecurring expenses that impact reported operating income.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Steady segment growth: Scandinavian Tobacco Group has benefited from robust expansion in its premium direct-to-consumer and retail businesses.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Cash",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Strong cash conversion: Scandinavian Tobacco Group maintains exceptional efficiency in turning operating profits into hard cash.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Disciplined capital spending: Scandinavian Tobacco Group has managed its capital expenditures conservatively to maximize free cash flow generation.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Peer leverage target: Scandinavian Tobacco Group targets a leverage profile that aligns closely with major global tobacco peers.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Valuation",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Resuming share buybacks: Scandinavian Tobacco Group is poised to restart its capital return programs following the successful completion of non-core brand disposals.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Discounted peer valuation: Scandinavian Tobacco Group trades at a substantial valuation discount relative to its international tobacco competitors.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Superior cash yields: Scandinavian Tobacco Group offers exceptional cash generation that outperforms all of its global tobacco peers.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Lagging total returns: Scandinavian Tobacco Group has experienced weak stock market performance compared with highly resilient international competitors.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Other side of the story: A bearish view of Scandinavian Tobacco Group's financial profile indicates that near-term margin expansion may rely too heavily on temporary duty and tariff refunds.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "Other side of the story: The dilutive impact of divesting highmargin assets could also pressure Scandinavian Tobacco Group's long-term profitability.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Steadily declining revenue: Scandinavian Tobacco Group experienced a multi-year contraction in reported net sales from 2023 through 2025.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Deteriorating operating income: Scandinavian Tobacco Group suffered from falling operating earnings before interest and taxes over the last three years.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Weakening cash margins: Scandinavian Tobacco Group experienced a steady drop in its earnings before interest, tax, depreciation, and amortization before special items.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Falling net profits: Scandinavian Tobacco Group recorded contracting net profits during the multi-year period ending in 2025.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Persistent restructuring burdens: Scandinavian Tobacco Group incurred substantial special items that historically reduced reported operating profits.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Disrupted operating systems: Scandinavian Tobacco Group suffered severe market share losses in its core European markets due to software implementation errors.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Nonrecurring profit windfalls: Scandinavian Tobacco Group experienced a temporary boost in earnings due to substantial regulatory refunds in 2026.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Fluctuating cash generation: Scandinavian Tobacco Group recorded significant working capital swings that impacted cash flows over the last three years.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Temporal shipping shifts: Scandinavian Tobacco Group's quarterly performance is often distorted by the timing of bulk product shipments.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Guidance",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Unexpected profit recovery: Scandinavian Tobacco Group surprised the market in late 2026 by delivering third quarter operating results that surpassed conservative analyst forecasts.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Cautious consensus views: Scandinavian Tobacco Group's recent guidance upgrade has been met with analytical skepticism regarding its long-term sustainability.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "Severe earnings downgrades: Scandinavian Tobacco Group experienced massive sell-side downgrades following its disappointing full-year 2025 results.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "results: Scandinavian Tobacco Group delivered positive Q3 results with net sales growing to DKK 2,434 million, beating the consensus estimate of DKK 2,357 million by 3%.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Stellar profitability: Scandinavian Tobacco Group reported adjusted earnings per share of DKK 4.28 for the third quarter, exceeding the consensus forecast of DKK 3.40 by 26%.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Raised expectations: Scandinavian Tobacco Group adjusted its full-year 2026 financial guidance following the robust third-quarter performance.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "recovery: Scandinavian Tobacco Group experienced strong demand in its Europe Branded division during the third quarter.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Solid growth: Scandinavian Tobacco Group achieved consistent performance in its North America Online and Retail segment during Q3.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Mixed results: Scandinavian Tobacco Group faced top-line pressure in its North America Branded and Rest of World division.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Margin windfalls: Scandinavian Tobacco Group benefited from elevated duty and tariff refunds that bolstered its reported profitability.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Ongoing integration: Scandinavian Tobacco Group continues to absorb costs from integrating the acquired Mac Baren business.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Other side of the story: A critical reading of the Q3 performance reveals that Scandinavian Tobacco Group's positive results were largely driven by temporary windfalls that mask ongoing structural declines in its core markets.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "discount: Scandinavian Tobacco Group trades at a substantial valuation discount relative to its international tobacco peers.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Superior yield: Scandinavian Tobacco Group delivers a superior cash generation profile compared with all of its major global peers.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Lagging growth: Scandinavian Tobacco Group ranks last among peers for top-line expansion as combustible volume declines drag down net sales.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Exceptional delivery: Scandinavian Tobacco Group outperformed all peers in recent earnings per share delivery due to substantial duty refunds and positive shipping phasing.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Favorable revisions: Scandinavian Tobacco Group has experienced the most positive consensus estimate revisions among tobacco peers following its strong third-quarter results.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Structural decline: Sector-wide forces across the global tobacco market remain predominantly structural rather than cyclical as combustible volumes contract.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Strong cashflow: Scandinavian Tobacco Group demonstrates superior cash conversion compared with peers, but its earnings quality remains exposed to non-recurring items.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "Other side of the story: A critical assessment of Scandinavian Tobacco Group's relative momentum indicates that its apparent earnings outperformance is highly fragile.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "valuation: DNB Carnegie analyst Ekman upgraded the Scandinavian Tobacco Group target price to DKK 85 from DKK 78 on 12 November 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Bullish momentum: Deutsche Bank analyst McNeela upgraded Scandinavian Tobacco Group to a Buy rating with a target price of DKK 100 on 12 November 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Rising estimates: DNB Carnegie analyst Ekman upgraded future earnings per share assumptions for the 2026 to 2028 period by 4% to 6%.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Risks",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Regulatory threats: Deutsche Bank analyst McNeela identified potential United States Food and Drug Administration restrictions on cigar flavors as a key downside risk.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Resumed returns: DNB Carnegie analyst Ekman projected that the recent DKK 1.3 billion German brand divestment will lower group leverage to 2.0 times.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Synergistic benefits: Deutsche Bank analyst McNeela reported that the integration of the acquired Mac Baren business remains on track.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Accelerated recovery: Scandinavian Tobacco Group completed the divestment of its fine-cut tobacco brands BREAK and Moro on 1 October 2026 for post-tax proceeds of DKK 1.0 billion.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Favorable capital: DNB Carnegie analyst Ekman expects Scandinavian Tobacco Group to launch a new DKK 0.5 billion share repurchase program in the near term.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Conservative assumptions: Deutsche Bank analyst McNeela raised his adjusted earnings per share forecasts by up to 7% for outer years due to lower interest costs.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Machine-Rolled",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Normalised production: Scandinavian Tobacco Group resolved a rare raw tobacco quality issue that interrupted supply for the Signature brand in France and the Netherlands.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Improving margins: Deutsche Bank analyst McNeela highlighted that the gross margin for the combined machine-rolled cigars and smoking tobacco category improved to 53.8% in 9M 2026 from 50.9% in 9M 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Resilient performance: Deutsche Bank analyst McNeela reported that premium handmade cigars achieved solid organic sales growth of 4% during the first nine months of 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Market outperformance: Deutsche Bank analyst McNeela reported that Scandinavian Tobacco Group nicotine pouch volumes in Sweden, Denmark, and the United Kingdom grew 25% in 9M 2026, outperforming overall market growth of 19%.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Competitive pressures: DNB Carnegie analyst Ekman reported that the European nicotine pouch segment remains highly competitive and barely profitable for Scandinavian Tobacco Group.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Execution dependencies: DNB Carnegie analyst Ekman noted that any failure to stabilize core machine- rolled cigar sales will erode the cash needed to fund buybacks and next-generation products.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Other side of the story: Bearish analysis suggests that future earnings could collapse if European machine- rolled cigar volumes contract faster than cost synergies can offset.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Unstable targets: Scandinavian Tobacco Group has established a challenging track record of failing to meet its initial annual financial targets.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Skeptical consensus: Deutsche Bank analyst Damian McNeela reported on 12 November 2026 that brokers remain cautious about the long-term sustainability of the upgraded earnings base.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "sensitivity: Scandinavian Tobacco Group's next-year earnings are highly sensitive to shifts in organic sales volume.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Persistent vulnerability: Scandinavian Tobacco Group's financial profile remains highly vulnerable to small changes in operational profitability.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Substantial risk: Scandinavian Tobacco Group faces substantial transaction and translation risks due to foreign exchange fluctuations.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Other side of the story: A bearish view suggests that compounding operational issues will prevent Scandinavian Tobacco Group from meeting even its revised guidance.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Organic sales growth: Management targets organic sales growth of -2% to 0%, where a level below -3% reported quarterly signals a major problem.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Adjusted",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Free cash flow: Executive officers target free cash flow of DKK 1.2 billion to DKK 1.4 billion, where falling below DKK 1.0 billion quarterly signals trouble.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Net leverage ratio: The company targets a leverage ratio of 2.0 times by year-end, where a level above 2.5 times reported quarterly signals a problem.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "European market share: Traditional machine-rolled operations target stabilising European market share at 25.8%, where dropping below 25% reported quarterly signals severe competitive pressure.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Nicotine pouch expansion: Flagship brand XQS targets 9% organic net sales growth in Sweden, where dropping below 5% reported quarterly signals an execution failure.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "Guidance",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Severe operational: Scandinavian Tobacco Group suffered severe strategic and operational setbacks due to internal execution errors during major system integrations.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Unexpected supply: Scandinavian Tobacco Group experienced unexpected external supply disruptions that further complicated its strategic recovery.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Mixed strategic: Scandinavian Tobacco Group has delivered mixed strategic results as its traditional categories contract while next-generation oral products expand rapidly.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Poor execution: Scandinavian Tobacco Group's track record of frequent guidance revisions compares poorly with larger international tobacco competitors.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "Skeptical upgrade: Scandinavian Tobacco Group upgraded its full-year 2026 financial expectations in November 2026 following strong third-quarter results.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:6": [
+    {
+     "p": "Other side of the story: Scandinavian Tobacco Group's updated guidance may prove conservative if cost-saving synergies and finalized software integrations deliver profits ahead of schedule.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "Next-year",
+     "c": "yellow",
+     "s": "iu"
+    },
+    {
+     "p": "Deutsche Bank raised outer-year EPS forecasts by up to 7% on lower interest costs.",
+     "c": "lightgreen",
+     "s": "ui"
+    },
+    {
+     "p": "Quality of the earnings base: Skepticism persists about whether the elevated earnings base can be maintained into 2027.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Earlier, EPS forecasts had been cut by 19% to 20% after the disappointing full-year 2025 results.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Focus2030 framework: The 2030 goals include return on invested capital above 11%.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Management also targets free cash flow before acquisitions above DKK 1.2 billion by 2030.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Handmade cigar power brands: Power brands account for 45% of own net sales.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "The strategy targets US market share above 15% by 2030.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Premium handmade cigars grew 4% organically in the first nine months of 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "7 - Analyst/Investor",
+     "c": "lightgreen",
+     "s": "ui"
+    },
+    {
+     "p": "Pouches remain below 5% of group net sales.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "The European segment is highly competitive and barely profitable.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Portfolio simplification and divestment: Management targets a 50% reduction in brands and SKUs by 2030.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "These brands made up about 4% of net sales and 6% of adjusted EBITDA, so the sale is dilutive over the next twelve months.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Cost programs: The Mac Baren integration is expected to deliver DKK 150 million in annual synergies by 2027.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "OneProcess targets DKK 200 million in cost improvements over two years.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Capital returns: DNB Carnegie expects a DKK 0.5 billion share repurchase program following the divestment.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Leverage is expected to fall to 2.0 times by year-end.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Structural demand decline: Cigars and smoking tobacco face a structural volume decline of at least 3% to 5% annually.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "European machine-rolled volume share slipped to 25.8% from 27.0%.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Regulation: Germany's front-loaded excise increases could require retail price rises of 12% to 14%.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Potential US flavor restrictions are a severe threat to mass cigar volumes.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Cycle and currency: Machine-rolled cigars and pipe tobacco are resilient in downturns.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Handmade cigars are discretionary and cyclical.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "Premium handmade cigars in the US account for about 45% of group net sales, which creates dollar exposure.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "Q3 2026 beat: Net sales of DKK 2,434 million beat consensus by 3%.",
+     "c": "green",
+     "s": "uib"
+    },
+    {
+     "p": "EBIT of DKK 441 million was 20% above consensus.",
+     "c": "green",
+     "s": "bi"
+    },
+    {
+     "p": "Adjusted EPS of DKK 4.28 exceeded the DKK 3.40 consensus by 26%.",
+     "c": "green",
+     "s": "biu"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Nine-month organic growth was only 0.5%.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Temporary support: About DKK 70 million of sales were pulled forward from the fourth quarter.",
+     "c": "orange",
+     "s": "bui"
+    },
+    {
+     "p": "Duty refunds added DKK 116 million to year-to-date EBITDA. A further DKK 50 million in refunds is expected in the fourth quarter.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Balance sheet and cash: Leverage stood at 2.7 times at the end of Q3.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Nine-month cash conversion was 114.5%.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "The 2026 free cash flow expectation was raised to DKK 1.2 billion to DKK 1.4 billion.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "Historical misses: Initial annual targets were missed in three of the past four years.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "Internal and external causes: The CEO acknowledged that SAP roll-out problems and Agio factory integration mistakes disrupted European supply.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "Current upgrade: The upgrade was heavily supported by non-recurring tariff and duty refunds.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Management must prove underlying sales stabilization before rebuilding credibility.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Sensitivity: A 2-point change in volume growth moves next-year EPS by about 8%.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "Peer standing: The group ranks at about the sixty-seventh percentile across four earnings momentum measures.",
+     "c": "yellow",
+     "s": "b"
+    },
+    {
+     "p": "It is in the bottom tier for organic revenue growth but leads peers on recent quarterly EPS delivery and upward consensus revisions.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "exec:18": [
+    {
+     "p": "Broker split: Recommendations are 61% buy, 35% hold and 4% sell.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "Q4 reversal: The phasing benefit is expected to reverse in Q4, lowering late-year profits.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Q3 strength largely reflected temporary windfalls that mask structural declines in core markets.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Core erosion: Continued volume contraction and market share losses in Europe threaten the strategic earnings model.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Shortfalls in Mac Baren savings or further OneProcess delays could keep leverage too high to resume buybacks.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Upside case: DNB Carnegie's scenarios span EBITDA margins from 17% in the bear case to 23% in the bull case.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Scandinavian Tobacco Group's Focus2030 strategy targets long-term earnings expansion by stabilizing core categories and delivering return on invested capital above 11% by 2030.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "Scandinavian Tobacco Group focuses its handmade cigar strategy on four power brands to grow its United States market share from 13% to over 15%.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Structural volume declines and consumer downtrading in mature markets challenge Scandinavian Tobacco Group's core cigar sales.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "Fragmented industry structures and intense price competition in online and retail channels limit Scandinavian Tobacco Group's pricing flexibility.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Rapid expansion of next-generation nicotine products disrupts traditional tobacco sales and demands substantial promotional investment.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "Looming European and United States regulatory frameworks threaten to increase compliance costs and restrict marketing for core tobacco brands.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "Rare raw tobacco quality issues and geographically concentrated leaf sourcing networks pose persistent risks to Scandinavian Tobacco Group's supply chain.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Structural revenue contractions and rising special items pressure Scandinavian Tobacco Group's performance, but premium segment gains support core profitability stabilization.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "Divesting non-core German assets restores Scandinavian Tobacco Group's leverage toward its target while strong cash conversion drives robust cash inflows.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-4:4": [
+    {
+     "p": "Scandinavian Tobacco Group supports attractive shareholder returns through growing ordinary dividend payments and the expected resumption of share buyback programs.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-4:5": [
+    {
+     "p": "Undemanding valuation multiples and exceptional free cash flow yields highlight Scandinavian Tobacco Group's substantial discount to international tobacco peers.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "Persistent volume contractions in combustible categories drove a multi-year decline in reported net sales and operating profits at Scandinavian Tobacco Group.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "High special items from system integration and regulatory cost write-downs persistently compromised the earnings quality of Scandinavian Tobacco Group.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "Frequent revisions to annual profit outlooks have damaged Scandinavian Tobacco Group's credibility with major sell-side investment analysts.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Scandinavian Tobacco Group delivered strong Q3 results that beat consensus estimates on sales, EBIT, and EPS, driven by favorable shipment timing and tariff refunds.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "Temporary shipment phasing and duty refunds boosted Q3 profitability but are expected to reverse and depress fourth-quarter operating margins.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Scandinavian Tobacco Group trades at a substantial valuation discount to international peers despite delivering a superior free cash flow yield.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "Positive consensus earnings revisions for Scandinavian Tobacco Group contrast with peer downgrades but remain heavily reliant on temporary nonrecurring items.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Dissenting analysts highlight structural volume contractions and regulatory hurdles as key headwinds that could derail long-term earnings growth.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "Restored financial flexibility from non-core asset sales positions Scandinavian Tobacco Group to resume share buyback programs to accelerate earnings per share.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Stabilizing market shares and gross margins in European machine-rolled cigars represents the primary driver of group operating profits.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "Interlocking cost savings, core stabilization, and share buybacks must succeed together to achieve the group's long-term earnings per share targets.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "Upgraded full-year financial guidance reflects strong near-term margins but masks a challenging historical track record of initial forecasting misses.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "Structural cost savings from facility consolidations could boost earnings, but recurring software delays and quality disruptions present persistent downside risks.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "Repeated forecasting misses and internal operational challenges have historically undermined Scandinavian Tobacco Group's financial guidance and damaged its credibility with market analysts.",
+     "c": "orange",
+     "s": "b"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1796 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-15T09:11:36Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Highly-penetrated specialty pharma: Specialty Pharma operates under the Nextmune brand, serving over 20,000 veterinarians across 60 countries.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:14": [
+    {
+     "p": "Direct sales transition: Specialty Pharma is terminating distribution contracts to transition directly to own sales forces.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:15": [
+    {
+     "p": "RESULT FOR QUERY Direct customer access: Through the Nextmune platform, Vimian directly reaches more than 20,000 veterinarians without intermediaries.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:24": [
+    {
+     "p": "High recurring predictability: Nextmune and Indical leverage consumables and testing services to drive highly predictable revenue streams.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:25": [
+    {
+     "p": "Razor-blade diagnostic model: Indical's SmartLab subscription locks in recurring sales of extraction reagents and consumables.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:30": [
+    {
+     "p": "Lagging operational scalability: The company is still working on operational excellence to build a fully scalable business.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:31": [
+    {
+     "p": "RESULT FOR QUERY Accelerated cross-selling programs: Cross-selling programs across verticals represent 18% of total group sales, driving organic growth.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:33": [
+    {
+     "p": "Active execution reset: Recent executive transitions reflect the board's intent to inject urgency and operational discipline.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:35": [
+    {
+     "p": "Significant executive transition: In November 2025, Alireza Tajbakhsh was appointed as the new Group CEO.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:42": [
+    {
+     "p": "Interim leadership structure: CFO Carl-Johan Zetterberg Boudrie serves as the Interim Head of Specialty Pharma.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:43": [
+    {
+     "p": "Planned leadership departure: Acting leadership was established following the planned departure of Magnus Kjellberg in spring 2026.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:44": [
+    {
+     "p": "Disciplined roll-up strategy: Vimian has acquired 58 businesses in the last nine years across its four verticals.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:46": [
+    {
+     "p": "Other side of the story: apparent revenue stability relies on a decentralized roll-up model that is highly vulnerable to post-acquisition integration friction and execution bottlenecks in key elective categories like Page 7 of 37 ©2026, AlphaSense, Inc.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Sustained proforma momentum: Group proforma revenues increased from EUR 402m in 2024 to EUR 430.40m in 2025, reflecting solid underlying niche integration.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Historic organic volatility: Organic sales growth was highly volatile historically, reaching 16.50% in 2021 but dropping to 3.70% in 2022",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Long-term growth support: Jefferies analysts argue that structural pet humanization trends support a long-term compound annual growth rate of 12% for the group.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Peer gross margin advantage: Vimian's gross margin of 68.90% sits materially above Swedencare's historical gross margin of 54.60% due to a high proprietary brand mix.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Temporary investment headwinds: Adjusted EBITA margin fell further to 25.20% in Q1 2026 from 26.30% in Q1 2025, impacted by international veterinary service expansion Operating profit – recovery trend: Operating profit margin improved from 13.10% in 2024 to 15.70% in 2025, driven by",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Non-adjusted margin pressure: Reported operating margins remain structurally weighed down by heavy amortization of acquisition-related intangibles, which reached EUR 23.80m in 2025.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Efficiency improvement efforts: Net working capital decreased to EUR 92.80m (21% of revenue) in Q1 2026, demonstrating progress in inventory management Inventory days – persistent buffering: MedTech inventory remained elevated as the company built up orthopedic stock to manage potential supply chain and",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Peer-relative return deficit: Vimian's reported 9.40% ROIC significantly lags Zoetis's consistent 18.40% return and IDEXX's outstanding 41% return profile Capital allocation – M&A focus: Vimian deployed its entire cash flow into acquisitions and debt paydown, completely avoiding dividend distributions Page 9 of 37",
+     "c": "orange",
+     "s": "ui"
+    },
+    {
+     "p": "RESULT FOR QUERY Directed equity raises: The group completed a directed share issue of SEK 1.50B to finance dental acquisitions like iM3.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Historic debt accumulation: Gearing peaked at 3.0x in 2022 before the group implemented capital raises to fund ongoing M&A.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Capital market refinancing: Vimian issued EUR 150m in senior unsecured bonds in 2025 to optimize its capital structure and fund",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Outlier-explanation row: IDEXX represents a major ROIC outlier at 41% due to its highly profitable, asset-light recurring consumable stream",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "High diagnostics",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "High companion concentration: The companion animal health sector is expanding at a high-single-digit rate.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "RESULT FOR QUERY Extreme global concentration: Five global players command approximately 70% of the core animal health market.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Strong manufacturer pricing: Global innovators maintain immense pricing power, successfully implementing price hikes well above core inflation.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "Emerging clinic leverage: Consolidated veterinary groups leverage their massive purchasing power to demand volume discounts and preferential terms.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "Fragile clinic volumes: Vet clinics face persistent soft demand, with office visits down 1.80% in early 2026.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:31": [
+    {
+     "p": "Intensifying competitive friction: Major players face stepped-up competition in core blocks, eroding historic first-mover product advantages.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:37": [
+    {
+     "p": "Other side of the story: aggressive clinic-level price hikes may hit a structural ceiling, forcing financially strained owners to skip routine diagnostics and decline treatment.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Intellectual property focus: Vimian captures the highest-margin stages of the animal health value chain by avoiding capital-intensive upstream manufacturing and downstream distribution assets.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Outstanding product margins: specialty animal health IP owners command group gross margins of 68.90% to 70% due to patent protections and proprietary formulations",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "RESULT FOR QUERY Scalable service platform: Veterinary Services (VetFamily) delivers a 27.50% adjusted EBITA margin, capturing high-margin GPO membership fees",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Low-margin diagnostic headwinds: molecular livestock diagnostics operate at a structurally lower adjusted EBITA margin of 13.80%",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Capital-efficient asset-light upstream: Vimian maintains an asset-light model by outsourcing the majority of product manufacturing to trusted partners",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Margin dilution risk: co-owned clinics dilute VetFamily's service margin because mature clinics carry a lower EBITDA margin around 20%",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Short-duration diagnostic contracts: Diagnostics segment contracts generally run shorter than one year, exposing the business to annual re-tender risks.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Predictable recurring consumable sales: Specialty Pharma utilizes a consumable-heavy razor-and-blade model, where chronic allergy treatments drive recurring clinic purchasing patterns.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "High hardware integration: Movora MedTech locks in surgeons through expensive, integrated hardware systems and mandatory proprietary tools.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "High specialty pharma lock-in: Nextmune's customized immunotherapy treatments create long-term patient-level lock-in that clinicians cannot easily substitute.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "Direct-to-clinic distribution push: Specialty Pharma transitions to direct sales forces in Western Europe, strengthening direct veterinarian feedback channels.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:18": [
+    {
+     "p": "Discretionary spending pushback: Clinicians face pet owner pushback on high-ticket, out-of-pocket elective orthopedics due to elevated household inflation.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:19": [
+    {
+     "p": "Elective procedure deferrals: High surgical costs cause consumers to push forward joint replacements, unlike highly inelastic acute care procedures.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "RESULT FOR QUERY Softening elective volumes: MedTech orthopedic volumes in North America have remained soft since summer 2024, reflecting rising retail pricing sensitivity.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:20": [
+    {
+     "p": "Consolidated",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Disruptive delivery exposures: Any supply delays or quality failures from third-party manufacturers could directly impair customer order fulfillment.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Elevated",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Severe hurricane exposures: MedTech operations in Florida are vulnerable to hurricane-related transportation delays and power outages.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Volatile raw materials: MedTech orthopedics remains highly dependent on raw material pricing, particularly titanium and stainless steel.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Systemic tariff exposures: Potential trade policies pose a risk, with tariffs anticipated to impact approximately half of U.S. revenues.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:14": [
+    {
+     "p": "Marginal margin impacts: Analysts estimate these US tariff barriers would create a low-single-digit percentage point headwind on EBITA.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:15": [
+    {
+     "p": "Active supplier negotiations: Management is negotiating pricing concessions with existing supply partners to share the margin impact.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:18": [
+    {
+     "p": "Direct commercial transition: Specialty Pharma is systematically converting historical third-party distributor relationships into highly profitable direct sales channels.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:21": [
+    {
+     "p": "Outstanding direct mix: MedTech orthopedics under Movora generates 95% of sales through its direct channels, minimizing distributor reliance.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-6:22": [
+    {
+     "p": "Scalable dental integration: Converting the acquired iM3 dental distribution channels to direct sales supports multi-year margin expansion.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:26": [
+    {
+     "p": "Other side of the story: Vimian's transition to direct-to-customer sales increases internal commercial overheads, potentially exposing margins if direct volume growth fails to offset higher sales opex.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Competitive diagnostics tiering: IDEXX maintains undisputed Tier 1 leadership in in-clinic diagnostics, capturing 72% point-of-care equipment market share in early 2026.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:14": [
+    {
+     "p": "Disrupted dermatology dominance: Zoetis's flagship Apoquel and Cytopoint franchises are surrendering substantial dermatology market share to Elanco's newly launched Zenrelia.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:18": [
+    {
+     "p": "Severe financial repercussions: Heightened competitive pressure and lower clinical traffic led to a flat organic companion animal quarter for Zoetis in Q1 2026.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:19": [
+    {
+     "p": "Subsequent stock devaluation: Zoetis shares fell 21.50% in a single day in May 2026 after admitting intensified competitive forces were hammering key companion franchises.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:20": [
+    {
+     "p": "Massive distributor consolidation: Covetrus and MWI Animal Health announced a pending merger in 2026, combining the largest distribution and prescription networks.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:22": [
+    {
+     "p": "Consolidated platform dominance: The combined entity will leverage Covetrus's 40% practice management software (PIMS) market share to lock in veterinary clinics downstream.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-7:23": [
+    {
+     "p": "Disruptive retail expansion: E-commerce giant Chewy acquired Modern Animal in Q2 2026, instantly expanding its physical clinic footprint from 18 to 47 locations.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:26": [
+    {
+     "p": "Other side of the story: Vimian's niche focus may leave it exposed if diversified giants weaponize their PIMS and reference lab ecosystems to lock out independent players.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Severe distributor destocking: Global leader Zoetis experienced a massive $50m to $75m companion animal destocking drag in early 2026.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Lackluster clinic traffic: IDEXX Laboratories revised its 2026 outlook, projecting a 1.50% contraction in US clinical visits.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Stable cash conversion: Vimian generated solid cash flows, achieving 92% normalized fourth-quarter cash conversion excluding litigation inflows.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "RESULT FOR QUERY DSO sequential trajectory: Days Sales Outstanding widened to 51.31 days (calculated) in Q1 2026, up from 49.21 days (calculated) in 2025.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Supply chain concessions: Upstream manufacturers are actively negotiating with suppliers to achieve pricing concessions and mitigate tariff risks. - Conference",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Strong operational record: He successfully guided Vet Services through consistent double-digit growth.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Strategic leadership transition: The board appointed Tajbakhsh to accelerate operational execution across decentralized segments.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Targeted",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Smooth succession execution: Leadership transitions appear low-risk due to the deep internal talent pool and strategy continuity.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Disciplined",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Strict target filters: The M&A team screens hundreds of targets annually, focusing strictly on profitable, niche veterinary market leaders.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Complete dividend avoidance: Management prioritizes capital reinvestment and reinvests 100% of profits into organic growth and bolt-on acquisitions.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Gearing limit discipline: Capital policies mandate keeping net debt under 3.0x pro-forma adjusted LTM EBITDA, protecting credit profiles.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Refinanced capital structure: Gearing fell to 2.0x in 2025 from 2.1x in Q3, optimized by issuing EUR 150m senior unsecured bonds.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "Defensive purchase pricing: Vimian historically pays low purchase multiples, averaging 2.5x EV/Sales and 7.5x EV/EBITDA pre-synergies.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "High multiple arbitrage: Rolling up cheap private assets into a highly-valued public platform provides immediate, recurring valuation arbitrage.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Robust cash generation: Asset-light operations support strong cash flows, yielding an impressive 101% operational cash conversion in 2025.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:25": [
+    {
+     "p": "Diluted return profile: Reported return on invested capital sat at a modest 9.40% in 2025, weighed down by heavy acquisition goodwill.",
+     "c": "orange",
+     "s": "ui"
+    },
+    {
+     "p": "RESULT FOR QUERY Lagging peer efficiency: Vimian's reported 9.40% ROIC significantly lags behind Zoetis's 18.40% return and IDEXX's outstanding 41% return profile.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "Improving capital returns: Jefferies analysts project post-tax ROIC to expand steadily to 10.80% in 2026e and 11.10% in 2027e.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:28": [
+    {
+     "p": "Modest",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:29": [
+    {
+     "p": "Sustained return trajectory: Adjusted after-tax ROCE is projected to reach 8.90% in 2027e and 10.20% by 2028 Vimian (Buy): Momentum into 2026, with favourable Q2 setup – Q1 review Vimian key financial figures and forecasts for 2025-2028e",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:30": [
+    {
+     "p": "Minimal physical capital: Asset-light operations keep maintenance capex disciplined at 3.55% of revenue, preserving cash for return optimization.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:31": [
+    {
+     "p": "High integration moats: MedTech locks in orthopedic surgeons through expensive proprietary hardware systems and specialized tools.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:34": [
+    {
+     "p": "Sticky pharma lock-in: Nextmune's customized allergy immunotherapy treatments create lifelong, patient-level lock-in that clinicians cannot easily substitute.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:40": [
+    {
+     "p": "Mechanical",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:42": [
+    {
+     "p": "Organic cross-selling pull: Synergies across independent verticals drive organic compounding, with crossselling representing 18% of total group sales.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:43": [
+    {
+     "p": "Heroic turnaround reliance: In contrast, US MedTech orthopedics requires heroic commercial execution to combat soft elective surgery volumes.",
+     "c": "orange",
+     "s": "biu"
+    },
+    {
+     "p": "RESULT FOR QUERY Active sales adjustments: Management is restructuring the orthopedic segment by transitioning from inside sales to localized field forces.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:44": [
+    {
+     "p": "Under-penetrated clinical TAM: Orthopedics retains significant long-term upside, as only one in 100 dogs needing hip surgery currently receives treatment.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:48": [
+    {
+     "p": "Other side of the story: Vimian's decentralized roll-up model creates integration friction, leaving capital returns structurally depressed by persistent goodwill additions and elective surgical macro-exposure.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Single largest BB#2 risk: MedTech orthopedics execution underperforming and delaying the group's margin recovery.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Early warning signal: Sequential contraction in MedTech adjusted EBITA margins and continued softness in US surgery volumes.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Formidable regulatory barriers: Veterinary medicine approvals require stringent safety and efficacy validation from bodies like the FDA Center for Veterinary Medicine.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Sticky customer bases: Established diagnostic providers benefit from high retention rates near 90% due to hardware and software platform integration.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Intense corporate consolidation: Corporate veterinary groups have consolidated rapidly, controlling up to 80% of clinical practices in the UK.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Shifting buyer leverage: Massive corporate consolidators use buying power to squeeze manufacturer margins and demand higher volume rebates.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Downstream channel friction: Major corporate clinic chains actively block pharmacy prescription authorizations from alternative online and retail platforms.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Rising retail competition: Pet owners increasingly purchase flea and tick treatments via online e-commerce platforms like Amazon and Chewy.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:19": [
+    {
+     "p": "Robust cash-pay dynamics: Companion healthcare operates primarily on cash-pay models, completely insulating operators from government public reimbursement risks.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:23": [
+    {
+     "p": "Professional labor shortages: Long-term clinical growth faces constraints from severe veterinary and certified technician labor shortages.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:24": [
+    {
+     "p": "Other side of the story: discretionary spending pushbacks on expensive elective orthopedics could structurally impair MedTech growth if inflation pressures persist.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "Decentralized niche platform: Vimian's four-segment structure targets high-value intellectual property stages of the animal health value chain, delivering adjusted EBITA margins of 24.80% in 2025 despite orthopedic softness, supported by consumable-heavy razor-blade models across Specialty Pharma diagnostics and MedTech dental platforms that drive",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "RESULT FOR QUERY successful M&A integration across 62 acquisitions since 2015, though persistent goodwill accumulation structurally dilutes reported ROIC to 9.40% versus peers like IDEXX at 41%.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Exceptional cash generation: Operating cash flow rebounded to EUR 105.70m in 2025 from EUR 58.10m in 2024, achieving 101% cash conversion including litigation inflows, while normalized conversion at 92% and disciplined 3.55% capex intensity support the asset-light model, though EUR 590.10m goodwill base",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Moderate leverage profile: Group gearing sits at 2.0x net debt to proforma adjusted EBITDA, comfortably below 3.0x covenant ceiling, supported by EUR 150m senior unsecured bond issuance and shareholderbacked credit lines, though 4.10% average interest expense and persistent M&A capital deployment prevent dividend",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "High-margin",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Formidable switching barriers: MedTech orthopedics lock in surgeons through expensive proprietary hardware systems requiring complete instrument replacement, while Nextmune's customized immunotherapy creates lifelong patient-level lock-in, Diagnostics' SmartLab subscriptions drive recurring extraction reagent sales, and 65,000 veterinarians educated in 2025 cement clinical workflow dependencies",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Direct-to-clinic integration: Specialty Pharma systematically terminates third-party distributor relationships in Western Europe to capture distribution margins, achieving direct access to over 20,000 veterinarians, while MedTech generates 95% sales through direct channels and VetFamily's heiland.com platform serves 1,700 German clinics monthly with 40,000 cross-sellable",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "Balanced supply chain risks: The asset-light model exposes Vimian to 20% of COGS sourced from Taiwan suppliers and potential tariff headwinds impacting half of US revenues, though 92% supplier audit coverage and active pricing concession negotiations mitigate upstream volatility, while DPO extension to",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Consolidated defensive industry: Global animal health reached 50bn USD in 2024 with 70% share held by top-five players including Zoetis (17%), IDEXX (16%), and Boehringer (14%), while companion diagnostics expand at 9.57% CAGR to reach 15.05bn USD by 2031, driven by structural pet",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "RESULT FOR QUERY Intensifying multi-front competition: Zoetis's dominant Apoquel and Cytopoint dermatology franchises surrendered substantial share to Elanco's Zenrelia reaching 50% practice penetration, while Credelio Quattro gained 3 percentage points in parasiticides, forcing Zoetis shares down 21.50% in May 2026 and signaling elevated",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "Disruptive vertical integration threats: The Covetrus-MWI merger combines 40% PIMS market share with distribution scale to lock in veterinary clinics downstream, while Chewy's Modern Animal acquisition expanded physical footprint to 47 locations targeting 15% to 20% net sales uplift, and corporate chains block",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Systemic demand softness: Industry signals show IDEXX projecting -1.50% US clinic visit contraction and Zoetis experiencing 50m to 75m USD distributor destocking, while soft MedTech orthopedic volumes since summer 2024 reflect consumer pushback on high-ticket elective procedures, though resilient diagnostic compliance and 4%",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Proven leadership transition: New CEO Alireza Tajbakhsh delivered consistent double-digit Veterinary Services growth since 2021 with deep digital and commercial expertise, supported by smooth segment leadership succession including Michael Thunell (Vet Services COO since 2018) and Lotta Lundaas (MedTech, April 2026), though interim",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Disciplined capital allocation: Management executed 62 acquisitions at defensive 2.5x EV/Sales multiples, deploying 100% of profits into M&A and deleveraging while avoiding dividends and buybacks, utilizing SEK 1.50B equity raise for iM3 dental and maintaining strict 3.0x leverage covenant, though serial high-multiple acquisitions",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "Mechanical moat widening: VetFamily GPO mechanically extracts volume rebates across 11,400 clinics creating shared scale economies that drive 18% cross-selling contribution to organic growth, while proprietary allergy diagnostics, customized immunotherapy, and dental consumables deliver highly recurring clinical revenue streams, though US orthopedic recovery",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "Medium operator confidence: Foundation quality reflects strong switching costs, defensive cash-pay dynamics, and inelastic pet healthcare spending growing 6% to 13% during past US recessions, offset by structurally diluted 9.40% ROIC, post-tax ROCE projected at 7.30% in 2026e, and single largest risk of",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Defensive paradigm fit: Companion animal TAM expansion driven by structural humanization and premiumization, 80% adult pet periodontal disease prevalence, and cash-pay insulation from government reimbursement risks support long-term defensive growth characteristics outperforming broader markets during macroeconomic stress, though discretionary orthopedic spending pushbacks and",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Vimian operates a highly resilient, decentralized companion animal platform across four niches, but near-term margin execution faces transitional headwinds.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Vimian delivers robust premium top-line expansion across its companion niches, but structural cash flow and return profiles are historically diluted by aggressive debt-funded acquisitions.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "the global companion animal health market benefits from highly defensive, consolidated manufacturer dynamics and structural humanization tailwinds, offsetting near-term clinical traffic softness",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Vimian structurally targets the high-value intellectual property and clinic service niches of the animal health value chain, maintaining an asset-light profile that preserves margins",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "Vimian maintains exceptionally low customer concentration and high switching costs, though macroeconomic pressures drive volume pushback on high-ticket, out-of-pocket elective orthopedics.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Vimian mitigates outsourced supply-chain risks through direct sales integration and digital procurement platforms, although geopolitical tariff exposures and raw material fluctuations remain persistent margin headwinds.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Vimian faces intensifying multi-front competition across dermatology and diagnostics, compounded by disruptive vertical integration from scaled retail and distribution platforms",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "systemic distributor destocking and retail channel friction challenge upstream volumes, though Vimian utilizes its direct-to-clinic model to preserve core pricing leverage.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "Vimian displays strong leadership transition under Tajbakhsh and high customer lock-in, but acquisitions structurally dilute cash returns and return on capital.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "entry barriers remain formidable due to highly regulated medical channels and steep training requirements relative to consumer healthcare markets",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "structural evolution favors consolidated specialty platforms, although omnichannel pharmacy migration increases downstream channel friction",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-10:3": [
+    {
+     "p": "long-term growth is secured by specialty pharma expansion, fitting defensive growth regimes amid cash-pay animal health dynamics",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-1:8": [
+    {
+     "p": "Elevated execution risk: Jefferies research reports that recent leadership transitions clouded near-term visibility for investors.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "Leadership track record: DNB Carnegie acknowledges the successful track record of Tajbakhsh in Veterinary Services.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "Dismal employee sentiment: Vimian's registered employee net promoter score dropped to an extremely low -36% in 2025.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "Top-down leadership friction: Expert insights suggest the former CEO's reliance on top-down direction created employee frustration.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:17": [
+    {
+     "p": "Other side of the story: elevated executive turnover indicates structural cracks; if segment heads continue departing, M&A integration will stall and compromise EPS growth.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Substantial cross-selling impact: Approximately one-third of organic growth in Specialty Pharma links directly to cross-selling initiatives.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Productive",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Ambitious profitability target: Vimian aims to achieve adjusted EBITA above EUR 300 million by 2030.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:26": [
+    {
+     "p": "- Earnings",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Rising clinical cost pushback: global clinics report that pet owners are delaying visits due to direct clinical affordability limits.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Mixed volume and price dynamics: average veterinary clinic visits declined 1.9% year on year, underperforming the historical positive growth baseline.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Intensifying specialty pharmaceuticals rivalry: Zoetis triggered an aggressive companion animal pricing reset with targeted promotions and gross-to-net rebates.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Limited direct supplier impact: Vimian remains outside the UK probe's scope because it operates as a clinic supplier.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:36": [
+    {
+     "p": "Persistent pricing-led growth: credit card transactions reveal that pet industry expansion remains price- driven while overall transaction volumes decline.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:38": [
+    {
+     "p": "Escalating labor bottlenecks: clinical staffing shortages and wage inflation act as major volume bottlenecks for independent and corporate clinics.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:39": [
+    {
+     "p": "Currency fluctuation headwinds: Vimian reported a 5% negative currency impact on first-quarter group revenue performance.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:40": [
+    {
+     "p": "Rising price sensitivity: consumer survey data indicates heightened price-conscious shopping behavior and deliberate consumer trade-down decisions.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:41": [
+    {
+     "p": "Macro-driven dose extension: pet owners are extending treatment dosage intervals and delaying routine clinical visits.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:42": [
+    {
+     "p": "Other side of the story: severe macroeconomic stagflation and price competition could break vet services margins; if owner clinical deferral accelerates or Zoetis promotional rebates become standard, Vimian’s organic growth will contract and trigger immediate covenant breaches on high debt levels.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Leading organic expansion: Vimian delivered 12% organic revenue growth in Q2 2026, outpacing the broader companion sector.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Superior margin profile: Vimian achieved a pro-forma adjusted EBITDA margin of 28.6% in FY2025, reflecting high-margin specialty consumables focus.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Segment margin strength: Specialty Pharma achieved a robust 30.1% EBITA margin in Q2 2026, anchoring group-level profitability improvements.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "MedTech margin recovery: MedTech margins expanded to 25.8% in Q2 2026, driven by dental consolidation synergies.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Disciplined leverage level: Vimian's pro-forma leverage stood at 2.1x pro-forma adjusted EBITDA in Q2 2026, remaining below the 3.0x target.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Efficient cash generation: Vimian reported strong operating cash flow of EUR 105.7 million in FY2025, achieving 101% operating cash conversion.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Other side of the story: unexpected cash-flow timing volatility from working capital builds could restrict near-term liquidity, limiting the critical strategic M&A engine.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "16 Jul Vimian Group Interim report January - June 2026 Vimian Group revenue breakdown by segment for Q2 2026 compared to Q2 2025",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Mixed margin trajectory: adjusted EBITA margin stood at 24.50% in Q2 2026, showing stable sequential performance vs 24.30% in Q2 2025.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Adjusted margin compression: full-year adjusted EBITA margin reached 24.80% in FY2025 vs 26.30% in FY2023.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Strong cash conversion: operational cash flow reached EUR 105.70 million in FY2025, showcasing highly robust cash qualities.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Elevated quarterly volatility: cash from operations fell to EUR 3.80 million in Q2 2026 due to near-term receivable build.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Encouraging profit beat: adjusted EBITA came in 4% ahead of company consensus in the second quarter of 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Prolonged orthopedics drag: North American MedTech orthopedics suffered from weak market sentiment and clinician delays during 2025.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Recent segment stabilization: MedTech returned to growth in US orthopedics during spring 2026, ending the multi-quarter contraction.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:16": [
+    {
+     "p": "Ambitious group targets: management continues to target adjusted EBITA above EUR 300 million by the year 2030.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-5:17": [
+    {
+     "p": "Substantial financial drag: high net financial items of EUR 20.60 million in FY2025 pressure reported bottom-line results.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:18": [
+    {
+     "p": "Depressed reported earnings: group earnings per share remained flat at EUR 0.06 in FY2025 vs FY2024.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:19": [
+    {
+     "p": "Encouraging forward acceleration: adjusted EBITA growth is forecasted to accelerate to double-digit rates during the 2026 fiscal year.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:20": [
+    {
+     "p": "Execution-dependent multiples: sustaining a valuation premium requires demonstrating consistent organic execution beyond simple M&A roll-up strategies.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:21": [
+    {
+     "p": "Other side of the story: prolonged MedTech orthopedics weakness could stall margins; if interest rates stay high, elevated financial expenses will depress EPS through FY27.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Underlying",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "MedTech organic rebound: MedTech revenue reached EUR 43.3 million, rebounding organically by 11% to return to double-digit growth.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Divergent regional orthopedics: MedTech orthopedics registered double-digit growth in Europe/APAC but low single-digit organic growth in challenging North American markets.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Stable",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:16": [
+    {
+     "p": "Soft",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "Dampened operating cash: Cash flow from operating activities fell to EUR 3.8 million, down 83% to impact the near-term cash profile.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:20": [
+    {
+     "p": "Hold recommendation reiterated: Jefferies maintains its Hold rating, reiterating a target price of SEK 35 on a balanced risk-reward profile.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-6:24": [
+    {
+     "p": "Earnings drag warnings: DNB Carnegie cautions that depressed cash flow remains a weakness that may have tempered share price reactions.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:25": [
+    {
+     "p": "Other side of the story: underlying growth is flattered by temporary campaigns; a reversal of US retail nutrition contracts or a renewed slowdown in US orthopedics would compromise the mid-term organic momentum and de-leveraging trajectory.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Zoetis companion deceleration: Zoetis recorded sluggish companion animal organic growth slowing to a low 1.70% amid heavy competitor promotional pricing.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Divergent orthopedic performance: Orthopedics returned to growth in Europe but remained soft in North America if clinician procedure deferrals persist.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Diagnostics livestock drag: Vimian's Diagnostics organic growth moderated to 7% due to lower- margin livestock extraction sales.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Receivable timing drag: Vimian's net working capital expanded to EUR 114.10 million representing an elevated 26% of quarterly revenue.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "Cash flow contraction: Operating cash flow plunged 83% to EUR 3.80 million, reflecting poor near- term cash conversion.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:18": [
+    {
+     "p": "Low quality earnings beat: Vimian's historical EBITA was supported by EUR 2 million in capitalized research and development.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-7:20": [
+    {
+     "p": "Underlying accounting focus: Analysts caution that capitalization policies obscure underlying performance unless organic cash conversion improves.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:23": [
+    {
+     "p": "Valuation multiple discrepancy: Vimian's current valuation of 14x 2027e EBITA could face downward pressure without a proven cash conversion record.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:24": [
+    {
+     "p": "Other side of the story: organic expansion remains highly reliant on temporary US sales campaigns; if procedure volumes decline, high working capital will trigger margin contraction.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Divergent analyst sentiment: The active rating pool consists of one Buy rating and one Hold rating.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Stable hold positioning: Jefferies has maintained a Hold rating since July 23, 2025, citing leadership changes.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Muted near-term outlook: Jefferies maintains a SEK 35 price target, fearing much near-term operational improvement is fully priced.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:11": [
+    {
+     "p": "Operational cash-flow watch: Carnegie notes that depressed cash flow remains a weakness that tempers the share price response.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Veterinary allergy PAX2 catalyst: The upgraded diagnostic tool adds 25 novel allergens, strengthening Nextmune's leading market position globally.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Quarterly nutrition volatility: Heavy reliance on national campaigns creates substantial revenue fluctuations between sequential reporting periods.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "US Orthopedics turnaround plan: MedTech orthopedics is shifting to field sales representation to counter procedure softness.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Orthopedic regional recovery: US clinics returned to growth in spring 2026, ending a multi-quarter contraction phase.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Cross-selling growth contribution: Cross-selling initiatives drove one-third of organic growth in the Specialty Pharma division.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Combined bull-case probability: Achieving the 2030 targets requires concurrent execution across multiple independent growth engines.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Stacked downside impact: Co-occurring failures in US orthopedics and M&A could cause severe margin dilution and restrict cash flow.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "High interest rate drag: Elevated net financial items actively depress adjusted EPS below strong operating profit performance.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Other side of the story: organic growth relies too heavily on temporary sales campaigns; if US retail contracts are terminated, Vimian's forward EPS growth algorithm collapse on high leverage.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Missed sales target: The previous goal targeted a sales CAGR of 30% which became highly unrealistic.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Reset long-term target: Management introduced a new target of adjusted EBITA above EUR 300 million by 2030.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Organic growth priority: Over half of the adjusted EBITA growth is now targeted to be organic rather than acquisition-led.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Independent funding profile: The 2030 target does not depend on further capital injections.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Overpromiser historical status: Management missed its original 2025 EBITA targets of EUR 200 million.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Margin baseline miss: The company missed its implied margin targets by approximately 200 basis points during FY23.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Conservative new baseline: Under CEO Tajbakhsh, near-term estimates appear broadly right-suited to current momentum to build investor trust.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Severe downside risk: A prolonged US orthopedic surgery weakness could restrict margins to a lower 18%.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Downside price valuation: A persistent MedTech drag yields a low price target of SEK 25.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Leverage sensitivity risk: High interest expenses severely dilute reported EPS metrics if leverage remains elevated.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:18": [
+    {
+     "p": "Muted clinical demand: Veterinary clinic footfall remains a headwind due to consumer discretionary limits.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:19": [
+    {
+     "p": "Direct clinical delay: Average clinic visits fell 1.9% year on year, tracking below the historical baseline.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-10:20": [
+    {
+     "p": "Crucial working capital: Working capital expanded to EUR 114.1 million, indicating receivable collection delays.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:21": [
+    {
+     "p": "Depressed cash flow: Operating cash flow fell to EUR 3.8 million in Q2 2026, showing poor near-term conversion.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:26": [
+    {
+     "p": "Persistent margin headwinds: The adjusted EBITA margin reached 24.8% in FY2025, which fell short of medium-term targets of approximately 35%.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:28": [
+    {
+     "p": "Orthopedic volume contraction: North American orthopedics experienced significant organic declines in 2025, weighing down MedTech segment profitability.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-10:30": [
+    {
+     "p": "Elevated litigation settlement: Operating profit was impacted by a USD 70 million litigation settlement, which was ultimately recovered in full.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:31": [
+    {
+     "p": "Highly volatile cash conversion: Operational cash conversion reached 92% excluding litigation in Q4 2025 before falling heavily during spring 2026.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:34": [
+    {
+     "p": "Other side of the story: organic top-line outperformance obscures target delays; if US orthopedics fails to sustain growth, high debt service will crush EPS.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "However, the analysis reveals material execution risks stemming from elevated leadership turnover, prolonged North American orthopedic market weakness, and severely depressed cash conversion that threaten the ambitious EUR 300 million adjusted EBITA target by 2030.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Vimian's decentralized business model has enabled Q2 2026 revenue to reach EUR 121.60 million with 12% organic growth, outpacing global companion animal health peers including Swedencare.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Competitive intensity has heightened materially with Zoetis triggering an aggressive companion animal pricing reset with targeted promotions and gross-to-net rebates.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "However, operational cash flow fell to EUR 3.80 million in Q2 2026 due to near-term receivable build, representing an 83% contraction and signaling material working capital management challenges.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "However, Vimian's net working capital expanded to EUR 114.10 million representing an elevated 26% of quarterly revenue, with operating cash flow plunging 83% to EUR 3.80 million, marking a critical structural weakness versus peer averages.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "However, co-occurring failures in US orthopedics and M&A could cause severe margin dilution and restrict cash flow, while elevated net financial items actively depress adjusted EPS below strong operating profit performance.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "EPS sensitivity remains highly elevated to prolonged US orthopedic surgery weakness which could restrict margins to a lower 18% yielding a low price target of SEK 25, while high interest expenses severely dilute reported EPS metrics if leverage remains elevated.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Operational cash conversion reached 92% excluding litigation in Q4 2025 before falling heavily during spring 2026, highlighting persistent working capital volatility.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "First, Vimian's registered employee net promoter score dropped to an extremely low negative 36% in 2025, signaling severe cultural friction under prior leadership that may persist despite improvement signals.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "Second, net working capital expansion to 26% of quarterly revenue with operating cash flow plunging 83% represents a material liquidity constraint that could restrict the critical M&A engine central to the growth algorithm.",
+     "c": "orange",
+     "s": "bi"
+    },
+    {
+     "p": "Third, stacked downside impact from cooccurring failures in US orthopedics and M&A execution could cause severe margin dilution and restrict cash flow, threatening covenant breach risks if macroeconomic conditions deteriorate further or interest rates fail to decline as anticipated.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "The compound probability of achieving the 2030 EUR 300 million adjusted EBITA target remains moderate to low given the dependency structure across these drivers and the elevated sensitivity to external macroeconomic variables including veterinary clinic visit volumes, US elective surgery demand, currency fluctuations,",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "The valuation multiple of approximately 14.0x to 15.0x 2027e EBITA appears fully priced absent demonstrable improvement in cash conversion metrics and sustained organic growth beyond temporary promotional campaigns, particularly if North American orthopedic market recovery stalls or Specialty Pharma cross-selling penetration fails to",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "companion animal demand is softening from pandemic peaks as affordability pressures reshape owner clinical compliance.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "competitive intensity is heightening across major therapeutic verticals with aggressive promotional pricing resets by large innovators.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "operating profit margins reflect temporary investment headwind pressures in the North American orthopedic market.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-5:6": [
+    {
+     "p": "interest expense burdens severely dilute reported EPS metrics below operating profit potentials.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Q2 2026 delivered broad-based double-digit organic growth outperforming the underlying companion market.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-6:3": [
+    {
+     "p": "US orthopedics returned to positive organic growth reversing a multi-quarter structural contraction drag.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-6:5": [
+    {
+     "p": "Cash conversion was severely depressed by temporary net working capital receivable builds.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Vimian exhibits top-tier fundamental momentum across the global companion animal health sector, leading peers on top-line organic growth metrics",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-7:4": [
+    {
+     "p": "Working capital expansion severely depresses operating cash flow, marking a key structural weakness versus peer averages",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-7:6": [
+    {
+     "p": "Reported operating profits are flattered by aggressive capitalization policies, diluting overall earnings quality metrics",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "Medium-term targets have been consistently pushed out as profitability targets failed to materialize.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "Management exhibits an over-promiser archetype historically, but is pivoting toward more conservative tracks.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-10:5": [
+    {
+     "p": "Downside cases present material capital risks if M&A execution stalls completely.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-10:7": [
+    {
+     "p": "US orthopedic elective surgery recovery acts as the primary swing factor for MedTech.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-10:9": [
+    {
+     "p": "Financial delivery has been diluted by elevated integration costs and temporary surgical market softness in North America.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-10:10": [
+    {
+     "p": "Strategic cash conversion remained highly volatile due to persistent working capital expansion and receivable collection delays.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ]
+  }
+ }
+}

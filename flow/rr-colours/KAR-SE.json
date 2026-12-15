@@ -1,0 +1,2064 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-15T09:14:03Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:3": [
+    {
+     "p": "Nordic organic growth: Segment constant currency organic growth stood at 4.6% in the second quarter of 2026.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Southern organic growth: Organic growth in Region South was limited to 0.2% in the second quarter of 2026.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Dominant",
+     "c": "green",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Weak",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "French offline drag: French legal training sales recorded negative growth, representing a severe operational headwind.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:15": [
+    {
+     "p": "Unlocked pricing power: Upgrading to the workflow layer doubles the annual subscription value compared to core database list pricing.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:16": [
+    {
+     "p": "Highly recurring revenue: Approximately 90% of overall net sales are subscription-based, offering excellent visibility.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:17": [
+    {
+     "p": "Favourable cash collection: Subscriptions are paid annually in advance, ensuring highly defensive cash flow dynamics.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:18": [
+    {
+     "p": "Structural offline decline: Transactional print publishing and traditional classroom training remain a persistent secular drag on organic sales.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-1:19": [
+    {
+     "p": "Strategic portfolio divestment: Karnov divested its Environmental, Health, and Safety division for SEK 1.1 billion in December 2025.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:21": [
+    {
+     "p": "Scalable technology infrastructure: Centralizing operations onto a common AI platform drives significant development scalability and fast-tracks product launches.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-1:22": [
+    {
+     "p": "Other side of the story: Severe productivity improvements from new AI workflow tools could eventually encourage corporate and law firm customers to reduce total user seats.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Extreme working capital: Karnov's negative net working capital days of -147 lead the peer group, representing excellent upfront subscription collection.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Nordic margin dominance: Region North Adjusted EBITA margins of 50.2% in Q2 2026 significantly exceed the consolidated peer group median.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Nordic online expansion: Region North online legal products grew an impressive 11% organically in the second quarter of 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Southern online lag: Region South organic online legal growth was restricted to 2% in Q2 2026, highlighting integration headwinds.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Divestment margin boost: Reported EBITDA margin surged to 58.2% in 2025 due to a SEK 802 million pre-tax gain from divestments.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "EBITA margin progression: Adjusted EBITA margin reached 25% in Q2 2026, hitting the group's medium-term profitability target.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Southern",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Cyclical cash deterioration: Levered free cash flow conversion of adjusted EBITA fell to an alarming 11% in Q2 2024 LTM.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "Normalization path: Cash conversion is projected to return toward its historical baseline of 60% as integration initiatives finalize.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:25": [
+    {
+     "p": "Unlevered cash resilience: Adjusted free cash flow remained positive at SEK 251 million for the first six months of 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:28": [
+    {
+     "p": "Significant deleveraging success: Leverage was reduced to 1.3x net debt to adjusted EBITDA at the end of 2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:30": [
+    {
+     "p": "Prudent capital deployment: The Board has prioritized debt reduction and organic investments over shareholder payouts, recommending zero dividends for 2025.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:31": [
+    {
+     "p": "Active share buybacks: Karnov executed a SEK 159 million share buyback in Q2 2026 to optimize its post-divestment capital structure.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:34": [
+    {
+     "p": "Other side of the story: Persistent integration delays or failure to harvest the targeted EUR 20 million Southern synergies would lock cash conversion permanently below peer averages.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Low cyclical exposure: Stated legal information markets are highly stable and non-cyclical across economic environments.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Nordic market dominance: Karnov maintains a dominant 68% market share in Sweden and a 52% share in Denmark.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Emerging",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Challenged",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "Supreme court validation: Proprietary legal doctrine was referenced in 50% of all Swedish Supreme Court cases in 2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Other side of the story: Rapid open-source primary legal digitization by regional governments could compress the value of proprietary research databases over time.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Nordic margin peak: Karnov's Region North segment achieved an adjusted EBITA margin of 45.1% in the fiscal year 2025.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Low capital footprint: Karnov operates with a tiny capex intensity of 0.3% of sales, well below Wolters Kluwer's 5.0%.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Integrated workflow upside: Transitioning downstream into workflows elevates the list price index to over 200% compared to core databases.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Substantial pricing leverage: Customer price pushback is low because subscription costs represent a negligible fraction of a billable attorney's output.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Other side of the story: Rapid commoditization of basic legal search by open-source LLMs could compress information curation margins if clients bypass expert doctrine.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Low single-customer dependency: Customer concentration is exceptionally low, with the top 10 customers accounting for less than 4% of consolidated group net sales.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Divergent regional retention: Group-level customer retention stood at 93.5% in 2025, but exhibits a significant geographic split.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Premium",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Softer",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Unparalleled",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-5:21": [
+    {
+     "p": "Nordic price increases: Karnov has historically achieved average annual price increases of approximately 6% in core Swedish markets.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:23": [
+    {
+     "p": "Divergent",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:24": [
+    {
+     "p": "Substantial",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:26": [
+    {
+     "p": "Sustained",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Highly fragmented authors: Proprietary legal commentaries are authored by a vast network of over 7,000 local legal experts across Europe.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Non-exclusivity antitrust commitments: Stated Spanish commitments prevent Karnov from entering into exclusivity agreements with authors until at least late 2025.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Restricted regional lock-in: Spanish author non-exclusivity rules could limit competitive moats compared to highly exclusive Nordic arrangements.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:11": [
+    {
+     "p": "Rising",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:17": [
+    {
+     "p": "Low disintermediation threat: Direct platforms remain indispensable as competitors cannot replicate the proprietary, expert-authored commentaries.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-6:19": [
+    {
+     "p": "Other side of the story: A systemic revolt by the 7,000 authors demanding a share of AI-upsell royalties could severely compress Karnov's high database margins.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "French segment lag: Karnov commands only a 5% market share in France, trailing established local historical incumbent Éditions Francis Lefebvre.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Aggressive startup expansion: AI-native legal workflow startups like Legora and Harvey are growing rapidly, with Legora reaching an estimated $100 million ARR.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Eroding software moats: A former software VP at Wolters Kluwer stated that AI has significantly reduced technical moats for legal software.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Primary legal digitization: Public sector legal databases in France and Spain are increasingly commoditized as public primary sources.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "Other side of the story: High efficiency from AI workflow tools could lead to material contraction in total lawyer seat licenses.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:18": [
+    {
+     "p": "Other side of the story: Rapid open-source LLM development combined with free government primary databases could allow agile startups to completely bypass Karnov's proprietary civil-law commentaries.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Resistant",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Monopolistic sales tactics: Nordic law firms report Karnov is forcing JUNO AI integration through aggressive renewal bundling.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Technology capability gaps: Former executives state that Karnov's AI lags behind tools from LexisNexis and Thomson Reuters.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Aggressive",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Depressed",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:12": [
+    {
+     "p": "Unlevered cash expansion: Stated adjusted free cash flow remained positive at SEK 251 million in first- half 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:13": [
+    {
+     "p": "Integration capital drag: Extensive restructuring outlays in Southern Europe have historically locked cash conversion below peer averages.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Other side of the story: forced bundling of expensive AI solutions could trigger a client backlash, driving churn toward lower-cost competitors like Lefebvre.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Proven operational record: Pontus Bodelsson successfully completed the technical carve-out of Spanish acquisitions in late 2024.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Stable financial guidance: Executive communication maintains highly conservative and transparent medium-term financial targets.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Active share buybacks: Stated share repurchase programs completed SEK 159 million in equity buybacks during second-quarter 2026.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Rapid synergy realization: Group cost-efficiency initiatives generated annual run-rate synergies of SEK 219 million by June 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Unlocked balance leverage: Stated leverage ratio decreased significantly to 1.3x net debt to adjusted EBITDA at end-2025.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "Substantial subscription uplifts: Upgrading users to the AI workflow layer uplifts subscription values up to 200% of base database pricing.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Strong operating leverage: High fixed-cost operating leverage pushed group adjusted EBITA margins to 25% in second-quarter 2026.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Best-in-class",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Softened temporary returns: Stated group return on capital employed compressed to 6.7% in 2026 estimates due to Spanish and French integration outlays.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "Forecasted return recovery: Stated ROCE is projected to recover to 8.9% by 2027 estimates as Southern cost synergies realize.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Other side of the story: complex post-merger integration delays or prolonged weakness in French offline training could permanently depress Southern capital returns.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:25": [
+    {
+     "p": "Single largest foundation risk: Prolonged integration delays or structural sales declines in Southern Europe could disrupt cash conversion.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "Earliest warning indicator: A deterioration in Region South customer retention below 90% would signal intensifying competitive pressure.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Contract value expansion: Upgrading users to the AI research assistant generates an immediate 30% subscription uplift over core database pricing.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Unprecedented workflow monetization: Transitioning to the newly launched workflow layer doubles the annual subscription value compared to core database base rates.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Declining technical barriers: Software-only capabilities are becoming commoditized as frontier LLM performance scales rapidly across industries.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Efficiency-driven headcount contraction: Legal tech spending could face pressure if AI-driven productivity gains systematically reduce attorney seat counts.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Rampant investment inflation: Elevated AI hosting and GPU inference fees could exert persistent pressure on long-term operating margins.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Startups scaling up: Specialized legal tech startups like Sweden-founded Legora are raising substantial capital and expanding footprints across European jurisdictions.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Commoditized primary open-data: Public sector legal databases in France and Spain are increasingly commoditized as governments mandate open access.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "Steady baseline growth: Core legal information solutions support a highly stable 4% to 6% annual organic growth target.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:19": [
+    {
+     "p": "Jurisdictional market leadership: Over 75% of sales are generated in regional markets where Karnov holds the number-one position.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:21": [
+    {
+     "p": "Other side of the story: Rapid primary source digitization by governments could allow low-cost startups to bypass Karnov's proprietary commentaries.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Dominant regional monopolies: Karnov holds 68% market share in Sweden, 52% in Denmark, and nearly 50% in Spain following strategic acquisitions.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Geographic performance divergence: Region North achieved a stellar 50.2% adjusted EBITA margin in Q2 2026, while Region South compressed to 11% amid integration headwinds.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Impenetrable content moats: Proprietary legal commentaries were referenced in 50% of all Swedish Supreme Court cases in 2025, creating irreplaceable workflow lock-in.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Exceptional working capital dynamics: Karnov's negative net working capital days of -147 lead the global peer group, driven by upfront subscription collection.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Cyclical cash conversion drag: Levered free cash flow conversion fell to an alarming 11% in Q2 2024 LTM due to extensive integration and restructuring expenses.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Elevated organic growth momentum: Region North online legal products grew an impressive 11% organically in Q2 2026, while Region South lagged at 2%.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "Negligible switching costs: Platform subscriptions represent about 1% of a law firm's total operating expenses, minimizing price resistance despite high lock-in.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Premium",
+     "c": "green",
+     "s": "bu"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Substantial",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Contradictory customer signals: Swedish and Danish law firms expressed severe frustration with forced bundled AI renewals and refused upgrades due to 100% price premiums.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Compressed capital returns: Group ROCE compressed to 6.7% in 2026 estimates due to integration outlays but is projected to recover to 8.9% by 2027.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:18": [
+    {
+     "p": "Eroding software barriers: A former Wolters Kluwer VP stated that AI has significantly reduced technical moats for legal software, intensifying workflow competition.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "exec:19": [
+    {
+     "p": "Agile startup expansion: AI-native startup Legora reached an estimated $100 million ARR and acquired Swedish content specialist Qura to bridge its proprietary data gap.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Foundation",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Karnov operates a highly defensive, 90% subscription-based digital legal information model across Region North and Region South, though offline France training remains an margin drag",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Upstream integration is blocked by proprietary expert IP, while downstream vertical integration into workflows secures pricing power but faces AI-native competition",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "Karnov holds dominant regional civil-law monopolies but faces emerging competition from agile AI-native workflow startups in French and Spanish markets",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "The launch of AI workflow suites unlocks massive subscription upsells while software-only technical moats are systematically eroded by generative AI",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "expert and client commentary reveals severe pricing resistance and bundling frustration regarding Karnov's new AI solutions, contrasting with management's smooth monetization narrative",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "corporate capital deployment prioritizes deleveraging and share repurchases over dividends, bolstered by high-multiple non-core divestments and synergy harvesting",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "the core business yields exceptional capital returns and high customer lock-in, driven by irreplaceable proprietary legal doctrine commentaries",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "generative AI strengthens the value of proprietary legal datasets as LLMs require authoritative civil-law commentaries to avoid hallucinations",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "entry barriers remain high due to extreme localization of national jurisdictions, though orthogonal Big Tech platforms pose a vertical threat",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "long-term structural growth will continue to outpace European GDP growth, driven by expanding regulatory complexity and workflow automation",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Guillaume",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Alexandra Åquist promotion: Alexandra Åquist was promoted to Group Chief Revenue Officer in 2026 while retaining her role as Country Manager for Spain.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Jan Ullerup transition: Jan Ullerup transitioned to a new organizational role during the management team restructuring in early 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Tyson Greer election: Tyson Greer was elected to the board of directors in May 2026 to lead a newly formed technology committee.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Peter Laurin election: Peter Laurin was elected as a new board director in May 2026 bringing extensive experience from Ericsson.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Salla Vainio departure: Salla Vainio declined re-election to the board at the annual general meeting in May 2026.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Loris Barisa departure: Loris Barisa declined re-election as board director during the annual general meeting in May 2026.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Streamlined integration: Karnov Group removed the transitional regional leadership layer in May 2025 to increase direct executive oversight.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Commercial acceleration: Karnov Group expanded the role of Alexandra Åquist to Chief Revenue Officer in 2026 to drive international monetization.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "Technological transition: Karnov Group restructured its board of directors in May 2026 to establish a dedicated technology committee.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:10": [
+    {
+     "p": "Financial continuity: Magnus Hansson has maintained steady financial stewardship as Chief Financial Officer since his appointment in 2023.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:11": [
+    {
+     "p": "Staff",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:12": [
+    {
+     "p": "Cultural friction: An industry expert noted that Karnov Group faced historically high management turnover in its French operations prior to the recent restructuring.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "Aligned incentives: Karnov Group utilizes long-term share savings programs to align executive compensation with strategic financial goals.",
+     "c": "lightgreen",
+     "s": "bu"
+    },
+    {
+     "p": "The 2025 program conditions the allotment of performance shares on organic growth, adjusted EBITDA margin, and harvested synergies.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-1:14": [
+    {
+     "p": "Other side of the story: Flatter reporting structures and regional departures may hide deep-seated integration issues that threaten commercial execution.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Group chief executive Pontus Bodelsson launched a common software environment in early 2026 to scale product deployment.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Profitable upselling: Karnov Group restructured its value proposition into three distinct product layers to maximize annual subscription values.",
+     "c": "lightgreen",
+     "s": "b"
+    },
+    {
+     "p": "Upgrading customers from core databases to the integrated artificial intelligence software layer expands the list price index from a base of 100 to over 130.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Integrated workflows: Karnov Group expanded its addressable market by introducing new workflow tools at the end of June 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Defensive growth: DNB Carnegie analyst Predrag Savinovic reported that Karnov Group has successfully sustained its expansion rate in Region North by upselling AI-infused tools.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Execution",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Accelerated synergies: Karnov Group advanced its cost-efficiency measures ahead of schedule to achieve significant annual savings.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "The company reached run-rate savings of SEK 219 m by the middle of 2026 through technology integration and office consolidations.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Steady turnarounds: DNB Carnegie analyst Predrag Savinovic reported that Region South is successfully turning a corner as cost initiatives take hold.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "divestment: Karnov Group completed the sale of its Environmental Health and Safety compliance division in December 2025.",
+     "c": "lightgreen",
+     "s": "bui"
+    },
+    {
+     "p": "Infopro Digital Group acquired the business for a cash purchase price of EUR 92 m.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Refocused capital: Karnov Group exited the compliance monitoring segment to concentrate resources on core artificial intelligence software.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Margin stabilization: Karnov Group carved out and divested its unprofitable Spanish legal training division in July 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "The underperforming training unit historically generated annual sales of SEK 60 m alongside an operating loss.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Eliminating these structural operational losses immediately boosted Region South operating margins by 1.5 percentage points.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Product rationalization: Karnov Group pursued additional product rationalization in Spain and France to eliminate low-margin paper offerings.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Formative achievements: Chief executive Pontus Bodelsson described 2025 as a formative period defined by strong profitability and value creation.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Take-Private",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Takeover speculation: Karnov Group acknowledged recent financial media speculation regarding potential transactions to take the company private.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Attractive partnerships: DNB Carnegie analyst Predrag Savinovic stated that leading legal technology firms could view Karnov Group as an attractive partner.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Activist",
+     "c": "yellow",
+     "s": "bu"
+    },
+    {
+     "p": "Invesco represents the second-largest institutional investor with a 10.2% holding, followed closely by Swedbank Robur at 7.1%.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "No activism: AlphaSense documents show no active public activist campaigns targeting Karnov Group over the last 12 months.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "Other side of the story: Heavy reliance on complex regional integrations in Region South exposes Karnov Group to significant cost overrun risks.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "Other side of the story: Rapid artificial intelligence development presents a double-edged sword that could weaken Karnov Group's market position.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Gradual pressure: Swedish law firms negotiated lower 2% price increases in 2026 due to rising competition from alternative tools.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Historical pricing adjustments traditionally ranged from 5% to 7% annually.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Sticky revenue: Karnov Group maintains highly predictable demand as over 90% of group net sales are subscription-based.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Profitable upselling: Karnov Group expands its share of wallet by upselling existing customers to premium artificial intelligence and workflow modules.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Upgrading from core legal databases to the AI-enabled layer increases the list price index from a base of 100 to over 130.",
+     "c": null,
+     "s": "bi"
+    },
+    {
+     "p": "Transitioning clients to the newly introduced workflow layer further expands the price index to over 200.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Karnov Group expanded its addressable market in Sweden and Denmark by launching specialized municipal tools in late 2025.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Secure monopolies: Karnov Group operates a virtual monopoly in the Scandinavian legal intelligence market through its comprehensive proprietary databases.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Unsteady integration: Southern European operations present higher competitive fragmentation than Karnov Group's consolidated Scandinavian strongholds.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Karnov Group bought the Spanish and French assets for EUR 120 m to build a regional hub for tech development.",
+     "c": null,
+     "s": "u"
+    },
+    {
+     "p": "141 assets currently achieve lower margins than the North, requiring cost-synergy extraction to support earnings.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Aggressive poaching: Competitor Lefebvre aggressively targeted Aranzadi customers during the transitional ownership period in Spain.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Lefebvre leveraged promotion campaigns to capture an estimated 20% of Aranzadi's legacy customer base.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Formidable barriers: New database entrants struggle to challenge Karnov Group in Scandinavia because historic court cases have not been publicly digitized.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "complements: Artificial intelligence startups such as Legora and Qura are gaining traction in Sweden as cheap alternative tools.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Irreplaceable content: Swedish legal practitioners remain highly skeptical of replacing established research databases with pure artificial intelligence models.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Efficiency risks: High artificial intelligence productivity could over time reduce the overall attorney headcount at major law firms.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:12": [
+    {
+     "p": "Doctrine reliance: European civil law jurisdictions place immense structural importance on accumulated legal doctrine and scholastic commentaries.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Pricing scrutiny: Dominant market positions attract regular scrutiny from local competition authorities and bar associations.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Self-compounding moat: Authoritative suppliers contribute more than 60,000 new commentary updates to Karnov Group's platforms every year.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Gold standards: The acquisition of Norstedts Juridik secured exclusive control of the most respected legal textbooks in Sweden.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Poaching attempts: Competitive publishers in Spain and France have historically attempted to poach respected authors during ownership transitions.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Non-cyclical demand: Professional database usage remains disconnected from macroeconomic contractions because legal obligations persist across all business cycles.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "divergence: Macroeconomic weakness in France and Spain has led to soft offline book and professional training sales.",
+     "c": "orange",
+     "s": "iu"
+    },
+    {
+     "p": "Karnov Group divested its unprofitable Spanish training business in July 2025 to protect group margins.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Debt pressure: High interest rate environments present financial risks because Karnov Group expanded net debt to fund large European acquisitions.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "Inflation mitigation: High inflation is countered because Karnov Group's proprietary database subscriptions represent a low share of client operating expenses.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "Other side of the story: Rapid technological changes and economic recessions could pressure client headcounts and disrupt traditional pricing models.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Steady expansion: Karnov Group reported net sales of SEK 2,641 mm in the fiscal year 2025 compared with SEK 2,593 mm in the fiscal year 2024.",
+     "c": "yellow",
+     "s": "i"
+    },
+    {
+     "p": "Pontus Bodelsson stated in the annual report published on 11 February 2026 that this represented a reported growth rate of 1.9% offset by currency headwinds.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Healthy underlying growth: Karnov Group achieved an organic net sales growth rate of 3.7% in the fiscal year 2025, which was in line with the 3.7% organic growth recorded in the fiscal year 2024.",
+     "c": "lightgreen",
+     "s": "bui"
+    },
+    {
+     "p": "Pontus Bodelsson highlighted in the 2025 year-end report that core online legal databases experienced strong momentum from customer upgrades.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Maintaining organic growth near the historical 4% average is crucial because it allows the company to fund costly technological legal integrations without relying on external capital.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Underperforming peer metrics: Wolters Kluwer delivered organic revenue growth of 6% in the first nine months of 2026, which exceeded Karnov Group's reported group organic growth of 2.5% in the third quarter of 2026.",
+     "c": "orange",
+     "s": "i"
+    },
+    {
+     "p": "Pontus Bodelsson reported in the November 2026 report that Region North continued to outperform while Southern Europe lagged in offline sales.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Moderating future projections: DNB Carnegie analyst Predrag Savinovic projected that Karnov Group will deliver organic growth of around 4% in Region North and flattish organic growth in Region South over the coming four quarters.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Pontus Bodelsson reiterated in the November 2026 interim report that the medium-term financial target remains set at 4% to 6% annual organic net sales growth.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Improving operational efficiency: Karnov Group recorded an adjusted EBITA margin of 25.3% in the fiscal year 2025, which rose from 22.4% in the fiscal year 2024.",
+     "c": "lightgreen",
+     "s": "iu"
+    },
+    {
+     "p": "Magnus Hansson reported in the 2025 year-end presentation that this profitability improvement stemmed from operational leverage and completed integration efforts.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Rapid cost synergies: Karnov Group harvested annual run-rate synergies of SEK 228 mm by the end of the third quarter of 2026 through its integration programs.",
+     "c": "lightgreen",
+     "s": "ui"
+    },
+    {
+     "p": "Pontus Bodelsson stated in the November 2026 interim report that these cost-efficiency initiatives will be fully completed by the end of 2026.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:6": [
+    {
+     "p": "Substandard relative margins: Wolters Kluwer projected an adjusted operating profit margin of approximately 28.0% in its full-year 2026 guidance compared with its 2025 actual margin of 27.5%.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Carnegie analyst Predrag Savinovic noted in an October 2024 report that peer legal databases typically run with much higher profitability, leaving Karnov Group with vast scope for margin optimization compared to international operators.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Promising margin forecasts: DNB Carnegie analyst Predrag Savinovic estimated that Karnov Group can achieve a consolidated EBITA margin of 27% in 2026 and up to 33% by 2027.",
+     "c": "lightgreen",
+     "s": "bi"
+    },
+    {
+     "p": "Pontus Bodelsson confirmed in the November 2026 presentation that the medium-term financial target is adjusted EBITA margins in excess of 25%.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Strategic refinancing initiatives: Karnov Group carried net debt of SEK 1,807 mm at the end of the third quarter of 2026, which decreased from SEK 2,071 mm a year earlier.",
+     "c": "lightgreen",
+     "s": "biu"
+    },
+    {
+     "p": "Magnus Hansson announced in the November 2026 interim report that the company signed a new credit facilities agreement of EUR 270 mm to refinance existing debt.",
+     "c": null,
+     "s": "b"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Improving leverage metrics: Karnov Group achieved a net debt to adjusted EBITDA leverage ratio of 2.0 times in the third quarter of 2026, down from 2.5 times in the previous year.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Pontus Bodelsson stated in the November 2026 report that this leverage level sits well below the maximum target limit of 3.0 times.",
+     "c": null,
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Concerning cash conversion: Karnov Group experienced a decline in cash conversion metrics over the last three years due to heavy acquisition integration expenses.",
+     "c": "orange",
+     "s": "bu"
+    },
+    {
+     "p": "Predrag Savinovic of DNB Carnegie reported on 1 October 2024 that historical cash conversion averaged over 100% but deteriorated during the southern European expansion.",
+     "c": null,
+     "s": "i"
+    },
+    {
+     "p": "Returning cash conversion to the historical 60% of EBITA level is essential because delayed cash recovery will postpone planned share buybacks and raise refinancing pressures.",
+     "c": null,
+     "s": "i"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Rising free cash: Karnov Group generated adjusted free cash flow of SEK 445 mm in the fiscal year 2025 compared with SEK 299 mm in the fiscal year 2024.",
+     "c": "lightgreen",
+     "s": "i"
+    },
+    {
+     "p": "Magnus Hansson noted in the 2025 year-end report that the substantial divestment of the Environmental Health and Safety division for EUR 92 mm supported these liquidity trends.",
+     "c": null,
+     "s": "u"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Zero dividend payout: Karnov Group proposed no dividend payments for the annual general meetings in May 2025 and May 2026.",
+     "c": "yellow",
+     "s": "bi"
+    },
+    {
+     "p": "Pontus Bodelsson explained in the 2025 annual report that the company intends to allocate free cash flow to buybacks and technology investments rather than cash distributions.",
+     "c": null,
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Value accretive buybacks: Karnov Group repurchased ordinary shares for a purchase price of SEK 22 mm in the third quarter of 2026 following a SEK 159 mm buyback in the second quarter of 2026.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Other side of the story: Slow integration in southern Europe could prevent Karnov Group from achieving its target EBITA margins.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "side of the story: Rapid artificial intelligence disruption threatens Karnov Group's premium subscription model.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Inflection",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Divergent performance: Region North continued to deliver superior organic sales growth while Region South historically experienced flat top-line progression.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Accelerating momentum: Karnov Group achieved an operational inflection point following the launch of generative artificial intelligence solutions in late 2024.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Improving execution: Region South began turning a corner in late 2025 as structural cost initiatives improved profitability.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Value-accretive divestment: Karnov Group enhanced its consolidated margin profile by divesting the unprofitable Spanish legal training business in July 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Profitable exit: The divestment of the Environmental Health and Safety business on December 1, 2025, significantly altered reported earnings.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Temporary expenses: Group functions incurred elevated expenses of SEK 35 mm in mid-2026 due to the launch of AI workflow solutions.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "Concerning conversion: Historical free cash flow conversion trends began deteriorating well before the major European acquisitions took place.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Consensus misalignment: Karnov Group experienced a slight headline miss versus Factset consensus during the fourth quarter of 2025.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "Uncapped potential: Exceptionally high profitability in Region North raises questions about whether margins are approaching a structural ceiling.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:19": [
+    {
+     "p": "Other side of the story: Profitability gains from divestments and cost synergies may mask an underlying deceleration in organic database demand.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-5:20": [
+    {
+     "p": "Other side of the story: Heavy reliance on complex regional integrations in Spain and France could lead to prolonged margin dilution.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "profitability: Karnov Group achieved positive earnings momentum in the third quarter of 2026 despite slightly lower reported net sales.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Improving margins: Karnov Group reported an adjusted EBITA of SEK 173 m compared with SEK 172 m in the previous year's third quarter.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:3": [
+    {
+     "p": "Unfavorable cash flow: Karnov Group reported negative unadjusted free cash flow of SEK -47 m compared with SEK -63.7 m in the third quarter of 2025.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Unsteady",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Promising",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "Successful launch: Karnov Group gained significant commercial traction from its new artificial intelligence workflow solutions.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "synergies: Karnov Group made substantial progress on its corporate cost-efficiency and integration programs.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Ongoing evaluations: Karnov Group continued its formal strategic review to maximize long-term shareholder value.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Other side of the story: Persistent offline sales declines and technical complexities in Region South could offset the positive impacts of artificial intelligence solutions.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Moderate growth: Karnov Group achieved a 3% organic net sales growth rate in the third quarter of 2026 according to the company's interim report.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Strong acceleration: Subscription-based online legal segments represent the primary growth driver across the professional information sector.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Divergent trends: Offline print sales continue to experience a secular contraction across all major European legal database providers.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Margin",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Powerful pricing: Karnov Group commands significant pricing power in Scandinavia according to industry evaluations.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Attractive valuation: Karnov Group trades at a valuation discount compared to its larger global database peers.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "High quality: Karnov Group optimized its earnings quality by divesting non-core environmental compliance assets in late 2025.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Improving cash: Karnov Group experienced poor historical free cash flow conversion during its aggressive southern European acquisition phase.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Structured growth: DNB Carnegie analyst Predrag Savinovic explained in January 2026 that organic technology deployment remains the most sustainable expansion method.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:12": [
+    {
+     "p": "Other side of the story: DNB Carnegie analyst Savinovic warned in October 2024 that outperformance achieved through complex integrations carries significant operational risk.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Product",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Strong commercial: Strong commercial momentum supports the monetization of these newly launched legal tech solutions across European jurisdictions.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "Significant competitive: Significant competitive pressures or client seat compression could weaken Karnov Group 's dominant subscription pricing power.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Accelerated integration: Accelerated integration execution has pushed corporate run-rate savings ahead of management's original timelines.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Highly credible: Highly credible execution patterns support a high plausibility rating for Karnov Group 's synergy targets.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Protracted operational: Protracted operational complexities in France represent a major downside threat that could dilute anticipated margin expansions.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Successful transaction: Successful transaction completions have provided significant cash proceeds to fund corporate capital allocation programs.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "High plausibility: High plausibility characterizes this driver because the major non-core divestments have already been legally and operationally completed.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "Premature divestments: Premature divestments of cash-generative assets could temporarily reduce consolidated top-line sales before new software streams fully ramp.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Sustained repurchase: Sustained repurchase activity has utilized the substantial cash reserves generated from completed non-core divestments.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Medium plausibility: Medium plausibility applies to the long-term execution of buybacks because they depend heavily on sustaining robust free cash conversion.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Deteriorating free: Deteriorating free cash flow conversion could force the board of directors to pause or terminate active share buyback initiatives.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Successful municipal: Successful municipal contract wins have already demonstrated strong commercial traction in Denmark and Sweden.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Medium plausibility: Medium plausibility characterizes this driver because public sector sales cycles are typically lengthy and subject to strict regulatory budget constraints.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Severe local: Severe local government budget cuts could lead to contract rationalizations or pricing pressures within municipal segments.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Severe downside: Severe downside modeling shows that if two primary drivers fail together, adjusted earnings per share will contract significantly.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "Refinancing risks: Refinancing risks are closely tied to the group's leverage and cash conversion efficiency across European segments.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "upselling customers in France and Spain, margins in Region South will remain severely diluted.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Other side of the story: Macroeconomic contractions and high capital needs present severe headwinds that could break the company's financial model.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Reliable execution: Karnov Group delivered solid results during the third quarter of 2026 with adjusted EBITA margins reaching twenty-seven percent compared to 26.3% in the prior year.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Medium-term trust: Management's financial targets carry high credibility because the company successfully reached its margin target ahead of schedule.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "Topline sensitivity: Modeling a 1% change in revenue for next year indicates a three percent impact on adjusted earnings per share.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Margin sensitivity: A 0.5 percentage point change in next year's EBIT margin generates a two percent shift in adjusted earnings.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Risk",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Bear parameters: Under a bearish scenario where Southern European integrations are delayed, adjusted EBITA margins would fall below twenty-five percent.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Customer retention rates: Track group retention with a target of above ninety-three percent reported annually.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "List price index progression: Monitor customer migrations from core databases to the AI-enabled list index of over 130.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Region",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Debt leverage ratio: Watch net debt to adjusted EBITDA to ensure it stays below 3.0 reported quarterly.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Online",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "Cost synergy run-rate: Monitor total harvested synergies towards the SEK 230 m target reported quarterly.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "Credibility",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "Mixed variances: Strategic execution in Region South suffered from mixed operational variances driven by both internal and external factors.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "Event",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Superior peer: Peer RELX has demonstrated a superior long-term track record of compounding organic growth and margins.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Strategic clusters: Execution variances have clustered tightly around major strategic integrations and leadership transitions within Region South.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "Segment divergence: Core Nordic operations remain highly resilient because Karnov Group commands secure database monopolies in Scandinavia.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:6": [
+    {
+     "p": "Other side of the story: Delayed technology migrations in France and Spain could prevent Karnov Group from sustaining its consolidated margin improvements.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "No activist is present: no public activist campaigns targeted Karnov Group over the last 12 months, and the board's engagement of financial advisors to explore a sale stems from inbound interest rather than hostile shareholder pressure.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Governance transitions at Karnov Group strengthen technology oversight and streamline management structures to drive southern European integration and operational execution.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Karnov Group pivots toward a high-margin legal tech model by deploying integrated AI solutions to accelerate subscription upsells across Europe.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-2:1": [
+    {
+     "p": "Aggressive European acquisitions expand Karnov Group's market reach while demanding intensive operational restructuring to unlock targeted margin improvements.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "Divesting non-core training and compliance divisions strengthens Karnov Group's balance sheet and refocuses capital on core legal tech expansion.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-2:4": [
+    {
+     "p": "High take-private interest and a formal strategic review run parallel to Karnov Group's core technology and integration strategy.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-2:6": [
+    {
+     "p": "Over-integration and execution delays in Region South present material threats to Karnov Group's synergy targets and earnings expansion.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Rising regulatory complexity sustains core legal subscription demand while artificial intelligence features unlock premium software upgrades across European jurisdictions.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "Deeply entrenched Nordic database monopolies shield Karnov Group from competitive threats while southern European integrations demand active operational restructuring.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Supplementary artificial intelligence tools automate transactional tasks but cannot replace Karnov Group's proprietary commentaries and legal databases.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "Exclusive expert author relationships create a self-compounding content barrier that prevents competitors from replicating JUNO commentaries.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-3:5": [
+    {
+     "p": "Non-cyclical subscription profiles and essential professional utility insulate Karnov Group's financial results from broader macroeconomic contractions.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-3:6": [
+    {
+     "p": "Soft offline sales in southern Europe demand strategic portfolio adjustments while persistent take- private speculation highlights strong underlying asset value.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Karnov Group's organic revenue growth remains stable but lags behind global peers, requiring accelerated software monetization in southern Europe to drive earnings.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Cost synergies and integration efforts are expanding Karnov Group's margins toward target levels, though profitability remains below the metrics of global peers.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "Balance sheet leverage is improving through refinancing and business divestments, though historically weak cash conversion remains a key risk for capital allocation.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "Karnov Group prioritizes share buybacks and technology reinvestment over dividend payments to optimize capital allocation and accelerate earnings per share growth.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "Earnings quality is bolstered by the divestment of non-core operations, offset by recurring integration expenses that temporarily depress reported cash flows.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "Seasonal working capital fluctuations concentrate cash generation in the fourth and first quarters, masking the underlying stability of recurring legal database revenues.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ]
+  }
+ }
+}

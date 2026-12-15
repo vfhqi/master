@@ -1,0 +1,2661 @@
+{
+ "_meta": {
+  "version": "2.0-2026-12-07",
+  "made": "2026-12-15T09:16:04Z",
+  "what": "Richard's marks on sentences and terms of the research reports (scripts/rr_colour.py 2.0, RR Mark-up SOP)"
+ },
+ "bf": {
+  "marks": {
+   "P-sec-1:5": [
+    {
+     "p": "Gas midstream utility: Gas Midstream runs Hungary's sole high-pressure transmission pipeline system, spanning nearly 6,000 km of regulated infrastructure.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:13": [
+    {
+     "p": "Macro-sensitive pricing: Upstream revenues are highly sensitive to Brent crude prices and Dutch Title Transfer Facility (TTF) natural gas benchmarks.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:16": [
+    {
+     "p": "Captive wholesale supply: Downstream B2B operations maintain strong customer lock-in by securing regional fuel wholesale positions in landlocked CEE markets.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:17": [
+    {
+     "p": "Retail consumer footfall: Retail operations serve 10 million customers daily, using fuel sales to drive high- margin non-fuel store traffic.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:21": [
+    {
+     "p": "Refining integration advantages: Physical pipeline links between landlocked refineries provide huge logistics synergies and optimal feedstock flexibility.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:23": [
+    {
+     "p": "Internal feedstock lock-in: Refineries supply naphtha feedstocks directly to adjacent petrochemical plants, maximizing value-chain efficiency.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:28": [
+    {
+     "p": "Upstream funding engine: E&P cash generation is designated to fully fund the group's retail transition and low- carbon investments.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:33": [
+    {
+     "p": "Slovakian solidarity tax headwind: Downstream operations face regulatory cost pressure, with the Slovakia solidarity tax expected at USD 50-60 million for FY2025.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:37": [
+    {
+     "p": "Downstream perfect storm: Clean CCS EBITDA in downstream fell to $69 million in Q1 2026 due to Druzhba pipeline shutdowns.",
+     "c": "red",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:39": [
+    {
+     "p": "Druzhba seaborne redirection: Refineries successfully redirected feedstock sourcing to seaborne Adriatic imports, using 250 kt of borrowed government strategic reserves.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:40": [
+    {
+     "p": "Upstream volume resilience: Hydrocarbon production averaged 95.5 mboepd in Q1 2026, supported by mature field optimization in Hungary and Croatia.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "EBITDA margin pressure: Downstream Clean CCS EBITDA fell to USD 69 million in Q1 2026 due to seaborne redirection shocks.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Net leverage metrics: MOL's net leverage decreased moderately, reaching a safe level of 0.41x EBITDA by late 2022.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Working capital impact: MOL's operating cash flow was heavily impacted by a USD 2 billion working capital build in late 2022.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "- Earnings",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Steep distribution curve: MOL commands dominant market shares in Hungary, Slovakia, Croatia, and Bosnia, easily outperforming smaller independent retailers.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Hungary retail consolidation: MOL holds the undisputed leading position in Hungary with a dominant 45% market share.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Slovakia downstream dominance: MOL operates as the dominant market leader in Slovakia with a 46% retail market share.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Limited retail entrants: High capital barriers prevent new physical entrants from challenging Slovnaft's integrated retail footprint.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:11": [
+    {
+     "p": "Adriatic supply access: INA's retail dominance is anchored by coastal supply links via the Rijeka refining hub.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Limited pricing fragmentation: High market concentration limits retail price fragmentation, allowing dominant players to maintain wholesale premium pricing.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Inland price advantages: Central European landlocked refiners capture substantial regional pricing premiums due to structural infrastructure isolation.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "Economic rent capture: Isolation allows MOL to capture rents by processing cheaper Urals crude while selling at parity.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Diesel-heavy product yield: Central European fuel demand is heavily weighted toward diesel, aligning with regional refiners' output structures.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "Petrochemical margin depression: European petrochemical margins remain highly depressed, dragging down integrated downstream profitability.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:26": [
+    {
+     "p": "Asian import pressure: Cheap polymer imports from Asia continue to squeeze European steam cracker utilization rates.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:36": [
+    {
+     "p": "Druzhba pipeline vulnerability: Central European landlocked refining remains highly vulnerable to crude oil import pipeline disruptions.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:37": [
+    {
+     "p": "Prolonged system outages: Crude oil deliveries via the Druzhba system were completely halted since late January 2026.",
+     "c": "red",
+     "s": "iub"
+    }
+   ],
+   "P-sec-3:38": [
+    {
+     "p": "Capacity limit constraints: Outages forced landlocked refineries to operate at minimum utilization, lowering own product volumes.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:40": [
+    {
+     "p": "Escalating logistics expenses: Switching to Adria seaborne routes significantly increases feedstock procurement costs.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:41": [
+    {
+     "p": "Strategic reserve drawing: MOL was forced to borrow 250 kt of government strategic reserves to maintain operations.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:42": [
+    {
+     "p": "Janaf transit monopoly: Croatian operator JANAF holds a physical monopoly over seaborne supply routes to landlocked refiners.",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "P-sec-3:43": [
+    {
+     "p": "Excessive transit pricing: JANAF transit fees are currently three times higher than Western European peer pipeline tariffs.",
+     "c": "red",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:46": [
+    {
+     "p": "High capital requirements: MOL estimates required pipeline upgrade investments at USD 500-700 million.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:48": [
+    {
+     "p": "Pervasive price regulation: Governments have aggressively intervened in Central European fuel pricing to protect vulnerable consumers.",
+     "c": "red",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:49": [
+    {
+     "p": "Margin cap mechanisms: Price or margin caps have been implemented in 10 of MOL's 12 core markets.",
+     "c": "red",
+     "s": "iub"
+    }
+   ],
+   "P-sec-3:50": [
+    {
+     "p": "Wholesale cost burden: Price cap regulations force wholesalers to absorb global feedstock volatility without pass-through.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:51": [
+    {
+     "p": "Severe windfall taxation: Regulatory authorities have extracted excess profits, severely capping downstream profitability.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:52": [
+    {
+     "p": "Brent-Urals spread tax: Hungary's government increased its windfall tax to 95% on the Brent-Urals spread.",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:54": [
+    {
+     "p": "Forced operating losses: Retail regulations and turnover taxes have pressured international grocers and fuel retailers.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:55": [
+    {
+     "p": "Unfair commercial terms: Basic fuel and retail items are frequently sold at operating losses under hard caps.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:57": [
+    {
+     "p": "Other side of the story: MOL's apparent oligopolistic regional retail dominance is structurally undermined by extreme sovereign-risk vulnerability; hostile windfall tax changes, margin caps, and transit pipeline disputes continuously extract profits and restrict logistical freedom, leaving landlocked assets exposed to supply chain shocks.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Midstream margin stability: Regulated transmission assets provide highly predictable returns, shielding operators from volatile commodity price moves.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "FEEDSTOCK INTEGRATION: E&P supplies the majority of its regional CEE crude oil directly to MOL-HU's own refineries.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "SECURE SUPPLY LINK: Physical pipeline links between upstream fields and landlocked refineries protect downstream feedstock security during geopolitical crises.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "STABLE RETAIL CONTRIBUTION: Retail cushions volatile downstream margins, with non-fuel convenience sales rising 5% year-on-year in late 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:19": [
+    {
+     "p": "LANDLOCKED VULNERABILITY TRAP: In contrast, MOL-HU remains captive to regional landlocked pipelines, suffering a 30-34% processing drop in Q1 2026.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:21": [
+    {
+     "p": "MONOPOLY PIPELINE RENTS: Regional transit pipeline operator JANAF holds a physical monopoly over seaborne imports.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:22": [
+    {
+     "p": "JANAF PRICING PRESSURE: JANAF's transit fees are three times higher than Western European averages, extracting significant midstream rents.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:25": [
+    {
+     "p": "PETCHEM SPREAD COMPRESSION: Petrochemicals lack pricing power due to cheap Asian polymer imports, keeping European margins depressed.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:26": [
+    {
+     "p": "DOWNSTREAM MARGIN CAPTURE: Clean CCS EBITDA rose 48% year-on-year in Q4 2025 due to record high refining margins.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Diversified B2B base: MOL-HU distributes refined products to a broad regional mix of retailers, industrial consumers, and power generation companies.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Stable consumer footfall: Downstream retail operations capture stable daily demand by serving approximately 10 million consumer transactions across Central Europe.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Gamified customer retention: The MOL MOVE digital application consolidates 5.6 million regional downloads, offering tier-based rewards to active motorists.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:11": [
+    {
+     "p": "Constrained pricing power: Wholesale fuel pass-through is frequently restricted by government-imposed retail margin caps across 10 core countries",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:15": [
+    {
+     "p": "High wholesale lock-in: Regional logistics density and landlocked pipeline networks create high switching barriers for regional wholesale fuel distributors",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Critical pipeline dependency: MOL remains highly exposed to the landlocked Druzhba pipeline, which historically supplied 80% of its Hungarian crude.",
+     "c": "red",
+     "s": "bui"
+    }
+   ],
+   "P-sec-6:1": [
+    {
+     "p": "Sustained supply disruption: Druzhba flows stopped for 10 weeks starting January 27, 2026, forcing a shift to alternate supplies.",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Adria throughput limitations: Technical bottlenecks on the Adria route restrict refining utilization to below 80% of normal capacity.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "Monopoly transit tariffs: Croatian pipeline operator JANAF charges transit tariffs three times higher than the Western European average.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "Caspian trading agreements: Strategic agreements with KazMunayGas and SOCAR secure alternative CPC and Caspian crudes via seaborne routes.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:20": [
+    {
+     "p": "Fleet payment integration: The MOL Plugee EV network integrates corporate fleets, transitioning transactional fuel cards to digital mobility services.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:21": [
+    {
+     "p": "Other side of the story: MOL's supply-side security is highly fragile because alternative seaborne imports rely on a monopolistic Croatian transit route with disputed tariffs.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Slovakian downstream dominance: The group maintains a 46% retail market share in Slovakia, supported by the Bratislava refining hub.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Croatian market dominance: INA secured a commanding 60% market share in Croatia, representing the group's highest geographic concentration.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Lotos network acquisition: MOL acquired 417 Lotos service stations in Poland, securing an immediate top-three position.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "OMV Slovenia transaction: MOL completed the acquisition of OMV Slovenija, adding 120 service stations to its network.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:23": [
+    {
+     "p": "Bratislava turnaround bottlenecks: Planned turnarounds at Slovnaft temporarily reduced local processing capacity, letting competitors import product.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:30": [
+    {
+     "p": "Upstream supply consolidation: High regional pipeline dependence makes landlocked refiners vulnerable to upstream supplier integration moves.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:35": [
+    {
+     "p": "Landlocked supply bottlenecks: Druzhba pipeline shutdowns forced MOL to rely on Croatia's Adria pipeline at lower utilization.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:36": [
+    {
+     "p": "- Earnings",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:40": [
+    {
+     "p": "Fleet customer retention: MOL uses its Plugee EV network to lock in corporate fleet accounts.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:41": [
+    {
+     "p": "Digital loyalty defenses: Multi-energy applications like MOL MOVE raise consumer switching barriers against standard discount stations.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Unsigned transit terms: Morgan Stanley notes that MOL-HU's key seaborne transit agreement with Croatian operator JANAF remains unsigned due to critical open issues around commercial terms.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Exorbitant pipeline tariffs: Pipeline operator JANAF holds a physical transport monopoly and charges transit tariffs that are three times higher than Western European averages.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-8:14": [
+    {
+     "p": "Forced working capital build: Morgan Stanley reports that MOL-HU is holding higher inventories after the Druzhba crude shock to refill strategic reserves by August.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:15": [
+    {
+     "p": "Elevated leverage ratio: This working capital build-up has increased MOL-HU's net debt-to-EBITDA ratio from 0.50x to 1x in Q1 2026.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-8:24": [
+    {
+     "p": "Other side of the story: MOL-HU's apparent regional market power is completely neutralized by pipeline monopolies and government price controls; a prolonged dispute with JANAF or an extension of Hungary's windfall taxes would permanently destroy integrated downstream economics and drain cash reserves.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:1": [
+    {
+     "p": "Transition capital focus: The strategy directs up to 40% of organic capital expenditure toward low- carbon and circular economy initiatives.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Upstream funding engine: E&P cash flows are designated to fully fund downstream low-carbon transition projects.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Stable retail cushion: The retail convenience segment provides a stable high-margin cash cushion during downstream refining normalizations.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Polish network entry: The acquisition of 417 Lotos service stations secured immediate scale in Poland.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Slovenian asset integration: The acquisition of OMV Slovenija added 120 service stations to regional operations.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:12": [
+    {
+     "p": "Consistent strategic execution: Strategic milestones are clearly cascaded across upstream and downstream segments.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Improving safety record: The Group's total recordable injury rate improved to 1.34 in the first half of 2025.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Favorable leverage profile: Consolidated net debt-to-EBITDA decreased to 0.49x by the end of 2025.",
+     "c": "green",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Elevated capital intensity: Cumulative capital expenditures reached HUF 577.30 billion in FY2025, driven by ongoing downstream upgrades.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "High-grading downstream quality: Upgrades at the Rijeka refinery will increase the output of profitable white products.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "Special distribution mechanism: More favorable macro conditions leave significant financial headroom for special dividends and acquisitions.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "High relative scale: MOL operates as the dominant oil and gas player across the landlocked Central and Eastern European corridor.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:26": [
+    {
+     "p": "Protected landlocked moats: In-land refineries capture substantial regional premiums compared to highly competitive coastal Western European plants.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "Captive logistics network: Integrated regional pipelines and storage facilities insulate downstream operations from seaborne import competition.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:30": [
+    {
+     "p": "Fierce regulatory headwinds: Apparent market power is neutralized by government price and margin caps across 10 core countries.",
+     "c": "orange",
+     "s": "ui"
+    }
+   ],
+   "P-sec-9:31": [
+    {
+     "p": "Punitive windfall taxation: Hungary's government increased windfall taxes on the Brent-Urals spread to a punitive 95%.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:32": [
+    {
+     "p": "Steady reinvestment capacity: Downstream EBITDA targets of USD 1.40 billion beyond 2027 are supported by a USD 500 million efficiency program.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:36": [
+    {
+     "p": "Strong",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:37": [
+    {
+     "p": "Steady state capex: The completion of major chemical investments allows capex to enter a predictable, steady-state run rate.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Regional pipeline dominance: MOL-HU's structural protection in its core Hungarian and Slovakian markets is anchored by regional pipeline infrastructure.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:1": [
+    {
+     "p": "Landlocked logistic bottleneck: The Danube (Hungary) and Bratislava (Slovakia) refineries are physically integrated with landlocked import pipelines, creating a massive cost barrier for seaborne competitors.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Urals configuration lock-in: The physical configuration of MOL-HU's key refineries is optimized for high-sulfur Russian Urals crude, preventing simple product substitution by light-sweet importing rivals.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "State-backed concessions: Sovereign regulatory licenses, such as the MOHU municipal waste management concession in Hungary, legally exclude private competitors from entering the domestic circular economy space.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "Onerous transit contracts: Integrated oil players face structural exit barriers from long-term, non-cancelable transit and supply agreements that become financially punitive if assets are shuttered early.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Sovereign-risk lock-in: Physical landlocked assets cannot be geographically relocated, forcing MOL-HU to absorb domestic windfall taxes and price caps rather than exiting.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Employment transition friction: Downstream operations employ thousands of highly unionized workers, creating substantial political and financial severance friction during structural downsizings.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:11": [
+    {
+     "p": "Fossil demand contraction: Decarbonization efforts under the EU's Fit for 55 legislative package are projected to systematically compress European fuel margins and distillation volumes by 2030.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Slow",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Cracker utilization pressure: Depressed European chemical margins and high energy costs are driving steam cracker utilization rates down, with OMV's European crackers falling to 82% utilization in 2025.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:22": [
+    {
+     "p": "European carbon pricing: Rising European Union Emissions Trading System (ETS) allowance costs present a severe financial headwind, with long-term carbon price assumptions rising to $70/t.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:25": [
+    {
+     "p": "Onerous taxonomy compliance: Aligning industrial investments with the strict \"Do No Significant Harm\" criteria under the EU Taxonomy Regulation increases development and auditing expenses.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Regional fuel markets exhibit extreme oligopolistic concentration with top-five distributors holding over 80% market share, but MOL's apparent pricing power is structurally undermined by severe sovereign-risk vulnerability.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "MOL-HU's financial profile relies heavily on volatile refining spreads; any sudden normalization of refining margins would expose elevated tax leakages and compress free cash flow.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Regulatory authorities have extracted excess profits severely capping downstream profitability, with Hungary's government increasing windfall taxes to 95% on the Brent-Urals spread.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Retail operations serve 10 million customers daily using fuel sales to drive high-margin non-fuel store traffic, supported by the MOL MOVE application reaching over 5.6 million downloads.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "MOL remains highly exposed to the landlocked Druzhba pipeline which historically supplied 80% of its Hungarian crude, with flows stopped for 10 weeks starting January 2026.",
+     "c": "red",
+     "s": "ib"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "Morgan Stanley notes that MOL-HU's key seaborne transit agreement with Croatian operator JANAF remains unsigned due to critical open issues, with tariffs three times higher than Western European averages.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "exec:18": [
+    {
+     "p": "MOL-HU's apparent regional market power is completely neutralized by pipeline monopolies and government price controls; prolonged disputes would permanently destroy integrated downstream economics.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "Consolidated net debt-to-EBITDA decreased to 0.49x by end-2025 with available liquidity of USD 4.30 billion supporting organic capital projects and regional M&A.",
+     "c": "green",
+     "s": "uib"
+    }
+   ],
+   "exec:23": [
+    {
+     "p": "MOL-HU faces severe transition headwinds from European carbon pricing and electric vehicle adoption, though its integrated Hungarian waste concession and petrochemical pivot offer long-term defense.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:24": [
+    {
+     "p": "Decarbonization efforts under the EU's Fit for 55 legislative package are projected to systematically compress European fuel margins by 2030, with electric vehicle penetration threatening 50% of EU oil demand.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "MOL operates a highly integrated Central European energy model, converting upstream cash and landlocked refining density into stable consumer retail margins.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Central European fuel markets exhibit extreme oligopolistic retail concentration and high regional infrastructure barriers, though regulatory interventionism frequently caps refining cash flows",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "MOL's value-chain power is heavily constrained by transit pipeline disputes and regional margin caps, despite pockets of temporary downstream margin resilience.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "MOL-HU demonstrates strong operational resilience through its integrated regional model, but state interventionism and high pipeline transport tariffs severely cap capital returns.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ]
+  }
+ },
+ "cf": {
+  "marks": {
+   "P-sec-1:0": [
+    {
+     "p": "Realignment change: On 1 May 2026, dr.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:1": [
+    {
+     "p": "Strategic continuity: The resignation and subsequent re-election of dr.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-1:2": [
+    {
+     "p": "Board re-election: On 1 May 2026, JUDr.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:3": [
+    {
+     "p": "Seamless renewal: The re-election of JUDr.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-1:4": [
+    {
+     "p": "Systematic rotation: The appointment of Dr. Ákos Székely as Chief Financial Officer (CFO) was accompanied by Márton Teremi becoming Head of Investor Relations (IR) to strengthen financial leadership.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:5": [
+    {
+     "p": "Structural reorganization: Employees at MOL Hungarian Oil & Gas successfully transitioned to a new operating model under the major transformation program Project HIVE in 2026.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-1:6": [
+    {
+     "p": "Rising turnover: The twelve-month rolling turnover rate at MOL Hungarian Oil & Gas increased from 11.9% in Q3 2025 to 13.1% in Q3 2026.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-1:7": [
+    {
+     "p": "Disciplined optimization: Management optimized retail operations in late 2024 and 2025 by reducing its full-time equivalents by 10% to 15% to manage cost inflation.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-1:8": [
+    {
+     "p": "Other side of the story: The continuous rise in rolling employee turnover to 13.1% in Q3 2026, combined with a declining total workforce, suggests that organizational changes like Project HIVE may be creating workplace stress.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-1:9": [
+    {
+     "p": "Other side of the story: Underneath the corporate narrative of smooth administrative realignments, the complex shareholder structure and potential government-appointed management decisions continue to pose significant governance risks.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-2:0": [
+    {
+     "p": "Strategic alignment: MOL Hungarian Oil & Gas updated its Shape Tomorrow strategy in March 2024 to address regional energy security alongside transition goals.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:1": [
+    {
+     "p": "Flexible transition: MOL Hungarian Oil & Gas maintains a flexible transition schedule that allows for the pacing and resequencing of capital investments.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:2": [
+    {
+     "p": "Gradual pivot: MOL Hungarian Oil & Gas aims to build a greener, self-sufficient, and more competitive business footprint by 2030.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:3": [
+    {
+     "p": "Stable direction: MOL Hungarian Oil & Gas has maintained its core strategic diversification direction since its first post-fossil roadmap was published in 2016.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:4": [
+    {
+     "p": "Ambitious allocation: MOL Hungarian Oil & Gas planned to allocate 30% to 40% of its total organic capital expenditure budget to low-carbon initiatives between 2025 and 2030.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:5": [
+    {
+     "p": "Targeted reduction: MOL Hungarian Oil & Gas targeted a 25% absolute reduction in group-level Scope 1 and Scope 2 greenhouse gas emissions by 2030 compared to 2019.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:6": [
+    {
+     "p": "Realistic metrics: MOL Hungarian Oil & Gas defines low-carbon projects broadly to encompass energy efficiency, electrification, and circular economy ventures.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:7": [
+    {
+     "p": "Hydrogen development: MOL Hungarian Oil & Gas implemented its first 10 megawatt green hydrogen pilot project at the Danube Refinery in 2024.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:8": [
+    {
+     "p": "Resilient program: MOL Hungarian Oil & Gas launched the Tomorrow Downstream resilience program in 2025 to achieve USD 500 million of annual savings.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:9": [
+    {
+     "p": "Downstream integration: MOL Hungarian Oil & Gas completed its flagship polyol construction project to drive long-term value chain extension.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:10": [
+    {
+     "p": "Waste integration: MOL Hungarian Oil & Gas invested USD 1 billion in waste integration, recycling, and municipal waste management concessions through 2030.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:11": [
+    {
+     "p": "Retail transformation: MOL Hungarian Oil & Gas planned to invest USD 1.4 billion in alternative fuels, electric vehicle charging, and convenience retail networks by 2030.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-2:12": [
+    {
+     "p": "Substantial acquisition: MOL Hungarian Oil & Gas agreed with Shell to acquire a 35% non-operated interest in Cyprus Offshore Block 12, which contains the Aphrodite gas field, in July 2026.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:13": [
+    {
+     "p": "Long-term timeline: MOL Hungarian Oil & Gas expects partners to reach a Final Investment Decision on the Aphrodite gas field in 2027.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:14": [
+    {
+     "p": "Cash burden: MOL Hungarian Oil & Gas estimates that the Aphrodite project will require around USD 2.2 billion of capital expenditure and milestone payments over five years.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:15": [
+    {
+     "p": "Upstream optimization: MOL Hungarian Oil & Gas aimed to maintain its daily production level above 90,000 barrels of oil equivalent through 2029.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-2:16": [
+    {
+     "p": "Strategic acquisition: MOL Hungarian Oil & Gas signed a Heads of Agreement in January 2026 to acquire a 56.15% controlling stake in Naftna Industrija Srbije.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:17": [
+    {
+     "p": "Regional diversification: MOL Hungarian Oil & Gas signed a cooperation agreement with KazMunayGas in December 2024 to explore Kazakhstan hydrocarbon opportunities.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-2:18": [
+    {
+     "p": "Exploration venture: MOL Hungarian Oil & Gas planned to establish a joint venture with Turkish Petroleum Corporation to explore domestic Hungarian assets.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:19": [
+    {
+     "p": "Domestic consolidation: MOL Hungarian Oil & Gas completed the acquisition of the Endrőd gas asset to strengthen its domestic production base.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-2:20": [
+    {
+     "p": "Strong value: Chief Executive Officer Zsolt Hernádi emphasized corporate resilience during the full-year 2025 results presentation on 20 February 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-2:21": [
+    {
+     "p": "Firm efficiency: Chief Executive Officer Zsolt Hernádi reaffirmed the corporate focus on internal performance during the Q1 2025 results call on 8 May 2025.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-2:22": [
+    {
+     "p": "Steady transition: Chief Executive Officer Zsolt Hernádi highlighted the group's early diversification during the updated strategy presentation on 13 March 2024.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-2:23": [
+    {
+     "p": "Manageable volatility: Chief Executive Officer Zsolt Hernádi commented on the challenging market environment in the Q2 2026 interim report published on 7 August 2026.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-3:0": [
+    {
+     "p": "Squeezed margins: MOL Hungarian Oil & Gas faced severe margin compression in its retail segment due to government-imposed price caps.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:1": [
+    {
+     "p": "Challenged petchems: MOL Hungarian Oil & Gas continues to suffer from persistently weak demand in its European petrochemical business.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:2": [
+    {
+     "p": "Resilient nonfuel: MOL Hungarian Oil & Gas is leveraging its non-fuel retail offerings to offset the volatility of traditional fuel demand.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:3": [
+    {
+     "p": "Intense retail: MOL Hungarian Oil & Gas face intense price competition in several central European retail fuel markets.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:4": [
+    {
+     "p": "Import pressures: MOL Hungarian Oil & Gas faces severe competition in its petrochemical segment from cheap imports.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:5": [
+    {
+     "p": "Strong peers: MOL Hungarian Oil & Gas competes against financially resilient integrated peers like OMV Petrom and Orlen.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:6": [
+    {
+     "p": "Alternative fuels: MOL Hungarian Oil & Gas must adapt to the rapid emergence of sustainable aviation fuels and advanced biofuels.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:7": [
+    {
+     "p": "Circular transformation: MOL Hungarian Oil & Gas is addressing the disruption of plastic packaging demand by expanding into the circular economy.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:8": [
+    {
+     "p": "Digital mobility: MOL Hungarian Oil & Gas must digitalize its retail services to capture changing consumer mobility preferences.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:9": [
+    {
+     "p": "Margin controls: MOL Hungarian Oil & Gas operates under restrictive price and margin caps across ten of its twelve core markets.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:10": [
+    {
+     "p": "Strict mandates: MOL Hungarian Oil & Gas must comply with increasingly stringent European Union environmental and climate regulations.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:13": [
+    {
+     "p": "Sourcing flexibility: MOL Hungarian Oil & Gas is investing in diversification projects to process alternative, non-Russian crude blends.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:14": [
+    {
+     "p": "Abusive tariffs: MOL Hungarian Oil & Gas has clashed with the Croatian operator JANAF over access to the Adria pipeline.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:15": [
+    {
+     "p": "International production: MOL Hungarian Oil & Gas relies on diversified international upstream assets to secure crude and gas feedstocks.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:16": [
+    {
+     "p": "Refining peak: MOL Hungarian Oil & Gas has capitalized on exceptionally strong, cyclically elevated refining margins driven by global supply bottlenecks.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:17": [
+    {
+     "p": "Chemical downturn: MOL Hungarian Oil & Gas continues to navigate a deep cyclical downturn in the petrochemical sector.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-3:18": [
+    {
+     "p": "Seasonal demand: MOL Hungarian Oil & Gas experiences predictable seasonal demand fluctuations across its core business segments.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-3:19": [
+    {
+     "p": "- Earnings Calls Commodity price cyclicality determines upstream capital spending and exploration budgets.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-3:20": [
+    {
+     "p": "Macro pressures: MOL Hungarian Oil & Gas operates in Central and Eastern European economies that are recovering from severe inflationary shocks.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:21": [
+    {
+     "p": "Exchange volatility: MOL Hungarian Oil & Gas faces substantial transaction and translation risks from exchange rate fluctuations.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-3:22": [
+    {
+     "p": "Gas market shifts: MOL Hungarian Oil & Gas has adapted to massive structural transformations in the European natural gas market.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-3:23": [
+    {
+     "p": "Geopolitical crisis: MOL Hungarian Oil & Gas must navigate a highly unstable geopolitical landscape characterized by the Russia-Ukraine and Middle East conflicts.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-3:24": [
+    {
+     "p": "Other side of the story: MOL Hungarian Oil & Gas could face a devastating earnings shock if crude supply bottlenecks, regional price caps, and a global refining margin collapse occur simultaneously.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-3:25": [
+    {
+     "p": "Other side of the story: MOL Hungarian Oil & Gas could see its integrated cash flow hedge fail if crude prices and refining margins decline together.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:0": [
+    {
+     "p": "Rapid expansion: MOL Hungarian Oil & Gas experienced strong top-line volatility as revenues are projected by analysts to reach USD 33,842.9 mm in 2026 compared to USD 29,473.3 mm in 2027.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:1": [
+    {
+     "p": "Cyclical margins: MOL Hungarian Oil & Gas expects its operating profitability to follow a normalization path over the next three years.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:2": [
+    {
+     "p": "Exceptional profitability: MOL Hungarian Oil & Gas capitalized on a volatile refining environment where realized refining margins spiked to USD 20.80 per barrel in the second quarter of 2026 compared to USD 13.40 per barrel expected by Morgan Stanley.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-4:3": [
+    {
+     "p": "Severe pressure: MOL Hungarian Oil & Gas continues to face a prolonged downturn in its petrochemicals division where weak demand dragged segment results down.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-4:4": [
+    {
+     "p": "Regulated constraints: MOL Hungarian Oil & Gas experienced margin compression in its consumer services segment due to regional price interventions.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:5": [
+    {
+     "p": "Strong cash generation: MOL Hungarian Oil & Gas maintained robust cash flows from operations with first half 2026 operating cash flow reaching USD 1,898 mm compared to historical levels.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:7": [
+    {
+     "p": "Elevated spending: MOL Hungarian Oil & Gas planned to increase organic capital spending by five percent on average in real terms between 2025 and 2030.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:8": [
+    {
+     "p": "Targeted exploration: MOL Hungarian Oil & Gas focused its upstream capital allocation on mature asset efficiency and international expansion.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "P-sec-4:9": [
+    {
+     "p": "Major acquisitions: MOL Hungarian Oil & Gas expanded its upstream growth pipeline by acquiring a 35% non-operated stake in the Aphrodite gas field offshore Cyprus from Shell.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:10": [
+    {
+     "p": "Disciplined deleveraging: MOL Hungarian Oil & Gas maintained a highly conservative balance sheet with net debt to EBITDA falling to 0.30x in the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-4:11": [
+    {
+     "p": "Robust liquidity: MOL Hungarian Oil & Gas secured extensive financing flexibility with available liquidity standing at approximately USD 5.0 bn in the second quarter of 2026.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:12": [
+    {
+     "p": "Competitive returns: MOL Hungarian Oil & Gas rewarded investors by paying a dividend of HUF 317.58 per share in September 2026.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-4:13": [
+    {
+     "p": "Comfortable leverage: MOL Hungarian Oil & Gas maintained lower relative indebtedness than CEE integrated peers with a gearing ratio of 10% in late 2025.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-4:14": [
+    {
+     "p": "Stable operations: MOL Hungarian Oil & Gas controlled operational cost inflation with pro forma unit operating expenses at USD 7.20 per barrel of oil equivalent in the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-4:15": [
+    {
+     "p": "Other side of the story: MOL Hungarian Oil & Gas could see its financial profile deteriorate rapidly if cyclical refining margins collapse sooner than expected.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-4:16": [
+    {
+     "p": "Other side of the story: MOL Hungarian Oil & Gas faces substantial hidden capital needs that could push debt levels up faster than guided by management.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-5:0": [
+    {
+     "p": "Sustained normalization: MOL Hungarian Oil & Gas experienced a significant contraction in profit before tax which decreased by 23% in the full year of 2024 due to external environment normalization.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:1": [
+    {
+     "p": "Severe contraction: MOL Hungarian Oil & Gas posted a substantial earnings miss in the first quarter of 2026 as clean CCS EBITDA came in 16.1% below Morgan Stanley estimates and 9.9% below consensus.",
+     "c": "red",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:2": [
+    {
+     "p": "Exceptional rebound: MOL Hungarian Oil & Gas delivered a massive financial recovery in the second quarter of 2026, with revenue beating Visible Alpha consensus by 31%.",
+     "c": "green",
+     "s": "ib"
+    }
+   ],
+   "P-sec-5:3": [
+    {
+     "p": "Inconsistent adjustment: MOL Hungarian Oil & Gas recorded an outsized net income beat landing 117% ahead of consensus in the second quarter of 2026.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:4": [
+    {
+     "p": "Severe drain: MOL Hungarian Oil & Gas faced severe cash flow pressure in the first quarter of 2026, with net working capital building up by nearly 1.40 billion USD. This massive cash tie-up was driven by crude sourcing switching to seaborne in March",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:5": [
+    {
+     "p": "Heavily constrained: MOL Hungarian Oil & Gas experienced working capital deterioration because of a 900 million USD inventory effect and 100 million USD in advanced payments for crude.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:6": [
+    {
+     "p": "Typical seasonality: MOL Hungarian Oil & Gas generated a cash release of 180 million USD from working capital in the fourth quarter of 2025.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-5:7": [
+    {
+     "p": "Steady progression: MOL Hungarian Oil & Gas improved its operating cash inflow before working capital changes to 369,003 million HUF in the first half of 2025 compared to 358,402 million HUF in the prior year.",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-5:8": [
+    {
+     "p": "Delayed revisions: MOL Hungarian Oil & Gas analysts typically revise their estimates following major earnings announcements due to high regulatory volatility.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-5:9": [
+    {
+     "p": "Structural headwind: MOL Hungarian Oil & Gas experienced margin pressure from persistent regulatory one-offs including Slovakian solidarity taxes and circular economy operational losses.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-5:10": [
+    {
+     "p": "interventions continue to compress upstream margins, the segment's capacity to support consolidated earnings per share will diminish.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:12": [
+    {
+     "p": "Temporary cushion: MOL Hungarian Oil & Gas received a 100 million USD insurance compensation payment in July 2026 following the AV3 fire incident.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-5:13": [
+    {
+     "p": "Other side of the story: The apparent strength of MOL Hungarian Oil & Gas's earnings and its frequent consensus beats may be a misleading reflection of exceptionally conservative guidance and temporary external windfalls rather than structural operational improvements.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-5:14": [
+    {
+     "p": "Other side of the story: Beneath the headline earnings recovery, the severe working capital cycle volatility observed in early 2026 highlights deep structural vulnerabilities in MOL Hungarian Oil & Gas's landlocked logistics network.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:0": [
+    {
+     "p": "Positive expansion: MOL Hungarian Oil & Gas reported quarterly revenue of $9.525 billion for the third quarter of.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:2": [
+    {
+     "p": "Mixed profitability: MOL Hungarian Oil & Gas recorded Clean CCS EBITDA of $1.76 billion, representing an 81% increase year-on-year.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-6:4": [
+    {
+     "p": "Severe taxation: MOL Hungarian Oil & Gas faced an effective tax rate of almost 30% on pre-tax profit of $1.25 billion.",
+     "c": "red",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:5": [
+    {
+     "p": "Robust extraction: MOL Hungarian Oil & Gas reported a 13% increase in upstream EBITDA to $423 million in the third quarter of 2026.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-6:6": [
+    {
+     "p": "Divergent operations: MOL Hungarian Oil & Gas generated downstream EBITDA of $951 million, supported by outstanding Brent-based refining margins of close to $38 per barrel.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:7": [
+    {
+     "p": "- Earnings Calls 400",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "P-sec-6:8": [
+    {
+     "p": "- Earnings Calls 403",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-6:9": [
+    {
+     "p": "Strong cash: MOL Hungarian Oil & Gas generated robust year-to-date operating cash flow before working capital of slightly above $3.70 billion.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:10": [
+    {
+     "p": "407",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-6:12": [
+    {
+     "p": "Cyclical signals: MOL Hungarian Oil & Gas reported third-quarter results that represent a strong cyclical signal rather than short-term noise.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-6:13": [
+    {
+     "p": "Other side of the story: Headline earnings strength at MOL Hungarian Oil & Gas could be rapidly overturned if refining margins collapse faster than anticipated.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-6:14": [
+    {
+     "p": "Other side of the story: Feedstock logistics and high transit tariffs represent critical execution risks that contradict the company's positive financial outlook.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:0": [
+    {
+     "p": "Standardized alignment: Financial comparison of MOL Hungarian Oil and Gas with regional peers ORLEN, HELLENiQ Energy, Motor Oil Hellas, Tüpraş, and Repsol SA utilizes reported financial results for the third quarter and nine-month period ending 30 September 2026.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:1": [
+    {
+     "p": "Favorable delivered momentum: MOL Hungarian Oil and Gas delivered a strong sequential earnings recovery but ranks in the fiftieth percentile among peers for delivered earnings per share growth.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "P-sec-7:2": [
+    {
+     "p": "Weak relative positioning: MOL Hungarian Oil and Gas ranks in the forty-fifth percentile for revenue growth and the thirtieth percentile for margin trends.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:3": [
+    {
+     "p": "Moderate forecast revision: MOL Hungarian Oil and Gas sits in the fortieth percentile for consensus forecast changes as analysts remained cautious.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-7:4": [
+    {
+     "p": "Strong revenue growth: MOL Hungarian Oil and Gas reported third-quarter revenue of $9.525 billion, surpassing consensus estimates by 4.25%.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:5": [
+    {
+     "p": "Mixed product capture: MOL Hungarian Oil and Gas experienced a 4% year-on-year fuel retail volume increase in the third quarter of 2026.",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "P-sec-7:6": [
+    {
+     "p": "Challenging chemical markets: MOL Hungarian Oil and Gas remains heavily exposed to the European petrochemical downturn where sales margins fell below €100 per ton.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:8": [
+    {
+     "p": "Outstanding margin capture: MOL Hungarian Oil and Gas generated Q3 Clean CCS EBITDA of $1.76 billion, representing a significant 81% year-on-year sequential acceleration.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-7:9": [
+    {
+     "p": "Favorable peer performance: HELLENiQ Energy reported record-high quarterly results with third-quarter Adjusted EBITDA of €1.162 billion, driven by realized refining margins.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:10": [
+    {
+     "p": "Superb capacity utilization: Tüpraş reported third-quarter net refining margins of $36.30 per barrel, up from $21.40 per barrel in the prior quarter.",
+     "c": "lightgreen",
+     "s": "bui"
+    }
+   ],
+   "P-sec-7:11": [
+    {
+     "p": "Vulnerable margin structure: MOL Hungarian Oil and Gas faces lower integrated EBITDA margins compared to pure-play refiners because of its diversified asset base.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-7:13": [
+    {
+     "p": "Challenging working capital: MOL Hungarian Oil and Gas experienced a substantial $963 million year-to-date working capital build, reflecting commodity price inflation.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-7:15": [
+    {
+     "p": "Organic",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-7:16": [
+    {
+     "p": "Other side of the story: The stellar earnings outperformance reported across the sector remains heavily price-led and driven by temporary Middle East shipping disruptions rather than structural organic volume growth.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-7:17": [
+    {
+     "p": "- Earnings",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:0": [
+    {
+     "p": "Cautious positioning: Valuation estimates for MOL Hungarian Oil and Gas indicate conservative market expectations due to persistent regulatory and macroeconomic uncertainties.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:1": [
+    {
+     "p": "Conservative targets: Consensus price targets for MOL Hungarian Oil and Gas sit below the current equity trading price despite recent downstream outperformance.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:2": [
+    {
+     "p": "Wide gaps: Forecasts compiled by Visible Alpha consensus reveal substantial differences between average broker expectations and leading optimistic estimates for MOL Hungarian Oil and Gas.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-8:3": [
+    {
+     "p": "Optimistic upgrades: Revenue and operating profit estimates for MOL Hungarian Oil and Gas have been revised upward following exceptional downstream performance.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:4": [
+    {
+     "p": "Analysts at Goldman Sachs terminated coverage of the stock in May 2022, but previously highlighted longterm free cash flow constraints.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:5": [
+    {
+     "p": "Morgan",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "P-sec-8:6": [
+    {
+     "p": "Morgan",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-8:7": [
+    {
+     "p": "Morgan",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "P-sec-8:8": [
+    {
+     "p": "Morgan",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-8:19": [
+    {
+     "p": "Upgraded rating: Ricardo Rezende upgraded MOL Hungarian Oil and Gas from Equal-weight to Overweight on 3 August 2026 and raised his price target from HUF 4,504 to HUF 5,350.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-8:21": [
+    {
+     "p": "Other side of the story: The highly concentrated broker consensus on MOL Hungarian Oil and Gas carries high herd-thinking risks because active international coverage has shrunk almost exclusively to a single investment bank.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:0": [
+    {
+     "p": "Volatile downstream margins continue to dictate MOL Group’s operating profitability in the Central and Eastern European energy market.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:2": [
+    {
+     "p": "Financial sensitivity analysis reveals the high operating leverage of MOL Group to refining margin fluctuations.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:3": [
+    {
+     "p": "Broker analysts project slower-thanexpected margin normalization over the next eighteen months due to compounding product constraints.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:4": [
+    {
+     "p": "Downstream resilience initiatives aim to partially offset the impact of normalizing commodity cracks across landlocked refineries.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:5": [
+    {
+     "p": "Logistical constraints at landlocked refineries present ongoing operating expenditure risks for MOL Group.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:6": [
+    {
+     "p": "Infrastructure spending remains focused on adapting refining assets to alternative, non-Russian crude slates.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:7": [
+    {
+     "p": "Arbitrariness in regional pipeline transit tariffs complicates downstream feedstock procurement.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:8": [
+    {
+     "p": "Refined product yields vary significantly depending on the processed crude blend.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:9": [
+    {
+     "p": "Broker analysts highlight how crude differentials and transportation costs alter downstream segment estimates.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:10": [
+    {
+     "p": "Persistent economic downturns in the European chemical market continue to weigh on downstream profitability.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:11": [
+    {
+     "p": "before the end of the year.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-9:13": [
+    {
+     "p": "Structural asset enhancements like the polyol project aim to drive long-term chemical value extension.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "P-sec-9:14": [
+    {
+     "p": "Unplanned operational incidents can quickly disrupt chemical supply chains and inflate operating expenses.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:15": [
+    {
+     "p": "Sustained upstream hydrocarbon production stabilizes group operating cash flows.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:16": [
+    {
+     "p": "International asset development offsets the natural depletion of mature Central and Eastern European oil fields.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:17": [
+    {
+     "p": "Upstream earnings exhibit high sensitivity to changes in international crude oil benchmarks.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:18": [
+    {
+     "p": "Major strategic acquisitions expand long-term gas reserves but require substantial capital commitments before first gas.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:19": [
+    {
+     "p": "Unresolved upstream operational disputes delay international volume contributions.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "P-sec-9:20": [
+    {
+     "p": "Punitive windfall taxes and special levies represent a structural ceiling on group net income.",
+     "c": "red",
+     "s": "iub"
+    }
+   ],
+   "P-sec-9:21": [
+    {
+     "p": "Incremental government interventions continue to capture a rising share of corporate earnings.",
+     "c": "red",
+     "s": "ub"
+    }
+   ],
+   "P-sec-9:22": [
+    {
+     "p": "Restrictive price and margin caps in regional retail fuel markets squeeze marketing profitability.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:23": [
+    {
+     "p": "Positive non-fuel retail growth provides a defensive buffer against traditional marketing regulations.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-9:24": [
+    {
+     "p": "Sovereign budget deficits leave ongoing regulatory uncertainty across Central and Eastern Europe.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:27": [
+    {
+     "p": "Exaggerated tax regimes and margin regulations pose an asymmetric downside threat to consensus earnings expectations.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "P-sec-9:28": [
+    {
+     "p": "Financial scenario models show the combined impact of multiple driver failures on cash generation.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-9:29": [
+    {
+     "p": "- Earnings Calls 558 560 561 563 564 565 567",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-9:30": [
+    {
+     "p": "Other side of the story: Regulatory windfall taxation and sovereign budget deficits could permanently restrict MOL Group's capital allocation and dividend growth.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:0": [
+    {
+     "p": "Conservative guidance: MOL Hungarian Oil & Gas established its annual clean CCS EBITDA guidance at approximately 3 billion USD. Management also set the group profit before tax target at 1.500 billion USD. The profit target resides 20% below the compiled Visible Alpha consensus",
+     "c": "lightgreen",
+     "s": "ui"
+    }
+   ],
+   "P-sec-10:2": [
+    {
+     "p": "Cautious disclosure: MOL Hungarian Oil & Gas withheld its mid-year financial guidance updates during the second-quarter earnings presentation.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:3": [
+    {
+     "p": "Underestimated profitability: Morgan Stanley analysts raised their fiscal year 2026 EBITDA estimates for MOL Hungarian Oil & Gas to 3.727 billion USD. The updated broker forecast stands 24.23% higher than the company's official guidance of 3 billion USD. Stronger-than-expected diesel crack spreads and",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:4": [
+    {
+     "p": "Stated dependencies: MOL Hungarian Oil & Gas based its 3 billion USD clean EBITDA guidance on three core assumptions.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:5": [
+    {
+     "p": "589 590",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-10:6": [
+    {
+     "p": "Earnings vulnerability: Downstream profitability shocks in early 2026 demonstrate how quickly MOL Hungarian Oil & Gas can underperform consensus expectations.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:7": [
+    {
+     "p": "596 597",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:8": [
+    {
+     "p": "Downstream leverage: MOL Hungarian Oil & Gas maintains high operational sensitivity to international fuel processing margins.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:9": [
+    {
+     "p": "Chemical sensitivity: Petrochemical margin movements represent another major earnings driver for MOL Hungarian Oil & Gas.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:10": [
+    {
+     "p": "Upstream exposure: Upstream operating profitability at MOL Hungarian Oil & Gas remains tightly linked to international benchmark movements.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-10:12": [
+    {
+     "p": "Refining margins: Realized margins are expected to normalize gradually, while a drop below 5 USD per barrel signals downstream earnings problems reported quarterly.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "P-sec-10:13": [
+    {
+     "p": "Slovakian solidarity tax: Slovak tax contributions are expected to stabilize, but any quarterly rise above 15 million USD represents an unexpected regulatory problem.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:14": [
+    {
+     "p": "Petrochemical margins: Polymer margins are expected to recover slowly, whereas realized levels under 100 EUR per ton represent a persistent quarterly problem.",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-10:15": [
+    {
+     "p": "Upstream production: Hydrocarbon production is expected to stay near 95 mboepd, but a decline below 90 mboepd signals upstream operational problems reported quarterly.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "P-sec-10:16": [
+    {
+     "p": "Adria pipeline transit: Alternative crude transit is expected to remain stable, though any fee above double historical levels signals a critical quarterly logistics problem.",
+     "c": "yellow",
+     "s": "b"
+    }
+   ],
+   "P-sec-10:17": [
+    {
+     "p": "Group leverage: Net debt to EBITDA is expected to remain under 1x, while rising above 1x comfort thresholds signals high quarterly balance sheet stress.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "P-sec-10:18": [
+    {
+     "p": "Other side of the story: MOL Hungarian Oil & Gas could see its financial targets become completely unachievable if a global refining margin collapse occurs alongside permanent pipeline shut-ins.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "P-sec-10:19": [
+    {
+     "p": "Other side of the story: State interventions and punitive windfall levies represent a structural barrier that management's guidance fails to fully incorporate.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:0": [
+    {
+     "p": "Strong strategic delivery: MOL Hungarian Oil & Gas has demonstrated a history of over-delivering on its long-term strategic plans.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "P-sec-11:1": [
+    {
+     "p": "620 621 - Analyst/Investor",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:2": [
+    {
+     "p": "623 624",
+     "c": "yellow",
+     "s": "bui"
+    }
+   ],
+   "P-sec-11:3": [
+    {
+     "p": "Volatile quarterly performance: MOL Hungarian Oil & Gas experienced highly volatile quarterly results over the prior eighteen months due to external supply disruptions.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "P-sec-11:4": [
+    {
+     "p": "Significant corporate restructuring: MOL Hungarian Oil & Gas implemented a major corporate reorganization in 2026 to enhance operational flexibility.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "P-sec-11:5": [
+    {
+     "p": "Other side of the story: Apparent financial outperformance at MOL Hungarian Oil & Gas may reflect excessively conservative annual guidance rather than structural operational improvements.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "P-sec-11:6": [
+    {
+     "p": "Other side of the story: Severe operational misses and logistical bottlenecks at MOL Hungarian Oil & Gas often cluster around geopolitical pipeline disruptions and safety incidents.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "exec:0": [
+    {
+     "p": "Current-year consensus: Fiscal 2026 consensus EPS is USD 2.70 per Visible Alpha, taken from a Morgan Stanley note with no separately dated consensus file, against Morgan Stanley's USD 3.80.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "exec:1": [
+    {
+     "p": "Next-year consensus: Fiscal 2027 consensus EPS is USD 1.90 against the leading estimate of USD 3.30, a gap that reflects disagreement on refining-cycle duration.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "exec:2": [
+    {
+     "p": "Drivers versus consensus: Slower refining normalization is the main reason estimates could exceed consensus, while windfall taxes and petrochemical losses are the main reasons results could fall below consensus.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:3": [
+    {
+     "p": "Scale of change: Consensus EPS falls roughly 30% (calculated) between 2026 and 2027, with revenue and margins also easing, so earnings are expected to shrink materially.",
+     "c": "orange",
+     "s": "bui"
+    }
+   ],
+   "exec:4": [
+    {
+     "p": "Driver 1, refining margins: This is the largest swing factor, and its normalization toward mid-cycle by 2029 is highly plausible on our assessment.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "exec:5": [
+    {
+     "p": "Driver 2, crude logistics: Dependence on the Adria route after Druzhba interruptions is a medium- plausibility, persistent cost drag.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:6": [
+    {
+     "p": "Driver 3, petrochemicals: A near-term recovery looks low in plausibility, leaving this a continuing drag on group earnings.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:7": [
+    {
+     "p": "(CBNB) Driver 4, upstream and",
+     "c": "yellow",
+     "s": "ui"
+    }
+   ],
+   "exec:8": [
+    {
+     "p": "Driver 5, regulation and taxes: Relief from windfall levies and price caps is low in plausibility, so this is a structural ceiling on net income.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:9": [
+    {
+     "p": "Mixed verdict: Third-quarter 2026 results are a cyclical signal rather than noise, so the outlook is mixed, with refining and upstream strength offset by taxes and weak chemicals.",
+     "c": "yellow",
+     "s": "biu"
+    }
+   ],
+   "exec:10": [
+    {
+     "p": "Operating beat: Revenue and EBITDA were strong, with revenue 4.25% above consensus and Clean CCS EBITDA sharply higher year on year.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "exec:11": [
+    {
+     "p": "Bottom-line miss: Net profit disappointed because of tax composition, so a net profit miss followed the operating beat.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:12": [
+    {
+     "p": "Trust assessment: Guidance earns only medium trust, because management typically beats low targets but regulatory and supply shocks limit predictive reliability.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:13": [
+    {
+     "p": "Beat record: The clearest beat was fiscal 2025, when the company exceeded its EBITDA guidance by 12.30%.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "exec:14": [
+    {
+     "p": "Miss and caution: Early 2026 produced a sharp miss, and management then withheld mid-year guidance updates, which points to low forward visibility.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:15": [
+    {
+     "p": "Low-bar caveat: Brokers sit well above guidance, which suggests beats reflect conservative targets and cyclical conditions rather than structural improvement.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "exec:16": [
+    {
+     "p": "Concentration risk: Active coverage has shrunk to one international desk, creating herd-thinking risk around a single set of assumptions.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:17": [
+    {
+     "p": "Dissent evidence: The strongest dissent rests on regulatory interventions, which decouple downstream cash flows from refining benchmarks more concretely than the bullish diesel-exposure thesis.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:18": [
+    {
+     "p": "Rating mix: The Refinitiv mix on 4 November 2026 was 60% Overweight, 30% Equal-weight and 10% Underweight, a marked shift from May 2026.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:19": [
+    {
+     "p": "Momentum standing: MOL sits in the middle to lower part of the peer group, and the pure-play refiner Tüpraş is better placed to outperform over the next twelve months.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "exec:20": [
+    {
+     "p": "Balance sheet versus cash cycle: Leverage is a relative strength while working capital is a relative weakness, giving financial resilience with a slower cash cycle.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "exec:21": [
+    {
+     "p": "Regulation: Fiscal and price interventions are the dominant external force, because governments are capturing cyclical upside through levies and caps.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "exec:22": [
+    {
+     "p": "Supply: Landlocked crude dependence remains acute, since Druzhba interruptions cut refinery throughput by 20% in the first half of 2026.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "exec:23": [
+    {
+     "p": "Business cycle: Current refining strength is cyclically elevated, so margin normalization is the main medium-term headwind.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "exec:25": [
+    {
+     "p": "Joint external shock (Section 3, Section 9): Simultaneous crude cutoff, price caps and a refining margin collapse represent the largest risk, as several drivers could fail together.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "exec:26": [
+    {
+     "p": "Tax ceiling (Section 6, Section 9, Section 10): Windfall regimes may prevent MOL from keeping cyclical gains, leaving earnings upside structurally capped if regulation tightens further.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "exec:27": [
+    {
+     "p": "Hidden capital needs (Section 4): Diversification spending combined with Aphrodite could lift leverage faster than guided, creating pressure on net leverage and dividend growth from a currently low base.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-1:0": [
+    {
+     "p": "Term realignments and executive changes at MOL Hungarian Oil & Gas ensure oversight stability, but complex equity structures pose governance risks for investors.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-2:0": [
+    {
+     "p": "Strategic updates at MOL Hungarian Oil & Gas balance long-term green transition goals with immediate regional energy supply security concerns.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-2:2": [
+    {
+     "p": "Downstream resilience programs and retail convenience transformations aim to protect operational profitability amidst volatile petrochemical market margins.",
+     "c": "lightgreen",
+     "s": "b"
+    }
+   ],
+   "sec-2:3": [
+    {
+     "p": "The substantial Aphrodite offshore gas field acquisition expands upstream reserves, but delayed production limits intermediate earnings contribution.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-2:5": [
+    {
+     "p": "Dated chief executive observations emphasize internal efficiency and operational flexibility as primary drivers of capital transition resilience.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-2:6": [
+    {
+     "p": "Concentration in corporate equity structures shields management from public activist campaigns, leaving capital allocation completely unimpeded.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-3:0": [
+    {
+     "p": "Geopolitical tensions, crude supply route bottlenecks, and regional price controls represent the primary external forces compressing MOL Hungarian Oil & Gas earnings.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-3:1": [
+    {
+     "p": "CEE refining capacity remains structurally tight, but intensive retail market competition and regional fuel import pressures squeeze marketing profitability.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-3:2": [
+    {
+     "p": "Rapid electrification of transport and circular economy regulations drive long-term structural disruptions to MOL's traditional refined product volumes.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-3:3": [
+    {
+     "p": "Unprecedented government windfall taxes, price caps, and EU decarbonization mandates heavily restrict MOL's operational margins and earnings visibility.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-3:4": [
+    {
+     "p": "Interrupted Russian pipeline flows and disputes over Croatian transit tariffs pose severe logistical risks to MOL's landlocked refining throughput.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-3:5": [
+    {
+     "p": "Volatile refining crack spreads and cyclical petrochemical downturns create highly unpredictable revenue streams for MOL's integrated business model.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-4:0": [
+    {
+     "p": "Revenue growth at MOL Hungarian Oil & Gas remains cyclical while downstream refining margins peak before expected normalization over the next three years.",
+     "c": "yellow",
+     "s": "u"
+    }
+   ],
+   "sec-4:1": [
+    {
+     "p": "Depressed European petrochemical margins and regional fuel price caps heavily compress operating margins across core landlocked downstream assets.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-4:2": [
+    {
+     "p": "Strong operational cash flows at MOL Hungarian Oil & Gas comfortably fund elevated strategic capital expenditures, ensuring solid simplified free cash flows.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-4:3": [
+    {
+     "p": "Long-term upstream reserve replacement drives massive investment needs for offshore gas field developments, restricting intermediate cash generation.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-4:4": [
+    {
+     "p": "Strong balance sheet flexibility and low leverage enable MOL Hungarian Oil & Gas to deliver highly competitive dividend yields to its shareholders.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-4:5": [
+    {
+     "p": "Disciplined net debt management keeps corporate leverage deep within the target comfort zone, preserving the group's investment grade credit ratings.",
+     "c": "lightgreen",
+     "s": "i"
+    }
+   ],
+   "sec-5:0": [
+    {
+     "p": "Structural commodity normalization and geopolitical crude disruptions drove volatile quarterly results, culminating in a sharp Q2 2026 earnings recovery.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-5:1": [
+    {
+     "p": "Severe working capital builds from seaborne crude transitions constrained cash flow in early 2026, though seasonal year-end releases historically support liquidity.",
+     "c": "orange",
+     "s": "iu"
+    }
+   ],
+   "sec-5:2": [
+    {
+     "p": "Lagging broker revisions and persistent regulatory one-offs, including solidarity taxes and royalty impairments, limit the predictability and structural quality of earnings.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-5:3": [
+    {
+     "p": "Non-operating insurance inflows and conservative management guidance provide temporary financial cushions but mask underlying operational volatility.",
+     "c": "yellow",
+     "s": "bi"
+    }
+   ],
+   "sec-6:0": [
+    {
+     "p": "Exceptional downstream refining performance drove a Q3 2026 revenue beat, but severe special tax levies in core regions triggered a bottom-line earnings miss.",
+     "c": "lightgreen",
+     "s": "biu"
+    }
+   ],
+   "sec-6:1": [
+    {
+     "p": "Strong mature upstream volumes and insurance inflows offset historic petrochemical downturns and government fuel price interventions across central European retail networks.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-6:2": [
+    {
+     "p": "Robust operating cash flows funded strategic capital expansion, while management maintained its capital allocation discipline amidst volatile market conditions.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-6:3": [
+    {
+     "p": "Underneath headline refining profits, persistent state taxation and a structural lack of petrochemical demand risk depressing long-term cash generation.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-7:0": [
+    {
+     "p": "MOL ranks fiftieth in delivered EPS, forty-fifth in revenue, thirtieth in margin, and fortieth in consensus revisions against its regional peers.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-7:1": [
+    {
+     "p": "Peak seasonal fuel demand and shipping dislocations drove strong regional revenue growth, but structural petrochemical downturns offset downstream volume gains.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-7:2": [
+    {
+     "p": "Record-high benchmark refining crack spreads drove massive earnings accelerations for regional peers, while integrated petrochemical drags slowed MOL's sequential margin recovery.",
+     "c": "lightgreen",
+     "s": "u"
+    }
+   ],
+   "sec-7:3": [
+    {
+     "p": "Outstanding downstream cash conversion enabled rapid peer deleveraging and dividend upgrades, while large inventory builds temporarily constrained MOL's working capital.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-7:4": [
+    {
+     "p": "Reverting global refining margins and persistent state windfall taxation could quickly erase recent earnings momentum and weaken relative valuation positioning.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-8:0": [
+    {
+     "p": "Global broker sentiment on MOL Hungarian Oil and Gas exhibits cautious consolidation, with Morgan Stanley leading optimistic upgrades while consensus remains conservative.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-8:1": [
+    {
+     "p": "Conservative price targets and significant consensus gaps reflect deep geopolitical discounts, though refining outperformance has driven recent estimate revisions.",
+     "c": "orange",
+     "s": "bu"
+    }
+   ],
+   "sec-8:2": [
+    {
+     "p": "Divergent views on processing margins and state windfall taxes separate optimistic analysts from defensive hold and sell coverage.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-9:0": [
+    {
+     "p": "Normalization of refining margins and crude logistics adaptations represent the primary determinants of MOL Group's earnings trajectory over the next three years.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-9:1": [
+    {
+     "p": "Tight product markets buffer near-term downstream cash flows, but gradual normalization toward mid- cycle levels will compress intermediate earnings per share.",
+     "c": "yellow",
+     "s": "iu"
+    }
+   ],
+   "sec-9:2": [
+    {
+     "p": "Logistics adaptations and pipeline transit disruptions escalate procurement costs, making landlocked feedstock supply a critical margin constraint.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-9:3": [
+    {
+     "p": "adapting refining metallurgy to non-Russian crudes requires elevated capital expenditure, which dampens near-term cash conversion.",
+     "c": "orange",
+     "s": "bi"
+    }
+   ],
+   "sec-9:4": [
+    {
+     "p": "Depressed chemical margins drag downstream profitability, while high start-up costs for new complexes delay financial returns.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-9:5": [
+    {
+     "p": "Global petrochemical overcapacity limits near-term EBITDA upside despite strategic value chain extension programs.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-9:6": [
+    {
+     "p": "Growing international exploration assets compensate for CEE depletion, but deepwater project development demands intensive pre-production capital.",
+     "c": "yellow",
+     "s": "bu"
+    }
+   ],
+   "sec-9:7": [
+    {
+     "p": "Mature domestic reservoir declines are offset by stable international extraction volumes, securing downstream feedstock supplies.",
+     "c": "yellow",
+     "s": "i"
+    }
+   ],
+   "sec-9:8": [
+    {
+     "p": "Heavy government windfall taxes and regional fuel price controls create structural headwinds that decouple operating profits from benchmark gains.",
+     "c": "orange",
+     "s": "b"
+    }
+   ],
+   "sec-9:9": [
+    {
+     "p": "Growing non-fuel gastro offerings help mitigate marketing margin declines driven by regional retail fuel price caps.",
+     "c": "lightgreen",
+     "s": "iu"
+    }
+   ],
+   "sec-9:10": [
+    {
+     "p": "Asymmetric regulatory tax designs and logistical bottlenecks prevent outstanding refining margins from translating into sustained earnings outperformance.",
+     "c": "orange",
+     "s": "u"
+    }
+   ],
+   "sec-10:0": [
+    {
+     "p": "MOL Hungarian Oil & Gas establishes highly conservative annual EBITDA targets that brokers frequently exceed during periods of elevated European refining margins.",
+     "c": "lightgreen",
+     "s": "bi"
+    }
+   ],
+   "sec-10:1": [
+    {
+     "p": "Stated corporate guidance depends on stable crude access and insurance recoveries, leaving forward earnings vulnerable to severe regional regulatory and pipeline disruptions.",
+     "c": "orange",
+     "s": "biu"
+    }
+   ],
+   "sec-10:2": [
+    {
+     "p": "High downstream and upstream operating leverage exposes MOL Hungarian Oil & Gas's forward earnings to commodity price fluctuations and regional tax interventions.",
+     "c": "orange",
+     "s": "i"
+    }
+   ],
+   "sec-11:0": [
+    {
+     "p": "Strategic and annual financial targets at MOL Hungarian Oil & Gas are consistently achieved, but operational safety metrics show execution shortfalls.",
+     "c": "lightgreen",
+     "s": "bu"
+    }
+   ],
+   "sec-11:1": [
+    {
+     "p": "Geopolitical crude disruptions and extensive corporate restructurings drive near-term earnings volatility, complicating current corporate financial guidance.",
+     "c": "orange",
+     "s": "i"
+    }
+   ]
+  }
+ }
+}
